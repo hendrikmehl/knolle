@@ -65,7 +65,7 @@ export function App() {
     return () => { window.removeEventListener('knolle-bauen', bauen); document.removeEventListener('visibilitychange', sicht) }
   }, [])
 
-  if (modus === 'bauen') return <Bauen fertig={() => { useWeg.setState({ reiter: 'plan' }); setModus('normal') }} abbrechen={() => { setModus('normal'); if (fertig) useWeg.setState({ reiter: 'profil' }); else setze({ schritt: 9 }) }} budgetAendern={() => { setModus('normal'); setze({ fertig: false, schritt: FRAGEN.length - 1 }) }} />
+  if (modus === 'bauen') return <Bauen fertig={() => { useWeg.setState({ reiter: 'plan' }); setModus('normal') }} abbrechen={() => { setModus('normal'); if (fertig) useWeg.setState({ reiter: 'profil' }); else setze({ schritt: FRAGEN.findIndex((f) => f.id === 'zeit') }) }} budgetAendern={() => { setModus('normal'); setze({ fertig: false, schritt: FRAGEN.length - 1 }) }} />
   if (!fertig || !plan) return <Einrichtung bauen={() => setModus('bauen')} />
   const Seite = { plan: PlanSeite, einkauf: EinkaufSeite, rezepte: RezepteSeite, profil: ProfilSeite }[reiter]
   return (

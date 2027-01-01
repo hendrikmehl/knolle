@@ -40,7 +40,8 @@ export interface Rezept {
   zeit: number
   aktiv: number
   kueche: string
-  schaerfe: number
+  /** deutlich scharf: steht im Titel oder in der info und wird Kindern nicht vorgeschlagen */
+  scharf?: true
   kinder: boolean
   geraete: string[]
   anrichten: string
@@ -92,7 +93,6 @@ export interface Profil {
   ziele: Ziel[]
   allergene: string[]
   abneigungen: string[]
-  schaerfe: number
   /** maximale Kochzeit in Minuten, 0 = egal */
   zeit: number
   geraete: Geraet[]

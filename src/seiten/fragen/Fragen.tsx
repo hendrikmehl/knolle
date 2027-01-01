@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
-import { ABNEIGUNGEN, ALLERGENE, DIAETEN, GERAETE, KATALOG, KUECHEN, SCHAERFEN, ZEITEN, ZIELE } from '../../logik/daten'
+import { ABNEIGUNGEN, ALLERGENE, DIAETEN, GERAETE, KATALOG, KUECHEN, ZEITEN, ZIELE } from '../../logik/daten'
 import { TAGE, TAGE_KURZ, heute, kochtage } from '../../logik/datum'
 import { euro } from '../../logik/format'
 import { findePlz, laedenBei, vorladen, type Laden } from '../../logik/geo'
@@ -253,19 +253,6 @@ export const FRAGEN: Frage[] = [
           return <button key={id} type="button" className={`kachel ${an ? 'nein' : ''}`} aria-pressed={an} onClick={() => setze({ abneigungen: um(p.abneigungen, id) })}>{an && <Ecke nein />}<Icon name={icon} groesse={40} /><b>{name}</b></button>
         })}
       </div>
-    ),
-  },
-  {
-    id: 'schaerfe', titel: () => 'Wie scharf darf es sein?', Rumpf: ({ p, setze }) => (
-      <>
-        <div className="schaerfe">
-          {p.schaerfe > 1 && <img className="feuer" src={`${import.meta.env.BASE_URL}gross-fire.webp`} alt="" style={{ transform: `scale(${p.schaerfe === 3 ? 1.25 : 0.9})` }} />}
-          <img src={`${import.meta.env.BASE_URL}gross-${p.schaerfe < 2 ? 'greenchili' : 'chili'}.webp`} alt="" style={{ transform: `scale(${0.78 + p.schaerfe * 0.08}) rotate(${p.schaerfe * 5}deg)`, filter: p.schaerfe ? undefined : 'grayscale(.9)', opacity: p.schaerfe ? 1 : 0.45 }} />
-        </div>
-        <div className="schaerfe-text" aria-live="polite">{SCHAERFEN[p.schaerfe]}</div>
-        <Schieber text="Schärfe" ansage={SCHAERFEN[p.schaerfe]} min={0} max={3} wert={p.schaerfe} onChange={(schaerfe) => setze({ schaerfe })} />
-        <div className="enden"><span>Gar nicht</span><span>Richtig scharf</span></div>
-      </>
     ),
   },
   { id: 'zeit', titel: () => 'Wie lange darf das Kochen dauern?', Rumpf: ({ p, setze }) => <Liste punkte={ZEITEN} an={(x) => p.zeit === x} onWahl={(zeit) => setze({ zeit })} /> },

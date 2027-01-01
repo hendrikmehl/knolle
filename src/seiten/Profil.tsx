@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { Icon, RundTaste, Rollseite, Taste, Zeichen } from '../bausteine/Bausteine'
-import { ABNEIGUNGEN, ALLERGENE, DIAETEN, GERAETE, KUECHEN, REZEPTE, SCHAERFEN, ZIELE } from '../logik/daten'
+import { ABNEIGUNGEN, ALLERGENE, DIAETEN, GERAETE, KUECHEN, REZEPTE, ZIELE } from '../logik/daten'
 import { TAGE_KURZ } from '../logik/datum'
 import { KETTE } from '../logik/ketten'
 import { mehrzahl } from '../logik/format'
@@ -29,7 +29,6 @@ export function ProfilSeite() {
       ['allergien', 'peanut', 'Allergien', namen(ALLERGENE, p.allergene) || 'Keine'],
       ['abneigungen', 'mushroom', 'Mag ich nicht', namen(ABNEIGUNGEN, p.abneigungen) || 'Nichts'],
       ['kuechen', 'pizza', 'Lieblingsküchen', KUECHEN.filter((k) => p.kuechen.includes(k.id)).map((k) => k.name).join(', ') || 'Alle'],
-      ['schaerfe', 'chili', 'Schärfe', SCHAERFEN[p.schaerfe]],
       ['ziele', 'salad', 'Darauf achten', namen(ZIELE, p.ziele) || 'Nichts Besonderes'],
       ['zeit', 'hourglass', 'Kochzeit', p.zeit ? `Bis ${p.zeit} Minuten` : 'Egal'],
       ['geraete', 'pan', 'Geräte', namen(GERAETE, p.geraete)],
@@ -67,7 +66,7 @@ export function FrageSeite({ id }: { id: string }) {
   const sichern = () => {
     const neu = { ...entwurf }
     if (id === 'plz' && neu.plz !== profil.plz) melde('Gespeichert. Schau, ob deine Märkte noch stimmen.')
-    else if (plan && ['ziele', 'diaet', 'zeit', 'kuechen', 'schaerfe', 'geraete', 'tage', 'abneigungen', 'allergien', 'personen'].includes(id)) melde('Gespeichert', () => window.dispatchEvent(new Event('knolle-bauen')), 'Neu planen')
+    else if (plan && ['ziele', 'diaet', 'zeit', 'kuechen', 'geraete', 'tage', 'abneigungen', 'allergien', 'personen'].includes(id)) melde('Gespeichert', () => window.dispatchEvent(new Event('knolle-bauen')), 'Neu planen')
     else melde('Gespeichert')
     setzeProfil(neu)
     if (id === 'budget' && plan) useSpeicher.setState({ plan: { ...plan, budgetProWoche: neu.zeitraum === 'monat' ? neu.budget / 4 : neu.budget } })

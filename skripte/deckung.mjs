@@ -6,9 +6,9 @@ const KUECHEN = { deutsch: 'deutsch', italienisch: 'italienisch', asiatisch: 'as
 const familien = (rs) => new Set(rs.map((r) => r.familie)).size
 const spalten = {
   alle: () => true, '≤30′': (r) => r.zeit <= 30, 'E≥40': (r) => r.eiweiss >= 40, 'E≥40 ≤30′': (r) => r.eiweiss >= 40 && r.zeit <= 30,
-  'KH≤40': (r) => r.kohlenhydrate <= 40, 'kcal≤550': (r) => r.kcal <= 550, 'B≥15': (r) => r.ballaststoffe >= 15, kinder: (r) => r.kinder && r.schaerfe <= 1,
+  'KH≤40': (r) => r.kohlenhydrate <= 40, 'kcal≤550': (r) => r.kcal <= 550, 'B≥15': (r) => r.ballaststoffe >= 15, kinder: (r) => r.kinder,
   '-gluten': (r) => !r.allergene.includes('gluten'), '-milch': (r) => !r.allergene.includes('milch'), '-nuesse': (r) => !r.allergene.includes('nuesse') && !r.allergene.includes('erdnuss'), '-soja': (r) => !r.allergene.includes('soja'), '-ei': (r) => !r.allergene.includes('ei'),
-  '-gl-mi': (r) => !r.allergene.includes('gluten') && !r.allergene.includes('milch'), 'nur Herd': (r) => r.geraete.every((g) => g === 'herd'), 'nicht scharf': (r) => r.schaerfe === 0,
+  '-gl-mi': (r) => !r.allergene.includes('gluten') && !r.allergene.includes('milch'), 'nur Herd': (r) => r.geraete.every((g) => g === 'herd'), 'nicht scharf': (r) => !r.scharf,
 }
 const zeile = (name, rs) => console.log(name.padEnd(14) + Object.values(spalten).map((f) => String(familien(rs.filter(f))).padStart(9)).join(''))
 console.log(''.padEnd(14) + Object.keys(spalten).map((s) => s.padStart(9)).join(''))

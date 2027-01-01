@@ -1,11 +1,10 @@
-# Hähnchen-Fajitas vom Blech mit Limetten-Bohnencreme
+# Hähnchen-Paprika-Wraps mit Bohnencreme
 id: fajitas-blech
-info: Dunkel geröstete Paprika, saftiges Hähnchen, warme Creme aus schwarzen Bohnen.
+info: Fajitas vom Blech: geröstete Paprika und saftiges Hähnchen zum Selbstrollen.
 zeit: 30
 aktiv: 15
 kueche: mexikanisch
 kinder: ja
-schaerfe: 1
 geraete: herd, ofen, mixer
 = Blech
 - 600 g haehnchenbrust | in fingerdicken Streifen
@@ -34,9 +33,9 @@ anrichten: Bohnencreme auf den Wrap streichen, Salat, Hähnchen und Paprika dara
 wissen: Ein vorgeheiztes Blech arbeitet wie eine riesige Pfanne. Das Gemüse röstet sofort, statt erst Wasser zu ziehen.
 tipp: Hähnchen quer zur Faser schneiden. So bleibt jeder Bissen zart.
 reste: Kalt als Salat mit Limette. Hält 2 Tage.
-~ Pilz-Fajitas vom Blech mit Limetten-Bohnencreme
+~ Pilz-Paprika-Wraps mit Bohnencreme
 id: pilz-fajitas-blech
-info: Dunkel geröstete Seitlinge und Paprika, warme Creme aus schwarzen Bohnen.
+info: Fajitas vom Blech: dunkel geröstete Pilze und Paprika zum Selbstrollen.
 tausch: haehnchenbrust > 700 g kraeuterseitling | längs in Streifen
 tausch: skyr > 400 g huettenkaese
 wort: Hähnchen > Seitlinge
@@ -44,14 +43,13 @@ wort: Skyr mit Salz glatt rühren > Körnigen Frischkäse salzen und pfeffern
 wort: Skyr > Frischkäse
 tipp: Pilze nicht klein schneiden, sie verlieren im Ofen gut die Hälfte ihres Volumens.
 
-# Mexikanische Tortilla-Suppe mit Hähnchen und schwarzen Bohnen
+# Mexikanische Tomatensuppe mit Hähnchen und Bohnen
 id: tortilla-suppe
-info: Rauchige Tomatenbrühe, zarte Hähnchenfasern, knusprige Streifen obenauf.
+info: Rauchige Brühe, schwarze Bohnen, Mais und obenauf knusprige Tortilla-Streifen.
 zeit: 35
 aktiv: 20
 kueche: mexikanisch
 kinder: ja
-schaerfe: 1
 geraete: herd, mixer
 = Suppe
 - 1 el rapsoel
@@ -81,21 +79,20 @@ anrichten: Suppe in tiefe Schalen, Avocado und Skyr in die Mitte, Tortillastreif
 wissen: Angeröstetes Gemüse gibt einer pürierten Suppe Rauch und Tiefe. Nur gekocht schmeckt sie nach Kantine.
 tipp: Tortillastreifen extra reichen, dann bleiben sie knusprig.
 reste: Suppe hält 3 Tage und lässt sich einfrieren.
-~ Mexikanische Tortilla-Suppe mit Linsen und schwarzen Bohnen
+~ Mexikanische Tomatensuppe mit Linsen und Bohnen
 id: tortilla-suppe-linsen
-info: Rauchige Tomatenbrühe mit roten Linsen, knusprige Streifen obenauf.
+info: Rauchige Brühe, schwarze Bohnen, Mais und obenauf knusprige Tortilla-Streifen.
 tausch: haehnchenbrust > 200 g rote-linsen | abgespült
 tausch: skyr > 500 g huettenkaese
 wort: Skyr > körnigen Frischkäse
 schritt 3: Linsen mit 300 ml Wasser in die Suppe geben und 12 Minuten sanft köcheln, bis sie weich sind. Dabei öfter umrühren.
 schritt 5: Bohnen und Mais in der Suppe erwärmen, mit Limettensaft und Salz abschmecken.
 
-# Garnelen mit Mais-Avocado-Salsa auf schwarzen Bohnen
+# Garnelen mit Mais-Avocado-Salat und Bohnen
 id: garnelen-mais-salsa
-info: Kurz und heiß gebratene Garnelen, kalte Salsa, warme Bohnen. Sommer in 20 Minuten.
+info: Heiß gebratene Garnelen, kühler Salat, warme schwarze Bohnen. Sommer in 20 Minuten.
 zeit: 20
 kueche: mexikanisch
-schaerfe: 1
 geraete: herd
 = Garnelen
 - 700 g garnele | aufgetaut, sehr trocken getupft
@@ -123,9 +120,9 @@ anrichten: Bohnen ausstreichen, Salsa daraufgeben, Garnelen obenauf, Limettenspa
 wissen: Garnelen sind fertig, wenn sie ein C bilden. Rollen sie sich zum O, sind sie übergart.
 tipp: Auftauwasser gründlich abtupfen, sonst kochen die Garnelen, statt zu braten.
 reste: Salsa und Bohnen halten 2 Tage, Garnelen frisch essen.
-~ Halloumi mit Mais-Avocado-Salsa auf schwarzen Bohnen
+~ Grillkäse mit Mais-Avocado-Salat und Bohnen
 id: halloumi-mais-salsa
-info: Goldbrauner Halloumi, kalte Salsa, warme Bohnen. Sommer in 20 Minuten.
+info: Goldbrauner Halloumi, kühler Salat, warme schwarze Bohnen. Sommer in 20 Minuten.
 tausch: garnele > 250 g halloumi | in Scheiben, trocken getupft
 tausch: rapsoel > 1 tl rapsoel
 dazu: Bohnen > 200 g skyr
@@ -136,14 +133,13 @@ wissen: Halloumi schmilzt nicht, weil er schon bei der Herstellung gekocht wird.
 tipp: Trocken getupfter Halloumi bräunt schneller und spritzt weniger.
 reste: Salsa und Bohnen halten 2 Tage, Halloumi frisch braten.
 
-# Albóndigas in rauchiger Tomatensauce mit Zucchini
+# Hackbällchen in Tomatensauce mit Zucchini und Reis
 id: albondigas-rauchig
-info: Saftige Hackbällchen, in der Sauce gar gezogen, dazu Reis und viel Gemüse.
+info: Albóndigas aus Pute, mild rauchig und in der Sauce gar gezogen.
 zeit: 45
 aktiv: 25
 kueche: mexikanisch
 kinder: ja
-schaerfe: 1
 geraete: herd, mixer
 = Bällchen
 - 600 g gefluegelhack
@@ -177,12 +173,11 @@ wissen: Minze im Hackbällchen ist der klassische mexikanische Kniff. Sie macht 
 tipp: Ohne Anbraten bleiben die Bällchen besonders zart. Die Farbe holt hier die Sauce.
 reste: Hält 3 Tage und lässt sich einfrieren.
 
-# Carne-Asada-Salat mit Bohnen, Mais und Limette
+# Steak-Salat mit Bohnen, Mais und Avocado
 id: carne-asada-salat
-info: Rosa gebratenes Steak auf einem Salat, der mehr ist als Beilage.
+info: Mexikanisch, im Original Carne asada: rosa gebratenes Steak auf einem Salat, der satt macht.
 zeit: 30
 kueche: mexikanisch
-schaerfe: 1
 geraete: herd
 = Steak
 - 600 g rinderhueft | zimmerwarm
@@ -213,14 +208,13 @@ wissen: Beim Ruhen verteilt sich der Saft wieder im Fleisch. Schneidest du sofor
 tipp: 54 °C Kerntemperatur sind rosa, 60 °C fast durch.
 reste: Kaltes Steak am nächsten Tag aufs Brot.
 
-# Enchiladas mit Pilzen, Spinat und Bohnen
+# Überbackene Wraps mit Pilzen, Spinat und Bohnen
 id: enchiladas-pilz-spinat
-info: Gefüllt, gerollt, überbacken. Mit einer Sauce, die nach Rauch und Limette schmeckt.
+info: Enchiladas aus Mexiko: gefüllt, gerollt und mit rauchiger Tomatensauce überbacken.
 zeit: 50
 aktiv: 30
 kueche: mexikanisch
 kinder: ja
-schaerfe: 1
 geraete: herd, ofen
 = Füllung
 - 500 g champignon | in Scheiben
@@ -251,14 +245,13 @@ wissen: Pilze zuerst trocken braten. Jede Flüssigkeit, die in der Füllung blei
 tipp: Lass alles 5 Minuten ruhen, dann lassen sich die Rollen sauber herausheben.
 reste: Hält 2 Tage, im Ofen wieder aufbacken.
 
-# Linsen-Walnuss-Tacos im Salatblatt mit Rotkohl
+# Linsen-Walnuss-Hack in Salatblättern
 id: linsen-walnuss-tacos
-info: Krümelig wie Hack, rauchig und nussig. Ohne Soja und ohne Weizen.
+info: Wie Tacos, nur im Salatblatt: krümelig, rauchig und nussig. Ohne Soja und ohne Weizen.
 zeit: 35
 aktiv: 25
 kueche: mexikanisch
 kinder: ja
-schaerfe: 1
 geraete: herd
 = Linsen-Hack
 - 300 g tellerlinsen
@@ -289,13 +282,12 @@ wissen: Walnüsse bringen Fett und Biss, die Linsen sonst fehlen. Darum schmeckt
 tipp: Je dunkler das Tomatenmark röstet, desto herzhafter wird die Füllung.
 reste: Füllung hält 4 Tage und lässt sich einfrieren.
 
-# Schwarze-Bohnen-Suppe mit Limette und Kürbiskern-Crunch
+# Schwarze-Bohnen-Suppe mit Limette
 id: schwarze-bohnen-suppe
 info: Tiefschwarz, samtig, mit frischer Salsa obenauf.
 zeit: 35
 aktiv: 15
 kueche: mexikanisch
-schaerfe: 1
 geraete: herd, mixer
 = Suppe
 - 2 el rapsoel
@@ -324,14 +316,13 @@ wissen: Das Bohnenwasser aus der Dose gibt Farbe und Bindung. Nicht wegschütten
 tipp: Ohne genug Limette schmeckt die Suppe dumpf. Taste dich mutig heran.
 reste: Hält 4 Tage und lässt sich einfrieren.
 
-# Butter Chicken mit Cashewsauce und Blumenkohlreis
+# Cremiges Hähnchen-Curry mit Blumenkohlreis
 id: butter-chicken-leicht
-info: Samtige Tomatensauce, mariniertes Hähnchen, statt Sahne Cashews und Skyr.
+info: Butter Chicken in leicht: samtige Tomatensauce, mit Cashews und Skyr statt Sahne.
 zeit: 45
 aktiv: 30
 kueche: indisch
 kinder: ja
-schaerfe: 1
 geraete: herd, mixer
 = Hähnchen
 - 600 g haehnchenbrust | in 3 cm großen Würfeln
@@ -364,12 +355,12 @@ wissen: Die Säure im Skyr macht das Fleisch mürbe. Mehr als ein paar Stunden s
 tipp: Blumenkohl nur braten, nie kochen. Sonst wird er zu Brei.
 reste: Curry hält 3 Tage und lässt sich einfrieren.
 
-# Keema Matar: Hack-Curry mit Erbsen und Minz-Raita
+# Scharfes Hackfleisch-Curry mit Erbsen und Fladenbrot
 id: keema-matar
-info: Trockenes, intensiv gewürztes Hack-Curry, in 25 Minuten fertig.
+info: Keema Matar aus Indien, kräftig gewürzt, mit kühlem Minz-Dip. In 25 Minuten fertig.
 zeit: 25
 kueche: indisch
-schaerfe: 2
+scharf: ja
 geraete: herd
 = Curry
 - 500 g hack-rind
@@ -400,21 +391,20 @@ anrichten: Curry in flache Schalen, Raita daneben, Tomatenscheiben mit Salz, hal
 wissen: Setzt sich am Rand Fett ab, ist das Wasser verdampft und die Gewürze sind geröstet. Das ist in Indien das Zeichen für fertig.
 tipp: Hack in Ruhe bräunen lassen, erst dann zerteilen.
 reste: Hält 3 Tage, schmeckt im Wrap.
-~ Keema Matar mit Linsen und Minz-Raita
+~ Scharfes Linsen-Curry mit Erbsen und Fladenbrot
 id: keema-matar-linsen
-info: Trockenes, intensiv gewürztes Linsen-Curry mit Erbsen und kühler Raita.
+info: Keema Matar aus Indien mit Linsen statt Hack, dazu ein kühler Minz-Dip.
 zeit: 35
 tausch: hack-rind > 260 g tellerlinsen
 schritt 1: Linsen in 1 Liter ungesalzenem Wasser 22 Minuten garen und abgießen. Zwiebeln im Öl 6 Minuten braun braten, Linsen 3 Minuten mitbraten.
 tipp: Ein Teil der Linsen darf zerdrückt werden, dann bindet das Curry von selbst.
 
-# Südindisches Fischcurry mit Kokos, Tomate und grünen Bohnen
+# Gelbes Fisch-Curry mit Kokos und grünen Bohnen
 id: fischcurry-kerala
-info: Säuerlich, kokosmild und leuchtend gelb. Der Fisch gart in der Sauce.
+info: Aus Südindien: säuerlich und kokosmild. Der Fisch gart in der Sauce.
 zeit: 30
 kueche: indisch
 kinder: ja
-schaerfe: 1
 geraete: herd
 = Curry
 - 1 el rapsoel
@@ -442,9 +432,9 @@ anrichten: Linsenreis in Schalen, Fisch im Ganzen daraufheben, Sauce und Koriand
 wissen: Fisch ist schon unter 60 °C gar. Sobald die Sauce sprudelt, zerfällt er und wird trocken.
 tipp: Säure erst zum Schluss. Kokosmilch kann sonst gerinnen.
 reste: Hält 1 Tag, nur sanft erwärmen.
-~ Südindisches Gemüsecurry mit Kichererbsen und grünen Bohnen
+~ Gelbes Gemüse-Curry mit Kokos und Kichererbsen
 id: gemuesecurry-kerala
-info: Säuerlich, kokosmild und leuchtend gelb. Mit Kichererbsen und Cashews.
+info: Aus Südindien: säuerlich und kokosmild, mit grünen Bohnen und Cashews.
 tausch: seelachs > 530 g kichererbse | abgespült
 tausch: basmati > 100 g basmati
 tausch: rote-linsen > 280 g rote-linsen | abgespült
@@ -458,10 +448,9 @@ reste: Hält 3 Tage und lässt sich einfrieren.
 
 # Eier-Curry mit Linsen und Spinat
 id: eier-curry-linsen
-info: Anda Curry: gebratene Eier in dicker Tomaten-Zwiebel-Sauce.
+info: Gebratene Eier in dicker Tomaten-Zwiebel-Sauce, dazu Fladenbrot.
 zeit: 30
 kueche: indisch
-schaerfe: 1
 geraete: herd
 = Curry
 - 8 stk ei
@@ -490,13 +479,12 @@ wissen: Das Anbraten gibt den Eiern eine feste Haut, an der die Sauce haftet.
 tipp: Skyr erst neben dem Herd einrühren, sonst flockt er aus.
 reste: Sauce hält 3 Tage, Eier frisch kochen.
 
-# Chana Masala mit geröstetem Blumenkohl und Kürbiskernen
+# Kichererbsen-Curry mit Ofen-Blumenkohl
 id: chana-masala-blumenkohl
-info: Kichererbsen in dunkler Gewürzsauce. Vegan, ohne Soja und ohne Gluten.
+info: Chana Masala aus Indien in dunkler Gewürzsauce. Vegan, ohne Soja und ohne Gluten.
 zeit: 40
 aktiv: 20
 kueche: indisch
-schaerfe: 1
 geraete: herd, ofen
 = Blech
 - 1000 g blumenkohl | in Röschen
@@ -529,14 +517,13 @@ wissen: Die Farbe der Zwiebel bestimmt die Farbe und Tiefe des Currys. Blass ges
 tipp: Immer wieder einen Löffel Wasser an die Zwiebeln geben, dann bräunen sie, ohne zu verbrennen.
 reste: Hält 4 Tage und wird jeden Tag besser.
 
-# Sambar: Linsen-Gemüse-Topf mit Gewürzöl
+# Indischer Linsen-Gemüse-Eintopf
 id: sambar
-info: Südindiens Alltagsessen: sauer, würzig, voller Gemüse.
+info: Sambar, das Alltagsessen in Südindien: säuerlich, würzig, voller Gemüse.
 zeit: 40
 aktiv: 15
 kueche: indisch
 kinder: ja
-schaerfe: 1
 geraete: herd
 = Topf
 - 360 g rote-linsen | abgespült
@@ -568,13 +555,12 @@ wissen: Gewürze sind fettlöslich. Im heißen Öl geben sie ein Vielfaches an A
 tipp: Original kommt Tamarinde hinein. Limette macht denselben Job.
 reste: Hält 4 Tage, lässt sich einfrieren.
 
-# Chicken Saag: Hähnchen in Spinatsauce
+# Hähnchen in Spinatsauce mit Kichererbsen
 id: chicken-saag
-info: Viel Spinat, wenig Kohlenhydrate, in 30 Minuten auf dem Tisch.
+info: Chicken Saag aus Indien: viel Spinat, wenig Kohlenhydrate, in 30 Minuten auf dem Tisch.
 zeit: 30
 kueche: indisch
 kinder: ja
-schaerfe: 1
 geraete: herd, mixer
 = Curry
 - 650 g haehnchenbrust | in 3 cm großen Würfeln
@@ -602,14 +588,13 @@ wissen: Ein Spritzer Limette zum Schluss hält das Grün frisch und hebt den Spi
 tipp: Wer es ganz fein mag, püriert die Sauce glatt, bevor das Fleisch zurückkommt.
 reste: Hält 3 Tage.
 
-# Rote-Linsen-Pfannkuchen mit Masala-Kartoffeln und Erbsen
+# Linsen-Pfannkuchen mit würzigen Kartoffeln
 id: linsen-dosa-masala
-info: Herzhafte Pfannkuchen nur aus Linsen und Wasser. Vegan, glutenfrei, sojafrei.
+info: Indische Dosa, nur aus roten Linsen und Wasser. Vegan, ohne Gluten und ohne Soja.
 zeit: 45
 aktiv: 35
 kueche: indisch
 kinder: ja
-schaerfe: 1
 geraete: herd, mixer
 = Pfannkuchen
 - 360 g rote-linsen | 15 Minuten heiß eingeweicht
@@ -640,9 +625,9 @@ wissen: Gemixte Linsen binden durch ihre Stärke. Es braucht weder Ei noch Mehl.
 tipp: Der erste Pfannkuchen ist immer der Testlauf. Bleibt er kleben, war die Pfanne zu kalt.
 reste: Teig hält 2 Tage im Kühlschrank, vor dem Backen umrühren.
 
-# Cobb Salad mit Hähnchen, Ei und Avocado
+# Großer Salat mit Hähnchen, Ei und Avocado
 id: cobb-salad
-info: Der amerikanische Klassiker als Hauptgericht: alles in Streifen, nichts versteckt.
+info: Cobb Salad, der Klassiker aus den USA: alles in Streifen, nichts versteckt.
 zeit: 30
 kueche: amerikanisch
 kinder: ja
@@ -673,22 +658,21 @@ anrichten: In sauberen Reihen nebeneinander legen, Dressing extra. Gemischt wird
 wissen: Im Original steckt Blauschimmelkäse im Dressing. Ziegenkäse bringt dieselbe Würze, nur milder.
 tipp: Hähnchen vor dem Braten flach klopfen, dann gart es gleichmäßig.
 reste: Ohne Avocado und Dressing 2 Tage haltbar.
-~ Cobb Salad mit Räuchertofu, Ei und Avocado
+~ Großer Salat mit Räuchertofu, Ei und Avocado
 id: cobb-salad-tofu
-info: Der amerikanische Klassiker mit krossem Räuchertofu. Alles in Streifen, nichts versteckt.
+info: Cobb Salad, der Klassiker aus den USA, mit krossem Räuchertofu.
 tausch: haehnchenbrust > 300 g raeuchertofu | in Würfeln
 wort: Hähnchen > Tofu
 schritt 1: Tofu im Öl 7 Minuten rundum kross braten, zum Schluss Räucherpaprika und Salz darüber.
 schritt 4: Tofu auf Küchenpapier abtropfen lassen.
 tipp: Räuchertofu bringt das Raucharoma mit, das im Original vom Speck kommt.
 
-# Cajun-Lachs mit Mais-Bohnen-Gemüse
+# Würziger Lachs mit Mais-Bohnen-Gemüse
 id: cajun-lachs
-info: Schwarz gewürzter Lachs auf Succotash, dem Gemüse der amerikanischen Südstaaten.
+info: Cajun-Küche aus den Südstaaten der USA: dunkel gewürzter Lachs auf buntem Gemüse.
 zeit: 25
 kueche: amerikanisch
 kinder: ja
-schaerfe: 1
 geraete: herd
 = Lachs
 - 500 g lachs | aufgetaut, in Portionsstücken
@@ -719,14 +703,13 @@ wissen: Die Gewürzkruste soll fast schwarz aussehen. Das ist Röstaroma, kein F
 tipp: Getrocknete Kräuter zwischen den Fingern zerreiben, dann duften sie stärker.
 reste: Kalter Lachs zerzupft unter das Gemüse: ein guter Salat.
 
-# BBQ-Hähnchen mit Ofenbohnen und Buttermilch-Coleslaw
+# BBQ-Hähnchen mit Ofenbohnen und Krautsalat
 id: bbq-haehnchen-coleslaw
 info: Klebrig glasiert, rauchig, mit knackigem Salat ohne Mayo-Schwere.
 zeit: 45
 aktiv: 20
 kueche: amerikanisch
 kinder: ja
-schaerfe: 1
 geraete: herd, ofen
 = Hähnchen und Bohnen
 - 650 g haehnchenbrust
@@ -757,7 +740,7 @@ anrichten: Bohnen unten, Hähnchen gefächert darauf, Coleslaw als Berg daneben.
 wissen: Hähnchenbrust ist bei 72 °C Kerntemperatur saftig und sicher. Jedes Grad darüber kostet Saft.
 tipp: Fünf Minuten vor Ende noch einmal mit Sauce bepinseln.
 reste: Zerzupft im Brötchen mit Coleslaw am nächsten Tag.
-~ BBQ-Tofu mit Ofenbohnen und Coleslaw
+~ BBQ-Tofu mit Ofenbohnen und Krautsalat
 id: bbq-tofu-coleslaw
 info: Klebrig glasierter Räuchertofu, rauchige Bohnen, knackiger Krautsalat.
 tausch: haehnchenbrust > 450 g raeuchertofu | in dicken Scheiben
@@ -770,9 +753,9 @@ wort: Honig > Ahornsirup
 schritt 5: Tofu in Streifen schneiden und die Sauce aus der Form darüberlöffeln.
 wissen: Räuchertofu ist schon fest und würzig. Er braucht im Ofen nur Farbe und Glasur.
 
-# Puten-Hackbraten-Muffins mit Blumenkohlpüree und grünen Bohnen
+# Mini-Hackbraten mit Blumenkohlpüree und Bohnen
 id: hackbraten-muffins
-info: Kleine Hackbraten mit Gemüse im Teig, ohne Form gebacken. Kinder zählen mit.
+info: Kleine Hackbraten aus Pute mit Gemüse im Teig. Kinder zählen mit.
 zeit: 45
 aktiv: 25
 kueche: amerikanisch
@@ -806,13 +789,13 @@ wissen: Geraspeltes Gemüse hält mageres Geflügelhack saftig. Ohne würde es b
 tipp: Doppelte Menge backen. Die Muffins lassen sich gut einfrieren.
 reste: Kalt in Scheiben aufs Brot.
 
-# Jambalaya mit Garnelen, Hähnchen und Paprika
+# Scharfe Reispfanne mit Garnelen und Hähnchen
 id: jambalaya
-info: One-Pot aus New Orleans. Alles in einem Topf, mit Rauch und Schärfe.
+info: Jambalaya aus New Orleans: alles in einem Topf, mit Rauch und Schärfe.
 zeit: 45
 aktiv: 20
 kueche: amerikanisch
-schaerfe: 2
+scharf: ja
 geraete: herd
 = Topf
 - 400 g haehnchenbrust | in Würfeln
@@ -843,9 +826,9 @@ wissen: Zwiebel, Sellerie und Paprika heißen in Louisiana „die heilige Dreifa
 tipp: Während der Reis gart, Deckel zulassen. Der Dampf macht die Arbeit.
 reste: Hält 2 Tage.
 
-# Caesar Salad mit knusprigen Kichererbsen und Ei
+# Caesar Salad mit Kichererbsen und Ei
 id: caesar-kichererbsen
-info: Ohne Mayo, mit Skyr, Kapern und Parmesan. Die Croûtons sind Kichererbsen.
+info: Römersalat mit cremigem Parmesan-Dressing ohne Mayo. Die Croûtons sind Kichererbsen.
 zeit: 25
 kueche: amerikanisch
 kinder: ja
@@ -874,9 +857,9 @@ anrichten: Hoch auftürmen, restliches Dressing in Fäden, Eier obenauf, viel Pf
 wissen: Kapern ersetzen hier die Sardellen. Sie bringen dieselbe salzige Tiefe ins Dressing.
 tipp: Kichererbsen in einem Tuch trocken rubbeln. Nur trocken werden sie knusprig.
 reste: Dressing hält 4 Tage, Kichererbsen am selben Tag essen.
-~ Caesar Salad mit Hähnchen und knusprigen Kichererbsen
+~ Caesar Salad mit Hähnchen und Kichererbsen
 id: caesar-haehnchen
-info: Ohne Mayo, mit Skyr, Kapern und Parmesan. Dazu saftiges Hähnchen.
+info: Römersalat mit cremigem Parmesan-Dressing ohne Mayo. Dazu saftiges Hähnchen.
 zeit: 30
 tausch: ei > 500 g haehnchenbrust
 tausch: kichererbse > 265 g kichererbse | abgespült, sehr trocken
@@ -885,9 +868,9 @@ wort: Eier > Hähnchen
 schritt 2: Hähnchen salzen und in etwas Öl bei mittlerer Hitze je Seite 5 bis 6 Minuten braten. 5 Minuten ruhen lassen.
 schritt 5: Hähnchen aufschneiden und darauflegen, Kichererbsen und Käsespäne darüber.
 
-# Fisch-Chowder mit Mais, Lauch und weißen Bohnen
+# Cremige Fischsuppe mit Mais, Lauch und Bohnen
 id: fisch-chowder
-info: Cremige Suppe aus Neuengland, hier ohne Sahne und mit doppelt Gemüse.
+info: Chowder von der US-Ostküste, hier ohne Sahne und mit doppelt Gemüse.
 zeit: 35
 aktiv: 20
 kueche: amerikanisch
@@ -918,7 +901,7 @@ wissen: Pürierte weiße Bohnen machen cremig und liefern Eiweiß. Sahne kann nu
 tipp: Fisch nicht rühren, sonst zerfällt er. Topf nur leicht schwenken.
 reste: Hält 1 Tag, sanft erwärmen.
 
-# Salade niçoise mit Thunfisch und grünen Bohnen
+# Nizza-Salat mit Thunfisch, Ei und grünen Bohnen
 id: salade-nicoise
 info: Lauwarm angerichtet, jede Zutat einzeln gewürzt. So wird aus Salat ein Essen.
 zeit: 30
@@ -949,7 +932,7 @@ anrichten: In Gruppen anrichten statt mischen, Eier halbiert, Basilikum zerzupft
 wissen: Warme Kartoffeln saugen Dressing auf, kalte nicht. Darum sofort nach dem Abgießen mischen.
 tipp: Thunfisch im eigenen Saft nehmen. Das gute Öl kommt ins Dressing.
 reste: Hält 1 Tag, Eier frisch dazugeben.
-~ Lauwarmer Salat niçoise mit weißen Bohnen und Ei
+~ Nizza-Salat mit weißen Bohnen und Ei
 id: nicoise-vegetarisch
 info: Ohne Fisch, mit cremigen Bohnen und doppelt Ei. Jede Zutat einzeln gewürzt.
 tausch: thunfisch > 500 g weisse-bohne | abgespült
@@ -960,9 +943,9 @@ dazu: Salat > 100 g huettenkaese
 wort: Thunfisch in groben Stücken > weiße Bohnen und körnigen Frischkäse
 tipp: Die weißen Bohnen kurz in warmem Wasser abspülen, dann nehmen sie das Dressing besser auf.
 
-# Poulet basquaise: Hähnchen mit Paprika und weißen Bohnen
+# Hähnchen-Schmortopf mit Paprika und weißen Bohnen
 id: poulet-basquaise
-info: Baskischer Schmortopf, süß von der Paprika, rauchig vom Pimentón.
+info: Poulet basquaise aus dem Baskenland: süß von der Paprika, mild rauchig.
 zeit: 45
 aktiv: 20
 kueche: franzoesisch
@@ -992,9 +975,9 @@ anrichten: In tiefe Teller, Paprika nach oben holen, Petersilie darüber.
 wissen: Paprika braucht Geduld. Erst nach zehn Minuten wird aus dem scharfen Gemüse ein süßes.
 tipp: Ein Teil der Bohnen zerdrückt macht die Sauce sämig.
 reste: Hält 3 Tage und schmeckt aufgewärmt noch besser.
-~ Baskischer Schmortopf mit Eiern und weißen Bohnen
+~ Eier in geschmorter Paprika mit weißen Bohnen
 id: piperade-eier-bohnen
-info: Piperade: süße Paprika, rauchige Tomaten, darin gegarte Eier.
+info: Piperade aus dem Baskenland: süße Paprika und rauchige Tomaten, darin gegarte Eier.
 zeit: 40
 tausch: haehnchenbrust > 8 stk ei
 dazu: Obenauf > 100 g feta
@@ -1005,9 +988,9 @@ anrichten: Im Topf auf den Tisch, Feta und Petersilie darüber.
 tipp: Deckel geschlossen halten. Der Dampf gart die Eier von oben.
 reste: Gemüse hält 3 Tage, Eier frisch hineinschlagen.
 
-# Quiche ohne Boden mit Lachs, Lauch und Erbsen
+# Quiche ohne Teig mit Lachs und Lauch
 id: quiche-ohne-boden-lachs
-info: Alles Gute einer Quiche, ohne Teig. Viel Eiweiß, wenig Kohlenhydrate.
+info: Alles Gute einer Quiche, nur leichter. Viel Eiweiß, wenig Kohlenhydrate.
 zeit: 45
 aktiv: 15
 kueche: franzoesisch
@@ -1039,18 +1022,18 @@ anrichten: In Stücke schneiden, leicht warm servieren, Salat locker danebensetz
 wissen: Die Ruhezeit ist kein Luxus. Ei und Käse festigen sich erst beim Abkühlen zu sauberen Stücken.
 tipp: Lauch gründlich trocken dünsten. Zu viel Wasser lässt die Quiche auslaufen.
 reste: Kalt fast noch besser. Hält 2 Tage.
-~ Quiche ohne Boden mit Lauch, Ziegenkäse und Erbsen
+~ Quiche ohne Teig mit Ziegenkäse und Lauch
 id: quiche-ohne-boden-ziegenkaese
-info: Alles Gute einer Quiche, ohne Teig. Mit cremigem Ziegenkäse und Thymian.
+info: Alles Gute einer Quiche, nur leichter. Mit cremigem Ziegenkäse und Thymian.
 tausch: lachs > 150 g ziegenkaese | in Scheiben
 tausch: ei > 8 stk ei
 tausch: dill > 2 tl thymian
 wort: Lachs > Ziegenkäse
 wort: Dill > Thymian
 
-# Soupe au Pistou mit weißen Bohnen und Linsennudeln
+# Gemüsesuppe mit Bohnen, Nudeln und Basilikum
 id: soupe-au-pistou
-info: Provenzalische Gemüsesuppe mit einem Löffel Basilikumpaste, der alles verändert.
+info: Soupe au Pistou aus Südfrankreich: Ein Löffel Basilikumpaste verändert alles.
 zeit: 35
 aktiv: 20
 kueche: franzoesisch
@@ -1082,14 +1065,14 @@ anrichten: In tiefe Teller, einen großen Löffel Pistou in die Mitte, erst am T
 wissen: Basilikum verliert sein Aroma beim Kochen. Deshalb kommt das Pistou erst im Teller dazu.
 tipp: Gemüse in der Reihenfolge seiner Garzeit zugeben. So ist am Ende alles gleichzeitig fertig.
 reste: Ohne Nudeln 4 Tage haltbar.
-~ Soupe au Pistou mit weißen Bohnen und Parmesan
+~ Gemüsesuppe mit Bohnen, Nudeln und Parmesan
 id: soupe-au-pistou-parmesan
-info: Provenzalische Gemüsesuppe mit klassischem Pistou aus Basilikum und Parmesan.
+info: Soupe au Pistou aus Südfrankreich, mit Paste aus Basilikum und Parmesan.
 tausch: kuerbiskern > 80 g hartkaese
 tausch: olivenoel@Pistou > 2 el olivenoel
 schritt 4: Basilikum, Hartkäse, Knoblauch, Öl, Zitronensaft und Salz mit 3 EL Suppe zu einer Paste mixen.
 
-# Soufflé-Omelett mit Pilzen, Kräutern und Salat
+# Luftiges Omelett mit Pilzen und Salat
 id: souffle-omelett-pilze
 info: Außen goldbraun, innen Wolke. In 20 Minuten, mit fast keinen Kohlenhydraten.
 zeit: 20
@@ -1123,9 +1106,9 @@ wissen: Die Luft im Eischnee dehnt sich in der Wärme aus. Zu große Hitze läss
 tipp: In zwei Portionen arbeiten, wenn deine Pfanne klein ist.
 reste: Frisch essen. Pilze halten 2 Tage.
 
-# Bœuf bourguignon ohne Wein, mit Pilzen und Selleriepüree
+# Rinder-Schmortopf mit Pilzen und Selleriepüree
 id: boeuf-bourguignon-ohne-wein
-info: Langsam geschmort, tiefdunkel. Traubensüße und Balsamico ersetzen den Burgunder.
+info: Boeuf bourguignon ohne Wein: lange geschmort, dunkel und kräftig. Trauben und Balsamico ersetzen den Burgunder.
 zeit: 150
 aktiv: 35
 kueche: franzoesisch
@@ -1161,7 +1144,7 @@ wissen: Bindegewebe braucht Zeit, keine Hitze. Ab 80 °C verwandelt es sich lang
 tipp: Am Vortag kochen. Über Nacht wird der Geschmack runder.
 reste: Hält 4 Tage und lässt sich gut einfrieren.
 
-# Lauwarmer Linsensalat mit pochiertem Ei und Senfdressing
+# Lauwarmer Linsensalat mit Ei und Senfdressing
 id: linsensalat-pochiertes-ei
 info: Bistroküche: kräftige Linsen, knackiges Gemüse, ein Ei, das zur Sauce wird.
 zeit: 30
@@ -1189,7 +1172,7 @@ anrichten: Linsen als Sockel, Feldsalat darauf, Eier obenauf und erst am Tisch a
 wissen: Säure hält Linsen hart. Darum kommt der Essig erst nach dem Kochen dazu, dann aber sofort.
 tipp: Eier in einer Tasse aufschlagen und von dort ins Wasser gleiten lassen.
 reste: Linsen halten 4 Tage und sind kalt ein perfektes Mittagessen.
-~ Lauwarmer Linsensalat mit Räucherlachs und Senfdressing
+~ Lauwarmer Linsensalat mit Räucherlachs
 id: linsensalat-raeucherlachs
 info: Bistroküche: kräftige Linsen, knackiges Gemüse, feiner Räucherlachs.
 tausch: ei > 300 g raeucherlachs

@@ -78,7 +78,15 @@ export function leseZusatz(katalog, ersatz = readFileSync(join(WURZEL, 'daten/er
   return katalog
 }
 
-const KOPF = ['id', 'info', 'zeit', 'aktiv', 'kueche', 'kinder', 'schaerfe', 'geraete', 'airfryer', 'anrichten', 'wissen', 'tipp', 'reste']
+const KOPF = ['id', 'info', 'zeit', 'aktiv', 'kueche', 'kinder', 'scharf', 'geraete', 'airfryer', 'anrichten', 'wissen', 'tipp', 'reste']
+// Titel sollen alle verstehen, auch ohne Küchenwissen. Diese Wörter gehören in die Beschreibung.
+const FACHWORT = /belugalinse|rouille|kachumber|saganaki|puttanesca|livornese|romesco|edamame|shawarma|tikka|larb|piccata|jerk|pho\b|ramen|saltimbocca|köfte|kofta|stir-fry|caprese|chimichurri|bulgogi|stroganoff|tabouleh|tahini|tagliata|milanese|souvlaki|moussaka|çılbır|nocken|harissa|ribollita|okonomiyaki|bibimbap|radicchio|huevos|raita|\bdal\b|frittata|caponata|ratatouille|mujaddara|gado|soba|quesadilla|graup|mapo|satay|cassoulet|kung pao|miso|patties|katsu|masala|harira|fajita|enchilada|albóndigas|carne asada|keema|saag|sambar|cobb|cajun|coleslaw|jambalaya|chowder|niçoise|basquais|pistou|soufflé|bourguignon|shakshuka|involtini|scramble|arrabbiata|norma|ceci|fagioli|ajvar|đuveč|ajillo|tonnato|sud\b|pochiert|slaw|skyr|halloumi|pak choi|seitling|topping|crunch/i
+// Komponenten mit fremdem Namen bekommen eine Übersetzung dazu, weil die Schritte den Namen weiter benutzen.
+const KLARTEXT = {
+  Rouille: 'Paprika-Dip (Rouille)', Kachumber: 'Gurken-Tomaten-Salat (Kachumber)', Raita: 'Gurken-Dip (Raita)', 'Reis und Raita': 'Reis und Gurken-Dip (Raita)', Romesco: 'Paprika-Mandel-Sauce (Romesco)',
+  'Salsa verde': 'Kräutersauce (Salsa verde)', Chimichurri: 'Kräutersauce (Chimichurri)', Tabouleh: 'Kräutersalat (Tabouleh)', Pistou: 'Basilikumpaste (Pistou)', Ajvar: 'Paprika-Dip (Ajvar)', Sugo: 'Tomatensauce (Sugo)', 'Ragù': 'Sauce (Ragù)',
+  Slaw: 'Krautsalat (Slaw)', Coleslaw: 'Krautsalat (Coleslaw)', Dal: 'Linsen-Curry (Dal)', Caponata: 'Auberginengemüse (Caponata)', 'Salsa ranchera': 'Tomatensauce (Salsa ranchera)', Scramble: 'Tofu-Rührei', Crunch: 'Knuspriges', Topping: 'Obenauf', 'Salsa und Topping': 'Salsa und Belag',
+}
 const ZUTAT = /^([\d.]+) (\S+) (\S+)(?: \| (.+))?$/
 const zutatAus = (t) => { const m = t.match(ZUTAT); return m && { id: m[3], menge: Number(m[1]), einheit: m[2], ...(m[4] && { hinweis: m[4] }) } }
 
@@ -144,14 +152,19 @@ export function leseRezepte(katalog, dateien) {
     for (const [id, menge] of [['salz', 2], ['pfeffer', 0.5]]) if (!zutaten.some((z) => z.id === id) && (txt.includes(id) || (id === 'salz' && /salz|würz/.test(txt)))) zutaten.push({ id, menge, einheit: 'tl', teil: 'Zum Würzen' })
     const r = {
       id: kopf.id, titel, info: kopf.info, zeit: Number(kopf.zeit), aktiv: Number(kopf.aktiv ?? kopf.zeit), kueche: kopf.kueche,
-      schaerfe: Number(kopf.schaerfe ?? 0), kinder: kopf.kinder === 'ja', geraete: (kopf.geraete ?? '').split(',').map((s) => s.trim()).filter(Boolean),
+      ...(kopf.scharf === 'ja' && { scharf: true }), kinder: kopf.kinder === 'ja', geraete: (kopf.geraete ?? '').split(',').map((s) => s.trim()).filter(Boolean),
       anrichten: kopf.anrichten, wissen: kopf.wissen, tipp: kopf.tipp, reste: kopf.reste, ...(kopf.airfryer && { airfryer: kopf.airfryer }),
       portionen: 4, zutaten, schritte, familie: grund ?? kopf.id,
     }
     if (!KUECHEN.includes(r.kueche)) melde(`unbekannte Küche ${r.kueche}`)
     for (const g of r.geraete) if (!GERAETE.includes(g)) melde(`unbekanntes Gerät ${g}`)
     if (r.schritte.length < 3) melde('weniger als 3 Schritte')
-    if (r.titel.length > 75) melde(`Titel zu lang (${r.titel.length})`)
+    if (r.titel.length > 60) melde(`Titel zu lang (${r.titel.length})`)
+    const fremd = r.titel.match(FACHWORT)
+    if (fremd) melde(`Titel enthält „${fremd[0]}“. Im Titel stehen Alltagswörter, der Originalname kommt in die info.`)
+    if (r.scharf && !/scharf/i.test(`${r.titel} ${r.info}`)) melde('ist scharf, sagt es aber weder im Titel noch in der info')
+    if (r.scharf && r.kinder) melde('scharf und kindgerecht passt nicht zusammen')
+    for (const z of r.zutaten) if (KLARTEXT[z.teil]) z.teil = KLARTEXT[z.teil]
     let gut = true
     for (const z of r.zutaten) {
       const k = katalog[z.id], b = k && inBasis(k, z.menge, z.einheit)
@@ -185,6 +198,8 @@ export function leseRezepte(katalog, dateien) {
   }
   const ids = rezepte.map((r) => r.id)
   ids.forEach((id, i) => ids.indexOf(id) !== i && fehler.push(`${id}: id doppelt`))
+  const titel = rezepte.map((r) => r.titel)
+  titel.forEach((t, i) => titel.indexOf(t) !== i && fehler.push(`${rezepte[i].id}: Titel doppelt: ${t}`))
   return { rezepte, fehler, hinweise }
 }
 

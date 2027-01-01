@@ -1,10 +1,9 @@
-# Rinderhüfte mit Chimichurri, Ofenmöhren und weißen Bohnen
+# Steak mit Kräutersauce, Ofenmöhren und weißen Bohnen
 id: rinderhuefte-chimichurri
-info: Rosa gebratenes Steak in dünnen Scheiben, dazu eine Sauce voller Kräuter.
+info: Rosa gebraten, in dünnen Scheiben. Die Petersilien-Knoblauch-Sauce heißt in Argentinien Chimichurri.
 zeit: 40
 aktiv: 25
 kueche: amerikanisch
-schaerfe: 1
 geraete: herd, ofen
 = Ofengemüse
 - 800 g moehre | längs halbiert
@@ -33,12 +32,12 @@ wissen: Hüfte hat klare Fasern. Quer geschnitten sind sie kurz und das Steak wi
 tipp: Ein Bratenthermometer kostet wenig und rettet jedes Steak.
 reste: Kalte Steakscheiben mit Chimichurri auf geröstetem Brot.
 
-# Thai-Rindfleischsalat mit Gurke, Kräutern und Erdnüssen
+# Scharfer Rindfleischsalat mit Reisnudeln und Erdnüssen
 id: thai-rindfleischsalat
-info: Heiß gebratenes Rind trifft eiskaltes Gemüse und ein Dressing, das wach macht.
+info: Thailändisch: heiß gebratenes Rind, eiskaltes Gemüse und ein Dressing, das wach macht.
 zeit: 30
 kueche: asiatisch
-schaerfe: 2
+scharf: ja
 geraete: herd
 = Rind
 - 600 g rinderhueft
@@ -69,9 +68,9 @@ anrichten: Hoch auf eine Platte türmen, Fleisch locker dazwischen stecken, Erdn
 wissen: Kräuter sind hier kein Dekor, sondern das Salatblatt. Trau dich, den ganzen Bund zu nehmen.
 tipp: Leg das Fleisch 15 Minuten ins Eisfach, wenn du es roh dünn schneiden willst. Nach dem Braten braucht es nur ein scharfes Messer.
 reste: Angemacht am selben Tag essen. Fleisch ohne Dressing hält 2 Tage.
-~ Thai-Salat mit krossem Tofu, Kräutern und Erdnüssen
+~ Scharfer Tofu-Salat mit Reisnudeln und Erdnüssen
 id: thai-tofu-salat
-info: Krosser Tofu trifft eiskaltes Gemüse und ein Dressing, das wach macht.
+info: Thailändisch: krosser Tofu, eiskaltes Gemüse und ein Dressing, das wach macht.
 tausch: rinderhueft > 600 g raeuchertofu | in dünnen Streifen
 tausch: fischsauce > 2 el sojasauce
 tausch: honig > 1 el ahornsirup
@@ -86,7 +85,7 @@ anrichten: Hoch auf eine Platte türmen, Tofu locker dazwischen stecken, Erdnüs
 tipp: Kauf Kräuter im Topf. Sie halten länger und du nimmst, was du brauchst.
 reste: Angemacht am selben Tag essen. Tofu ohne Dressing hält 3 Tage.
 
-# Bolognese mit Linsen, Sellerie und Vollkornpenne
+# Nudeln mit Hack-Linsen-Bolognese
 id: bolognese-linsen
 info: Halb Rind, halb Linsen. Schmeckt wie lange geschmort und bringt viel mehr Ballaststoffe.
 zeit: 50
@@ -119,7 +118,7 @@ anrichten: In tiefen warmen Tellern, Ragù in die Mitte nachlegen, Käse frisch 
 wissen: Die dunkle Schicht am Topfboden ist reines Aroma. Der Saft der Tomaten löst sie wieder ab.
 tipp: Koch die doppelte Menge. Ragù ist das beste Gericht für den Gefrierschrank.
 reste: Hält 4 Tage im Kühlschrank, 3 Monate im Gefrierfach.
-~ Linsen-Bolognese mit Walnüssen und Vollkornpenne
+~ Nudeln mit Linsen-Walnuss-Bolognese
 id: linsen-bolognese
 info: Kräftig, würzig, vegetarisch. Walnüsse geben Biss, Linsen das Eiweiß.
 tausch: hack-rind > 60 g walnuss | gehackt
@@ -132,12 +131,12 @@ schritt 2: Zwiebeln, Möhren und Sellerie im Öl mit einer Prise Salz 8 Minuten 
 schritt 3: Tomaten, Brühe, 600 ml Wasser, Linsen und Oregano zugeben. Zugedeckt bei kleiner Hitze 30 Minuten schmoren, bis die Linsen weich sind. Walnüsse unterheben.
 schritt 5: Ragù mit Balsamico, Salz und Pfeffer abschmecken. Penne und einen Schuss Kochwasser unterschwenken. Hartkäse und einen Löffel körnigen Frischkäse darauf.
 
-# Bulgogi-Rind mit Spitzkohl, scharfen Gurken und Reis
+# Koreanisches Rindfleisch mit Spitzkohl und Reis
 id: bulgogi-rind
-info: Hauchdünnes Rind mit süß-salziger Kruste, dazu schnell eingelegte scharfe Gurken.
+info: Bulgogi: hauchdünnes Rind mit süß-salziger Kruste, dazu scharf eingelegte Gurken.
 zeit: 35
 kueche: asiatisch
-schaerfe: 2
+scharf: ja
 geraete: herd
 = Reis
 - 200 g basmati
@@ -168,24 +167,24 @@ anrichten: Reis in die Mitte, Fleisch darüber, Kohl und Gurken links und rechts
 wissen: Birne enthält Enzyme, die Fleischfasern zart machen, und Zucker, der beim Braten karamellisiert.
 tipp: Fleisch 20 Minuten anfrieren, dann lässt es sich papierdünn schneiden.
 reste: Gurken halten 3 Tage und werden immer besser.
-~ Bulgogi-Tofu mit Spitzkohl, scharfen Gurken und Reis
+~ Koreanischer Tofu mit Spitzkohl und Reis
 id: bulgogi-tofu
-info: Koreanische Marinade mit Birne, kross gebratener Tofu, kühle Gurken.
+info: Nach Bulgogi-Art in süß-salziger Marinade mit Birne, dazu scharf eingelegte Gurken.
 tausch: rinderhueft > 800 g tofu | in dünnen Scheiben, gepresst
 tausch: basmati > 180 g basmati
 wort: Fleisch > Tofu
 schritt 5: Tofu abtropfen lassen und im restlichen Öl in zwei Portionen je 5 Minuten braten, bis die Ränder dunkel sind. Restliche Marinade zugeben und 30 Sekunden einkochen.
 wissen: Die Birne bringt Fruchtzucker in die Marinade. Er karamellisiert beim Braten und gibt den typischen Glanz.
 tipp: Tofu 10 Minuten zwischen zwei Brettchen pressen, dann nimmt er die Marinade besser auf.
-~ Bulgogi-Hähnchen mit Spitzkohl, scharfen Gurken und Reis
+~ Koreanisches Hähnchen mit Spitzkohl und Reis
 id: bulgogi-haehnchen
-info: Koreanische Marinade mit Birne, kurz und heiß gebraten, kühle Gurken.
+info: Nach Bulgogi-Art in süß-salziger Marinade mit Birne, dazu scharf eingelegte Gurken.
 tausch: rinderhueft > 600 g haehnchenbrust | in hauchdünnen Scheiben
 wort: Fleisch > Hähnchen
 
-# Rindergeschnetzeltes Stroganoff mit Pilzen, Roter Bete und Quark
+# Rindergeschnetzeltes mit Pilzen und Roter Bete
 id: stroganoff-pilze-bete
-info: Der russische Klassiker in leicht: viel Pilze, Senf, Gewürzgurke, Quark statt Sahne.
+info: Stroganoff in leicht: viel Pilze, Senf und Gewürzgurke, mit Quark statt Sahne. Dazu Kartoffeln.
 zeit: 35
 kueche: deutsch
 geraete: herd
@@ -217,9 +216,9 @@ anrichten: Kartoffeln leicht andrücken, Stroganoff darüber, Rote Bete daneben,
 wissen: Quark gerinnt beim Kochen. Ein Löffel Stärke schützt das Eiweiß und die Sauce bleibt glatt.
 tipp: Nimm die größte Pfanne, die du hast. Zu volle Pfannen kochen das Fleisch grau.
 reste: Vorsichtig bei kleiner Hitze erwärmen. Hält 2 Tage.
-~ Pilz-Stroganoff mit Räuchertofu, Roter Bete und Quark
+~ Pilzgeschnetzeltes mit Räuchertofu und Roter Bete
 id: pilz-stroganoff-tofu
-info: Viel Pilze, Senf und Gewürzgurke, dazu Räuchertofu für Biss und Rauch.
+info: Stroganoff ohne Fleisch: Pilze, Senf und Gewürzgurke, mit Quark statt Sahne. Dazu Kartoffeln.
 tausch: rinderhueft > 400 g raeuchertofu | in Streifen
 tausch: champignon > 750 g champignon | in dicken Scheiben
 tausch: quark > 300 g quark
@@ -228,7 +227,7 @@ schritt 2: Tofu im heißen Öl 5 Minuten rundum kross braten und herausnehmen.
 wissen: Quark gerinnt beim Kochen. Ein Löffel Stärke schützt das Eiweiß und die Sauce bleibt glatt.
 tipp: Salz die Pilze erst, wenn sie braun sind. Sonst ziehen sie Wasser und dünsten.
 
-# Rindergulasch mit Paprika, Sauerkraut und Kartoffeln
+# Rindergulasch mit Sauerkraut, Paprika und Kartoffeln
 id: szegediner-gulasch
 info: Szegediner Art: zartes Rind, milde Säure, tiefes Paprikaaroma. Der Herd macht die Arbeit.
 zeit: 120
@@ -263,12 +262,11 @@ wissen: Paprikapulver besteht zu einem Teil aus Zucker und wird auf hoher Hitze 
 tipp: Genauso viel Zwiebeln wie Fleisch: Sie zerfallen beim Schmoren und binden die Sauce ohne Mehl.
 reste: Am nächsten Tag am besten. Hält 4 Tage, lässt sich einfrieren.
 
-# Rinder-Kofta mit Blumenkohl-Tabouleh und Tahini
+# Würzige Hackröllchen mit Blumenkohl-Kräuter-Salat
 id: rinder-kofta-blumenkohl-tabouleh
-info: Würzige Hackspieße ohne Spieß auf kräutrigem Salat aus rohem Blumenkohl.
+info: Kofta nach orientalischer Art auf einem Salat aus fein gehacktem, rohem Blumenkohl. Dazu Sesamsauce.
 zeit: 35
 kueche: orientalisch
-schaerfe: 1
 geraete: herd
 = Kofta
 - 500 g hack-rind
@@ -300,9 +298,9 @@ anrichten: Tahini-Skyr ausstreichen, Tabouleh darauf häufen, Kofta anlehnen, Kr
 wissen: Die geriebene Zwiebel gibt Saft ins Hack. Ausgedrückt wird sie nur, damit die Röllchen nicht zerfallen.
 tipp: Der Strunk vom Blumenkohl lässt sich mitreiben, er ist knackig und mild.
 reste: Tabouleh hält 2 Tage. Kofta schmecken kalt im Wrap.
-~ Linsen-Kofta mit Blumenkohl-Tabouleh und Tahini
+~ Würzige Linsenröllchen mit Blumenkohl-Kräuter-Salat
 id: linsen-kofta-tabouleh
-info: Würzige Linsenröllchen, frischer Salat aus Blumenkohl, cremige Sauce.
+info: Kofta ohne Fleisch auf einem Salat aus fein gehacktem, rohem Blumenkohl. Dazu Sesamsauce.
 zeit: 45
 tausch: hack-rind > 240 g rote-linsen | abgespült
 dazu: Kofta > 50 g haferflocken
@@ -313,13 +311,13 @@ schritt 2: Linsen mit 450 ml Wasser 12 Minuten köcheln, bis das Wasser weg ist.
 schritt 4: Kofta im heißen Öl rundum 8 Minuten braten, bis sie eine feste, dunkle Kruste haben. Erst wenden, wenn sie sich lösen.
 wissen: Haferflocken saugen die Feuchtigkeit der Linsen auf. Nach zehn Minuten Ruhe hält die Masse ohne Ei.
 
-# Chili con Carne mit zweierlei Bohnen und Limetten-Skyr
+# Chili con Carne mit Limetten-Dip
 id: chili-rind-bohnen
-info: Dunkel, rauchig, tief. Mit gerösteter Paprika und einem Löffel kühlem Skyr.
+info: Dunkel, rauchig und angenehm scharf. Zwei Sorten Bohnen, geröstete Paprika, ein Löffel kühler Dip.
 zeit: 55
 aktiv: 20
 kueche: mexikanisch
-schaerfe: 2
+scharf: ja
 geraete: herd
 = Chili
 - 450 g hack-rind
@@ -352,17 +350,17 @@ anrichten: In Schalen, Skyr in die Mitte, Avocado, Koriander und Limettenspalten
 wissen: Limettensaft am Ende macht das Chili nicht sauer, sondern lebendig. Säure wirkt wie Salz: Sie dreht alles andere lauter.
 tipp: Ein Stück sehr dunkle Schokolade im Topf gibt noch mehr Tiefe, falls du eins zu Hause hast.
 reste: Hält 4 Tage und wird täglich besser. Gut zum Einfrieren.
-~ Chili sin Carne mit Räuchertofu und dreierlei Bohnen
+~ Chili ohne Fleisch mit Räuchertofu und Bohnen
 id: chili-sin-carne
-info: Dunkel, rauchig, tief. Der zerkrümelte Räuchertofu gibt Biss und viel Eiweiß.
+info: Chili sin Carne, rauchig und angenehm scharf. Zerkrümelter Räuchertofu gibt Biss und viel Eiweiß.
 tausch: hack-rind > 400 g raeuchertofu | fein zerkrümelt
 tausch: skyr > 250 g sojajoghurt
 wort: Skyr > Joghurt
 wort: Hack > Tofu
 
-# Steak-Tagliata auf Rucola mit Balsamico-Linsen
+# Steakstreifen auf Rucola mit Balsamico-Linsen
 id: tagliata-balsamico-linsen
-info: Toskanischer Abend in 30 Minuten: Steak, Rucola, Parmesanspäne, Linsen.
+info: Toskanische Tagliata in 30 Minuten: Steak, Rucola, Parmesanspäne, Linsen.
 zeit: 35
 kueche: italienisch
 geraete: herd
@@ -392,7 +390,7 @@ anrichten: Linsen auf die Platte, Salat und Tomaten darüber, Steak auffächern,
 wissen: Das Übergießen mit schäumender Butter heißt Arrosieren. Es gart die Oberfläche sanft und gibt nussiges Aroma.
 tipp: Radicchio ist dir zu bitter? 10 Minuten in lauwarmes Wasser legen, dann wird er mild.
 reste: Linsen und Steak ergeben kalt den besten Büro-Salat der Woche.
-~ Hähnchen-Tagliata auf Rucola mit Balsamico-Linsen
+~ Hähnchenstreifen auf Rucola mit Balsamico-Linsen
 id: haehnchen-tagliata
 info: Aufgeschnittene Hähnchenbrust, warme Linsen, geplatzte Tomaten.
 zeit: 40
@@ -400,9 +398,9 @@ tausch: rinderhueft > 550 g haehnchenbrust
 wort: Steaks > Hähnchen
 wort: Steak > Hähnchen
 schritt 3: Hähnchen trocken tupfen, salzen und im heißen Rapsöl bei mittlerer Hitze je Seite 5 bis 6 Minuten braten. Hitze reduzieren, Butter und Rosmarin zugeben und das Fleisch 1 Minute damit übergießen.
-~ Ofenpilz-Tagliata auf Rucola mit Balsamico-Linsen
+~ Gebratene Pilze auf Rucola mit Balsamico-Linsen
 id: seitling-tagliata
-info: Seitlinge, gebraten wie Steak, auf warmen Linsen mit Ei und Parmesan.
+info: Kräuterseitlinge sind große, feste Pilze. Hier gebraten wie Steak, dazu Ei und Parmesan.
 tausch: rinderhueft > 600 g kraeuterseitling | längs halbiert, eingeritzt
 tausch: belugalinse > 260 g belugalinse
 tausch: hartkaese > 70 g hartkaese
@@ -413,7 +411,7 @@ schritt 3: Seitlinge mit der Schnittfläche nach unten im heißen Rapsöl 5 Minu
 schritt 4: Eier 7 Minuten kochen, pellen und halbieren. Pilze schräg in Streifen schneiden.
 anrichten: Linsen auf die Platte, Salat und Tomaten darüber, Pilze auffächern, Ei und Hartkäse obenauf.
 
-# Rindfleisch-Brokkoli mit schwarzem Pfeffer und Vollkornreis
+# Rindfleisch mit Brokkoli, Pfeffersauce und Reis
 id: rind-brokkoli-pfeffer
 info: Zart marinierte Streifen, viel Brokkoli und eine glänzende Pfeffersauce.
 zeit: 40
@@ -447,7 +445,7 @@ anrichten: Reis, darauf Brokkoli und Fleisch im Wechsel, zum Schluss eine Umdreh
 wissen: Pfeffer schmeckt frisch zerstoßen blumig, gemahlen nur scharf. Mörser oder Topfboden reichen.
 tipp: Für Kinder die Pfeffermenge halbieren und am Tisch nachwürzen.
 reste: Hält 2 Tage. Kurz in der heißen Pfanne erwärmen, nicht in der Mikrowelle.
-~ Räuchertofu-Brokkoli mit schwarzem Pfeffer und Vollkornreis
+~ Räuchertofu mit Brokkoli, Pfeffersauce und Reis
 id: raeuchertofu-brokkoli-pfeffer
 info: Chinesischer Klassiker mit krossem Räuchertofu und viel Brokkoli.
 tausch: rinderhueft > 450 g raeuchertofu | in Streifen
@@ -456,14 +454,14 @@ wort: Fleisch > Tofu
 wort: Honig > Ahornsirup
 schritt 2: Tofu in Sojasauce und Stärke wenden. Sojasauce, Balsamico, Ahornsirup, Stärke, Pfeffer und 120 ml Wasser für die Sauce verrühren.
 schritt 3: Tofu im heißen Öl 6 Minuten rundum kross braten und herausnehmen.
-~ Hähnchen-Brokkoli mit schwarzem Pfeffer und Vollkornreis
+~ Hähnchen mit Brokkoli, Pfeffersauce und Reis
 id: haehnchen-brokkoli-pfeffer
 info: Chinesischer Klassiker mit zartem Hähnchen und viel Brokkoli.
 tausch: rinderhueft > 600 g haehnchenbrust | in dünnen Streifen
 wort: Fleisch > Hähnchen
 schritt 3: Hähnchen im rauchend heißen Öl in zwei Portionen je 3 Minuten braten und herausnehmen.
 
-# Gefüllte Paprika mit Rind, Bulgur und Tomaten-Joghurt-Sauce
+# Gefüllte Paprika mit Hackfleisch und Bulgur
 id: gefuellte-paprika-bulgur
 info: Omas Gericht, orientalisch gewürzt, mit Bulgur statt Brötchen.
 zeit: 60
@@ -499,7 +497,7 @@ anrichten: Sauce auf den Teller, Paprika daraufsetzen, Minz-Skyr daneben.
 wissen: Zucchini macht die Füllung saftig, ohne dass man sie schmeckt. Der Bulgur nimmt den Fleischsaft auf.
 tipp: Halbierte Paprika garen schneller als ganze und bekommen mehr Röstaroma.
 reste: Hält 3 Tage und lässt sich gut einfrieren.
-~ Gefüllte Paprika mit Linsen, Bulgur und Feta
+~ Gefüllte Paprika mit Linsen und Feta
 id: gefuellte-paprika-linsen
 info: Würzige Füllung aus Linsen, Bulgur und Feta in geschmorter Paprika.
 tausch: hack-rind > 220 g rote-linsen | abgespült
@@ -510,7 +508,7 @@ wort: Hack > Linsen
 schritt 1: Ofen auf 200 °C Ober-/Unterhitze vorheizen. Linsen und Bulgur in 600 ml Salzwasser 8 Minuten köcheln und abgießen.
 wissen: Die Linsen werden nur halb gegart. Den Rest holen sie sich im Ofen aus dem Saft von Paprika und Zucchini.
 
-# Schweinefilet mit Apfel-Senf-Sauce, Spitzkohl und Kartoffeln
+# Schweinefilet mit Apfel-Senf-Sauce und Kartoffeln
 id: schweinefilet-apfel-senf
 info: Rosa Filet, buttriger Spitzkohl, eine Sauce zwischen süß und scharf.
 zeit: 45
@@ -542,7 +540,7 @@ anrichten: Kohl als Nest, drei Scheiben Filet darauf, Sauce mit Apfelspalten dan
 wissen: Schweinefilet darf innen zartrosa sein. Nach der Ruhezeit hat es 63 °C, das ist sicher und saftig.
 tipp: Das dünne Ende vom Filet einklappen und festbinden, dann gart alles gleichmäßig.
 reste: Kalt in Scheiben mit Senf aufs Brot.
-~ Hähnchen mit Apfel-Senf-Sauce, Spitzkohl und Kartoffeln
+~ Hähnchen mit Apfel-Senf-Sauce und Kartoffeln
 id: haehnchen-apfel-senf
 info: Saftiges Hähnchen, buttriger Spitzkohl, eine Sauce zwischen süß und scharf.
 tausch: schweinefilet > 600 g haehnchenbrust | in Portionsstücken
@@ -593,7 +591,7 @@ id: haehnchen-suess-sauer
 info: Kein Imbiss-Rot, sondern frische Mango, knackige Paprika und echte Säure.
 tausch: schweinefilet > 550 g haehnchenbrust | in dünnen Scheiben
 
-# Schweinemedaillons mit Kräuterkruste, Kohlrabi und Erbsenpüree
+# Schweinefilet mit Kräuterkruste und Erbsenpüree
 id: medaillons-kraeuterkruste
 info: Zarte Medaillons, leuchtend grünes Püree, glasierter Kohlrabi.
 zeit: 40
@@ -627,9 +625,9 @@ wissen: Glasieren heißt: Wasser verkocht, Butter und Honig bleiben zurück und 
 tipp: Streich das Püree durch ein Sieb, wenn es besonders fein sein soll.
 reste: Erbsenpüree hält 3 Tage und schmeckt kalt auf Brot.
 
-# Mageres Schnitzel Milanese mit Rucola-Tomaten-Salat und Bohnen
+# Schweineschnitzel mit Tomaten-Rucola-Salat und Bohnen
 id: schnitzel-milanese
-info: Dünn geklopft, knusprig mit Parmesan und Haferflocken, darüber ein ganzer Salat.
+info: Mailänder Art: dünn geklopft, knusprig mit Parmesan und Haferflocken, darüber ein ganzer Salat.
 zeit: 30
 kueche: italienisch
 kinder: ja
@@ -658,11 +656,11 @@ anrichten: In Mailand liegt der Salat auf dem Schnitzel. Hoch aufhäufen, Zitron
 wissen: Die Panade soll wellig vom Fleisch abstehen. Fest angedrückt saugt sie sich mit Fett voll.
 tipp: Haferflocken im Gefrierbeutel mit dem Nudelholz zerdrücken. So bleibt Struktur übrig.
 reste: Kaltes Schnitzel in Streifen auf dem restlichen Bohnensalat.
-~ Hähnchenschnitzel Milanese mit Rucola-Tomaten-Salat und Bohnen
+~ Hähnchenschnitzel mit Tomaten-Rucola-Salat und Bohnen
 id: haehnchen-milanese
 info: Hauchdünn, knusprig, darüber ein Berg frischer Salat.
 tausch: schnitzel > 550 g haehnchenbrust | waagerecht halbiert, flach geklopft
-~ Auberginenschnitzel Milanese mit Rucola-Tomaten-Salat und Bohnen
+~ Auberginenschnitzel mit Tomaten-Rucola-Salat und Bohnen
 id: auberginen-milanese
 info: Knusprige Kruste, cremiger Kern, darüber ein Berg frischer Salat.
 zeit: 35
@@ -674,9 +672,9 @@ wort: Schnitzel > Auberginen
 schritt 3: Rapsöl in einer großen Pfanne erhitzen. Auberginen in zwei Portionen bei mittlerer Hitze je Seite 4 Minuten goldbraun braten, bis sie innen weich sind, auf Küchenpapier abtropfen lassen.
 schritt 4: Rucola, körnigen Frischkäse und Olivenöl unter den Salat mischen und mit Salz, Pfeffer und Zitronensaft abschmecken.
 
-# Souvlaki vom Schweinefilet mit griechischen Ofenbohnen
+# Griechisches Schweinefilet mit Ofenbohnen und Feta
 id: souvlaki-ofenbohnen
-info: Zitronig mariniertes Filet, dazu Bohnen in Tomate mit Feta und viel Dill.
+info: Souvlaki ohne Spieß: zitronig mariniertes Filet, dazu Bohnen in Tomate und viel Dill.
 zeit: 45
 aktiv: 25
 kueche: griechisch
@@ -710,13 +708,13 @@ anrichten: Bohnen in der Form auf den Tisch, Fleisch in einer Schale mit dem Zit
 wissen: Salz in der Marinade zieht Wasser aus kleinen Würfeln. Erst direkt vor dem Braten salzen, dann bleiben sie saftig.
 tipp: Wer Spieße mag: Holzspieße 20 Minuten wässern, dann verbrennen sie nicht.
 reste: Ofenbohnen halten 4 Tage und schmecken lauwarm auf Brot.
-~ Hähnchen-Souvlaki mit griechischen Ofenbohnen
+~ Griechisches Hähnchen mit Ofenbohnen und Feta
 id: haehnchen-souvlaki-ofenbohnen
-info: Zitronig mariniertes Hähnchen, dazu Bohnen in Tomate mit Feta und viel Dill.
+info: Souvlaki ohne Spieß: zitronig mariniertes Hähnchen, dazu Bohnen in Tomate und viel Dill.
 tausch: schweinefilet > 600 g haehnchenbrust | in 3 cm großen Würfeln
-~ Griechische Ofenbohnen mit Feta, Dill und Zaziki
+~ Griechische Ofenbohnen mit Feta und Zaziki
 id: griechische-ofenbohnen-feta
-info: Gigantes-Art: cremige Bohnen in Tomate, obenauf gebräunter Feta, dazu Zaziki.
+info: Cremige weiße Bohnen in Tomatensauce mit Dill, obenauf gebräunter Feta.
 tausch: schweinefilet > 400 g skyr
 tausch: weisse-bohne > 900 g weisse-bohne | abgespült
 tausch: feta > 200 g feta
@@ -730,7 +728,7 @@ schritt 5: Bohnen 5 Minuten stehen lassen, damit sie sämig werden. Dill darübe
 wissen: Die freiliegenden Bohnen werden im Ofen knusprig, die unteren bleiben cremig. Genau dieser Kontrast macht das Gericht aus.
 tipp: Streu Brösel von altem Brot über den Feta, wenn du es noch knuspriger magst.
 
-# Burger-Bowl mit Ofensüßkartoffeln, Gurken und Spezialsauce
+# Burger-Bowl mit Ofen-Süßkartoffeln
 id: burger-bowl
 info: Alles, was am Burger schmeckt, auf einem Berg Salat statt zwischen Brötchen.
 zeit: 40
@@ -766,9 +764,9 @@ anrichten: Salat als Basis, Fleisch in die Mitte, Sauce in Streifen darüber, S�
 wissen: Stärke bindet das Wasser an der Oberfläche der Süßkartoffel. Nur so werden sie im Ofen außen fest.
 tipp: Gib den Stiften Platz. Liegen sie übereinander, dämpfen sie, statt zu backen.
 reste: Fleisch und Sauce getrennt aufbewahren, am nächsten Tag in einen Wrap rollen.
-~ Linsen-Burger-Bowl mit Ofensüßkartoffeln und Spezialsauce
+~ Linsen-Burger-Bowl mit Ofen-Süßkartoffeln
 id: linsen-burger-bowl
-info: Würzige Linsen-Patties, grob zerteilt, auf einem Berg Salat.
+info: Würzige Linsenfrikadellen, grob zerteilt, auf einem Berg Salat.
 zeit: 45
 tausch: hack-rind > 220 g rote-linsen | abgespült
 tausch: suesskartoffel > 500 g suesskartoffel | in Stiften
@@ -782,9 +780,9 @@ schritt 2: Skyr, Senf, Tomatenmark, Honig, Essig und gehackte Gewürzgurken verr
 schritt 3: Linsen mit Eiern, Haferflocken, Salz und Pfeffer verkneten und 10 Minuten quellen lassen. Flache Patties formen und im Öl je Seite 4 Minuten knusprig braten, grob zerteilen.
 schritt 5: Heiße Patties auf den Salat geben, Cheddar direkt darüber, damit er schmilzt. Mit Süßkartoffeln und Sauce servieren.
 
-# Königsberger Klopse aus Pute mit Kapernsauce und Roter Bete
+# Königsberger Klopse mit Kapernsauce und Roter Bete
 id: koenigsberger-klopse-leicht
-info: Der Klassiker in federleicht, mit heller Kapernsauce ohne Sahne.
+info: Der Klassiker in leicht: Klopse aus Pute, helle Kapernsauce ohne Sahne, dazu Kartoffeln.
 zeit: 45
 kueche: deutsch
 kinder: ja
@@ -820,9 +818,9 @@ wissen: Gar ziehen statt kochen hält die Klopse zart. Sprudelndes Wasser presst
 tipp: Koch erst einen Probeklops. So weißt du, ob genug Salz in der Masse ist.
 reste: Hält 2 Tage. Langsam erwärmen und einen Schuss Wasser zugeben.
 
-# Zucchini-Lasagne mit Rinderragù und körnigem Frischkäse
+# Zucchini-Lasagne mit Rinderhack
 id: zucchini-lasagne
-info: Zucchini ersetzt die Hälfte der Nudelplatten, Frischkäse die Béchamel.
+info: Zucchini ersetzt die Hälfte der Nudelplatten, körniger Frischkäse die Béchamelsauce.
 zeit: 65
 aktiv: 30
 kueche: italienisch
@@ -853,9 +851,9 @@ anrichten: In Quadrate schneiden, hochkant auf den Teller setzen, damit man die 
 wissen: Das Vorbacken holt das Wasser aus der Zucchini. Ohne diesen Schritt wird aus Lasagne Suppe.
 tipp: Lass sie wirklich ruhen. In 10 Minuten setzt sich die Lasagne und bleibt beim Schneiden stehen.
 reste: Hält 3 Tage und lässt sich portionsweise einfrieren.
-~ Zucchini-Lasagne mit Linsenragù und körnigem Frischkäse
+~ Zucchini-Lasagne mit Linsen
 id: zucchini-lasagne-linsen
-info: Würziges Linsenragù, geröstete Zucchini, Frischkäse statt Béchamel.
+info: Würzige Linsensauce, geröstete Zucchini, körniger Frischkäse statt Béchamelsauce.
 tausch: hack-rind > 180 g rote-linsen | abgespült
 tausch: huettenkaese > 600 g huettenkaese
 tausch: lasagneplatte > 120 g lasagneplatte
@@ -863,9 +861,9 @@ dazu: Ragù > 1 el olivenoel
 schritt 2: Zwiebel und Möhren im Olivenöl 6 Minuten braten. Knoblauch und Tomatenmark 1 Minute mitrösten.
 schritt 3: Linsen, Tomaten, Oregano und 300 ml Wasser zugeben und 15 Minuten köcheln, bis die Linsen weich sind, abschmecken.
 
-# Leichte Moussaka mit Auberginen und Skyr-Haube
+# Auberginen-Hack-Auflauf mit cremiger Haube
 id: moussaka-skyr
-info: Zimt, Tomate, geröstete Aubergine und eine luftige Haube aus Skyr und Ei.
+info: Griechische Moussaka in leicht: Tomate, etwas Zimt und eine luftige Haube aus Skyr und Ei.
 zeit: 70
 aktiv: 30
 kueche: griechisch
@@ -897,9 +895,9 @@ anrichten: Ein sauberes Stück ausstechen, dazu nur ein paar Tropfen Olivenöl u
 wissen: Gebratene Auberginen saugen Öl wie ein Schwamm. Im Ofen reichen zwei Löffel für das ganze Blech.
 tipp: Eine Prise Zimt ist hier Pflicht. Man schmeckt sie nicht heraus, aber man merkt, wenn sie fehlt.
 reste: Am zweiten Tag aufgewärmt am besten. Hält 3 Tage.
-~ Vegetarische Moussaka mit Linsen und Skyr-Haube
+~ Auberginen-Linsen-Auflauf mit cremiger Haube
 id: moussaka-linsen
-info: Geröstete Auberginen, würzige Linsen mit Zimt, luftige Haube.
+info: Griechische Moussaka ohne Fleisch: würzige Linsen und eine luftige Haube aus Skyr und Ei.
 zeit: 75
 tausch: hack-rind > 240 g tellerlinsen
 tausch: olivenoel > 3 el olivenoel
@@ -907,7 +905,7 @@ wort: Hack in > Linsen in
 schritt 2: Linsen in 1 Liter ungesalzenem Wasser 20 Minuten garen und abgießen. Zwiebel in einer Pfanne in etwas Öl 4 Minuten braten, Knoblauch, Tomatenmark und Zimt 1 Minute, Linsen unterheben.
 schritt 5: Kartoffeln, Auberginen und Linsen in eine Form schichten, Haube daraufstreichen, Hartkäse darüber. 25 Minuten backen, bis die Haube goldbraun und fest ist. 10 Minuten ruhen lassen.
 
-# Wirsing-Hack-Pfanne mit Kümmel, Senf und Kartoffelkruste
+# Wirsing-Hack-Pfanne mit Kartoffelkruste
 id: wirsing-hack-pfanne
 info: Wie Kohlroulade, nur ohne Rollen und in der halben Zeit.
 zeit: 45
@@ -941,7 +939,7 @@ anrichten: Mit dem Löffel abstechen, sodass Kruste und Kohl zusammenbleiben, Sk
 wissen: Je trockener die Kartoffelraspel, desto knuspriger die Kruste. Das Tuch darf danach richtig nass sein.
 tipp: Keine ofenfeste Pfanne? Einfach in eine Auflaufform umfüllen.
 reste: Hält 3 Tage. Im Ofen erwärmen, dann wird die Kruste wieder knusprig.
-~ Wirsing-Linsen-Pfanne mit Senf und Kartoffelkruste
+~ Wirsing-Linsen-Pfanne mit Kartoffelkruste
 id: wirsing-linsen-pfanne
 info: Herzhafter Wirsing mit Linsen, obenauf eine knusprige Kartoffelkruste.
 tausch: hack-rind > 200 g tellerlinsen

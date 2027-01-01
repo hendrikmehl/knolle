@@ -109,9 +109,6 @@ h1, h2, h3, strong { letter-spacing: -0.02em; text-wrap: balance; }
 .kaestchen { display: grid; place-items: center; width: 25px; height: 25px; border-radius: 8px; border: 2px solid #c9c4ba; color: #fff; flex: none; } .kaestchen.rund-form { border-radius: 50%; }
 .kaestchen.an { background: var(--gruen); border-color: var(--gruen); animation: plopp .22s; }
 
-.schaerfe { display: grid; place-items: center; height: 236px; position: relative; } .schaerfe img { width: 190px; height: 190px; transition: transform .35s cubic-bezier(.3,1.5,.5,1), opacity .25s; }
-.schaerfe .feuer { position: absolute; width: 120px; height: 120px; left: 50%; top: 4px; margin-left: -118px; }
-.schaerfe-text { font-size: 25px; font-weight: 700; text-align: center; margin-bottom: 30px; letter-spacing: -.02em; }
 .schieber { -webkit-appearance: none; appearance: none; width: 100%; height: 44px; margin: 0; background: none; touch-action: pan-y; cursor: pointer; }
 .schieber::-webkit-slider-runnable-track { height: 8px; border-radius: 4px; background: linear-gradient(to right, var(--gruen) var(--teil), #dcd8cf var(--teil)); }
 .schieber::-moz-range-track { height: 8px; border-radius: 4px; background: linear-gradient(to right, var(--gruen) var(--teil), #dcd8cf var(--teil)); }
@@ -214,5 +211,5 @@ h1, h2, h3, strong { letter-spacing: -0.02em; text-wrap: balance; }
 .textfeld { width: 100%; height: 54px; padding: 0 18px; border-radius: 18px; border: 2px solid var(--linie); background: #fff; font-size: 17px; outline: none; } .textfeld:focus { border-color: var(--gruen); }
 .quellen { font-size: 14.5px; line-height: 1.5; } .quellen h2 { font-size: 19px; margin: 26px 0 8px; } .quellen p { margin-bottom: 10px; } .quellen ul { padding: 0; margin: 0; list-style: none; } .quellen li { padding: 8px 0; border-top: 1px solid var(--linie); overflow-wrap: anywhere; } .quellen a { color: var(--gruen); }
 
-@media (max-height: 700px) { .tastenfeld { margin-top: 18px; gap: 8px; } .tastenfeld button { height: 48px; } .frage .rumpf { margin-top: 16px; } .frage h1 { font-size: 27px; } .plz span { height: 54px; } .bauen-text { margin-top: 5vh; } .schaerfe { height: 190px; } }
+@media (max-height: 700px) { .tastenfeld { margin-top: 18px; gap: 8px; } .tastenfeld button { height: 48px; } .frage .rumpf { margin-top: 16px; } .frage h1 { font-size: 27px; } .plz span { height: 54px; } .bauen-text { margin-top: 5vh; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }

@@ -1,9 +1,8 @@
-# Gambas al Ajillo mit weißen Bohnen und Spinat
+# Knoblauch-Garnelen mit weißen Bohnen und Spinat
 id: gambas-bohnen-spinat
-info: Spaniens schnellste Pfanne, mit Bohnen und Spinat zum vollen Essen gemacht.
+info: Gambas al Ajillo, Spaniens schnellste Pfanne, zum vollen Essen gemacht.
 zeit: 20
 kueche: spanisch
-schaerfe: 1
 geraete: herd
 = Pfanne
 - 700 g garnele | aufgetaut, sehr trocken getupft
@@ -25,9 +24,9 @@ anrichten: In der Pfanne auf den Tisch, mit Zitronenspalten und einem Löffel f�
 wissen: Das Knoblauchöl ist die Sauce. Wird der Knoblauch braun statt gold, schmeckt alles bitter, dann lieber neu beginnen.
 tipp: Der Saft der zerdrückten Bohnen bindet das Öl zu einer cremigen Sauce.
 reste: Bohnen und Spinat halten 2 Tage.
-~ Champignons al Ajillo mit weißen Bohnen, Spinat und Ei
+~ Knoblauch-Champignons mit Bohnen, Spinat und Ei
 id: champignons-ajillo-bohnen
-info: Der Tapas-Klassiker mit Pilzen, Bohnen und wachsweichen Eiern.
+info: Nach dem spanischen Tapas-Klassiker al Ajillo, also mit viel Knoblauch.
 zeit: 25
 tausch: garnele > 600 g champignon | halbiert
 dazu: Pfanne > 8 stk ei
@@ -36,7 +35,7 @@ wort: Garnelen > Champignons
 schritt 1: Eier 7 Minuten kochen und pellen. Champignons in der Hälfte vom Öl bei größter Hitze 7 Minuten dunkel braten, salzen und herausnehmen.
 anrichten: In der Pfanne auf den Tisch, halbierte Eier obenauf, mit Zitronenspalten.
 
-# Griechischer Linsensalat mit Feta, Gurke und Rösttomaten
+# Griechischer Linsensalat mit Feta und Gurke
 id: griechischer-linsensalat
 info: Was im Bauernsalat gut ist, hier mit Linsen und Skyr als ganzes Essen.
 zeit: 30
@@ -81,7 +80,7 @@ dazu: Salat > 1 el rapsoel
 schritt 2: Hähnchen salzen und im Rapsöl je Seite 5 bis 6 Minuten braten, 5 Minuten ruhen lassen. Tomaten in derselben Pfanne 4 Minuten rösten, bis sie platzen.
 tipp: Hähnchen erst beim Anrichten aufschneiden. So bleibt der Saft im Fleisch.
 
-# Zucchini-Tortilla mit Kichererbsen-Salat
+# Dickes Zucchini-Omelett mit Kichererbsen-Salat
 id: zucchini-tortilla-kichererbsen
 info: Spanische Tortilla ohne Kartoffeln, dafür mit süß geschmorten Zucchini.
 zeit: 30
@@ -111,7 +110,7 @@ wissen: Warmes Gemüse in der Eimasse startet das Stocken sanft. Dadurch wird di
 tipp: Wenden mit Mut: Teller drauf, schnell umdrehen, zurückgleiten lassen.
 reste: Kalt im Brot ein Klassiker. Hält 2 Tage.
 
-# Kabeljau mit Bohnenpüree und Spinat-Mandel-Pfanne
+# Kabeljau mit Bohnenpüree und Mandel-Spinat
 id: kabeljau-bohnenpueree-spinat
 info: Elegant und leicht: zarter Fisch, samtiges Püree, grüner Spinat mit Mandeln.
 zeit: 25
@@ -142,7 +141,7 @@ anrichten: Püree als Spiegel, Spinat in die Mitte, Fisch mit der Kruste nach ob
 wissen: Fisch zu zwei Dritteln auf einer Seite braten, dann nur noch ziehen lassen. So bekommt er Kruste und bleibt glasig.
 tipp: Die Pfanne muss heiß und der Fisch trocken sein, dann klebt nichts.
 reste: Püree hält 4 Tage, auch als Brotaufstrich.
-~ Spiegelei mit Bohnenpüree und Spinat-Mandel-Pfanne
+~ Spiegeleier mit Bohnenpüree und Mandel-Spinat
 id: spiegelei-bohnenpueree-spinat
 info: Samtiges Püree, grüner Spinat, knusprige Mandeln und Eier mit flüssigem Gelb.
 zeit: 20
@@ -154,9 +153,9 @@ schritt 5: Spinat mit etwas Zitronensaft beträufeln.
 wissen: Heißes Öl macht knusprige Ränder, ein Deckel gart das Weiß von oben. Zusammen ergibt das perfekte Spiegeleier.
 tipp: Eier einzeln in eine Tasse schlagen und von dort in die Pfanne gleiten lassen.
 
-# Gegrillte Seitlinge mit Halloumi und Petersilien-Linsen
+# Gebratene Pilze mit Grillkäse und Linsen
 id: seitlinge-halloumi-linsen
-info: Fleischig gebratene Pilze, salziger Käse, zitronige Linsen.
+info: Kräuterseitlinge sind große, feste Pilze. Dazu Halloumi und zitronige Linsen.
 zeit: 30
 kueche: mediterran
 geraete: herd
@@ -184,13 +183,13 @@ anrichten: Linsen als Bett, Seitlinge und Halloumi im Wechsel fächern, Salat ob
 wissen: Beschwert man Pilze, tritt Wasser schneller aus und die ganze Fläche bräunt. So bekommen sie Biss wie Fleisch.
 tipp: Pilze erst nach dem Bräunen salzen.
 reste: Linsen und Pilze halten 3 Tage.
-~ Gegrillte Seitlinge mit Räuchertofu und Petersilien-Linsen
+~ Gebratene Pilze mit Räuchertofu und Linsen
 id: seitlinge-raeuchertofu-linsen
-info: Fleischig gebratene Pilze, krosser Tofu, zitronige Linsen. Rein pflanzlich.
+info: Kräuterseitlinge sind große, feste Pilze. Dazu krosser Tofu und zitronige Linsen. Rein pflanzlich.
 tausch: halloumi > 350 g raeuchertofu | in Scheiben
 wort: Halloumi > Räuchertofu
 
-# Doppelt-Tofu-Pfanne mit Brokkoli und Zuckerschoten
+# Tofupfanne mit Brokkoli und Zuckerschoten
 id: doppelt-tofu-brokkoli
 info: Über 40 g Eiweiß, in 25 Minuten, ganz ohne Pulver. Nur gutes Gemüse und Tofu.
 zeit: 25
@@ -223,7 +222,7 @@ anrichten: Gemüse in die Schale, Tofu obenauf, wenig Reis daneben, Sesam.
 wissen: Tofu und Edamame sind beide Soja und liefern alle essenziellen Aminosäuren.
 tipp: Tofu mit der flachen Hand in ein Küchentuch drücken. Das spart die halbe Bratzeit.
 reste: Hält 2 Tage.
-~ Hähnchen-Pfanne mit Brokkoli, Zuckerschoten und Edamame
+~ Hähnchenpfanne mit Brokkoli und Zuckerschoten
 id: haehnchen-brokkoli-edamame
 info: Über 50 g Eiweiß, in 25 Minuten. Viel Grün, wenig Reis.
 tausch: tofu > 600 g haehnchenbrust | in Streifen
@@ -233,9 +232,9 @@ schritt 2: Hähnchen in Stärke wenden und im Öl bei starker Hitze 4 Minuten ru
 wissen: Die dünne Stärkeschicht hält den Saft im Fleisch und bindet später die Sauce.
 tipp: Fleisch in zwei Portionen braten, damit die Pfanne heiß bleibt.
 
-# Räuchertofu-Salat mit Kartoffeln, Rucola und Senf-Kräuter-Dressing
+# Warmer Kartoffelsalat mit Räuchertofu und Rucola
 id: raeuchertofu-kartoffel-salat
-info: Lauwarmer Kartoffelsalat, der satt macht, mit krossem Tofu und viel Grün.
+info: Lauwarmer Kartoffelsalat, der satt macht, mit Senf-Kräuter-Dressing und viel Grün.
 zeit: 30
 kueche: deutsch
 kinder: ja
@@ -266,10 +265,9 @@ reste: Ohne Rucola 2 Tage haltbar.
 
 # Gebratener Tempeh mit Erdnuss-Rotkohl-Salat
 id: tempeh-rotkohl-erdnuss
-info: Knackig, nussig, limettig. Ein Salat mit über 35 g Eiweiß.
+info: Tempeh sind gepresste Sojabohnen, nussig und fest im Biss. Über 35 g Eiweiß.
 zeit: 25
 kueche: asiatisch
-schaerfe: 1
 geraete: herd
 = Tempeh
 - 400 g tempeh | in dünnen Streifen
@@ -298,7 +296,7 @@ wissen: Kneten bricht die Zellen vom Kohl auf. Er wird zart, glänzt und nimmt d
 tipp: Erst Limette, dann Farbe: Mit Säure wird Rotkohl leuchtend pink.
 reste: Hält 2 Tage und zieht gut durch.
 
-# Wintereintopf mit Wirsing, Linsen und Bete
+# Wintereintopf mit Wirsing, Linsen und Roter Bete
 id: wintereintopf-wirsing-linsen
 info: Erdig, süß, kräftig. Vegan, ohne Soja, ohne Gluten.
 zeit: 45
@@ -333,7 +331,7 @@ wissen: Ein kräftiger Schuss Essig am Ende weckt jeden Eintopf auf. Er ersetzt 
 tipp: Rote Bete erst spät zugeben, sonst wird alles pink.
 reste: Hält 4 Tage und lässt sich einfrieren.
 
-# Ofenpaprika mit Hüttenkäse-Kräuter-Füllung und Linsen
+# Ofenpaprika mit Kräuter-Hüttenkäse und Linsen
 id: ofenpaprika-huettenkaese
 info: Süße Ofenpaprika, kühl-cremige Füllung. Wenig Kalorien, viel Eiweiß.
 zeit: 40
@@ -366,7 +364,7 @@ wissen: Mit der Öffnung nach unten läuft das Wasser aus der Paprika. Die Füll
 tipp: Rote und gelbe Paprika sind reif und süß, grüne unreif und herb.
 reste: Kalt sehr gut. Hält 2 Tage.
 
-# Spitzkohl-Lasagne-Pfanne mit Ricotta und Linsen
+# Lasagne-Pfanne mit Spitzkohl, Linsen und Ricotta
 id: spitzkohl-lasagne-pfanne
 info: Alles, was Lasagne kann, in einer Pfanne und mit Kohlblättern statt Teig.
 zeit: 40
@@ -398,7 +396,7 @@ anrichten: Mit einem großen Löffel bis zum Boden ausheben, Basilikum darüber.
 wissen: Spitzkohl wird in zehn Minuten so weich und süß wie Nudelteig und bringt Ballaststoffe statt Stärke mit.
 tipp: Den Strunk fein schneiden und schon mit den Möhren braten.
 reste: Hält 3 Tage.
-~ Spitzkohl-Lasagne-Pfanne mit Hack und Ricotta
+~ Lasagne-Pfanne mit Spitzkohl, Hack und Ricotta
 id: spitzkohl-lasagne-hack
 info: Lasagne ohne Nudeln: mageres Hack, süßer Kohl, cremige Haube.
 tausch: rote-linsen > 400 g gefluegelhack
@@ -406,9 +404,9 @@ tausch: ricotta > 125 g ricotta
 schritt 1: Hack im Öl bei starker Hitze 5 Minuten krümelig braun braten. Zwiebel und Möhren 6 Minuten mitbraten. Knoblauch und Tomatenmark 1 Minute mitrösten.
 schritt 2: Tomaten und Oregano zugeben, salzen und 10 Minuten einkochen.
 
-# Pochierter Lachs in Zitronen-Erbsen-Sud mit Graupen
+# Lachs in Zitronen-Erbsen-Brühe
 id: lachs-erbsen-sud
-info: Frühling im tiefen Teller. Der Lachs gart neben dem Herd.
+info: Frühling im tiefen Teller, mit Spinat und Graupen (geschälter Gerste). Der Lachs gart neben dem Herd.
 zeit: 40
 aktiv: 20
 kueche: franzoesisch
@@ -438,9 +436,9 @@ wissen: Sud, der nicht mehr kocht, hat etwa 80 °C. Das reicht, um Fisch schonen
 tipp: Graupen getrennt kochen, sonst trüben sie den Sud.
 reste: Ohne Lachs 2 Tage haltbar.
 
-# Vitello-Tonnato-Teller mit Pute, Bohnen und Kapern
+# Pute mit Thunfischsauce, Bohnen und Kartoffeln
 id: pute-tonnato
-info: Dünne Putenscheiben unter leichter Thunfischcreme. Sommerküche aus dem Piemont.
+info: Vitello tonnato mit Pute statt Kalb: dünne Scheiben unter leichter Thunfischcreme mit Kapern.
 zeit: 35
 aktiv: 20
 kueche: italienisch
@@ -472,7 +470,7 @@ wissen: Unter dem Siedepunkt gezogenes Fleisch bleibt zart. Sprudelndes Wasser w
 tipp: Der Sud ist eine fertige Suppe für morgen.
 reste: Pute und Creme halten 2 Tage, perfekt aufs Brot.
 
-# Rindfleisch-Spinat-Pfanne mit Kichererbsen und Zitronen-Skyr
+# Rindfleischpfanne mit Spinat und Kichererbsen
 id: rind-spinat-kichererbsen
 info: Kurz gebratenes Rind, viel Spinat, in 20 Minuten auf dem Tisch.
 zeit: 20

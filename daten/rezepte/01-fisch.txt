@@ -1,4 +1,4 @@
-# Kabeljau auf Belugalinsen mit Fenchel-Orangen-Salat
+# Kabeljau auf Linsen mit Fenchel-Orangen-Salat
 id: kabeljau-belugalinsen
 info: Sanft gegarter Fisch, würzige Linsen und ein knackiger, frischer Salat.
 zeit: 40
@@ -29,7 +29,7 @@ anrichten: Linsen flach in die Mitte streichen, Fisch leicht versetzt auflegen, 
 wissen: Bei 120 °C gart Fisch so langsam, dass kaum Eiweiß austritt. Er bleibt glasig und saftig, und du hast Zeit für den Rest.
 tipp: Schneide die Orangenfilets über einer Schüssel aus den Trennhäuten, so fängst du den Saft für den Salat auf.
 reste: Linsen und Salat schmecken am nächsten Tag kalt als Salat. Fisch am selben Tag aufessen.
-~ Räuchertofu auf Belugalinsen mit Fenchel-Orangen-Salat
+~ Räuchertofu auf Linsen mit Fenchel-Orangen-Salat
 id: raeuchertofu-belugalinsen
 info: Knusprig gebratener Räuchertofu statt Fisch, dazu Linsen und frischer Fenchel.
 geraete: herd
@@ -42,9 +42,9 @@ schritt 5: Linsen auf warme Teller geben, Tofuscheiben darauf fächern, Salat da
 wissen: Räuchertofu bringt Salz und Rauch schon mit. Er braucht nur Hitze und eine trockene Oberfläche, damit er knusprig wird.
 reste: Alles zusammen hält sich 3 Tage und schmeckt kalt als Salat.
 
-# Miso-Lachs mit Sesam-Spitzkohl und Vollkornreis
+# Glasierter Lachs mit Spitzkohl und Reis
 id: miso-lachs-spitzkohl
-info: Lachs mit karamellisierter Miso-Glasur auf kurz gebratenem Spitzkohl.
+info: Lachs mit süß-salziger Kruste aus Miso, einer japanischen Würzpaste aus Sojabohnen.
 zeit: 40
 aktiv: 20
 kueche: asiatisch
@@ -74,18 +74,18 @@ anrichten: Reis als flachen Kreis, Spitzkohl locker darauf, Lachs obenauf und mi
 wissen: Miso enthält Zucker und Eiweiß und bräunt deshalb rasend schnell. Genau die dunklen Stellen schmecken am besten, also bleib am Ofen stehen.
 tipp: Streich die Glasur nur oben auf. Was auf das Blech läuft, verbrennt.
 reste: Kalter Lachs, Kohl und Reis ergeben am nächsten Tag eine Bowl mit etwas Sojasauce.
-~ Miso-Tofu mit Sesam-Spitzkohl und Vollkornreis
+~ Glasierter Tofu mit Spitzkohl und Reis
 id: miso-tofu-spitzkohl
-info: Gebackener Tofu mit karamellisierter Miso-Glasur auf kurz gebratenem Spitzkohl.
+info: Tofu mit süß-salziger Kruste aus Miso, einer japanischen Würzpaste aus Sojabohnen.
 tausch: lachs > 600 g tofu | 10 Minuten zwischen Küchenpapier gepresst, in 2 cm dicken Scheiben
 tausch: honig > 1 el ahornsirup
 wort: Lachs > Tofu
 wort: Honig > Ahornsirup
 schritt 3: Tofu im oberen Drittel des Ofens 12 bis 14 Minuten grillen, bis die Glasur blubbert und dunkle Flecken bekommt.
 
-# Lachs auf Rote-Bete-Graupen mit Dill-Skyr
+# Lachs auf Gersten-Risotto mit Roter Bete
 id: lachs-rote-bete-graupen
-info: Cremige Graupen in kräftigem Rot, gebratener Lachs und kühler Dill-Skyr.
+info: Cremig wie Risotto, nur mit Graupen (geschälter Gerste) statt Reis. Dazu ein kühler Dill-Dip.
 zeit: 45
 aktiv: 30
 kueche: deutsch
@@ -115,9 +115,9 @@ anrichten: Graupen in tiefe Teller geben und den Teller einmal aufklopfen, damit
 wissen: Beim Rühren löst sich Stärke aus den Graupen und bindet die Brühe. So wird das Gericht cremig, ganz ohne Sahne.
 tipp: Gib die Bete erst am Ende dazu. Lange gekocht verliert sie ihr leuchtendes Rot.
 reste: Graupen dicken nach. Mit einem Schuss Wasser erwärmen, sie halten 3 Tage.
-~ Rote-Bete-Graupen mit Ziegenkäse, Walnüssen und Dill-Skyr
+~ Gersten-Risotto mit Roter Bete und Ziegenkäse
 id: rote-bete-graupen-ziegenkaese
-info: Cremige Graupen in kräftigem Rot mit warmem Ziegenkäse und gerösteten Walnüssen.
+info: Cremig wie Risotto, nur mit Graupen (geschälter Gerste) statt Reis. Dazu geröstete Walnüsse.
 tausch: lachs > 200 g ziegenkaese | in dicken Scheiben
 tausch: skyr > 400 g skyr
 ohne: rapsoel
@@ -125,13 +125,13 @@ dazu: Lachs > 60 g walnuss | grob gehackt
 wort: Lachs > Ziegenkäse
 schritt 5: Walnüsse in einer trockenen Pfanne 3 Minuten rösten, bis sie duften. Ziegenkäse auf die heißen Graupen legen und 2 Minuten mit Deckel anschmelzen lassen.
 
-# Kabeljau in Harissa-Tomaten mit Kichererbsen und Spinat
+# Kabeljau in scharfer Tomatensauce mit Kichererbsen
 id: kabeljau-harissa-kichererbsen
-info: Ein Topf, kräftige Gewürze, zarter Fisch. Schmeckt nach Urlaub in Tunis.
+info: Ein Topf, zarter Fisch, viel Spinat. Die Schärfe bringt Harissa, eine Chilipaste aus Nordafrika.
 zeit: 30
 aktiv: 20
 kueche: orientalisch
-schaerfe: 2
+scharf: ja
 geraete: herd
 = Sud
 - 200 g zwiebel | in feinen Streifen
@@ -158,9 +158,9 @@ anrichten: In tiefen Tellern, Fisch obenauf, Joghurt in Streifen darüber, dazu 
 wissen: Gewürze und Harissa geben ihr Aroma an Fett ab, nicht an Wasser. Darum kommen sie vor den Tomaten in den Topf.
 tipp: Schmeck den Sud ab, bevor der Fisch hineinkommt. Danach sollte nicht mehr gerührt werden.
 reste: Sud ohne Fisch hält 3 Tage und lässt sich einfrieren.
-~ Shakshuka mit Harissa, Kichererbsen und Spinat
+~ Eier in scharfer Tomatensauce mit Kichererbsen
 id: shakshuka-kichererbsen
-info: Pochierte Eier in würzigem Tomatensud mit Kichererbsen, Spinat und Joghurt.
+info: Im Original Shakshuka: Die Eier garen direkt in der Sauce, dazu Spinat und ein kühler Dip.
 tausch: kabeljau > 8 stk ei
 tausch: joghurt > 400 g skyr
 wort: Fisch > Eier
@@ -169,12 +169,11 @@ schritt 4: Kleine Mulden in den Sud drücken, in jede ein Ei schlagen und salzen
 tipp: Schlag jedes Ei erst in eine Tasse, dann rutscht es sauber in die Mulde.
 anrichten: In tiefen Tellern mit je zwei Eiern, Skyr in Streifen darüber, dazu ein Zitronenspalt.
 
-# Garnelen auf weißer Bohnencreme mit Brokkoli und Chili
+# Garnelen auf Bohnencreme mit Brokkoli
 id: garnelen-bohnencreme
-info: Seidige Bohnencreme, scharf gebratene Garnelen, Brokkoli mit Röstaromen.
+info: Seidige Creme aus weißen Bohnen, kräftig gebratene Garnelen, Brokkoli mit Röstaromen.
 zeit: 25
 kueche: italienisch
-schaerfe: 1
 geraete: herd, mixer
 = Bohnencreme
 - 750 g weisse-bohne | abgetropft, Flüssigkeit aufheben
@@ -200,10 +199,9 @@ anrichten: Bohnencreme mit dem Löffelrücken zu einer Mulde streichen, Brokkoli
 wissen: Nasse Garnelen kochen statt zu braten. Gut abgetrocknet und mit Platz in der Pfanne bekommen sie Röstaromen und bleiben saftig.
 tipp: Lass die Creme etwas flüssiger, als du denkst. Auf dem Teller zieht sie an.
 reste: Die Creme ist am nächsten Tag ein Brotaufstrich. Garnelen nicht aufwärmen.
-~ Pilze und pochiertes Ei auf weißer Bohnencreme mit Brokkoli
+~ Gebratene Pilze und Ei auf Bohnencreme mit Brokkoli
 id: bohnencreme-pilze-ei
-info: Seidige Bohnencreme, kross gebratene Pilze, Brokkoli und ein Ei mit flüssigem Kern.
-schaerfe: 0
+info: Seidige Creme aus weißen Bohnen, kross gebratene Pilze und ein Ei mit flüssigem Kern.
 kinder: ja
 tausch: garnele > 500 g champignon | geviertelt
 dazu: Garnelen > 8 stk ei
@@ -215,7 +213,7 @@ anrichten: Bohnencreme zu einer Mulde streichen, Brokkoli und Pilze hinein, die 
 wissen: Pilze geben beim Salzen Wasser ab. Wer erst nach dem Bräunen salzt, bekommt Kruste statt Sud.
 reste: Die Creme ist am nächsten Tag ein Brotaufstrich. Pilze und Brokkoli halten 2 Tage.
 
-# Lauwarmer Thunfisch-Bohnen-Salat mit Artischocken und Ei
+# Lauwarmer Thunfisch-Bohnen-Salat mit Ei
 id: thunfisch-bohnen-salat
 info: Nizza-Salat neu gedacht: grüne Bohnen, Artischocken, Kapern und wachsweiches Ei.
 zeit: 25
@@ -245,12 +243,12 @@ wissen: Warme Bohnen saugen Dressing auf wie ein Schwamm. Kalt angemacht schmeck
 tipp: Nimm Thunfisch im eigenen Saft und gutes Olivenöl für die Vinaigrette.
 reste: Ohne Ei hält der Salat 2 Tage und schmeckt durchgezogen sogar besser.
 
-# Rotes Fischcurry mit Zuckerschoten und Thaibasilikum
+# Rotes Fisch-Curry mit Kokos und Zuckerschoten
 id: rotes-fischcurry
-info: Seelachs gart in Kokos-Curry-Sud, das Gemüse bleibt knackig.
+info: Thailändisch und angenehm scharf. Der Seelachs gart in der Sauce, das Gemüse bleibt knackig.
 zeit: 30
 kueche: asiatisch
-schaerfe: 2
+scharf: ja
 geraete: herd
 = Reis
 - 240 g basmati
@@ -277,9 +275,9 @@ anrichten: Curry in Schalen, Gemüse nach oben holen, Basilikumblätter und Lime
 wissen: Limettensaft verliert beim Kochen seine Frische und wird bitter. Er kommt deshalb immer zum Schluss.
 tipp: Schneide den Fisch nicht zu klein, sonst zerfällt er beim Servieren.
 reste: Curry vorsichtig erwärmen und am nächsten Tag essen.
-~ Rotes Tofu-Curry mit Zuckerschoten und Thaibasilikum
+~ Rotes Tofu-Curry mit Kokos und Zuckerschoten
 id: rotes-tofu-curry
-info: Knuspriger Tofu im Kokos-Curry-Sud, das Gemüse bleibt knackig.
+info: Thailändisch und angenehm scharf. Knuspriger Tofu, knackiges Gemüse, cremige Sauce.
 tausch: seelachs > 600 g tofu | gepresst, in 2 cm großen Würfeln
 tausch: fischsauce > 2 el sojasauce
 tausch: currypaste > 1.5 el curry
@@ -291,7 +289,7 @@ schritt 5: Tofu zurück ins Curry geben und 2 Minuten erwärmen. Limettensaft un
 tipp: Brate den Tofu zuerst und gib ihn erst am Ende zurück, dann behält er seine Kruste.
 reste: Hält 3 Tage im Kühlschrank und schmeckt aufgewärmt noch kräftiger.
 
-# Räucherforelle mit Linsensalat, Apfel und Roter Bete
+# Linsensalat mit Räucherforelle, Apfel und Roter Bete
 id: raeucherforelle-linsensalat
 info: Rauchig, säuerlich, knackig. Ein kompletter Salat, der richtig satt macht.
 zeit: 30
@@ -326,7 +324,7 @@ wissen: Linsen werden in ungesalzenem Wasser gleichmäßiger weich. Gesalzen wir
 tipp: Nimm die Forelle 20 Minuten vorher aus dem Kühlschrank. Zimmerwarm schmeckt sie viel feiner.
 reste: Linsen und Bete halten 3 Tage. Feldsalat immer frisch anmachen.
 
-# Seelachs mit Haselnusskruste, Selleriepüree und Rosenkohl
+# Seelachs mit Nusskruste, Selleriepüree und Rosenkohl
 id: seelachs-haselnuss-sellerie
 info: Nussige Kruste, samtiges Püree, Rosenkohl mit dunklen Röststellen.
 zeit: 45
@@ -359,9 +357,9 @@ wissen: Rosenkohl wird beim Rösten süß und nussig, beim Kochen kohlig. Die Sc
 tipp: Hack die Nüsse mit dem Messer. Gemahlene Nüsse werden fettig statt knusprig.
 reste: Püree hält 3 Tage und wird mit Brühe verdünnt zur Selleriesuppe.
 
-# Ofenkabeljau mit Salsa verde, Kartoffeln und grünen Bohnen
+# Ofen-Kabeljau mit Kräutersauce, Kartoffeln und Bohnen
 id: ofenkabeljau-salsa-verde
-info: Ein Blech, dazu eine leuchtend grüne Kräutersauce mit Kapern und Zitrone.
+info: Alles von einem Blech. Die grüne Sauce mit Kapern und Zitrone heißt in Italien Salsa verde.
 zeit: 45
 aktiv: 20
 kueche: italienisch
@@ -391,12 +389,11 @@ wissen: Säure lässt Chlorophyll braun werden. Darum kommt der Zitronensaft in 
 tipp: Mach die doppelte Menge Salsa. Sie passt auch zu Eiern, Hähnchen und Brot.
 reste: Salsa hält mit Öl bedeckt 4 Tage. Kalte Kartoffeln mit Bohnen ergeben einen Salat.
 
-# Linsennudeln mit Garnelen, Zucchini und geschmorten Tomaten
+# Linsennudeln mit Garnelen, Zucchini und Tomaten
 id: linsennudeln-garnelen
 info: Eiweißreiche Nudeln, geschmorte Kirschtomaten, Zitrone und ein Hauch Chili.
 zeit: 25
 kueche: italienisch
-schaerfe: 1
 geraete: herd
 = Sauce
 - 600 g kirschtomate
@@ -419,10 +416,9 @@ anrichten: In vorgewärmten tiefen Tellern, Garnelen nach oben holen, Basilikum 
 wissen: Das stärkehaltige Kochwasser verbindet Öl und Tomatensaft zu einer Sauce. Ohne Wasser bleibt beides getrennt auf dem Teller.
 tipp: Linsennudeln werden schnell weich. Probier zwei Minuten vor Ende der Packungszeit.
 reste: Am nächsten Tag kalt als Nudelsalat mit etwas Zitronensaft.
-~ Linsennudeln mit Zucchini, geschmorten Tomaten und Ricotta
+~ Linsennudeln mit Zucchini, Tomaten und Ricotta
 id: linsennudeln-ricotta
 info: Eiweißreiche Nudeln, geschmorte Kirschtomaten und kühler Zitronen-Ricotta.
-schaerfe: 0
 kinder: ja
 tausch: garnele > 250 g ricotta
 tausch: hartkaese > 60 g hartkaese
@@ -434,13 +430,12 @@ schritt 3: Restliches Öl und Knoblauch bei kleiner Hitze 1 Minute ziehen lassen
 schritt 5: Nudeln und 100 ml Kochwasser in die Sauce geben und 1 Minute schwenken, bis sie glänzt. Zucchini, etwas Zitronensaft und Hartkäse unterheben. Ricotta in Flocken darauf setzen, Basilikum darüber zupfen.
 anrichten: In vorgewärmten tiefen Tellern, Ricotta in Flocken obenauf, Basilikum und ein letzter Faden Olivenöl.
 
-# Fisch-Tacos mit Rotkohl-Slaw, schwarzen Bohnen und Limetten-Skyr
+# Fisch-Tacos mit Rotkohl und schwarzen Bohnen
 id: fisch-tacos
-info: Gewürzter Kabeljau, knackiger Kohl, cremiger Skyr. Alle bauen selbst.
+info: Kleine gefüllte Fladen mit Kabeljau, knackigem Kohl und Limetten-Dip. Alle bauen selbst.
 zeit: 30
 kueche: mexikanisch
 kinder: ja
-schaerfe: 1
 geraete: herd
 = Slaw
 - 700 g rotkohl | hauchdünn gehobelt
@@ -468,9 +463,9 @@ anrichten: Alles in Schalen auf den Tisch stellen, Limettenspalten dazu, jeder b
 wissen: Durch Kneten mit Salz und Säure brechen die Zellwände im Kohl auf. Er schmeckt dann frisch und nicht mehr roh.
 tipp: Der Slaw darf ruhig eine Stunde vorher fertig sein.
 reste: Slaw hält 3 Tage im Kühlschrank und passt in jedes Sandwich.
-~ Räuchertofu-Tacos mit Rotkohl-Slaw und schwarzen Bohnen
+~ Tofu-Tacos mit Rotkohl und schwarzen Bohnen
 id: raeuchertofu-tacos
-info: Krosser Räuchertofu, knackiger Kohl und cremige Limettensauce, komplett vegan.
+info: Kleine gefüllte Fladen mit krossem Räuchertofu und cremiger Limettensauce. Komplett vegan.
 tausch: kabeljau > 525 g raeuchertofu | grob zerkrümelt
 tausch: skyr > 250 g sojajoghurt
 tausch: honig > 1 tl zucker
@@ -481,9 +476,9 @@ wort: Fisch > Tofu
 wort: Kabeljau > Tofu
 schritt 5: Rapsöl in einer Pfanne stark erhitzen und den Tofu 5 Minuten braten, bis er rundum kross ist. Wraps mit Bohnen, Slaw, Tofu, Avocado und Joghurt füllen.
 
-# Provenzalische Fischsuppe mit Fenchel und Paprika-Rouille
+# Fischsuppe mit Garnelen, Fenchel und Paprika-Dip
 id: fischsuppe-rouille
-info: Klarer Tomaten-Fenchel-Sud mit zweierlei Meer und einer würzigen Rouille.
+info: Klare Tomatenbrühe wie in Südfrankreich. Der Paprika-Knoblauch-Dip dazu heißt dort Rouille.
 zeit: 40
 aktiv: 25
 kueche: franzoesisch
@@ -520,9 +515,9 @@ wissen: Die Orangenschale ist der Trick aus Marseille: Sie gibt der Suppe Tiefe,
 tipp: Koch die Suppe bis Schritt 4 vor. Der Fisch kommt erst, wenn alle am Tisch sitzen.
 reste: Ohne Fisch lässt sich die Suppe gut einfrieren.
 
-# Senf-Dill-Lachs mit Kohlrabi-Erbsen-Gemüse
+# Senf-Lachs mit Kohlrabi-Erbsen-Gemüse
 id: senf-lachs-kohlrabi
-info: Frühlingsküche das ganze Jahr: zarter Lachs auf cremigem Kohlrabi.
+info: Frühlingsküche das ganze Jahr: zarter Lachs mit Dill auf cremigem Kohlrabi.
 zeit: 35
 kueche: deutsch
 kinder: ja
@@ -555,12 +550,11 @@ wissen: Senf ist Kleber und Würze zugleich. Er hält die Brösel fest und schü
 tipp: Junge, zarte Kohlrabiblätter fein schneiden und mitgaren. Sie schmecken wie milder Spinat.
 reste: Gemüse hält 2 Tage. Kalter Lachs passt aufs Brot.
 
-# Vollkornspaghetti Puttanesca mit Thunfisch und Brokkoli
+# Spaghetti mit Thunfisch, Oliven und Brokkoli
 id: puttanesca-thunfisch
-info: Der schnelle Klassiker aus Neapel, mit viel Gemüse und doppeltem Eiweiß.
+info: Tomaten, Oliven und Kapern: In Neapel heißt dieser schnelle Klassiker Puttanesca.
 zeit: 25
 kueche: italienisch
-schaerfe: 1
 geraete: herd
 = Sauce
 - 3 el olivenoel
@@ -584,21 +578,20 @@ anrichten: Mit einer Gabel in die Schöpfkelle drehen und als Nest setzen. Thunf
 wissen: Brokkoli und Nudeln im selben Topf sparen Zeit. Ein Teil der Röschen zerfällt und macht die Sauce sämig.
 tipp: Spül gesalzene Kapern ab, sonst wird die Sauce schnell zu salzig.
 reste: Hält 2 Tage. In der Pfanne mit etwas Wasser erwärmen.
-~ Linsennudeln Puttanesca mit Brokkoli und Kichererbsen
+~ Linsennudeln mit Oliven, Brokkoli und Kichererbsen
 id: puttanesca-kichererbsen
-info: Oliven, Kapern, Chili und Knoblauch. Vegan, ohne Soja und ohne Gluten.
+info: Puttanesca aus Neapel in vegan: Tomaten, Oliven, Kapern, Knoblauch. Ohne Soja und ohne Gluten.
 tausch: thunfisch > 265 g kichererbse | abgespült
 tausch: vollkornspaghetti > 340 g linsennudel
 wort: Spaghetti > Nudeln
 wort: Thunfisch > Kichererbsen
 schritt 5: Kichererbsen und Petersilie unterheben, kurz erwärmen. Erst jetzt salzen, Kapern und Oliven bringen schon viel mit.
 
-# Garnelen Saganaki mit Fenchel, Feta und Bulgur
+# Garnelen in Tomatensauce mit Feta und Bulgur
 id: garnelen-saganaki
-info: Griechische Taverne aus einer Pfanne: Tomate, Fenchel, Feta, Garnelen.
+info: Wie in der griechischen Taverne, dort heißt das Saganaki: Tomate, Fenchel, Feta, eine Pfanne.
 zeit: 30
 kueche: griechisch
-schaerfe: 1
 geraete: herd
 = Bulgur
 - 220 g bulgur
@@ -624,9 +617,9 @@ anrichten: Die Pfanne direkt auf den Tisch stellen, Bulgur in einer Schüssel da
 wissen: Feta schmilzt nicht, er wird nur weich und cremig. So bleiben salzige Inseln in der süßen Tomatensauce.
 tipp: Ein Spritzer Ouzo oder etwas gemahlener Fenchel verstärkt das Anisaroma.
 reste: Sauce ohne Garnelen hält 3 Tage und schmeckt zu Ei oder Nudeln.
-~ Bohnen Saganaki mit Fenchel, Feta und Bulgur
+~ Weiße Bohnen in Tomatensauce mit Feta und Bulgur
 id: bohnen-saganaki
-info: Riesige cremige Bohnen statt Garnelen in süß geschmorter Tomatensauce.
+info: Nach Art von griechischem Saganaki, mit cremigen Bohnen statt Garnelen.
 tausch: garnele > 750 g weisse-bohne | abgespült
 tausch: bulgur > 140 g bulgur
 tausch: feta > 200 g feta
@@ -638,9 +631,9 @@ schritt 4: Bohnen in die Sauce rühren. Feta in Stücken darüber verteilen, Dec
 schritt 5: Dill über die Pfanne zupfen und mit Bulgur und Skyr servieren.
 reste: Hält 3 Tage und schmeckt kalt auf Brot.
 
-# Kabeljau mit geröstetem Blumenkohl und Mandel-Kapern-Butter
+# Kabeljau mit Ofen-Blumenkohl und Mandelbutter
 id: kabeljau-blumenkohl-mandelbutter
-info: Brasserie-Küche: nussiger Blumenkohl, zarter Fisch, braune Butter mit Kapern.
+info: Nussiger Blumenkohl, zarter Fisch, gebräunte Butter mit Mandeln und Kapern.
 zeit: 40
 aktiv: 20
 kueche: franzoesisch
@@ -669,7 +662,7 @@ wissen: Braune Butter entsteht, wenn das Milcheiweiß röstet. Zitronensaft stop
 tipp: Der Strunk vom Blumenkohl ist das Beste. In Scheiben geröstet schmeckt er fast wie Nuss.
 reste: Blumenkohl und Linsen ergeben mit Joghurt am nächsten Tag ein kaltes Mittagessen.
 
-# Lachsfrikadellen mit Gurken-Radieschen-Salat und Kartoffelstampf
+# Lachsfrikadellen mit Gurkensalat und Kartoffelstampf
 id: lachsfrikadellen
 info: Außen kross, innen saftig. Dazu ein kühler Salat mit Dill.
 zeit: 40
@@ -704,19 +697,19 @@ anrichten: Stampf grob auf den Teller, zwei Frikadellen anlehnen, Salat in einer
 wissen: Fein gehackter Fisch bindet wie Ei, die Würfel bleiben saftig. Im Mixer püriert würden die Frikadellen gummiartig.
 tipp: Stell die geformten Frikadellen 15 Minuten kalt, dann halten sie in der Pfanne besser zusammen.
 reste: Kalte Frikadellen sind ein großartiger Brotbelag für den nächsten Tag.
-~ Thunfischfrikadellen mit Gurken-Radieschen-Salat und Kartoffelstampf
+~ Thunfischfrikadellen mit Gurkensalat und Kartoffelstampf
 id: thunfischfrikadellen
 info: Aus dem Vorrat gezaubert: saftige Frikadellen mit kühlem Salat.
 tausch: lachs > 420 g thunfisch | sehr gut abgetropft
 wort: Lachs > Thunfisch
 
-# Tandoori-Seelachs mit Kichererbsen-Kachumber
+# Indischer Ofenfisch mit Gurken-Tomaten-Salat und Reis
 id: tandoori-seelachs
-info: In Joghurt marinierter Fisch aus dem heißen Ofen auf frischem Gurken-Tomaten-Salat.
+info: Seelachs nach Tandoori-Art: in Skyr und Gewürzen eingelegt, angenehm scharf.
 zeit: 35
 aktiv: 20
 kueche: indisch
-schaerfe: 2
+scharf: ja
 geraete: herd, ofen
 = Fisch
 - 700 g seelachs | aufgetaut, trocken getupft
@@ -750,9 +743,9 @@ anrichten: Reis und Kachumber nebeneinander, Fisch darauf, Skyr in Tupfen, ein p
 wissen: Die Milchsäure im Skyr macht den Fisch zart und die Marinade bräunt wie im Tandoor-Ofen.
 tipp: Mehr als 30 Minuten sollte der Fisch nicht marinieren, sonst wird er mürbe.
 reste: Kachumber am selben Tag essen, Reis und Fisch kalt als Lunch-Bowl.
-~ Tandoori-Blumenkohl mit Kichererbsen-Kachumber
+~ Indischer Ofen-Blumenkohl mit Gurken-Tomaten-Salat
 id: tandoori-blumenkohl
-info: Blumenkohl mit dunkler Joghurtkruste auf frischem Gurken-Tomaten-Salat.
+info: Blumenkohl nach Tandoori-Art: würzige dunkle Kruste, angenehm scharf, dazu Reis.
 zeit: 45
 tausch: seelachs > 1000 g blumenkohl | in großen Röschen
 tausch: kichererbse > 530 g kichererbse | abgespült
@@ -764,9 +757,9 @@ schritt 4: Blumenkohl auf Backpapier auf das heiße Blech legen und im oberen Dr
 wissen: Die Marinade aus Skyr und Gewürzen trocknet im heißen Ofen zu einer Kruste wie im Tandoor.
 tipp: Schneide die Röschen groß, dann bleiben sie innen saftig.
 
-# Räucherlachs-Bowl mit grünem Spargel, Quinoa und Ei
+# Räucherlachs-Bowl mit Spargel und Ei
 id: raeucherlachs-spargel-bowl
-info: Frühling in einer Schale, mit Zitronen-Dill-Skyr und wachsweichem Ei.
+info: Frühling in einer Schale: Quinoa, grüner Spargel, wachsweiches Ei und Zitronen-Dill-Dip.
 zeit: 30
 kueche: deutsch
 geraete: herd
@@ -794,16 +787,16 @@ anrichten: Zutaten in Gruppen nebeneinander legen statt zu mischen. Lachs zu Ros
 wissen: Gebraten schmeckt Spargel viel kräftiger als gekocht, weil nichts ins Wasser verloren geht.
 tipp: Außerhalb der Saison passt Brokkoli genauso gut.
 reste: Ohne Dressing hält die Bowl einen Tag und ist ein gutes Mittagessen.
-~ Räucherlachs-Bowl mit Brokkoli, Quinoa und Ei
+~ Räucherlachs-Bowl mit Brokkoli und Ei
 id: raeucherlachs-brokkoli-bowl
-info: Gebratener Brokkoli, feiner Lachs, zitronige Creme. Das ganze Jahr über.
+info: Feiner Lachs, gebratener Brokkoli und Quinoa, dazu ein Zitronen-Dill-Dip. Das ganze Jahr über.
 tausch: spargel-gruen > 700 g brokkoli | in kleinen Röschen
 wort: Spargel im Olivenöl bei starker Hitze 5 Minuten > Brokkoli im Olivenöl bei starker Hitze 6 Minuten
 wort: Spargel > Brokkoli
 tipp: Ein Schluck Wasser in die heiße Pfanne macht dicke Röschen schneller gar.
-~ Feta-Bowl mit Brokkoli, Quinoa und Ei
+~ Feta-Bowl mit Brokkoli und Ei
 id: feta-brokkoli-quinoa-bowl
-info: Gebratener Brokkoli, salziger Feta, zitronige Creme.
+info: Salziger Feta, gebratener Brokkoli und Quinoa, dazu ein Zitronen-Dill-Dip.
 tausch: spargel-gruen > 800 g brokkoli | in kleinen Röschen
 tausch: raeucherlachs > 150 g feta | zerbröselt
 tausch: skyr > 400 g skyr
@@ -813,12 +806,12 @@ wort: Lachs zu Rosen drehen > Feta darüberbröseln
 wort: Spargel > Brokkoli
 tipp: Ein Schluck Wasser in die heiße Pfanne macht dicke Röschen schneller gar.
 
-# Koreanische Garnelenpfanne mit Spitzkohl und Soba
+# Scharfe Nudelpfanne mit Garnelen und Spitzkohl
 id: gochujang-garnelen-soba
-info: Süß, scharf, rauchig. Die Sauce legt sich wie Lack um Garnelen und Nudeln.
+info: Koreanisch gewürzt mit Gochujang, einer süß-scharfen Chilipaste, die sich wie Lack um alles legt.
 zeit: 25
 kueche: asiatisch
-schaerfe: 2
+scharf: ja
 geraete: herd
 = Sauce
 - 2 el gochujang
@@ -845,17 +838,17 @@ anrichten: Hoch in Schalen türmen, Garnelen obenauf, Frühlingszwiebeln schräg
 wissen: Kaltes Abspülen entfernt die Oberflächenstärke. So bleiben Soba elastisch und verklumpen nicht in der Pfanne.
 tipp: Brat lieber in zwei Runden als in einer vollen Pfanne, sonst dünstet der Kohl.
 reste: Hält 1 Tag, kalt als Nudelsalat mit etwas Limette.
-~ Koreanische Tofupfanne mit Spitzkohl und Soba
+~ Scharfe Nudelpfanne mit Tofu und Spitzkohl
 id: gochujang-tofu-soba
-info: Scharf-süße Sauce, krosser Tofu, knackiger Kohl.
+info: Koreanisch gewürzt mit Gochujang, einer süß-scharfen Chilipaste. Dazu krosser Tofu.
 tausch: garnele > 500 g tofu | in Würfeln, trocken getupft
 tausch: soba > 220 g soba
 wort: Garnelen > Tofu
 schritt 3: Die Hälfte vom Rapsöl im Wok stark erhitzen. Tofu 6 Minuten rundum kross braten und herausnehmen. Eier verquirlen, 30 Sekunden stocken lassen, grob zerteilen und dazulegen.
 
-# Kabeljau Livornese mit cremiger Polenta
+# Kabeljau in Tomatensauce mit cremiger Polenta
 id: kabeljau-livornese-polenta
-info: Hafenküche aus der Toskana: Tomaten, Oliven, Kapern und weiche Polenta.
+info: Hafenküche aus der Toskana mit Oliven und Kapern. Polenta ist weich gekochter Maisgrieß.
 zeit: 35
 kueche: italienisch
 geraete: herd
@@ -883,9 +876,9 @@ anrichten: Polenta als weichen Spiegel auf den Teller, Sugo in die Mitte, Fisch 
 wissen: Polenta braucht mehr Zeit zum Quellen als auf der Packung steht. Erst dann schmeckt sie nach Mais und nicht nach Grieß.
 tipp: Koch etwas mehr Polenta. In eine Form gestrichen wird sie fest und lässt sich am nächsten Tag braten.
 reste: Sugo hält 3 Tage. Feste Polenta in Scheiben knusprig braten.
-~ Weiße Bohnen Livornese mit cremiger Polenta und Ei
+~ Weiße Bohnen in Tomatensauce mit Polenta und Ei
 id: bohnen-livornese-polenta
-info: Sugo mit Oliven und Kapern, weiche Polenta, ein Ei mit flüssigem Kern.
+info: Mit Oliven und Kapern wie in der Toskana. Polenta ist weich gekochter Maisgrieß.
 tausch: kabeljau > 500 g weisse-bohne | abgespült
 tausch: hartkaese > 80 g hartkaese
 dazu: Sugo > 4 stk ei
@@ -893,9 +886,9 @@ wort: Petersilie über den Fisch streuen > Petersilie über die Eier streuen
 wort: Fisch obenauf > Ei obenauf
 schritt 4: Bohnen in den Sugo geben und 5 Minuten mitziehen lassen, salzen. Eier 6½ Minuten kochen, abschrecken und pellen.
 
-# Ofenlachs mit Brokkoli, Edamame und Sesam-Ingwer-Sauce
+# Ofenlachs mit Brokkoli und Sesam-Ingwer-Sauce
 id: ofenlachs-brokkoli-edamame
-info: Alles von einem Blech, dazu eine Sauce, die man auf alles geben möchte.
+info: Alles von einem Blech, mit Edamame (grünen Sojabohnen) und einer Sauce, die zu allem passt.
 zeit: 35
 aktiv: 15
 kueche: asiatisch
@@ -925,9 +918,9 @@ anrichten: Reis in Schalen, Gemüse und Lachs darauf, Sauce in Fäden darüberzi
 wissen: Brokkoli bekommt einen Vorsprung, weil er mehr Hitze braucht. So ist alles im selben Moment fertig.
 tipp: Die Sauce hält in einem Glas eine Woche und passt zu jedem Ofengemüse.
 reste: Am nächsten Tag kalt als Bowl, mit etwas frischer Gurke.
-~ Ofentofu mit Brokkoli, Edamame und Sesam-Ingwer-Sauce
+~ Ofentofu mit Brokkoli und Sesam-Ingwer-Sauce
 id: ofentofu-brokkoli-edamame
-info: Knuspriger Tofu vom Blech mit Brokkoli und einer Sauce, die süchtig macht.
+info: Knuspriger Tofu vom Blech mit Edamame (grünen Sojabohnen) und einer Sauce, die süchtig macht.
 zeit: 40
 tausch: lachs > 600 g tofu | gepresst, in 2 cm großen Würfeln
 tausch: honig > 1 el ahornsirup

@@ -1,4 +1,4 @@
-# Ofenfeta auf Linsennudeln mit Brokkoli und Kirschtomaten
+# Linsennudeln mit Ofenfeta, Tomaten und Brokkoli
 id: ofenfeta-linsennudeln
 info: Feta und Tomaten schmelzen im Ofen zu einer cremigen Sauce.
 zeit: 35
@@ -27,7 +27,7 @@ anrichten: Direkt aus der Form servieren, ein paar ganze Tomaten und Fetastücke
 wissen: Im Ofen geschmorter Knoblauch wird mild und süß. Er verschwindet in der Sauce und gibt ihr Tiefe.
 tipp: Nimm echten Feta aus Schaf- und Ziegenmilch. Er wird cremiger als Hirtenkäse aus Kuhmilch.
 reste: Mit einem Schuss Wasser in der Pfanne erwärmen. Hält 2 Tage.
-~ Ofenfeta auf Linsennudeln mit Spinat und Kichererbsen
+~ Linsennudeln mit Ofenfeta, Spinat und Kichererbsen
 id: ofenfeta-spinat-kichererbsen
 info: Feta und Tomaten schmelzen im Ofen zur Sauce, dazu Spinat und Kichererbsen.
 tausch: brokkoli > 400 g babyspinat
@@ -37,7 +37,7 @@ schritt 1: Ofen auf 200 °C Ober-/Unterhitze vorheizen. Tomaten, Zwiebel, Knobla
 schritt 3: Nudeln in Salzwasser 1 Minute kürzer als angegeben garen. 150 ml Kochwasser aufheben.
 schritt 5: Spinat unter die heiße Sauce heben, bis er zusammenfällt. Nudeln und etwas Kochwasser unterheben. Mit Zitronenabrieb, Zitronensaft und Basilikum abschließen.
 
-# Geröstete Aubergine auf Tahini-Skyr mit Linsen und Granatapfel
+# Ofen-Aubergine mit Linsen, Sesam-Dip und Granatapfel
 id: aubergine-tahini-granatapfel
 info: Weich geschmorte Aubergine, kühle Creme, warme Linsen, knackige Kerne.
 zeit: 45
@@ -72,19 +72,18 @@ anrichten: Creme dick ausstreichen, Aubergine mit der Schnittfläche nach oben h
 wissen: Liegt die Schnittfläche auf dem heißen Blech, röstet sie und der Dampf gart das Innere. Umgekehrt würde sie ledrig.
 tipp: Eine Aubergine ist fertig, wenn sie in sich zusammenfällt. Im Zweifel 5 Minuten länger.
 reste: Alles kalt zerdrücken und als Brotaufstrich essen.
-~ Geröstete Aubergine auf Tahini-Skyr mit Linsen und Gurke
+~ Ofen-Aubergine mit Linsen, Sesam-Dip und Gurke
 id: aubergine-tahini-gurke
 info: Weich geschmorte Aubergine, kühle Creme, warme Linsen. Die Sommerversion.
 tausch: granatapfel > 1 stk gurke | in kleinen Würfeln
 dazu: Topping > 30 g mandel | gehackt, geröstet
 wort: Granatapfel > Gurke, Mandeln
 
-# Çılbır mit knusprigen Kichererbsen und Spinat
+# Eier auf Knoblauch-Dip mit Spinat und Brot
 id: cilbir-kichererbsen
-info: Türkische Eier auf Knoblauch-Skyr mit Paprikabutter. In 20 Minuten großes Kino.
+info: Çılbır, ein Klassiker aus der Türkei, mit Paprikabutter und knusprigen Kichererbsen. In 20 Minuten.
 zeit: 20
 kueche: orientalisch
-schaerfe: 1
 geraete: herd
 = Knoblauch-Skyr
 - 600 g skyr
@@ -114,7 +113,7 @@ wissen: Die Creme darf nicht kalt sein. Warmes Ei auf kühlschrankkaltem Skyr is
 tipp: Frische Eier pochieren am besten, weil das Eiweiß kompakt bleibt.
 reste: Kichererbsen und Spinat halten 2 Tage. Eier immer frisch machen.
 
-# Sellerieschnitzel mit Haferkruste, Linsensalat und Skyr-Remoulade
+# Sellerieschnitzel mit Linsensalat und Remoulade
 id: sellerieschnitzel-linsen
 info: Dicke Selleriescheiben, innen cremig, außen knusprig. Mehr braucht es nicht.
 zeit: 50
@@ -152,16 +151,16 @@ anrichten: Linsensalat flach auf den Teller, Schnitzel halb darauflegen, Remoula
 wissen: Vorgekochter Sellerie wird in der Pfanne cremig wie Kartoffelpüree. Roh gebraten bleibt er holzig.
 tipp: Panierstraße mit einer trockenen und einer nassen Hand, dann klebt nichts an den Fingern.
 reste: Schnitzel kalt im Brötchen mit Remoulade.
-~ Kohlrabischnitzel mit Haferkruste, Linsensalat und Skyr-Remoulade
+~ Kohlrabischnitzel mit Linsensalat und Remoulade
 id: kohlrabischnitzel-linsen
 info: Mild und saftig, außen knusprig. Die Sommerversion vom Gemüseschnitzel.
 tausch: knollensellerie > 4 stk kohlrabi | in 1 cm dicken Scheiben
 wort: Sellerie > Kohlrabi
 wort: cremig wie Kartoffelpüree > butterzart
 
-# Spinat-Ricotta-Nocken auf geschmorten Tomaten
+# Spinat-Ricotta-Klößchen in Tomatensauce
 id: spinat-ricotta-nocken
-info: Gnudi heißen sie in der Toskana: die Füllung der Ravioli, ganz ohne Teig.
+info: In der Toskana heißen sie Gnudi: die Füllung der Ravioli, ganz ohne Teig.
 zeit: 45
 aktiv: 35
 kueche: italienisch
@@ -194,9 +193,9 @@ wissen: Wasser ist der Feind. Je trockener Spinat und Ricotta, desto weniger Meh
 tipp: Lass den Ricotta 30 Minuten in einem Sieb abtropfen, wenn er sehr weich ist.
 reste: Am nächsten Tag in Butter braten, bis sie eine Kruste haben.
 
-# Rote-Bete-Falafel mit Gurken-Kräuter-Salat und Tahini
+# Rote-Bete-Falafel mit Gurkensalat und Sesam-Dip
 id: rote-bete-falafel
-info: Leuchtend rot, außen kross, innen saftig. Aus Pfanne und Ofen statt aus der Fritteuse.
+info: Leuchtend rote Kichererbsenbällchen, außen kross, innen saftig. Aus Pfanne und Ofen, nicht frittiert.
 zeit: 45
 aktiv: 25
 kueche: orientalisch
@@ -233,7 +232,7 @@ wissen: Die Haferflocken saugen den Saft der Bete auf. Darum muss die Masse ruhe
 tipp: Trag beim Raspeln Handschuhe oder reib die Hände danach mit Zitrone ab.
 reste: Falafel halten 3 Tage und lassen sich einfrieren.
 
-# Brokkoli-Taler mit Hüttenkäse, Kartoffelspalten und Gurkensalat
+# Brokkoli-Taler mit Kartoffelspalten und Gurkensalat
 id: brokkoli-taler
 info: Knusprig, grün und bei Kindern erstaunlich beliebt.
 zeit: 45
@@ -266,19 +265,18 @@ anrichten: Taler leicht überlappend, Gurkensalat in einer Schale, Kartoffeln da
 wissen: Gedämpfter Brokkoli verliert Wasser und bindet besser. Roh würden die Taler in der Pfanne zerfallen.
 tipp: Doppelte Menge machen und einfrieren. Im Toaster werden sie wieder knusprig.
 reste: Halten 3 Tage und schmecken kalt im Brötchen.
-~ Blumenkohl-Taler mit Hüttenkäse, Kartoffelspalten und Gurkensalat
+~ Blumenkohl-Taler mit Kartoffelspalten und Gurkensalat
 id: blumenkohl-taler
 info: Goldbraun und mild, mit cremigem Gurkensalat.
 tausch: brokkoli > 800 g blumenkohl | fein gehackt
 wort: Brokkoli > Blumenkohl
 
-# Ofenhalloumi mit Harissa-Gemüse und Kichererbsen
+# Grillkäse mit würzigem Ofengemüse und Kichererbsen
 id: halloumi-harissa-blech
-info: Ein Blech, wenig Arbeit, viel Röstaroma.
+info: Ein Blech, wenig Arbeit. Gewürzt mit Harissa, einer Chilipaste aus Nordafrika.
 zeit: 40
 aktiv: 15
 kueche: orientalisch
-schaerfe: 1
 geraete: ofen
 = Blech
 - 2 stk paprika | in Stücken
@@ -305,18 +303,18 @@ anrichten: Auf dem Blech servieren, Skyr in Klecksen darüber, Minze und Zitrone
 wissen: In einer Lage rösten heißt wirklich eine Lage. Übereinander gestapeltes Gemüse gart im eigenen Dampf.
 tipp: Halloumi sofort essen. Kalt quietscht er.
 reste: Das Gemüse ergibt am nächsten Tag mit Brühe püriert eine gute Suppe.
-~ Ofentofu mit Harissa-Gemüse und Kichererbsen
+~ Räuchertofu mit würzigem Ofengemüse und Kichererbsen
 id: tofu-harissa-blech
-info: Ein Blech, wenig Arbeit, viel Röstaroma. Mit knusprigem Räuchertofu.
+info: Ein Blech, wenig Arbeit. Gewürzt mit Harissa, einer Chilipaste aus Nordafrika.
 tausch: halloumi > 400 g raeuchertofu | in Scheiben
 tausch: skyr > 400 g sojajoghurt
 wort: Halloumi > Tofu
 wort: Skyr > Joghurt
 tipp: Gemüse und Tofu groß schneiden. Kleine Stücke verbrennen, bevor sie gar sind.
 
-# Mac and Cheese aus Linsennudeln mit Blumenkohl-Käse-Sauce
+# Nudeln in Blumenkohl-Käse-Sauce
 id: blumenkohl-mac-cheese
-info: Die Sauce ist zur Hälfte Blumenkohl. Merkt niemand, schmeckt allen.
+info: Mac and Cheese in gesund: Die Sauce ist zur Hälfte Blumenkohl. Merkt niemand, schmeckt allen.
 zeit: 40
 aktiv: 20
 kueche: amerikanisch
@@ -349,9 +347,9 @@ wissen: Gekochter Blumenkohl enthält Pektin, das beim Pürieren bindet. Darum b
 tipp: Cheddar erst neben dem Herd einrühren, sonst wird er fettig und körnig.
 reste: Hält 2 Tage. Im Ofen mit etwas Milch erwärmen.
 
-# Ribollita mit weißen Bohnen, Wirsing und Parmesan
+# Toskanischer Bohneneintopf mit Wirsing und Ei
 id: ribollita
-info: Toskanischer Eintopf, so dick, dass der Löffel steht. Mit Ei obenauf.
+info: Ribollita heißt er dort: so dick, dass der Löffel steht. Mit Brot und Parmesan.
 zeit: 50
 aktiv: 20
 kueche: italienisch
@@ -382,9 +380,9 @@ anrichten: In tiefe Teller, ein halbiertes Ei in die Mitte, Hartkäse, Pfeffer u
 wissen: Ribollita heißt „wieder aufgekocht". Die Stärke aus Bohnen und Brot verbindet sich erst beim zweiten Erwärmen richtig.
 tipp: Koch die Rinde vom Parmesan mit, falls du eine hast. Sie gibt enormen Geschmack ab.
 reste: Genau dafür gemacht: Am nächsten Tag ist sie am besten. Hält 4 Tage.
-~ Ribollita mit Kichererbsen, Wirsing und Räuchertofu
+~ Toskanischer Kichererbsen-Eintopf mit Wirsing
 id: ribollita-vegan
-info: Toskanischer Eintopf, so dick, dass der Löffel steht. Ohne Ei und Käse.
+info: Ribollita heißt er dort: so dick, dass der Löffel steht. Mit Räuchertofu, ohne Ei und Käse.
 tausch: weisse-bohne > 795 g kichererbse | samt Flüssigkeit
 tausch: ei > 300 g raeuchertofu | in Würfeln
 ohne: hartkaese
@@ -393,9 +391,9 @@ schritt 5: Räuchertofu in einer trockenen Pfanne 6 Minuten kross braten.
 anrichten: In tiefe Teller, Tofu in die Mitte, Pfeffer und ein Faden Olivenöl.
 tipp: Hebe etwas Brot auf und röste es als Croûtons, dann hast du Crunch obenauf.
 
-# Okonomiyaki mit Spitzkohl, Edamame und Skyr-Sauce
+# Japanischer Kohl-Pfannkuchen mit cremigem Dip
 id: okonomiyaki
-info: Herzhafter japanischer Kohlpfannkuchen. Mehr Gemüse als Teig.
+info: Okonomiyaki: herzhaft gebraten, mehr Gemüse als Teig, mit Edamame (grünen Sojabohnen).
 zeit: 35
 kueche: asiatisch
 kinder: ja
@@ -427,12 +425,11 @@ wissen: Der Kohl gart im eigenen Dampf und wird süß. Darum bleibt der Deckel i
 tipp: Kleinere Fladen lassen sich viel leichter wenden als ein großer.
 reste: Kalt oder im Toaster aufgewärmt ein gutes Mittagessen.
 
-# Bibimbap mit Ei, Räuchertofu und fünf Gemüsen
+# Koreanische Reisschale mit Gemüse, Tofu und Ei
 id: bibimbap
-info: Reis, Gemüse in Reih und Glied, ein Spiegelei und eine Sauce, die alles verbindet.
+info: Bibimbap: fünf Sorten Gemüse, ein Spiegelei und eine Sauce, die alles verbindet.
 zeit: 40
 kueche: asiatisch
-schaerfe: 1
 geraete: herd
 = Reis
 - 220 g basmati
@@ -463,9 +460,9 @@ wissen: Jedes Gemüse hat seine eigene Garzeit. Einzeln gebraten schmeckt jedes 
 tipp: Drück den Reis zum Schluss in die heiße Pfanne und lass ihn 3 Minuten rösten. Die Kruste ist das Beste.
 reste: Getrennt verpackt hält alles 2 Tage.
 
-# Schwäbische Linsen mit Spätzle und Räuchertofu
+# Linsen mit Spätzle und Räuchertofu
 id: schwaebische-linsen
-info: Das Nationalgericht mit viel Wurzelgemüse und rauchigem Tofu statt Saitenwürstle.
+info: Der Klassiker aus Schwaben mit viel Gemüse und rauchigem Tofu statt Würstchen.
 zeit: 45
 aktiv: 20
 kueche: deutsch
@@ -498,16 +495,16 @@ anrichten: Spätzle und Linsen nebeneinander, Tofu fächerförmig darüber, viel
 wissen: Der Essig ist kein Extra, er ist das Gericht. Er hebt die erdigen Linsen und macht sie leicht.
 tipp: Stell die Essigflasche mit auf den Tisch. Im Schwabenland würzt jeder nach.
 reste: Linsen dicken nach und schmecken am nächsten Tag noch besser. Hält 4 Tage.
-~ Schwäbische Linsen mit Räuchertofu und Kartoffeln
+~ Linsen mit Kartoffeln und Räuchertofu
 id: schwaebische-linsen-vegan
-info: Das Nationalgericht rein pflanzlich, mit Salzkartoffeln statt Eierspätzle.
+info: Der Klassiker aus Schwaben, rein pflanzlich, mit Salzkartoffeln statt Spätzle.
 tausch: spaetzle > 600 g kartoffel | geschält, geviertelt
 wort: Spätzle und Linsen > Kartoffeln und Linsen
 schritt 4: Kartoffeln in Salzwasser 18 Minuten kochen und abgießen.
 
-# Gebackener Ziegenkäse mit Birne, Radicchio und Linsen
+# Warmer Ziegenkäse mit Birne und Linsensalat
 id: ziegenkaese-birne-radicchio
-info: Warm, süß, bitter, cremig. Ein Teller mit vier Gegensätzen.
+info: Warm, süß, cremig und leicht bitter vom Radicchio, einem roten Salat.
 zeit: 35
 kueche: franzoesisch
 geraete: herd, ofen
@@ -539,9 +536,9 @@ wissen: Bitteres braucht Süßes und Fettes als Gegenspieler. Radicchio, Honig u
 tipp: Nimm feste Birnen wie Conference. Sehr reife zerfallen im Ofen.
 reste: Linsen und Bete halten 3 Tage.
 
-# Kürbis mit Kichererbsen, Feta und Kürbiskern-Salsa
+# Ofenkürbis mit Feta und Kichererbsen
 id: kuerbis-feta-kichererbsen
-info: Karamellisierter Hokkaido, knusprige Kichererbsen, grüne Salsa aus gerösteten Kernen.
+info: Karamellisierter Kürbis, knusprige Kichererbsen, grüne Salsa aus gerösteten Kürbiskernen.
 zeit: 45
 aktiv: 20
 kueche: mediterran
@@ -572,23 +569,22 @@ anrichten: Skyr unten, Kürbisspalten stapeln, Kichererbsen hineinrollen lassen,
 wissen: Kürbis röstet erst, wenn sein Wasser verdampft ist. Große Hitze und Platz machen ihn süß statt matschig.
 tipp: Hokkaido wird mit Schale gegessen. Butternut musst du schälen.
 reste: Mit Brühe püriert wird daraus eine Suppe. Salsa hält 3 Tage.
-~ Ofengemüse mit Kichererbsen, Feta und Kürbiskern-Salsa
+~ Ofenmöhren mit Feta und Kichererbsen
 id: ofenmoehren-feta-kichererbsen
-info: Karamellisierte Möhren, knusprige Kichererbsen, grüne Salsa. Das ganze Jahr.
+info: Karamellisierte Möhren, knusprige Kichererbsen, grüne Salsa aus gerösteten Kürbiskernen.
 tausch: kuerbis > 1000 g moehre | längs geviertelt
 wort: Kürbisspalten > Möhren
 wort: Kürbis, Kichererbsen > Möhren, Kichererbsen
 wissen: Möhren bestehen zu fünf Prozent aus Zucker. Bei großer Hitze karamellisiert er an den Kanten.
 tipp: Dünne Möhren ganz lassen, dicke vierteln. Dann ist alles gleichzeitig fertig.
 
-# Gefüllte Süßkartoffel mit schwarzen Bohnen und körnigem Frischkäse
+# Gefüllte Süßkartoffel mit Bohnen und Hüttenkäse
 id: gefuellte-suesskartoffel
 info: Weich gebackene Süßkartoffel, rauchige Bohnen, kühler Frischkäse, frische Salsa.
 zeit: 55
 aktiv: 15
 kueche: mexikanisch
 kinder: ja
-schaerfe: 1
 geraete: herd, ofen
 = Süßkartoffeln
 - 1000 g suesskartoffel | 4 gleich große
@@ -616,7 +612,7 @@ anrichten: Weit aufklappen, Füllung überquellen lassen, Salsa und Koriander ob
 wissen: Langsam gebacken wandeln Enzyme die Stärke in Malzzucker um. In der Mikrowelle passiert das nicht.
 tipp: Back gleich zwei mehr. Kalt in Scheiben gebraten sind sie am nächsten Tag die Beilage.
 reste: Bohnen halten 4 Tage.
-~ Gefüllte Süßkartoffel mit schwarzen Bohnen, Linsen und Avocado
+~ Gefüllte Süßkartoffel mit Bohnen, Linsen und Avocado
 id: gefuellte-suesskartoffel-vegan
 info: Weich gebackene Süßkartoffel, rauchige Füllung, kühle Salsa. Vegan und sojafrei.
 tausch: suesskartoffel > 800 g suesskartoffel | 4 gleich große
@@ -628,12 +624,12 @@ schritt 3: Linsen und 400 ml Wasser zugeben und 10 Minuten köcheln. Bohnen samt
 schritt 4: Tomaten, rote Zwiebel, Avocado, Limettensaft, Koriander und Salz mischen.
 schritt 5: Süßkartoffeln längs aufschneiden, auflockern und salzen. Mit den Bohnen füllen, Salsa und Kürbiskerne darauf.
 
-# Huevos Rancheros mit schwarzen Bohnen und Ofenpaprika
+# Spiegelei-Fladen mit Bohnen und scharfer Tomatensauce
 id: huevos-rancheros
-info: Spiegelei auf knuspriger Tortilla, darunter Bohnen, darüber feurige Salsa.
+info: Huevos Rancheros aus Mexiko: Spiegelei auf knuspriger Tortilla, darunter schwarze Bohnen.
 zeit: 25
 kueche: mexikanisch
-schaerfe: 2
+scharf: ja
 geraete: herd
 = Salsa ranchera
 - 800 g tomaten-dose
@@ -663,7 +659,7 @@ wissen: Ein Spritzer Wasser und ein Deckel für 30 Sekunden: Der Dampf gart das 
 tipp: Die Salsa hält eine Woche und macht aus jedem Rest ein Gericht.
 reste: Salsa und Bohnen getrennt aufbewahren, Eier frisch braten.
 
-# Vollkornpenne mit Brokkoli-Mandel-Pesto und Erbsen
+# Penne mit Brokkoli-Pesto und Erbsen
 id: penne-brokkoli-pesto
 info: Der Brokkoli ist das Pesto. Frisch, grün, in 20 Minuten fertig.
 zeit: 20
@@ -693,7 +689,7 @@ wissen: Brokkoli und Nudeln teilen sich das Wasser. Es nimmt Geschmack und Stär
 tipp: Den Stiel schälen und mitkochen, er wird süß und zart.
 reste: Pesto hält 3 Tage im Glas mit etwas Öl obenauf.
 
-# Zitronen-Ricotta-Nudeln mit Spinat und weißen Bohnen
+# Zitronen-Nudeln mit Ricotta, Spinat und weißen Bohnen
 id: zitronen-ricotta-nudeln
 info: Ein Topf, keine Sahne, trotzdem cremig.
 zeit: 20
@@ -723,12 +719,11 @@ wissen: Ricotta gerinnt, wenn er kocht. Neben dem Herd mit heißem Nudelwasser v
 tipp: Hartkäse und Zitrone zuletzt nachschmecken. Beides braucht mehr Mut, als man denkt.
 reste: Am selben Tag essen, die Sauce zieht stark an.
 
-# Dal mit Spinat, Ei und Gurken-Raita
+# Linsen-Curry mit Spinat, Ei und Gurken-Dip
 id: dal-spinat-ei
-info: Gelbes Linsen-Curry mit Gewürzbutter, wachsweiches Ei, kühle Raita.
+info: Indisches Dal aus roten Linsen mit Gewürzbutter, dazu wachsweiches Ei und Reis.
 zeit: 35
 kueche: indisch
-schaerfe: 1
 geraete: herd
 = Dal
 - 280 g rote-linsen | abgespült
@@ -760,9 +755,9 @@ anrichten: Dal in Schalen, halbierte Eier hinein, Gewürzbutter sichtbar lassen,
 wissen: Die Gewürzbutter kommt erst zum Schluss. So schmeckt man jede Schicht: erdige Linsen, dann Röstzwiebel, dann Gewürz.
 tipp: Dal dickt stark nach. Halte immer heißes Wasser zum Verdünnen bereit.
 reste: Hält 4 Tage, lässt sich gut einfrieren.
-~ Dal mit Spinat, Röstkichererbsen und Gurken-Raita
+~ Linsen-Curry mit Spinat, Kichererbsen und Gurken-Dip
 id: dal-spinat-vegan
-info: Gelbes Linsen-Curry mit gerösteten Gewürzen, knackigen Kichererbsen, kühler Raita.
+info: Indisches Dal aus roten Linsen, dazu knackig geröstete Kichererbsen und Reis.
 tausch: ei > 265 g kichererbse | abgespült, trocken
 tausch: skyr > 400 g sojajoghurt
 tausch: rote-linsen > 320 g rote-linsen | abgespült
@@ -774,9 +769,9 @@ schritt 2: Basmati mit 200 ml Salzwasser aufkochen und zugedeckt 12 Minuten gare
 schritt 4: Zwiebel im Öl 8 Minuten tief goldbraun braten. Knoblauch 1 Minute, dann Kreuzkümmel, Garam Masala und Chiliflocken 20 Sekunden mitrösten.
 anrichten: Dal in Schalen, Kichererbsen obenauf, Gewürzöl sichtbar lassen, Raita und wenig Reis dazu.
 
-# Kartoffel-Zucchini-Frittata mit Hüttenkäse und Tomatensalat
+# Kartoffel-Zucchini-Omelett mit Tomatensalat
 id: frittata-zucchini
-info: Spanisch gedacht, italienisch gebacken. Außen goldbraun, innen noch saftig.
+info: In Italien heißt es Frittata: ein dickes Omelett aus Pfanne und Ofen, innen noch saftig.
 zeit: 40
 aktiv: 20
 kueche: spanisch
@@ -807,9 +802,9 @@ wissen: Ei gart nach. Wer die Frittata aus dem Ofen nimmt, solange sie zittert, 
 tipp: 5 Minuten ruhen lassen, dann löst sie sich sauber aus der Pfanne.
 reste: Kalt noch besser. Hält 3 Tage und passt in jede Brotdose.
 
-# Ofenkartoffel mit Kräuterquark, Ei und Radieschen-Gurken-Salat
+# Ofenkartoffel mit Kräuterquark und Ei
 id: ofenkartoffel-kraeuterquark
-info: Einfacher geht es nicht, und doch stimmt alles: knusprige Schale, kühler Quark.
+info: Einfacher geht es nicht: knusprige Schale, kühler Quark, dazu Radieschen-Gurken-Salat.
 zeit: 60
 aktiv: 15
 kueche: deutsch
@@ -842,9 +837,9 @@ wissen: In Alufolie gegart dämpft die Kartoffel nur. Nackt und mit Öl und Salz
 tipp: Quark mit einem Schneebesen und etwas Wasser aufschlagen, dann wird er luftig wie Sahnequark.
 reste: Kalte Kartoffeln am nächsten Tag in Scheiben braten.
 
-# Zucchini-Feta-Puffer mit Bohnensalat und Minz-Skyr
+# Zucchini-Feta-Puffer mit Bohnensalat
 id: zucchini-feta-puffer
-info: Kretische Puffer mit viel Kräutern, außen knusprig, innen weich.
+info: Wie auf Kreta: viele Kräuter, außen knusprig, innen weich. Dazu ein Minz-Dip.
 zeit: 40
 kueche: griechisch
 kinder: ja
@@ -877,9 +872,9 @@ wissen: Aus einem Kilo Zucchini kommt ein großes Glas Wasser. Alles, was drin b
 tipp: Erst einen Puffer probebraten und abschmecken. Feta ist unterschiedlich salzig.
 reste: Halten 2 Tage und werden im Ofen wieder knusprig.
 
-# Sizilianische Caponata mit Polenta und Ricotta
+# Süß-saure Auberginen mit Polenta und Ricotta
 id: caponata-polenta-ricotta
-info: Süß-saure Auberginen mit Kapern und Oliven auf weicher Polenta.
+info: Sizilianische Caponata mit Kapern und Oliven. Polenta ist weich gekochter Maisgrieß.
 zeit: 50
 aktiv: 30
 kueche: italienisch
@@ -914,9 +909,9 @@ wissen: Die Mischung aus Essig und Zucker heißt Agrodolce. Sie macht aus einem 
 tipp: Lauwarm schmeckt Caponata am besten. Mach sie ruhig einen Tag vorher.
 reste: Hält 5 Tage und ist kalt auf Brot ein Gedicht.
 
-# Ratatouille vom Blech mit Ziegenkäse und Belugalinsen
+# Buntes Ofengemüse mit Ziegenkäse und Linsen
 id: ratatouille-ziegenkaese
-info: Geröstet statt gekocht. Jedes Gemüse behält seinen eigenen Geschmack.
+info: Ratatouille vom Blech: geröstet statt gekocht, jedes Gemüse behält seinen Geschmack.
 zeit: 50
 aktiv: 20
 kueche: franzoesisch
@@ -949,7 +944,7 @@ wissen: Im Topf kocht Ratatouille im Wasser der Zucchini. Auf dem Blech verdampf
 tipp: Zwei Bleche nehmen, Umluft 200 °C. Ein volles Blech wird matschig.
 reste: Hält 4 Tage und schmeckt kalt als Salat.
 
-# Erbsen-Minz-Suppe mit Feta und Röstkichererbsen
+# Erbsensuppe mit Minze, Feta und Kichererbsen
 id: erbsen-minz-suppe
 info: Leuchtend grün, in 20 Minuten fertig, sättigt richtig.
 zeit: 20
@@ -980,7 +975,7 @@ anrichten: Skyr als Spirale, Feta und Kichererbsen in die Mitte häufen, ein paa
 wissen: Erbsen verlieren ihr Grün nach wenigen Minuten Hitze. Kurz kochen und gleich pürieren hält die Farbe.
 tipp: Durch ein Sieb gestrichen wird die Suppe seidig wie im Restaurant.
 reste: Schmeckt im Sommer kalt. Hält 2 Tage.
-~ Brokkoli-Suppe mit Feta und Röstkichererbsen
+~ Brokkolisuppe mit Feta und Kichererbsen
 id: brokkoli-suppe-feta
 info: Leuchtend grün, in 20 Minuten fertig, sättigt richtig.
 tausch: erbsen-tk > 800 g brokkoli | in kleinen Röschen
@@ -992,9 +987,9 @@ schritt 4: Basilikum und zwei Drittel vom Skyr zugeben und sehr fein pürieren. 
 wort: Minzblätter > Basilikumblätter
 wissen: Brokkoli verliert sein Grün nach wenigen Minuten Hitze. Kurz kochen und gleich pürieren hält die Farbe.
 
-# Mujaddara mit Röstzwiebeln, Gurken-Skyr und Tomatensalat
+# Linsen-Reis mit Röstzwiebeln und Gurken-Dip
 id: mujaddara
-info: Libanesisches Linsen-Reis-Gericht mit tief gebräunten Zwiebeln. Arme-Leute-Essen zum Verlieben.
+info: Mujaddara aus dem Libanon: einfache Zutaten, tief gebräunte Zwiebeln, großer Geschmack.
 zeit: 50
 aktiv: 25
 kueche: orientalisch
@@ -1027,9 +1022,9 @@ anrichten: Mujaddara zum Hügel formen, restliche Zwiebeln obenauf, Gurken-Skyr 
 wissen: Die Zwiebeln sind hier kein Topping, sondern das Gewürz. Je dunkler, desto besser, nur schwarz dürfen sie nicht werden.
 tipp: Ein Spritzer Wasser löst angesetzte Zwiebeln vom Boden und macht sie noch süßer.
 reste: Hält 4 Tage und schmeckt kalt genauso gut.
-~ Mujaddara mit Röstzwiebeln, Tahinisauce und Tomatensalat
+~ Linsen-Reis mit Röstzwiebeln und Sesamsauce
 id: mujaddara-vegan
-info: Libanesisches Linsen-Reis-Gericht mit Röstzwiebeln und Tahini. Vegan und sojafrei.
+info: Mujaddara aus dem Libanon: einfache Zutaten, großer Geschmack. Vegan und sojafrei.
 tausch: tellerlinsen > 360 g tellerlinsen
 tausch: naturreis > 80 g naturreis
 tausch: skyr > 3 el tahini
@@ -1038,12 +1033,11 @@ wort: Gurken-Skyr > Tahinisauce
 schritt 1: Reis und Linsen mit Kreuzkümmel, Koriander, Zimt und 1,3 Liter Wasser zugedeckt 30 bis 35 Minuten garen, bis alles weich und das Wasser aufgesogen ist. Brühe erst in den letzten 5 Minuten zugeben.
 schritt 3: Tahini mit Limettensaft, Knoblauch, Salz und 5 EL kaltem Wasser hell und cremig rühren. Gurke und Minze unterheben.
 
-# Gado-Gado mit Ei, Tofu und Erdnusssauce
+# Gemüseteller mit Ei, Tofu und Erdnusssauce
 id: gado-gado
-info: Indonesiens Gemüseplatte: knackig, warm und kalt, mit einer Sauce zum Auslöffeln.
+info: Gado-Gado aus Indonesien: knackig, warm und kalt, mit einer Sauce zum Auslöffeln.
 zeit: 35
 kueche: asiatisch
-schaerfe: 1
 geraete: herd
 = Platte
 - 400 g kartoffel | in Scheiben
@@ -1071,16 +1065,16 @@ anrichten: Jede Zutat bekommt ihren eigenen Platz auf der Platte, die Sauce in e
 wissen: Erdnussmus wird mit Wasser erst fest und dann cremig. Einfach weiterrühren.
 tipp: Gado-Gado heißt „Mischmasch". Jedes Gemüse aus dem Kühlschrank passt hinein.
 reste: Hält 2 Tage. Sauce getrennt aufbewahren.
-~ Gado-Gado mit doppelt Tofu und Erdnusssauce
+~ Gemüseteller mit Tofu und Erdnusssauce
 id: gado-gado-vegan
-info: Indonesiens Gemüseplatte, rein pflanzlich, mit knusprigem Tofu und Edamame.
+info: Gado-Gado aus Indonesien, rein pflanzlich: knuspriger Tofu und eine Sauce zum Auslöffeln.
 tausch: tofu > 600 g tofu | in Dreiecken, trocken getupft
 tausch: ei > 150 g edamame
 schritt 2: Edamame 4 Minuten in Salzwasser kochen und abgießen.
 
-# Soba-Salat mit Edamame, Ei und Erdnuss-Limetten-Dressing
+# Asiatischer Nudelsalat mit Ei und Erdnuss-Dressing
 id: soba-salat-edamame
-info: Kühle Nudeln, viel Rohkost und ein Dressing, das an allem haften bleibt.
+info: Kühle japanische Nudeln, viel rohes Gemüse und Edamame (grüne Sojabohnen).
 zeit: 25
 kueche: asiatisch
 geraete: herd
@@ -1109,9 +1103,9 @@ wissen: Soba werden in Japan nach dem Kochen regelrecht gewaschen. Das entfernt 
 tipp: Ideal für die Brotdose, er wird beim Durchziehen nur besser.
 reste: Hält 2 Tage im Kühlschrank.
 
-# Quesadillas mit Bohnen, Paprika und Spinat, dazu Krautsalat
+# Knusprige Käse-Wraps mit Bohnen und Krautsalat
 id: quesadillas-bohnen-spinat
-info: Knusprig gebraten, innen cremig, daneben ein frischer Salat mit Limette.
+info: In Mexiko heißen sie Quesadillas: innen cremig mit Spinat und Paprika, außen kross.
 zeit: 30
 kueche: mexikanisch
 kinder: ja
@@ -1144,12 +1138,11 @@ wissen: Die Pfanne bleibt trocken. Fett macht Tortillas weich, trockene Hitze ma
 tipp: Die Füllung muss trocken sein. Spinat notfalls in der Pfanne ausdampfen lassen.
 reste: Füllung hält 3 Tage, Quesadillas immer frisch braten.
 
-# Spinat-Linsen-Curry mit gebratenem Halloumi
+# Spinat-Linsen-Curry mit Grillkäse
 id: palak-halloumi
-info: Palak Paneer für deutsche Supermärkte: Halloumi übernimmt die Rolle vom Paneer.
+info: Palak Paneer mit Zutaten von hier: Halloumi ersetzt den indischen Käse.
 zeit: 35
 kueche: indisch
-schaerfe: 1
 geraete: herd, mixer
 = Curry
 - 1 el rapsoel
@@ -1187,9 +1180,9 @@ wort: Halloumi > Tofu
 wort: Skyr > Joghurt
 tipp: Tofu in Ruhe lassen. Er löst sich von selbst vom Pfannenboden, sobald die Kruste fest ist.
 
-# Pilz-Graupotto mit Spinat, Parmesan und Ei
+# Gersten-Risotto mit Pilzen, Spinat und Ei
 id: pilz-graupen-ei
-info: Cremige Graupen mit dunkel gebratenen Pilzen und einem Ei, das zur Sauce wird.
+info: Cremig wie Risotto, nur mit Graupen (geschälter Gerste) statt Reis. Das Ei wird zur Sauce.
 zeit: 45
 aktiv: 30
 kueche: italienisch
@@ -1221,9 +1214,9 @@ wissen: Ein Ei mit flüssigem Kern ist eine fertige Sauce. Es verbindet sich mit
 tipp: Pilze nicht waschen, sondern mit Küchenpapier abreiben. Nasse Pilze bräunen nicht.
 reste: Graupen mit Ei und Käse vermengen und als Puffer braten.
 
-# Tomatensuppe mit Ofenpaprika, Linsen und Halloumi-Croûtons
+# Tomatensuppe mit Linsen und Grillkäse-Würfeln
 id: tomatensuppe-halloumi
-info: Samtige Suppe mit Rauch und Tiefe, dazu salzig-krosse Halloumiwürfel.
+info: Samtige Suppe mit gerösteter Paprika, obendrauf salzig-krosser Halloumi.
 zeit: 30
 aktiv: 15
 kueche: mediterran

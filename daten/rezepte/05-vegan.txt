@@ -1,9 +1,9 @@
-# Mapo Tofu mit gehackten Pilzen und Pak Choi
+# Scharfer Tofu mit Pilzen, Asia-Gemüse und Reis
 id: mapo-tofu
-info: Seidiger Tofu in feuriger Sauce mit fein gehackten, dunkel gebratenen Pilzen.
+info: Mapo Tofu aus China: seidiger Tofu in feuriger Sauce. Das schärfste Gericht der Sammlung.
 zeit: 30
 kueche: asiatisch
-schaerfe: 3
+scharf: ja
 geraete: herd
 = Reis
 - 200 g basmati
@@ -32,12 +32,11 @@ wissen: Salzwasser festigt den Tofu außen und wärmt ihn innen. Er zerfällt ni
 tipp: Nicht rühren, nur schieben. Ein flacher Löffel ist besser als ein Pfannenwender.
 reste: Hält 3 Tage und wird schärfer.
 
-# Tofu-Satay mit Erdnusssauce und scharfem Gurkensalat
+# Tofu mit Erdnusssauce, Gurkensalat und Reis
 id: tofu-satay
-info: Mit Kurkuma marinierter Tofu, cremige Erdnusssauce, kühler Salat.
+info: Satay aus Südostasien: gelb mariniert mit Kurkuma, dazu eine cremige Sauce.
 zeit: 35
 kueche: asiatisch
-schaerfe: 1
 kinder: ja
 geraete: herd
 = Tofu
@@ -71,20 +70,19 @@ anrichten: Tofu auf Spieße stecken oder stapeln, Sauce in ein Schälchen, Salat
 wissen: Erdnusssauce nie kochen. Das Fett trennt sich dann ab und die Sauce wird grieselig.
 tipp: Ein Spritzer Limette rettet jede Erdnusssauce, die zu schwer schmeckt.
 reste: Sauce hält 5 Tage und passt zu rohem Gemüse.
-~ Hähnchen-Satay mit Erdnusssauce und scharfem Gurkensalat
+~ Hähnchen mit Erdnusssauce, Gurkensalat und Reis
 id: haehnchen-satay
-info: Mit Kurkuma mariniertes Hähnchen, cremige Erdnusssauce, kühler Salat.
+info: Satay aus Südostasien: gelb mariniert mit Kurkuma, dazu eine cremige Sauce.
 tausch: tofu > 600 g haehnchenbrust | in langen, dünnen Streifen
 wort: Tofu > Hähnchen
 schritt 5: Hähnchen im heißen Öl je Seite 2 bis 3 Minuten braten, bis die Kanten dunkel sind und das Fleisch durch ist.
 
-# Westafrikanischer Erdnuss-Eintopf mit Süßkartoffel und Spinat
+# Erdnuss-Eintopf mit Süßkartoffel und Spinat
 id: erdnuss-eintopf
-info: Maafe: cremig, nussig, ein bisschen scharf und unglaublich sättigend.
+info: Maafe aus Westafrika: cremig, nussig und unglaublich sättigend.
 zeit: 45
 aktiv: 20
 kueche: orientalisch
-schaerfe: 1
 geraete: herd
 = Eintopf
 - 1 el rapsoel
@@ -116,13 +114,12 @@ wissen: Erdnussmus kommt spät in den Topf. Kocht es lange mit, setzt es am Bode
 tipp: Erdnussmus ohne Zucker nehmen, nicht die Creme fürs Frühstück.
 reste: Hält 4 Tage und lässt sich gut einfrieren.
 
-# Linsen-Köfte mit Salatblättern und Granatapfel
+# Linsenröllchen in Salatblättern mit Granatapfel
 id: linsen-koefte
-info: Mercimek Köftesi: lauwarm, würzig, mit der Hand gegessen.
+info: Mercimek Köftesi aus der Türkei: lauwarm, würzig, mit der Hand gegessen.
 zeit: 40
 aktiv: 25
 kueche: orientalisch
-schaerfe: 1
 geraete: herd
 = Köfte
 - 300 g rote-linsen | abgespült
@@ -153,14 +150,14 @@ anrichten: Köfte auf Salatblättern auslegen, Gurke, Tomaten und Granatapfel da
 wissen: Bulgur gart nur in der Restwärme. Er saugt das übrige Wasser auf und macht die Masse formbar.
 tipp: Ist die Masse zu weich, 10 Minuten offen stehen lassen. Sie wird beim Abkühlen fester.
 reste: Halten 3 Tage und sind perfektes Fingerfood.
-~ Linsen-Köfte mit Salatblättern und Minz-Joghurt
+~ Linsenröllchen in Salatblättern mit Minz-Joghurt
 id: linsen-koefte-sommer
-info: Mercimek Köftesi: lauwarm, würzig, mit der Hand gegessen. Das ganze Jahr.
+info: Mercimek Köftesi aus der Türkei: lauwarm, würzig, mit der Hand gegessen.
 tausch: granatapfel > 1 bund radieschen | in Scheiben
 wort: Granatapfel > Radieschen
-~ Linsen-Köfte mit Salatblättern und Tahini
+~ Linsenröllchen in Salatblättern mit Sesam-Dip
 id: linsen-koefte-tahini
-info: Mercimek Köftesi: lauwarm, würzig, mit der Hand gegessen. Ohne Soja.
+info: Mercimek Köftesi aus der Türkei: lauwarm, würzig, mit der Hand gegessen. Ohne Soja.
 tausch: granatapfel > 1 bund radieschen | in Scheiben
 tausch: sojajoghurt > 265 g kichererbse | samt etwas Flüssigkeit
 dazu: Joghurt > 1 stk limette
@@ -169,9 +166,9 @@ wort: Granatapfel > Radieschen
 wort: Joghurt > Tahini-Creme
 schritt 5: Kichererbsen mit etwas Flüssigkeit, Tahini, Limettensaft, Minze und Salz fein mixen.
 
-# Ofenwurzeln mit Belugalinsen, Räuchertofu-Crunch und Senfdressing
+# Ofen-Möhren und Sellerie mit Linsen und Räuchertofu
 id: ofenwurzeln-belugalinsen
-info: Möhre, Sellerie und Bete aus dem Ofen auf warmen Linsen. Winter auf dem Teller.
+info: Wurzelgemüse mit Roter Bete auf warmen Linsen, dazu Senfdressing. Winter auf dem Teller.
 zeit: 45
 aktiv: 20
 kueche: deutsch
@@ -205,12 +202,11 @@ wissen: Wurzelgemüse besteht zu einem guten Teil aus Zucker. Bei 220 °C wird e
 tipp: Schneide alles gleich dick, nicht gleich lang. Die Dicke entscheidet über die Garzeit.
 reste: Kalt ein sehr guter Salat. Hält 3 Tage, Crunch getrennt aufbewahren.
 
-# Vietnamesische Nudelschale mit Tofu, Kräutern und Limettendressing
+# Vietnamesische Nudelschale mit Tofu und Kräutern
 id: bun-tofu-schale
 info: Warm und kalt zugleich: krosser Tofu, kühle Nudeln, rohes Gemüse, viel Minze.
 zeit: 30
 kueche: asiatisch
-schaerfe: 1
 geraete: herd
 = Tofu
 - 600 g raeuchertofu | in 2 cm großen Würfeln
@@ -240,7 +236,7 @@ anrichten: Salat unten, Nudeln als Nest, Gemüse drum herum, Tofu, Minze und Erd
 wissen: Das Dressing wird erst beim Essen verteilt. So bleibt der Tofu knusprig und der Salat frisch.
 tipp: Nudeln mit der Schere kürzen, dann lassen sie sich viel besser mischen.
 reste: Getrennt verpackt 2 Tage haltbar, ideal zum Mitnehmen.
-~ Vietnamesische Nudelschale mit Garnelen und Limettendressing
+~ Vietnamesische Nudelschale mit Garnelen und Kräutern
 id: bun-garnelen-schale
 info: Warm und kalt zugleich: gebratene Garnelen, kühle Nudeln, rohes Gemüse, viel Minze.
 zeit: 25
@@ -251,7 +247,7 @@ wort: Limettensaft, Sojasauce > Limettensaft, Fischsauce
 schritt 4: Garnelen im heißen Öl je Seite 1 bis 2 Minuten braten, bis sie gerade rosa sind, mit Sojasauce ablöschen.
 wissen: Das Dressing wird erst beim Essen verteilt. So bleibt der Salat frisch und knackig.
 
-# Sojabolognese mit Pilzen und Vollkornspaghetti
+# Spaghetti mit Soja-Pilz-Bolognese
 id: soja-bolognese
 info: Tief geröstet und lange genug geschmort, damit niemand nach dem Hack fragt.
 zeit: 45
@@ -286,9 +282,9 @@ wissen: Granulat schmeckt nach nichts, bis man es würzt und röstet. Ausdrücke
 tipp: Geröstete, fein gehackte Nüsse oder Hefeflocken ersetzen den Parmesan.
 reste: Ragù hält 4 Tage und lässt sich 3 Monate einfrieren.
 
-# Cassoulet mit weißen Bohnen, Wirsing und Räuchertofu
+# Bohneneintopf mit Räuchertofu und Knusperkruste
 id: veganes-cassoulet
-info: Südfranzösischer Bohnentopf mit Rauch, Thymian und knuspriger Bröselkruste.
+info: Cassoulet aus Südfrankreich, rein pflanzlich: weiße Bohnen, Wirsing, Thymian.
 zeit: 50
 aktiv: 20
 kueche: franzoesisch
@@ -320,12 +316,12 @@ wissen: Das Bohnenwasser aus der Dose enthält Stärke und bindet den Topf ganz 
 tipp: Drück die Kruste nach der Hälfte der Backzeit einmal in den Saft. So machen es die Großmütter in Toulouse.
 reste: Hält 4 Tage und wird jeden Tag besser.
 
-# Kung Pao Tofu mit Brokkoli, Paprika und Erdnüssen
+# Scharfe Tofupfanne mit Brokkoli und Erdnüssen
 id: kung-pao-tofu
-info: Süß, sauer, scharf und knackig. Schneller als jeder Lieferdienst.
+info: Kung Pao aus China: süß, sauer, scharf und knackig. Schneller als jeder Lieferdienst.
 zeit: 30
 kueche: asiatisch
-schaerfe: 2
+scharf: ja
 geraete: herd
 = Reis
 - 200 g naturreis
@@ -355,18 +351,18 @@ anrichten: In einer flachen Schale, Reis extra, Erdnüsse und Frühlingszwiebelg
 wissen: Chili und Knoblauch nur kurz ins heiße Öl. Nach 30 Sekunden geben sie Aroma, nach 2 Minuten Bitterkeit.
 tipp: Tofu einfrieren und auftauen: Er wird poröser und saugt viel mehr Sauce auf.
 reste: Hält 2 Tage, der Tofu wird weicher, schmeckt aber noch gut.
-~ Kung Pao Hähnchen mit Brokkoli, Paprika und Erdnüssen
+~ Scharfe Hähnchenpfanne mit Brokkoli und Erdnüssen
 id: kung-pao-haehnchen
-info: Süß, sauer, scharf und knackig. Schneller als jeder Lieferdienst.
+info: Kung Pao aus China: süß, sauer, scharf und knackig. Schneller als jeder Lieferdienst.
 tausch: tofu > 550 g haehnchenbrust | in 2 cm großen Würfeln
 wort: Tofu > Hähnchen
 schritt 2: Hähnchen salzen und in der Stärke wenden. Im heißen Öl 4 Minuten rundum goldbraun braten, herausnehmen.
 tipp: Ungesalzene Erdnüsse kurz ohne Fett anrösten, das verdoppelt ihr Aroma.
 reste: Hält 2 Tage, in der heißen Pfanne erwärmen.
 
-# Miso-Aubergine mit Edamame-Reis und Tofu
+# Glasierte Aubergine mit Tofu und Reis
 id: miso-aubergine
-info: Nasu Dengaku: Aubergine, so cremig wie Mark, unter karamellisierter Miso-Glasur.
+info: Aus Japan: butterweiche Aubergine mit süß-salziger Kruste aus Miso, einer Sojapaste.
 zeit: 45
 aktiv: 20
 kueche: asiatisch
@@ -398,9 +394,9 @@ wissen: Glasur kommt erst auf die fertige Aubergine. Sie braucht nur Farbe, kein
 tipp: Mit dem Löffel essen. Das Fleisch löst sich von selbst aus der Schale.
 reste: Auberginenfleisch kalt über Reis, mit etwas Limette.
 
-# Linsennudeln Carbonara-Art mit Räuchertofu und Erbsen
+# Cremige Linsennudeln mit Räuchertofu und Erbsen
 id: vegane-carbonara
-info: Cremig, rauchig, pfeffrig. Die Sauce ist in der Zeit fertig, in der die Nudeln kochen.
+info: Wie Carbonara, nur vegan. Die Sauce ist so schnell fertig wie die Nudeln.
 zeit: 20
 kueche: italienisch
 kinder: ja
@@ -430,9 +426,9 @@ wissen: Miso liefert das Umami, das sonst Parmesan und Speck bringen. Man schmec
 tipp: Pfeffer in der trockenen Pfanne kurz anrösten, dann duftet er doppelt.
 reste: Mit etwas Hafermilch oder Wasser erwärmen. Hält 2 Tage.
 
-# Bohnen-Patties mit Süßkartoffel, Krautsalat und Avocadocreme
+# Bohnen-Bratlinge mit Süßkartoffel und Krautsalat
 id: bohnen-patties
-info: Außen kross, innen saftig, mit Räucherpaprika und gerösteten Kernen.
+info: Außen kross, innen saftig, mit gerösteten Kernen. Dazu Avocadocreme.
 zeit: 45
 aktiv: 30
 kueche: amerikanisch
@@ -470,13 +466,12 @@ wissen: Bohnen sind innen feucht. Je trockener sie in die Schüssel kommen, dest
 tipp: Bohnen 10 Minuten mit in den Ofen geben, das trocknet sie perfekt.
 reste: Patties halten 3 Tage, lassen sich einfrieren und passen ins Burgerbrötchen.
 
-# Kürbis-Linsen-Suppe mit Kokos und Tofu-Croûtons
+# Kürbis-Linsen-Suppe mit Kokos und Tofuwürfeln
 id: kuerbis-linsen-suppe
 info: Samtig, leicht scharf, mit krossen Würfeln obendrauf. Richtig sättigend.
 zeit: 35
 aktiv: 15
 kueche: asiatisch
-schaerfe: 1
 geraete: herd, mixer
 = Suppe
 - 1 el rapsoel
@@ -508,9 +503,9 @@ wissen: Currypulver wird erst im heißen Fett wach. 30 Sekunden reichen, danach 
 tipp: Croûtons erst am Tisch in die Suppe geben, dann bleiben sie kross.
 reste: Suppe hält 4 Tage und lässt sich einfrieren.
 
-# Katsu-Curry mit Tofu und Apfel-Möhren-Sauce
+# Knuspertofu mit milder Currysauce und Reis
 id: katsu-curry-tofu
-info: Japans Lieblingsessen: knusprig panierter Tofu mit milder, samtiger Currysauce.
+info: Katsu-Curry, ein Lieblingsessen in Japan: panierter Tofu, samtige Sauce aus Apfel und Möhre.
 zeit: 45
 aktiv: 30
 kueche: asiatisch
@@ -545,20 +540,19 @@ anrichten: Reis und Kohl nebeneinander, Tofu darauf, Sauce nur zur Hälfte darü
 wissen: Möhren und Apfel binden die Sauce mit ihrem Pektin. Die klassische Mehlschwitze braucht es nicht.
 tipp: Paniermehl vorher ohne Fett goldbraun rösten, dann sieht der Tofu aus wie frittiert.
 reste: Sauce lässt sich sehr gut einfrieren.
-~ Katsu-Curry mit Hähnchen und Apfel-Möhren-Sauce
+~ Knusperhähnchen mit milder Currysauce und Reis
 id: katsu-curry-haehnchen
-info: Japans Lieblingsessen: knusprig paniertes Hähnchen mit milder, samtiger Currysauce.
+info: Katsu-Curry, ein Lieblingsessen in Japan: paniertes Hähnchen, samtige Sauce aus Apfel und Möhre.
 tausch: tofu > 600 g haehnchenbrust | waagerecht halbiert
 wort: sieht der Tofu aus > sieht das Hähnchen aus
 wort: Tofu > Hähnchen
 
-# Tikka Masala mit Blumenkohl, Kichererbsen und Tofu
+# Blumenkohl-Tofu-Curry mit cremiger Tomatensauce
 id: tikka-masala-vegan
-info: Würzig geröstetes Gemüse in cremiger Tomatensauce mit Cashew.
+info: Tikka Masala in vegan: würzig geröstetes Gemüse, Kichererbsen und Cashews.
 zeit: 45
 aktiv: 25
 kueche: indisch
-schaerfe: 1
 geraete: herd, ofen, mixer
 = Blech
 - 800 g blumenkohl | in Röschen
@@ -593,9 +587,9 @@ wissen: Mitgekochte und pürierte Cashews ersetzen die Sahne. Sie machen die Sau
 tipp: Gib das Gemüse erst zum Schluss in die Sauce, sonst verlieren die Röststellen ihren Geschmack.
 reste: Hält 3 Tage, schmeckt am zweiten Tag am besten.
 
-# Pilzgraupen mit Räuchertofu und Petersilienöl
+# Gersten-Risotto mit Pilzen und Räuchertofu
 id: pilzgraupen-petersilienoel
-info: Waldaroma, cremige Graupen, leuchtend grünes Öl.
+info: Cremig wie Risotto, nur mit Graupen (geschälter Gerste) statt Reis. Dazu grünes Petersilienöl.
 zeit: 45
 aktiv: 30
 kueche: deutsch
@@ -630,9 +624,9 @@ wissen: 20 Sekunden kochendes Wasser stoppt die Enzyme, die Kräuter braun mache
 tipp: Seitlinge mit der Gabel einritzen und mit einem Topf beschweren. Sie bekommen eine Kruste wie Fleisch.
 reste: Graupen mit Wasser lockern. Öl hält 5 Tage im Kühlschrank.
 
-# Linsennudeln mit Brokkoli-Kürbiskern-Pesto und weißen Bohnen
+# Linsennudeln mit Brokkoli-Pesto und weißen Bohnen
 id: linsennudeln-kuerbiskern-pesto
-info: Ohne Soja, ohne Gluten, ohne Milch, mit sehr viel Eiweiß und noch mehr Geschmack.
+info: Pesto aus Brokkoli und Kürbiskernen. Ohne Soja, Gluten und Milch, mit sehr viel Eiweiß.
 zeit: 25
 kueche: italienisch
 kinder: ja
@@ -660,13 +654,12 @@ wissen: Kürbiskerne haben mit 30 Prozent mehr Eiweiß als die meisten Fleischso
 tipp: Kerne abkühlen lassen, bevor sie in den Mixer kommen. Warm machen sie das Pesto bitter.
 reste: Pesto hält 4 Tage. Nudeln am nächsten Tag kalt als Salat.
 
-# Harira mit Linsen, Kichererbsen und Selleriegrün
+# Marokkanische Linsensuppe mit Kichererbsen
 id: harira
-info: Marokkos Suppe zum Fastenbrechen: nahrhaft, duftend, zitronig.
+info: Harira, die Suppe zum Fastenbrechen: nahrhaft, duftend, zitronig.
 zeit: 45
 aktiv: 20
 kueche: orientalisch
-schaerfe: 1
 geraete: herd
 = Suppe
 - 2 el olivenoel
@@ -697,22 +690,21 @@ anrichten: In große Schalen, Joghurt als Klecks, Selleriegrün, Koriander und Z
 wissen: Zitrone hilft dem Körper, das Eisen aus den Linsen aufzunehmen. Sie gehört hier nicht nur wegen des Geschmacks hinein.
 tipp: Die Suppe darf am Ende sehr zitronig sein. Sie verträgt mehr, als man denkt.
 reste: Hält 4 Tage, lässt sich einfrieren.
-~ Harira mit Linsen, Kichererbsen und Zitronen-Tahini
+~ Marokkanische Linsensuppe mit Sesamcreme
 id: harira-tahini
-info: Marokkos Suppe zum Fastenbrechen, hier ohne Soja, mit nussiger Creme.
+info: Harira, die Suppe zum Fastenbrechen, mit Kichererbsen und ohne Soja.
 tausch: sojajoghurt > 3 el tahini
 dazu: Joghurt > 1 stk limette
 wort: Joghurt als Klecks > Tahini-Creme als Klecks
 wort: Joghurt glatt rühren > Tahini mit Limettensaft und 4 EL Wasser glatt rühren
 wort: Joghurt > Tahini-Creme
 
-# Döner-Teller mit krossem Tofu, Rotkohl und Knoblauchsauce
+# Döner-Teller mit Tofu, Rotkohl und Knoblauchsauce
 id: doener-teller-vegan
 info: Nachts um drei, aber gesund: gewürzter Tofu, drei Salate, zwei Saucen.
 zeit: 40
 aktiv: 30
 kueche: orientalisch
-schaerfe: 1
 kinder: ja
 geraete: herd, ofen
 = Tofu
@@ -747,7 +739,7 @@ anrichten: Salate nebeneinander, Tofu in die Mitte türmen, beide Saucen in Stre
 wissen: Dünne Streifen haben viel Kante. Kante heißt Kruste, und Kruste ist das, was am Döner schmeckt.
 tipp: Gewürze erst am Ende in die Pfanne, sonst verbrennen sie vor dem Tofu.
 reste: Im Fladenbrot oder Wrap am nächsten Tag. Salate halten 3 Tage.
-~ Hähnchen-Döner-Teller mit Rotkohl und Knoblauchsauce
+~ Döner-Teller mit Hähnchen, Rotkohl und Knoblauchsauce
 id: doener-teller-haehnchen
 info: Wie vom guten Laden an der Ecke, nur mit doppelt Salat und echtem Filet.
 tausch: raeuchertofu > 600 g haehnchenbrust | in hauchdünnen Streifen
@@ -755,7 +747,7 @@ tausch: sojajoghurt > 400 g skyr
 wort: Tofu > Hähnchen
 wort: Joghurt > Skyr
 
-# Kartoffel-Lauch-Suppe mit Räuchertofu und weißen Bohnen
+# Kartoffel-Lauch-Suppe mit Räuchertofu
 id: kartoffel-lauch-suppe
 info: Cremig ohne Sahne, rauchig ohne Speck.
 zeit: 35
@@ -788,9 +780,9 @@ wissen: Pürierte Bohnen machen cremig wie Sahne, haben aber Eiweiß und Ballast
 tipp: Kartoffelsuppe nie zu lange mixen. Die Stärke wird sonst klebrig.
 reste: Hält 3 Tage, beim Erwärmen etwas Wasser zugeben.
 
-# Ratatouille mit Bohnencreme und krossem Räuchertofu
+# Geschmortes Gemüse auf Bohnencreme mit Räuchertofu
 id: ratatouille-bohnencreme
-info: Geschmortes Sommergemüse auf einer warmen Creme mit Rosmarin.
+info: Ratatouille aus Aubergine, Zucchini und Paprika auf warmer Creme mit Rosmarin.
 zeit: 45
 aktiv: 25
 kueche: franzoesisch
@@ -826,9 +818,9 @@ wissen: Jedes Gemüse einzeln zu bräunen ist die Regel der Profis. Zusammen in 
 tipp: Lauwarm schmeckt Ratatouille am intensivsten.
 reste: Hält 4 Tage und passt kalt auf Brot.
 
-# Paella mit Artischocken, Erbsen und Räuchertofu
+# Gemüse-Paella mit Räuchertofu
 id: paella-artischocken
-info: Mit echter Kruste am Pfannenboden, viel Gemüse und Räucherpaprika.
+info: Spanische Reispfanne mit Artischocken und Erbsen, unten schön knusprig.
 zeit: 45
 aktiv: 20
 kueche: spanisch
@@ -860,20 +852,19 @@ anrichten: In der Pfanne auf den Tisch, Petersilie und Zitronenspalten darüber.
 wissen: Die geröstete Schicht am Boden heißt Socarrat. Wer rührt, bekommt Risotto statt Paella.
 tipp: Nimm die breiteste Pfanne. Der Reis soll höchstens 2 cm hoch liegen.
 reste: Hält 2 Tage, in der Pfanne ohne Rühren erwärmen.
-~ Paella mit Garnelen, Artischocken und Erbsen
+~ Paella mit Garnelen und Gemüse
 id: paella-garnelen
-info: Mit echter Kruste am Pfannenboden, Garnelen und viel Gemüse.
+info: Spanische Reispfanne mit Artischocken und Erbsen, unten schön knusprig.
 tausch: raeuchertofu > 500 g garnele | aufgetaut, trocken getupft
 wort: Tofu > Garnelen
 schritt 1: Garnelen in etwas Öl je Seite 1 Minute braten und herausnehmen. Brühe in 900 ml heißem Wasser auflösen.
 schritt 4: Weiße Bohnen, Erbsen und Artischocken darauf verteilen und 6 bis 8 Minuten weitergaren, bis die Brühe verschwunden ist. Garnelen für die letzten 2 Minuten auflegen.
 
-# Kichererbsen-Curry mit Spinat, Linsen und Mango
+# Kichererbsen-Curry mit Spinat und Mango
 id: chana-saag
 info: Kokos, Ingwer, Limette. Ein Topf, 30 Minuten, fertig.
 zeit: 30
 kueche: indisch
-schaerfe: 1
 kinder: ja
 geraete: herd
 = Curry
@@ -905,7 +896,7 @@ anrichten: Curry in Schalen, Joghurt und Mango in die Mitte, Koriander und Limet
 wissen: Linsen zerkochen und binden, Kichererbsen bleiben ganz. So entsteht Sauce und Biss aus einem Topf.
 tipp: Statt Reis reichen hier die Linsen. Wer mag, röstet ein Fladenbrot dazu.
 reste: Hält 4 Tage und lässt sich einfrieren.
-~ Kichererbsen-Curry mit Spinat, Linsen und Cashews
+~ Kichererbsen-Curry mit Spinat und Cashews
 id: chana-saag-cashew
 info: Kokos, Ingwer, Limette. Ein Topf, 30 Minuten, ohne Soja und ohne Gluten.
 ohne: mango
@@ -913,9 +904,9 @@ tausch: sojajoghurt > 40 g cashew
 wort: Joghurt und Mango in die Mitte > Cashews in die Mitte
 schritt 5: Cashews in einer trockenen Pfanne goldbraun rösten.
 
-# Quinoa-Bowl mit Edamame, Avocado und Zitrus-Tahini
+# Quinoa-Bowl mit Räuchertofu und Avocado
 id: quinoa-edamame-bowl
-info: Frisch, knackig, bunt. Die Bowl, die wirklich satt macht.
+info: Frisch und knackig, mit Edamame (grünen Sojabohnen) und Orangen-Sesam-Dressing.
 zeit: 30
 kueche: amerikanisch
 kinder: ja
@@ -946,21 +937,20 @@ anrichten: In Farbsektoren legen, Avocado fächern, Dressing in Kreisen, Sesam u
 wissen: Quinoa enthält alle neun essenziellen Aminosäuren. Zusammen mit Edamame ist das eine der besten pflanzlichen Eiweißquellen.
 tipp: Quinoa vor dem Kochen trocken anrösten, dann schmeckt sie nussig.
 reste: Ohne Avocado und Dressing 3 Tage haltbar.
-~ Quinoa-Bowl mit Lachs, Edamame und Zitrus-Tahini
+~ Quinoa-Bowl mit Lachs und Avocado
 id: quinoa-lachs-bowl
-info: Gebratener Lachs, knackiges Gemüse und ein Dressing mit Orange.
+info: Frisch und knackig, mit Edamame (grünen Sojabohnen) und Orangen-Sesam-Dressing.
 tausch: raeuchertofu > 375 g lachs | aufgetaut, trocken getupft
 tausch: avocado > 0.5 stk avocado | in Scheiben
 wort: Räuchertofu im Öl 6 Minuten kross braten > Lachs salzen und im Öl je Seite 3 Minuten braten, in Stücke zupfen
 tipp: Lachs erst wenden, wenn er sich leicht vom Pfannenboden löst.
 
-# Knusper-Tempeh mit Sesam-Brokkoli und Chili-Glasur
+# Knuspriger Tempeh mit Brokkoli und Reis
 id: tempeh-sesam-brokkoli
-info: Nussiger Tempeh, glänzend glasiert, mit viel Brokkoli und Reis.
+info: Tempeh sind gepresste Sojabohnen, nussig und fest im Biss. Mit süß-scharfer Glasur.
 zeit: 40
 aktiv: 25
 kueche: asiatisch
-schaerfe: 1
 geraete: herd
 = Reis
 - 200 g naturreis
@@ -986,7 +976,7 @@ anrichten: Reis, Brokkoli und Tempeh nebeneinander, Glasur vom Pfannenboden dar�
 wissen: Tempeh ist fermentiert und leicht bitter. Fünf Minuten Dampf nehmen die Bitterkeit und machen ihn saftig.
 tipp: Tempeh gibt es im Kühlregal beim Tofu, oft nur in größeren Märkten.
 reste: Hält 3 Tage und schmeckt kalt im Wrap.
-~ Lachs mit Chili-Glasur und Sesam-Brokkoli
+~ Lachs mit süß-scharfer Glasur, Brokkoli und Reis
 id: chili-lachs-sesam-brokkoli
 info: Glänzend glasierter Lachs, mit viel Brokkoli und Reis.
 tausch: tempeh > 500 g lachs | aufgetaut, in Portionsstücken
@@ -996,9 +986,9 @@ wissen: Die Glasur kommt erst zum Schluss an den Fisch. Ihr Zucker würde beim B
 tipp: Lachs mit der glatten Seite nach oben servieren, sie glänzt am schönsten.
 reste: Hält 1 Tag und schmeckt kalt im Wrap.
 
-# Geschmorter Spitzkohl mit Linsen, Tahini und Haselnüssen
+# Geschmorter Spitzkohl mit Linsen und Haselnüssen
 id: geschmorter-spitzkohl-linsen
-info: Ein ganzer Kohl, in Spalten gebräunt, als Hauptdarsteller.
+info: Ein ganzer Kohl, in Spalten gebräunt, mit cremiger Sesamsauce.
 zeit: 45
 aktiv: 20
 kueche: orientalisch
@@ -1030,7 +1020,7 @@ anrichten: Creme ausstreichen, Linsen darauf, Kohlspalte obenauf wie ein Steak, 
 wissen: Dunkel heißt hier wirklich dunkel. Kohl wird dabei süß und nussig und verliert seinen Kantinengeruch.
 tipp: Den Strunk dranlassen, er hält die Blätter zusammen.
 reste: Klein geschnitten ergibt alles zusammen einen guten Salat.
-~ Geschmorter Spitzkohl mit Linsen und Bohnen-Tahini-Creme
+~ Geschmorter Spitzkohl mit Linsen und Bohnencreme
 id: geschmorter-spitzkohl-sojafrei
 info: Ein ganzer Kohl, in Spalten gebräunt, als Hauptdarsteller. Ohne Soja.
 geraete: herd, ofen, mixer

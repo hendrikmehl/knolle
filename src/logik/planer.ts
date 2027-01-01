@@ -15,7 +15,7 @@ export function hindernisse(r: Rezept, p: Profil): string[] {
   const fehlt = r.geraete.filter((x) => !p.geraete.includes(x as never) && !(x === 'ofen' && r.airfryer && p.geraete.includes('airfryer')))
   if (fehlt.length) g.push(`Braucht ${fehlt.map((x) => ({ herd: 'einen Herd', ofen: 'einen Backofen', mixer: 'einen Mixer' })[x]).join(' und ')}`)
   if (p.zeit && r.zeit > p.zeit) g.push(`Dauert ${r.zeit} Minuten`)
-  if (r.schaerfe > p.schaerfe) g.push('Schärfer als gewünscht')
+  if (r.scharf && p.kinder > 0 && p.kindgerecht) g.push('Zu scharf für Kinder')
   return g
 }
 export const passende = (p: Profil) => REZEPTE.filter((r) => hindernisse(r, p).length === 0)
@@ -65,7 +65,6 @@ export const schwerZuFinden = (r: Rezept, p: Profil) =>
 export function geschmack(r: Rezept, p: Profil, favoriten: ReadonlySet<string>): number {
   let s = 0
   if (p.kuechen.length) s += p.kuechen.includes(kuecheVon(r)) ? 2.4 : -0.8
-  s -= Math.abs(p.schaerfe - r.schaerfe) * 0.3
   if (p.kinder > 0 && p.kindgerecht) s += r.kinder ? 1.8 : -3
   // innerhalb der erlaubten Gerichte noch etwas mehr vom Gewünschten
   if (p.ziele.includes('eiweiss')) s += kappe((r.eiweiss - 42) / 8, -1.5, 1.5)

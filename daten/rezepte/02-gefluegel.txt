@@ -1,6 +1,6 @@
-# Hähnchen mit Romesco, Ofengemüse und Kichererbsen
+# Hähnchen mit Ofengemüse und Paprika-Mandel-Sauce
 id: haehnchen-romesco
-info: Saftige Brust, rauchige Paprika-Mandel-Sauce und Gemüse mit dunklen Kanten.
+info: Saftige Brust, Kichererbsen, Gemüse mit dunklen Kanten. Die Sauce heißt in Spanien Romesco.
 zeit: 45
 aktiv: 25
 kueche: spanisch
@@ -32,9 +32,9 @@ anrichten: Romesco breit auf den Teller streichen, Gemüse und Kichererbsen dara
 wissen: Ruhezeit ist Garzeit. In diesen 5 Minuten verteilt sich der Saft wieder im Fleisch, statt auf das Brett zu laufen.
 tipp: Trockne die Kichererbsen mit einem Tuch ab. Nur trocken werden sie im Ofen knusprig.
 reste: Romesco hält 5 Tage und macht aus jedem Brot ein Abendessen.
-~ Halloumi mit Romesco, Ofengemüse und Kichererbsen
+~ Grillkäse mit Ofengemüse und Paprika-Mandel-Sauce
 id: halloumi-romesco
-info: Goldbraun gebratener Halloumi mit rauchiger Paprika-Mandel-Sauce.
+info: Goldbraun gebratener Halloumi mit Kichererbsen. Die Sauce heißt in Spanien Romesco.
 tausch: haehnchenbrust > 300 g halloumi | in 1 cm dicken Scheiben
 tausch: mandel > 35 g mandel
 tausch: olivenoel > 1 el olivenoel
@@ -47,9 +47,9 @@ schritt 5: Halloumi sofort servieren, er wird beim Abkühlen fest.
 anrichten: Romesco breit auf den Teller streichen, Gemüse und Kichererbsen darauf, Halloumischeiben fächern.
 wissen: Halloumi schmilzt nicht, weil er bei der Herstellung schon einmal gekocht wird. Darum bekommt er eine Kruste wie ein Steak.
 
-# Ingwer-Hähnchen mit Pak Choi und Edamame-Reis
+# Ingwer-Hähnchen mit Asia-Gemüse und Reis
 id: ingwer-haehnchen-pak-choi
-info: Samtig zartes Hähnchen nach chinesischer Art, in 25 Minuten fertig.
+info: Zartes Hähnchen nach chinesischer Art mit Pak Choi, einem milden Kohl. In 25 Minuten fertig.
 zeit: 25
 kueche: asiatisch
 kinder: ja
@@ -82,9 +82,9 @@ anrichten: Reis auf eine Seite der Schale, Hähnchen und Gemüse auf die andere,
 wissen: Die Hülle aus Stärke und Sojasauce heißt „Velveting". Sie schützt das Fleisch vor der Hitze und hält es saftig.
 tipp: Alles muss geschnitten bereitstehen, bevor der Wok heiß wird. Danach geht es schnell.
 reste: Hält 2 Tage, in der Pfanne mit einem Schuss Wasser erwärmen.
-~ Ingwer-Tofu mit Pak Choi und Edamame-Reis
+~ Ingwer-Tofu mit Asia-Gemüse und Reis
 id: ingwer-tofu-pak-choi
-info: Knuspriger Tofu in glänzender Ingwersauce mit knackigem Pak Choi.
+info: Knuspriger Tofu in glänzender Ingwersauce mit Pak Choi, einem milden Kohl.
 tausch: haehnchenbrust > 600 g tofu | gepresst, in 1 cm dicken Scheiben
 wort: Hähnchen > Tofu
 schritt 1: Tofu mit Sojasauce würzen und in der Stärke wenden, bis er rundum bedeckt ist.
@@ -92,13 +92,12 @@ schritt 4: Rapsöl im Wok stark erhitzen. Tofu nebeneinander je Seite 3 Minuten 
 schritt 5: Restliches Öl erhitzen. Möhren und Pak-Choi-Stiele 2 Minuten braten, Ingwer und Knoblauch 30 Sekunden mitbraten. Sauce, Blätter und Tofu zugeben und 1 Minute köcheln, bis die Sauce glänzt. Sesamöl darüber.
 wissen: Stärke bildet beim Braten eine dünne Kruste, an der die Sauce haften bleibt.
 
-# Hähnchen-Shawarma vom Blech mit Hummus und Kräutersalat
+# Würziges Ofenhähnchen mit Hummus und Kräutersalat
 id: haehnchen-shawarma
-info: Würzig mariniert, am Rand knusprig, dazu lauwarmer Hummus und viel Grün.
+info: Shawarma vom Blech: orientalisch gewürzt, am Rand knusprig, dazu lauwarmer Hummus.
 zeit: 45
 aktiv: 25
 kueche: orientalisch
-schaerfe: 1
 geraete: ofen, mixer
 = Hähnchen
 - 650 g haehnchenbrust | in fingerdicken Streifen
@@ -132,9 +131,9 @@ anrichten: Hummus mit dem Löffel kreisförmig ausstreichen, Hähnchen und Zwieb
 wissen: Erst Tahini mit Wasser und Säure aufschlagen, dann die Kichererbsen. So wird Hummus luftig statt pappig.
 tipp: Marinier das Fleisch schon am Vorabend. Joghurt macht es über Nacht noch zarter.
 reste: Im Fladenbrot mit etwas Krautsalat ist das am nächsten Tag ein perfektes Mittagessen.
-~ Pilz-Shawarma vom Blech mit Hummus und Kräutersalat
+~ Würzige Ofenpilze mit Hummus und Grillkäse
 id: pilz-shawarma
-info: Seitlinge, gezupft und dunkel geröstet, auf luftigem Hummus. Dazu Halloumi.
+info: Shawarma ohne Fleisch: dunkel geröstete Pilze und Halloumi auf luftigem Hummus.
 tausch: haehnchenbrust > 500 g kraeuterseitling | mit den Händen in Streifen gezupft
 tausch: joghurt > 200 g skyr
 dazu: Hähnchen > 200 g halloumi | in Streifen
@@ -142,7 +141,7 @@ wort: Joghurt > Skyr
 wort: Hähnchen > Pilze und Halloumi
 tipp: Seitlinge zupfen statt schneiden. Die rauen Kanten werden besonders knusprig.
 
-# Zitronen-Hähnchen auf Schmorfenchel und weißen Bohnen
+# Zitronen-Hähnchen mit Fenchel und weißen Bohnen
 id: zitronen-haehnchen-fenchel
 info: Alles schmort in einer Pfanne, die Bohnen nehmen den ganzen Geschmack auf.
 zeit: 40
@@ -173,7 +172,7 @@ anrichten: Fenchel und Bohnen mit viel Sud in tiefe Teller, Hähnchen schräg au
 wissen: Beim Bräunen verwandelt sich das Anisaroma vom Fenchel in Süße. Auch Fenchel-Skeptiker mögen ihn so.
 tipp: Nur eine Seite bräunen reicht. Die andere gart im Dampf und bleibt zart.
 reste: Aufgewärmt noch besser. Bohnen und Fenchel halten 3 Tage.
-~ Zitronen-Kabeljau auf Schmorfenchel und weißen Bohnen
+~ Zitronen-Kabeljau mit Fenchel und weißen Bohnen
 id: zitronen-kabeljau-fenchel
 info: Zarter Fisch, süß geschmorter Fenchel und ein Sud, den man auslöffeln will.
 zeit: 35
@@ -188,13 +187,13 @@ schritt 5: Kabeljau herausheben. Spinat in die Pfanne rühren, mit Zitronensaft 
 anrichten: Fenchel und Bohnen mit viel Sud in tiefe Teller, Kabeljau darauf, Fenchelgrün darüber.
 tipp: Der Fisch ist fertig, wenn er sich mit leichtem Druck in Lamellen teilt.
 
-# Hähnchen Tikka mit Blumenkohl und Linsen-Dal
+# Indisches Hähnchen mit Blumenkohl und Linsen-Curry
 id: haehnchen-tikka-dal
-info: Gegrillte Spieße ohne Spieß, dazu ein cremiges Dal und gerösteter Blumenkohl.
+info: Hähnchen Tikka, würzig geröstet, dazu Dal, ein cremiges Linsen-Curry. Angenehm scharf.
 zeit: 45
 aktiv: 25
 kueche: indisch
-schaerfe: 2
+scharf: ja
 geraete: herd, ofen
 = Tikka
 - 500 g haehnchenbrust | in 3 cm großen Würfeln
@@ -228,15 +227,15 @@ anrichten: Dal in tiefe Teller, Blumenkohl und Hähnchen darauf, Koriander und e
 wissen: Gewürze im heißen Fett zu rösten heißt in Indien „Tadka". Es ist der Unterschied zwischen gewürzt und aromatisch.
 tipp: Salz kommt erst zum fertigen Dal. Gesalzenes Wasser verlängert die Garzeit der Linsen.
 reste: Dal hält 4 Tage und lässt sich gut einfrieren.
-~ Tofu Tikka mit Blumenkohl und Linsen-Dal
+~ Indischer Tofu mit Blumenkohl und Linsen-Curry
 id: tofu-tikka-dal
-info: Dunkel gerösteter Tikka-Tofu auf einem Dal wie aus dem Lieblingsrestaurant.
+info: Tofu Tikka, dunkel geröstet, dazu Dal, ein cremiges Linsen-Curry. Angenehm scharf.
 tausch: haehnchenbrust > 500 g tofu | in großen Würfeln, gepresst
 tausch: skyr > 150 g sojajoghurt
 wort: Hähnchen > Tofu
 wort: Skyr > Joghurt
 
-# Hähnchen-Gyros-Bowl mit Ofenkartoffeln und Zaziki aus Skyr
+# Hähnchen-Gyros mit Ofenkartoffeln und Zaziki
 id: haehnchen-gyros-bowl
 info: Alles, was Gyros gut macht, nur mit doppelt Gemüse und halb so viel Fett.
 zeit: 45
@@ -277,7 +276,7 @@ anrichten: Jede Zutat in eine eigene Ecke der Schale, Zaziki in die Mitte, Orega
 wissen: Skyr hat dreimal so viel Eiweiß wie Joghurt und ist so dick, dass das Zaziki nicht verwässert.
 tipp: Drück die Gurke in einem Küchentuch aus, so fest du kannst. Davon hängt das Zaziki ab.
 reste: Krautsalat wird über Nacht besser. Fleisch kalt mit Zaziki im Fladenbrot essen.
-~ Tofu-Gyros-Bowl mit Ofenkartoffeln und Soja-Zaziki
+~ Tofu-Gyros mit Ofenkartoffeln und veganem Zaziki
 id: tofu-gyros-bowl
 info: Kross gebratener Räuchertofu mit Gyrosgewürz, Krautsalat und kühlem Zaziki.
 tausch: haehnchenbrust > 600 g raeuchertofu | in dünnen Streifen
@@ -290,9 +289,9 @@ schritt 5: Kartoffeln, Krautsalat, Tomaten und Gurke in Schalen verteilen, Tofu 
 wissen: Salz zieht das Wasser aus der Gurke. Wer diesen Schritt auslässt, hat nach 10 Minuten Suppe statt Zaziki.
 reste: Krautsalat wird über Nacht besser. Tofu kalt mit Zaziki im Fladenbrot essen.
 
-# Putenröllchen mit Spinat-Ricotta-Füllung auf Tomatensugo
+# Putenröllchen mit Spinat-Ricotta-Füllung in Tomatensauce
 id: putenroellchen-spinat-ricotta
-info: Involtini für unter der Woche: zart, gefüllt und in Tomate geschmort.
+info: Italienische Involtini für unter der Woche: zart, gefüllt und in Tomate geschmort.
 zeit: 45
 aktiv: 30
 kueche: italienisch
@@ -325,12 +324,12 @@ wissen: Die Füllung gibt von innen Feuchtigkeit ab. So bleibt das magere Putenf
 tipp: Je trockener der Spinat, desto weniger läuft die Füllung aus.
 reste: Röllchen halten 2 Tage im Sugo und lassen sich einfrieren.
 
-# Asiatische Putenhack-Salatschalen mit Mango und Erdnüssen
+# Scharfes Putenhack in Salatblättern mit Mango
 id: putenhack-salatschalen
-info: Thailändisches Larb in knackigen Salatblättern. Leicht, scharf, sauer, süß.
+info: Larb aus Thailand: leicht, scharf, sauer und süß, mit Erdnüssen und Reis.
 zeit: 25
 kueche: asiatisch
-schaerfe: 2
+scharf: ja
 geraete: herd
 = Larb
 - 650 g gefluegelhack
@@ -359,9 +358,9 @@ anrichten: Salatblätter wie kleine Schalen auf einer Platte auslegen, Limettens
 wissen: Hack bräunt nur, wenn man es in Ruhe lässt. Ständiges Rühren kühlt die Pfanne und es kocht im eigenen Saft.
 tipp: Das Fleisch schmeckt lauwarm am besten. Hetz dich nicht.
 reste: Hack hält 2 Tage und passt kalt zu Glasnudeln oder in ein Brötchen.
-~ Tofu-Larb in Salatschalen mit Mango und Erdnüssen
+~ Scharfer Tofu in Salatblättern mit Mango
 id: tofu-larb-salatschalen
-info: Zerkrümelter Tofu, scharf-sauer angemacht, in knackigen Salatblättern.
+info: Larb aus Thailand mit zerkrümeltem Tofu: leicht, scharf und sauer, mit Erdnüssen und Reis.
 tausch: gefluegelhack > 700 g tofu | mit den Händen fein zerkrümelt
 tausch: fischsauce > 3 el sojasauce
 wort: Hack > Tofu
@@ -371,7 +370,7 @@ wort: Das Fleisch > Der Tofu
 schritt 3: Tofu im heißen Öl 8 Minuten braten, bis er trocken ist und goldbraune Ränder hat. Ingwer 1 Minute mitbraten.
 wissen: Zerkrümelter Tofu hat viele Kanten und saugt das Dressing auf. Vorher muss das Wasser heraus.
 
-# Hähnchen in Senfsauce mit Schmorlauch und Brokkoli
+# Hähnchen in Senfsauce mit Lauch und Brokkoli
 id: haehnchen-senf-lauch
 info: Französische Landküche mit cremiger Senfsauce, ganz ohne Sahne.
 zeit: 35
@@ -403,13 +402,12 @@ wissen: Im Bratensatz steckt das ganze Aroma vom Anbraten. Der Lauch löst ihn m
 tipp: Halbier den Lauch längs und wasch ihn unter fließendem Wasser. Der Sand sitzt tief zwischen den Schichten.
 reste: Sauce und Fleisch halten 2 Tage und schmecken mit Nudeln.
 
-# Hähnchen-Burrito-Bowl mit schwarzen Bohnen und Mais-Salsa
+# Burrito-Bowl mit Hähnchen, Bohnen und Mais
 id: haehnchen-burrito-bowl
-info: Limettenreis, rauchiges Hähnchen, Bohnen und eine Salsa mit geröstetem Mais.
+info: Alles aus dem Burrito, nur ohne Fladen: Limettenreis, rauchiges Hähnchen, Bohnen, gerösteter Mais.
 zeit: 35
 kueche: mexikanisch
 kinder: ja
-schaerfe: 1
 geraete: herd
 = Limettenreis
 - 200 g naturreis
@@ -442,9 +440,9 @@ anrichten: Reis unten, dann Bohnen, Salsa und Hähnchen in Streifen nebeneinande
 wissen: Gerösteter Mais schmeckt süß und nussig, weil sein Zucker karamellisiert. Die Pfanne muss dafür trocken sein.
 tipp: Koch gleich doppelt so viel Reis. Kalt ist er die Basis für die nächste Bowl.
 reste: Getrennt verpackt hält alles 3 Tage und ist ideal zum Mitnehmen.
-~ Räuchertofu-Burrito-Bowl mit schwarzen Bohnen und Mais-Salsa
+~ Burrito-Bowl mit Räuchertofu, Bohnen und Mais
 id: tofu-burrito-bowl
-info: Limettenreis, krosser Räuchertofu, Bohnen und eine Salsa mit geröstetem Mais.
+info: Alles aus dem Burrito, nur ohne Fladen: Limettenreis, krosser Tofu, Bohnen, gerösteter Mais.
 tausch: haehnchenbrust > 525 g raeuchertofu | in 1 cm großen Würfeln
 tausch: skyr > 200 g sojajoghurt
 tausch: naturreis > 180 g naturreis
@@ -453,9 +451,9 @@ wort: Hähnchen > Tofu
 wort: Skyr > Joghurt
 schritt 3: Tofu mit Räucherpaprika, Kreuzkümmel und Oregano mischen und im heißen Öl 6 bis 7 Minuten rundum kross braten.
 
-# Hähnchen mit Sellerie-Apfel-Püree und Rosenkohlblättern
+# Hähnchen mit Sellerie-Apfel-Püree und Rosenkohl
 id: haehnchen-sellerie-apfel
-info: Winterküche, aber leicht: süßliches Püree, blanchierte Blätter, Pfeffersauce.
+info: Winterküche, aber leicht: süßliches Püree, zarte Rosenkohlblätter, Pfeffersauce.
 zeit: 45
 aktiv: 35
 kueche: deutsch
@@ -487,7 +485,7 @@ wissen: Die abgelösten Blätter garen in einer Minute. So behalten sie Farbe un
 tipp: Püree mit dem Stabmixer wird nur bei Sellerie so fein. Kartoffeln würden kleben.
 reste: Püree mit Brühe zur Suppe verlängern, Nüsse als Topping.
 
-# Marokkanisches Hähnchen mit Möhren, Kichererbsen und Orange
+# Marokkanisches Hähnchen mit Möhren und Couscous
 id: marokkanisches-haehnchen
 info: Duftet nach Zimt und Kreuzkümmel, süß von Möhren, frisch durch Orange und Minze.
 zeit: 40
@@ -523,9 +521,9 @@ anrichten: Couscous als Ring, Schmorgemüse und Hähnchen in die Mitte, Skyr und
 wissen: Hähnchenbrust schmort man nicht, sie zieht nur. Darum kommt sie erst für die letzten Minuten in den Topf.
 tipp: Schneide die Möhren groß. Sie sollen weich sein, aber ihre Form behalten.
 reste: Hält 3 Tage und wird mit jedem Tag würziger.
-~ Marokkanische Möhren mit Kichererbsen, Orange und Ei
+~ Marokkanische Möhren mit Kichererbsen, Ei und Couscous
 id: marokkanische-moehren-ei
-info: Duftendes Schmorgemüse mit wachsweichem Ei, Minz-Couscous und Zitronen-Skyr.
+info: Duftendes Schmorgemüse mit Orange, wachsweichem Ei und Zitronen-Dip.
 tausch: haehnchenbrust > 6 stk ei
 tausch: kichererbse > 400 g kichererbse | abgespült
 tausch: couscous > 150 g couscous
@@ -537,9 +535,9 @@ schritt 2: Zwiebeln und Möhren im Öl 8 Minuten braten, bis sie am Rand bräune
 schritt 4: Couscous mit 200 ml kochendem Salzwasser übergießen, 5 Minuten zugedeckt quellen lassen, mit der Gabel lockern. Eier halbieren und in den Schmortopf legen.
 wissen: Möhren und Orange bringen Süße, Zitrone und Joghurt Säure, die Gewürze Tiefe. Erst alle drei zusammen machen das Gericht rund.
 
-# Hähnchen-Piccata mit Zucchini-Spaghetti und Kapern
+# Hähnchen in Käse-Ei-Hülle mit Zucchini-Spaghetti
 id: haehnchen-piccata
-info: Dünne Schnitzel in Ei-Parmesan-Hülle, dazu halb Zucchini, halb Nudeln.
+info: Italienische Piccata: dünne Schnitzel in Ei und Parmesan, dazu halb Zucchini, halb Nudeln.
 zeit: 35
 kueche: italienisch
 kinder: ja
@@ -569,9 +567,9 @@ wissen: Die Hülle aus Ei und Käse gart sanft und hält den Saft im Fleisch. De
 tipp: Schneide Zucchinistreifen mit dem Sparschäler, das geht ohne Spezialgerät.
 reste: Kalte Piccata schmeckt in Streifen auf Salat.
 
-# Hähnchen mit Spargel, Zitronen-Graupen und Erbsen
+# Hähnchen mit Spargel und Gersten-Risotto
 id: haehnchen-spargel-graupen
-info: Risotto-Gefühl mit mehr Ballaststoffen, grünem Spargel und viel Zitrone.
+info: Cremig wie Risotto, nur mit Graupen (geschälter Gerste) statt Reis. Mit Erbsen und viel Zitrone.
 zeit: 45
 aktiv: 30
 kueche: italienisch
@@ -599,13 +597,13 @@ wissen: Hartkäse kommt neben dem Herd dazu. In kochender Flüssigkeit klumpt se
 tipp: Wirf die Spargelenden in die Brühe und koch sie mit. Mehr Geschmack gibt es umsonst nicht.
 reste: Aus kalten Graupen kleine Puffer formen und braten.
 
-# Jerk-Hähnchen mit Mango-Bohnen-Salsa und Süßkartoffel
+# Karibisches Hähnchen mit Mango-Salsa und Süßkartoffel
 id: jerk-haehnchen-mango
-info: Karibisch gewürzt, dazu eine Salsa, die nach Sommer schmeckt.
+info: Jerk aus Jamaika: kräftig und scharf gewürzt, dazu eine Salsa, die nach Sommer schmeckt.
 zeit: 45
 aktiv: 25
 kueche: amerikanisch
-schaerfe: 2
+scharf: ja
 geraete: herd, ofen
 = Süßkartoffel
 - 700 g suesskartoffel | in Spalten
@@ -638,18 +636,18 @@ anrichten: Süßkartoffeln stapeln, Hähnchen davor fächern, Salsa großzügig 
 wissen: Süße Salsa löscht Schärfe besser als Wasser. Deshalb stehen in der Karibik immer Früchte neben dem Fleisch.
 tipp: Öffne das Fenster. Gute Jerk-Würze raucht ein bisschen.
 reste: Salsa am nächsten Tag mit Thunfisch oder Feta als Salat.
-~ Jerk-Tofu mit Mango-Bohnen-Salsa und Süßkartoffel
+~ Karibischer Tofu mit Mango-Salsa und Süßkartoffel
 id: jerk-tofu-mango
-info: Karibische Würze, süße Salsa, weiche Süßkartoffel. Rein pflanzlich.
+info: Jerk aus Jamaika: scharf gewürzter Tofu, süße Salsa, weiche Süßkartoffel. Rein pflanzlich.
 tausch: haehnchenbrust > 800 g tofu | in dicken Scheiben, gepresst
 tausch: suesskartoffel > 500 g suesskartoffel | in Spalten
 wort: das Hähnchen damit einreiben > den Tofu damit einreiben
 wort: Hähnchen > Tofu
 schritt 5: Tofu in Streifen schneiden und mit Salsa servieren.
 wissen: Süße Salsa löscht Schärfe besser als Wasser. Deshalb stehen in der Karibik immer Früchte neben dem scharf Gewürzten.
-~ Jerk-Lachs mit Mango-Bohnen-Salsa und Süßkartoffel
+~ Karibischer Lachs mit Mango-Salsa und Süßkartoffel
 id: jerk-lachs-mango
-info: Dunkel gewürzter Lachs mit süßer, frischer Salsa.
+info: Jerk aus Jamaika: scharf gewürzter Lachs mit süßer, frischer Salsa.
 zeit: 40
 tausch: haehnchenbrust > 500 g lachs | aufgetaut, in Portionsstücken
 tausch: suesskartoffel > 500 g suesskartoffel | in Spalten
@@ -661,9 +659,9 @@ schritt 4: Lachs in einer heißen beschichteten Pfanne auf einer Seite 4 Minuten
 schritt 5: Lachs 2 Minuten ruhen lassen und mit Salsa servieren.
 wissen: Süße Salsa löscht Schärfe besser als Wasser. Deshalb stehen in der Karibik immer Früchte neben dem scharf Gewürzten.
 
-# Hühnersuppe Pho-Style mit Reisnudeln und vielen Kräutern
+# Vietnamesische Hühnersuppe mit Reisnudeln
 id: huehnersuppe-pho
-info: Gewürzte klare Brühe, zartes Hähnchen, Nudeln und ein Berg frischer Kräuter.
+info: Nach Art einer Pho: gewürzte klare Brühe, zartes Hähnchen und ein Berg frischer Kräuter.
 zeit: 40
 aktiv: 20
 kueche: asiatisch
@@ -699,9 +697,9 @@ wissen: Die fast verbrannten Zwiebeln geben der Brühe Farbe und Rauch. Ohne sie
 tipp: Mach die Brühe am Vortag. Abgekühlt lässt sich das Fett einfach abheben.
 reste: Brühe und Hähnchen halten 3 Tage, Nudeln immer frisch dazugeben.
 
-# Hähnchen-Linsen-Salat mit Granatapfel und Minz-Joghurt
+# Linsensalat mit Hähnchen und Granatapfel
 id: haehnchen-granatapfel-salat
-info: Warme Linsen, kaltes Dressing, knackige Kerne. Ein Salat als Hauptgericht.
+info: Warme Linsen, kühler Minz-Dip, knackige Kerne. Ein Salat als Hauptgericht.
 zeit: 35
 kueche: orientalisch
 geraete: herd
@@ -734,9 +732,9 @@ anrichten: Minz-Joghurt auf den Teller streichen, Salat locker darauf, Hähnchen
 wissen: Granatapfel bringt Säure und Knack auf einmal. Er ersetzt hier einen Teil vom Dressing.
 tipp: Halbier den Granatapfel, halte ihn mit der Schnittfläche über eine Schüssel und klopf mit dem Kochlöffel. Die Kerne fallen von selbst.
 reste: Linsen halten 3 Tage, Rucola frisch zugeben.
-~ Halloumi-Linsen-Salat mit Granatapfel und Minz-Joghurt
+~ Linsensalat mit Grillkäse und Granatapfel
 id: halloumi-granatapfel-salat
-info: Salzig, süß, knackig, cremig. Alles auf einem Teller.
+info: Salzig, süß, knackig, cremig. Mit Halloumi und kühlem Minz-Dip.
 zeit: 30
 tausch: haehnchenbrust > 250 g halloumi | in Scheiben
 tausch: belugalinse > 240 g belugalinse
@@ -746,12 +744,11 @@ wort: Hähnchen > Halloumi
 schritt 2: Halloumi mit Kreuzkümmel und Sumach einreiben und im Olivenöl je Seite 2 Minuten goldbraun braten.
 schritt 5: Halloumi mit Granatapfelkernen und Walnüssen auf dem Salat verteilen.
 
-# Ramen mit Hähnchen, Ei und Miso-Mais-Brühe
+# Japanische Nudelsuppe mit Hähnchen, Ei und Mais
 id: miso-ramen-haehnchen
-info: Tiefe, cremige Brühe ohne stundenlanges Kochen, mit wachsweichem Ei.
+info: Ramen mit cremiger Brühe, ohne stundenlanges Kochen. Die Würze kommt von Miso, einer Sojapaste.
 zeit: 35
 kueche: asiatisch
-schaerfe: 1
 geraete: herd
 = Brühe
 - 1 el rapsoel
@@ -781,16 +778,16 @@ anrichten: Zutaten in Sektoren auf die Nudeln legen, Ei halbieren, Sesamöl in T
 wissen: Miso ist ein lebendiges, fermentiertes Lebensmittel. Kochen zerstört das feine Aroma, darum wird es erst am Ende eingerührt.
 tipp: Nudeln nie in der Brühe garen. Sie machen sie trüb und saugen sie auf.
 reste: Brühe hält 3 Tage, alles andere getrennt aufbewahren.
-~ Miso-Ramen mit Tofu, Ei und Mais
+~ Japanische Nudelsuppe mit Tofu, Ei und Mais
 id: miso-ramen-tofu
-info: Tiefe, cremige Brühe mit knusprigem Räuchertofu und wachsweichem Ei.
+info: Ramen mit cremiger Brühe und krossem Räuchertofu. Die Würze kommt von Miso, einer Sojapaste.
 tausch: haehnchenbrust > 350 g raeuchertofu | in dünnen Scheiben
 wort: Hähnchen > Tofu
 schritt 3: 1,5 Liter Wasser und Brühe zugeben, 8 Minuten köcheln. Tofu in einer Pfanne ohne Fett je Seite 2 Minuten knusprig braten.
 
-# Hähnchen-Saltimbocca mit Pilz-Polenta und Rucola
+# Hähnchen mit Schinken, Pilzen und cremiger Polenta
 id: saltimbocca-pilz-polenta
-info: Krosser Schinken auf zartem Hähnchen, dazu weiche Polenta mit dunkel gebratenen Pilzen.
+info: Italienische Saltimbocca: krosser Schinken auf zartem Hähnchen. Polenta ist weicher Maisgrieß.
 zeit: 35
 kueche: italienisch
 geraete: herd
@@ -822,13 +819,12 @@ wissen: Kalte Butter in warmer Säure geschwenkt ergibt eine gebundene Sauce. Di
 tipp: Drück den Schinken mit der flachen Hand an. Ein Zahnstocher ist dann nicht nötig.
 reste: Polenta in Scheiben braten, Pilze dazu, fertig ist das nächste Mittagessen.
 
-# Türkische Puten-Köfte mit Auberginencreme und Bulgursalat
+# Putenfrikadellen mit Auberginencreme und Bulgursalat
 id: puten-koefte-aubergine
-info: Saftige Köfte, rauchige Aubergine, Bulgur mit Tomate und Petersilie.
+info: Türkische Köfte aus Pute: saftig gebraten, dazu rauchige Aubergine, Tomate und Petersilie.
 zeit: 45
 aktiv: 30
 kueche: orientalisch
-schaerfe: 1
 geraete: herd, ofen
 = Auberginencreme
 - 2 stk aubergine
@@ -863,7 +859,7 @@ wissen: Kneten mit Salz löst Eiweiß aus dem Fleisch. Es wirkt wie Kleber, daru
 tipp: Die Haut darf wirklich schwarz sein. Von dort kommt das Raucharoma.
 reste: Köfte kalt im Fladenbrot mit der Creme. Hält 2 Tage.
 
-# Hähnchen Stir-Fry mit Cashew, Brokkoli und Paprika
+# Hähnchenpfanne mit Brokkoli, Paprika und Cashews
 id: haehnchen-cashew
 info: Der Klassiker vom Imbiss, nur frischer, knackiger und mit halb so viel Zucker.
 zeit: 25
@@ -897,7 +893,7 @@ anrichten: Reis in eine kleine Schale drücken und stürzen, Wokgemüse drum her
 wissen: Ein Schuss Wasser im heißen Wok wird sofort zu Dampf. Der Brokkoli gart damit in einer Minute und bleibt grün.
 tipp: Röste die Cashews selbst. Gesalzene aus der Dose machen die Sauce zu salzig.
 reste: Hält 2 Tage. Nüsse getrennt aufheben, sonst werden sie weich.
-~ Tofu Stir-Fry mit Cashew, Brokkoli und Paprika
+~ Tofupfanne mit Brokkoli, Paprika und Cashews
 id: tofu-cashew
 info: Knackiges Wokgemüse, krosser Tofu, glänzende Sauce.
 tausch: haehnchenbrust > 700 g tofu | in Würfeln, trocken getupft
@@ -905,9 +901,9 @@ tausch: honig > 1 el ahornsirup
 wort: Hähnchen > Tofu
 schritt 3: Tofu mit Stärke und einer Prise Salz mischen. In der Hälfte vom Öl bei starker Hitze 7 Minuten knusprig braten, herausnehmen.
 
-# Ofenhähnchen Caprese mit grünen Bohnen und Linsenpesto
+# Gefülltes Hähnchen mit Tomate, Mozzarella und Bohnen
 id: haehnchen-caprese
-info: Gefüllt mit Tomate, Mozzarella und Basilikum, dazu Bohnen und Pesto-Linsen.
+info: Aus dem Ofen, mit frischem Basilikum. Dazu grüne Bohnen und Linsen mit Pesto.
 zeit: 40
 aktiv: 20
 kueche: italienisch
@@ -935,9 +931,9 @@ wissen: Die tiefen Schnitte verkürzen die Garzeit und der schmelzende Käse hä
 tipp: Drück den Mozzarella vorher in Küchenpapier aus, sonst schwimmt die Form.
 reste: In Scheiben kalt auf Salat. Linsen halten 3 Tage.
 
-# Kürbis-Lauch-Auflauf mit Hähnchen und Kürbiskernkruste
+# Kürbis-Hähnchen-Auflauf mit Lauch
 id: kuerbis-haehnchen-auflauf
-info: Herbst aus dem Ofen: Kürbis, Lauch und Hähnchen in leichtem Eierguss.
+info: Herbst aus dem Ofen: weicher Kürbis und saftiges Hähnchen unter knuspriger Kürbiskernkruste.
 zeit: 60
 aktiv: 20
 kueche: deutsch
@@ -973,9 +969,9 @@ anrichten: In Quadrate schneiden, mit der Kruste nach oben servieren, Salat lock
 wissen: Quark stockt fester als Sahne und bringt viermal so viel Eiweiß mit. Der Auflauf wird trotzdem cremig.
 tipp: Hokkaido muss nicht geschält werden. Nur gut waschen und die Kerne entfernen.
 reste: Hält 3 Tage und schmeckt auch kalt aus der Brotdose.
-~ Kürbis-Lauch-Auflauf mit Räuchertofu und Kürbiskernkruste
+~ Kürbis-Tofu-Auflauf mit Lauch
 id: kuerbis-tofu-auflauf
-info: Herbst aus dem Ofen, vegetarisch: Kürbis, Lauch und Räuchertofu im Eierguss.
+info: Herbst aus dem Ofen: weicher Kürbis und Räuchertofu unter knuspriger Kürbiskernkruste.
 tausch: haehnchenbrust > 350 g raeuchertofu | in kleinen Würfeln
 tausch: kuerbiskern > 30 g kuerbiskern | gehackt
 wort: Hähnchen > Räuchertofu

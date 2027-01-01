@@ -1,6 +1,6 @@
-# Putengeschnetzeltes mit Kohlrabi, Pilzen und Senfsauce
+# Putengeschnetzeltes mit Kohlrabi und Pilzen
 id: putengeschnetzeltes-kohlrabi
-info: Der Klassiker, entschlackt: knackiger Kohlrabi, cremige Sauce ohne Sahne.
+info: Der Klassiker in leicht: knackiger Kohlrabi, cremige Senfsauce ohne Sahne.
 zeit: 25
 kueche: deutsch
 kinder: ja
@@ -69,7 +69,7 @@ wissen: Senf verliert beim Kochen seine Schärfe. Erst neben dem Herd eingerühr
 tipp: Mittelscharfer Senf für die Basis, ein Teelöffel grober für den Biss.
 reste: Linsen und Spinat halten 2 Tage.
 
-# Bratkartoffel-Pfanne mit Räucherforelle, Ei und Gurkensalat
+# Bratkartoffeln mit Räucherforelle, Ei und Gurkensalat
 id: bratkartoffeln-forelle
 info: Knusprige Kartoffeln, lauwarmer Fisch, sahniger Gurkensalat mit Dill.
 zeit: 30
@@ -98,7 +98,7 @@ wissen: Die abgespülte Stärke würde in der Pfanne kleben und verbrennen. Ohne
 tipp: Salz erst am Ende. Es zieht Wasser und macht Bratkartoffeln weich.
 reste: Kalt als Kartoffelsalat mit dem restlichen Dressing.
 
-# Kräuterrührei mit Räucherlachs, Gurke und Vollkornbrot
+# Kräuterrührei mit Räucherlachs und Vollkornbrot
 id: ruehrei-raeucherlachs
 info: Cremiges Rührei, kein trockenes. Das schnellste gute Abendessen.
 zeit: 15
@@ -137,7 +137,7 @@ wort: Lachs in lockeren Falten > Feta darüberbröseln
 schritt 2: Spinat in einer großen Pfanne zusammenfallen lassen und gut ausdrücken. Eier mit einer Gabel nur kurz verschlagen, salzen.
 schritt 4: Solange die Masse noch glänzt, vom Herd nehmen, Spinat, körnigen Frischkäse und Schnittlauch unterziehen.
 
-# Grüner Bohneneintopf mit Räuchertofu und Birne
+# Grüne-Bohnen-Eintopf mit Birne und Räuchertofu
 id: bohnen-birnen-raeuchertofu
 info: Norddeutscher Klassiker ohne Speck: süße Birne, rauchige Würfel, ein Spritzer Essig.
 zeit: 30
@@ -168,7 +168,7 @@ wissen: Süß, salzig, sauer und rauchig in einem Löffel. Das macht Birnen, Boh
 tipp: Feste Kochbirnen halten die Form. Weiche erst ganz zum Schluss zugeben.
 reste: Hält 3 Tage.
 
-# Rosenkohl-Pfanne mit Hähnchen, Birne und Haselnüssen
+# Rosenkohl-Pfanne mit Hähnchen und Birne
 id: rosenkohl-haehnchen-birne
 info: Rosenkohl, dunkel gebraten statt totgekocht. So mögen ihn auch Skeptiker.
 zeit: 30
@@ -197,7 +197,7 @@ anrichten: Creme ausstreichen, Pfanneninhalt darauf, Haselnüsse und dunkle Schn
 wissen: Die Bitterkeit im Rosenkohl kommt vom langen Kochen. Scharf gebraten wird er nussig und süß.
 tipp: Der Rosenkohl ist richtig, wenn die Schnittfläche fast schwarzbraun ist.
 reste: Hält 2 Tage, schmeckt kalt als Salat.
-~ Rosenkohl-Pfanne mit Räuchertofu, Birne und Haselnüssen
+~ Rosenkohl-Pfanne mit Räuchertofu und Birne
 id: rosenkohl-raeuchertofu-birne
 info: Dunkel gebratener Rosenkohl, rauchiger Tofu, süße Birne. Rein pflanzlich.
 tausch: haehnchenbrust > 400 g raeuchertofu | in Streifen
@@ -207,9 +207,9 @@ dazu: Creme > 1 zehe knoblauch | gerieben
 wort: Hähnchen > Tofu
 schritt 4: Bohnen mit Knoblauch und 80 ml Wasser erwärmen, mit Zitronensaft und Salz zerdrücken, bis es cremig ist.
 
-# Brotzeit-Teller mit Bohnencreme, Ei und eingelegtem Gemüse
+# Brotzeit-Teller mit Bohnenaufstrich und Ei
 id: brotzeit-teller
-info: Abendbrot, aber richtig gut: schneller Bohnenaufstrich, Ei, Rohkost, gutes Brot.
+info: Abendbrot, aber richtig gut: schneller Aufstrich, Ei, eingelegtes Gemüse, gutes Brot.
 zeit: 20
 kueche: deutsch
 kinder: ja
@@ -243,9 +243,9 @@ wissen: Zehn Minuten in warmer Essiglösung reichen, damit Gemüse wie eingelegt
 tipp: Auch Blumenkohl oder Zwiebeln lassen sich so in Minuten einlegen.
 reste: Aufstrich hält 3 Tage.
 
-# Grüne Shakshuka mit Erbsen, Spinat und Feta
+# Eier in Spinat-Erbsen-Gemüse mit Feta
 id: gruene-shakshuka
-info: Eier in einem Nest aus Spinat, Erbsen und Kräutern. Leicht und doch sättigend.
+info: Grüne Shakshuka: Die Eier garen direkt im Gemüse. Leicht und doch sättigend.
 zeit: 25
 kueche: orientalisch
 kinder: ja
@@ -276,9 +276,9 @@ wissen: Der Deckel macht den Unterschied: Dampf gart das Eiweiß von oben, ohne 
 tipp: Mit einem Löffel Harissa im Skyr wird es für Erwachsene spannend.
 reste: Gemüse hält 2 Tage, Eier frisch.
 
-# Auberginen-Involtini mit Ricotta auf Linsen-Tomaten-Sauce
+# Auberginenröllchen mit Ricotta in Linsen-Tomatensauce
 id: auberginen-involtini
-info: Zarte Auberginenscheiben, gefüllt und überbacken. Wenig Kohlenhydrate, viel Geschmack.
+info: In Italien heißen sie Involtini: zart, gefüllt und überbacken. Wenig Kohlenhydrate.
 zeit: 50
 aktiv: 30
 kueche: italienisch
@@ -311,9 +311,9 @@ wissen: Die Scheiben müssen ganz weich sein, bevor sie gerollt werden. Halbgare
 tipp: Lässt sich komplett am Vortag vorbereiten und dann nur noch backen.
 reste: Hält 3 Tage.
 
-# Blumenkohlsteak mit Romesco und Bohnencreme
+# Blumenkohlsteak mit Paprika-Mandel-Sauce
 id: blumenkohlsteak-romesco
-info: Dicke Scheiben, dunkel geröstet, auf samtiger Creme. Vegan, ohne Soja und Gluten.
+info: Dicke Scheiben, dunkel geröstet, auf Bohnencreme. Die Sauce heißt in Spanien Romesco.
 zeit: 40
 aktiv: 20
 kueche: spanisch
@@ -345,12 +345,11 @@ wissen: Der Strunk hält die Scheibe zusammen. Schneide deshalb aus der Mitte, d
 tipp: Romesco passt zu allem. Mach doppelt so viel und friere sie ein.
 reste: Cremes halten 4 Tage.
 
-# Salt-and-Pepper-Tofu mit Gurkensalat und Edamame
+# Pfeffriger Knuspertofu mit Gurkensalat
 id: salt-pepper-tofu
-info: Knusprig, pfeffrig, mit viel Frischem. Wenig Kohlenhydrate, richtig viel Eiweiß.
+info: Aus China, bekannt als Salt and Pepper Tofu. Mit grünen Sojabohnen und viel Eiweiß.
 zeit: 25
 kueche: asiatisch
-schaerfe: 1
 geraete: herd
 = Tofu
 - 900 g tofu | in 2 cm großen Würfeln, gepresst
@@ -377,16 +376,16 @@ anrichten: Salat als Bett, Tofu obenauf, Knoblauch, Chili und Frühlingszwiebeln
 wissen: Stärke bindet die letzte Feuchtigkeit und wird zu einer hauchdünnen, glasigen Kruste.
 tipp: Pfeffer frisch zerstoßen. Gemahlen aus der Dose schmeckt hier nach Staub.
 reste: Tofu im Ofen wieder aufknuspern.
-~ Salt-and-Pepper-Garnelen mit Gurkensalat und Edamame
+~ Pfeffrige Garnelen mit Gurkensalat
 id: salt-pepper-garnelen
-info: Knusprig, pfeffrig, in 20 Minuten fertig. Wenig Kohlenhydrate, viel Eiweiß.
+info: Aus China, in 20 Minuten fertig. Mit grünen Sojabohnen, viel Eiweiß, wenig Kohlenhydraten.
 zeit: 20
 tausch: tofu > 700 g garnele | aufgetaut, sehr trocken getupft
 wort: Tofu > Garnelen
 schritt 3: Garnelen im heißen Öl in zwei Portionen je Seite 1 bis 2 Minuten knusprig braten.
 reste: Salat hält 1 Tag, Garnelen frisch essen.
 
-# Tofu-Scramble mit Pilzen, Spinat und Kirschtomaten
+# Rührei aus Tofu mit Pilzen, Spinat und Brot
 id: tofu-scramble
 info: Veganes Rührei, cremig statt krümelig, mit geröstetem Brot.
 zeit: 20
@@ -418,12 +417,11 @@ wissen: Tofu mit der Hand zerkrümeln, nicht schneiden. Die raue Oberfläche nim
 tipp: Seidentofu zur Hälfte dazu macht es noch cremiger.
 reste: Hält 2 Tage, gut im Wrap.
 
-# Thai-Omelett mit Sprossen, Garnelen und Kräutersalat
+# Thai-Omelett mit Garnelen und Kräutersalat
 id: thai-omelett-garnelen
 info: Außen kross gebacken, innen saftig. Streetfood aus Bangkok, leicht gemacht.
 zeit: 20
 kueche: asiatisch
-schaerfe: 1
 geraete: herd
 = Omelett
 - 8 stk ei
@@ -452,21 +450,21 @@ anrichten: Omelett in breite Streifen schneiden, auf den Salat legen, Erdnüsse 
 wissen: Heißes Öl lässt die Eimasse aufblähen wie einen Krapfen. Bei kleiner Hitze würde sie das Fett nur aufsaugen.
 tipp: Masse aus etwas Höhe eingießen, das gibt die typischen Spitzen.
 reste: Salat hält 1 Tag.
-~ Thai-Omelett mit Sprossen, Edamame und Kräutersalat
+~ Thai-Omelett mit grünen Sojabohnen und Kräutersalat
 id: thai-omelett-edamame
-info: Außen kross gebacken, innen saftig, mit Edamame und viel Frischem.
+info: Außen kross, innen saftig, mit knackigen Sprossen und viel Frischem.
 tausch: garnele > 300 g edamame | aufgetaut
 tausch: ei > 10 stk ei
 tausch: fischsauce > 1 el sojasauce
 wort: Fischsauce > Sojasauce
 wort: Garnelen > Edamame
 
-# Linsennudeln Arrabbiata mit Brokkoli und weißen Bohnen
+# Linsennudeln in scharfer Tomatensauce mit Brokkoli
 id: linsennudeln-arrabbiata
-info: Scharfe Tomatensauce, grüner Brokkoli, sehr viel Eiweiß. Vegan und sojafrei.
+info: All’arrabbiata, wie man in Rom sagt. Mit weißen Bohnen und sehr viel Eiweiß, vegan und sojafrei.
 zeit: 25
 kueche: italienisch
-schaerfe: 2
+scharf: ja
 geraete: herd
 = Sauce
 - 3 el olivenoel
@@ -489,11 +487,11 @@ anrichten: In tiefe Teller, Brokkoli nach oben, geröstete Mandeln wie Parmesan 
 wissen: Knoblauch kalt mit dem Öl aufsetzen. So gibt er sein Aroma langsam ab und verbrennt nicht.
 tipp: Linsennudeln schäumen stark. Großer Topf und öfter umrühren.
 reste: Hält 2 Tage.
-~ Linsennudeln alla Norma mit Aubergine und Ricotta
+~ Linsennudeln mit Aubergine, Tomaten und Ricotta
 id: linsennudeln-norma
-info: Siziliens Lieblingspasta: geröstete Aubergine, Tomate, Basilikum und Ricotta.
+scharf: nein
+info: Pasta alla Norma, die Lieblingspasta aus Sizilien.
 zeit: 35
-schaerfe: 0
 tausch: brokkoli > 2 stk aubergine | in 2 cm großen Würfeln
 tausch: petersilie > 1 bund basilikum
 tausch: mandel > 250 g ricotta
@@ -506,7 +504,7 @@ schritt 3: Nudeln in Salzwasser garen. 100 ml Kochwasser aufheben.
 schritt 4: Aubergine in der Sauce erwärmen, Nudeln mit etwas Kochwasser unterschwenken.
 wissen: Aubergine saugt zuerst alles Öl auf und gibt es wieder ab, sobald sie gar ist. Nicht nachgießen.
 
-# Hummus-Teller mit geröstetem Blumenkohl und Belugalinsen
+# Hummus mit geröstetem Blumenkohl und Linsen
 id: hummus-blumenkohl-linsen
 info: Selbst gemachter Hummus, warm und fluffig, mit viel obendrauf.
 zeit: 40
@@ -543,9 +541,9 @@ wissen: Heiße Kichererbsen werden im Mixer doppelt so cremig wie kalte. Drei Mi
 tipp: Ein Eiswürfel zum Schluss macht den Hummus heller und luftiger.
 reste: Hummus hält 4 Tage.
 
-# Pasta e Ceci mit Linsennudeln, Rosmarin und Spinat
+# Nudeltopf mit Kichererbsen und Spinat
 id: pasta-e-ceci
-info: Römischer Seelenwärmer: dicke Suppe oder flüssige Pasta, niemand weiß es genau.
+info: Pasta e Ceci aus Rom: dicke Suppe oder flüssige Pasta, niemand weiß es genau.
 zeit: 30
 kueche: italienisch
 kinder: ja
@@ -572,9 +570,9 @@ anrichten: In tiefe Teller, ein Faden Olivenöl und Rosmarin darüber.
 wissen: Die Stärke der Nudeln bleibt im Topf und bindet alles. Darum werden sie nicht extra gekocht.
 tipp: Zu dick? Heißes Wasser. Zu dünn? Zwei Minuten warten.
 reste: Zieht stark an, mit Wasser lockern. Hält 2 Tage.
-~ Pasta e Fagioli mit Ei und Parmesan
+~ Nudeltopf mit weißen Bohnen und Ei
 id: pasta-e-fagioli-ei
-info: Bohnen statt Kichererbsen, dazu Parmesan und ein wachsweiches Ei.
+info: Pasta e Fagioli aus Italien, mit Parmesan und wachsweichem Ei.
 tausch: kichererbse > 500 g weisse-bohne | samt Flüssigkeit
 dazu: Topf > 4 stk ei
 dazu: Topf > 60 g hartkaese
@@ -582,9 +580,9 @@ wort: Kichererbsen > Bohnen
 schritt 5: Eier 7 Minuten kochen und pellen. Suppe mit Zitronensaft, Salz und viel Pfeffer abschmecken, 3 Minuten ruhen lassen.
 anrichten: In tiefe Teller, halbiertes Ei in die Mitte, Hartkäse und ein Faden Olivenöl darüber.
 
-# Dunkler Brokkoli mit weißen Bohnen, Mozzarella und Zitrone
+# Gebratener Brokkoli mit Bohnen und Mozzarella
 id: brokkoli-bohnen-mozzarella
-info: Dunkel gerösteter Brokkoli, warme Bohnen, zerzupfter Mozzarella. Wenig Aufwand.
+info: Dunkel gebratener Brokkoli, warme weiße Bohnen, zerzupfter Mozzarella. Wenig Aufwand.
 zeit: 25
 kueche: italienisch
 geraete: herd
@@ -610,9 +608,9 @@ wissen: Mozzarella 30 Minuten vorher aus dem Kühlschrank nehmen. Kalt schmeckt 
 tipp: Den Stiel schälen und mitbraten, er ist der beste Teil.
 reste: Hält 2 Tage, Mozzarella frisch dazu.
 
-# Halloumi-Spieße mit Zucchini und Tomaten-Bohnen-Salat
+# Grillkäse-Spieße mit Tomaten-Bohnen-Salat
 id: halloumi-spiesse
-info: Aus der Pfanne oder vom Grill, mit Zitronen-Oregano-Marinade.
+info: Halloumi und Zucchini aus der Pfanne oder vom Grill, mit Zitrone und Oregano.
 zeit: 25
 kueche: griechisch
 kinder: ja
@@ -644,7 +642,7 @@ anrichten: Salat flach, Spieße kreuzweise darauf, Dip daneben.
 wissen: Halloumi nicht salzen und heiß servieren. Abgekühlt wird er fest und quietscht.
 tipp: Holzspieße vorher 20 Minuten wässern, falls du grillst.
 reste: Salat hält 2 Tage.
-~ Puten-Spieße mit Zucchini und Tomaten-Bohnen-Salat
+~ Putenspieße mit Tomaten-Bohnen-Salat
 id: puten-spiesse
 info: Saftige Pute, Zitrone und Oregano, dazu ein Salat mit Substanz.
 tausch: halloumi > 600 g pute | in Würfeln
@@ -653,7 +651,7 @@ wort: Halloumi > Pute
 wissen: Putenwürfel gleich groß schneiden, etwa 2,5 cm. Dann sind alle Stücke gleichzeitig saftig gar.
 tipp: Zehn Minuten in der Marinade reichen. Zitrone macht das Fleisch sonst mehlig.
 
-# Gefüllte Zucchini mit Linsen-Pilz-Füllung und Ziegenkäse
+# Gefüllte Zucchini mit Linsen, Pilzen und Ziegenkäse
 id: gefuellte-zucchini-linsen
 info: Zucchinischiffchen mit dunkler, würziger Füllung und cremigem Käse.
 zeit: 45
@@ -699,9 +697,9 @@ schritt 1: Ofen auf 210 °C Ober-/Unterhitze vorheizen.
 schritt 3: Hack im Öl bei starker Hitze 5 Minuten krümelig und braun braten. Champignons, Zwiebel und gehacktes Zucchinifleisch 6 Minuten mitbraten. Knoblauch, Tomatenmark und Thymian 1 Minute mitrösten, mit Balsamico ablöschen.
 schritt 4: Kräftig salzen und pfeffern. Zucchini wenden, füllen und mit Feta bestreuen.
 
-# Ćevapčići mit Ajvar-Paprika und Krautsalat
+# Cevapcici mit Paprika-Dip und Krautsalat
 id: cevapcici-ajvar
-info: Hausgemachte Röllchen, schnelles Ajvar aus gerösteter Paprika, knackiger Salat.
+info: Hausgemachte Hackröllchen. Der schnelle Dip aus gerösteter Paprika heißt auf dem Balkan Ajvar.
 zeit: 35
 kueche: balkan
 kinder: ja
@@ -737,9 +735,9 @@ wissen: Backpulver und langes Kneten machen das Hack federnd und saftig. Das ist
 tipp: Masse über Nacht kalt stellen, wenn du Zeit hast.
 reste: Halten 2 Tage, gut im Fladenbrot.
 
-# Đuveč-Reis mit Paprika, Erbsen und Feta
+# Gemüsereis mit Paprika, Erbsen und Feta
 id: duvec-reis-feta
-info: Balkanischer Gemüsereis, hier mit mehr Gemüse als Reis und einer Haube aus Feta.
+info: Đuveč vom Balkan, hier mit mehr Gemüse als Reis und einer Haube aus Feta.
 zeit: 45
 aktiv: 15
 kueche: balkan
@@ -772,7 +770,7 @@ wissen: Paprikapulver verbrennt in Sekunden. Sofort mit Flüssigkeit ablöschen,
 tipp: Der Boden darf leicht ansetzen, das gibt Röstaroma.
 reste: Hält 3 Tage, in der Pfanne gebraten fast besser.
 
-# Seelachs im Päckchen mit Fenchel, Tomaten und weißen Bohnen
+# Seelachs im Päckchen mit Fenchel und Tomaten
 id: seelachs-paeckchen-fenchel
 info: Alles gart im eigenen Dampf. Kein Geruch in der Küche, kein Abwasch.
 zeit: 35
@@ -802,7 +800,7 @@ wissen: Im geschlossenen Papier sind es höchstens 100 °C. Magerer Fisch bleibt
 tipp: Fenchel wirklich hauchdünn hobeln, sonst ist er nicht gleichzeitig mit dem Fisch gar.
 reste: Kalt mit Zitrone als Salat, 1 Tag.
 
-# Ofenlachs bei niedriger Hitze mit Kohlrabi-Apfel-Salat
+# Zarter Ofenlachs mit Kohlrabi-Apfel-Salat
 id: ofenlachs-kohlrabi-apfel
 info: Bei niedriger Hitze gegarter Lachs, butterzart, dazu ein knackiger, kalter Salat.
 zeit: 30

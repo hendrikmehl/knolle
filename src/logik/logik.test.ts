@@ -13,7 +13,7 @@ import { besterKauf, portionen, rezeptPreis, summenRechner, warenkorb } from './
 const BASIS = Object.values(KATALOG).filter((p) => p.vorrat === 'basis').map((p) => p.id)
 const profil = (x: Partial<Profil> = {}): Profil => ({
   plz: '10115', ort: 'Berlin', lat: 52.53, lon: 13.38, ketten: ['lidl'], erwachsene: 2, kinder: 0, kindgerecht: false, tage: [0, 1, 2, 3, 4],
-  diaet: 'alles', ziele: [], allergene: [], abneigungen: [], schaerfe: 3, zeit: 0, geraete: ['herd', 'ofen', 'mixer'], kuechen: [], vorrat: BASIS,
+  diaet: 'alles', ziele: [], allergene: [], abneigungen: [], zeit: 0, geraete: ['herd', 'ofen', 'mixer'], kuechen: [], vorrat: BASIS,
   budget: 60, zeitraum: 'woche', guenstig: false, ...x,
 })
 const tage = kochtage('2027-01-04', [0, 1, 2, 3, 4])
@@ -84,11 +84,21 @@ describe('Planer', () => {
       expect(e.summe).toBeLessThanOrEqual(45)
     }
   })
+  it('schlägt Familien mit Kindern nichts Scharfes vor, allen anderen schon', () => {
+    const scharf = REZEPTE.filter((r) => r.scharf)
+    expect(scharf.length).toBeGreaterThan(20)
+    for (const r of scharf) {
+      expect(`${r.titel} ${r.info}`, r.id).toMatch(/scharf/i)
+      expect(hindernisse(r, profil({ kinder: 1, kindgerecht: true }))).toContain('Zu scharf für Kinder')
+      expect(hindernisse(r, profil({ kinder: 1, kindgerecht: false }))).toEqual([])
+      expect(hindernisse(r, profil())).toEqual([])
+    }
+  })
   it('lässt nie ein Allergen, eine Abneigung oder eine falsche Ernährungsform durch', () => {
     const faelle: Partial<Profil>[] = [
       { allergene: ['gluten'] }, { allergene: ['milch', 'ei'] }, { allergene: ['nuesse', 'erdnuss', 'sesam'] }, { allergene: ['sellerie', 'senf'] },
       { diaet: 'vegan' }, { diaet: 'vegetarisch', allergene: ['milch'] }, { diaet: 'pescetarisch', abneigungen: ['pilze', 'aubergine'] },
-      { abneigungen: ['schwein', 'koriander'], zeit: 30 }, { schaerfe: 0, geraete: ['herd'] },
+      { abneigungen: ['schwein', 'koriander'], zeit: 30 }, { geraete: ['herd'] }, { kinder: 2, kindgerecht: true },
     ]
     for (const f of faelle) for (const saat of [1, 2, 3]) {
       const p = profil(f), e = woche(p, { saat })
@@ -217,7 +227,7 @@ describe('Rezepte', () => {
 
 describe('Gericht erfinden', () => {
   // So antwortet Claude: dieselbe Form wie das Beispiel im Auftrag
-  const antwort = (id: string) => { const r = structuredClone(REZEPT[id]); return { titel: r.titel, info: r.info, kueche: r.kueche, zeit: r.zeit, aktiv: r.aktiv, schaerfe: r.schaerfe, kinder: r.kinder, geraete: r.geraete, zutaten: r.zutaten as unknown[], schritte: r.schritte, anrichten: r.anrichten, wissen: r.wissen, tipp: r.tipp, reste: r.reste } }
+  const antwort = (id: string) => { const r = structuredClone(REZEPT[id]); return { titel: r.titel, info: r.info, kueche: r.kueche, zeit: r.zeit, aktiv: r.aktiv, scharf: !!r.scharf, kinder: r.kinder, geraete: r.geraete, zutaten: r.zutaten as unknown[], schritte: r.schritte, anrichten: r.anrichten, wissen: r.wissen, tipp: r.tipp, reste: r.reste } }
   it('rechnet Nährwerte und Allergene selbst und übernimmt ein gutes Rezept', () => {
     const { rezept, fehler } = pruefeErfundenes(antwort('miso-tofu-spitzkohl'), profil())
     expect(fehler).toEqual([])

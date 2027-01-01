@@ -106,4 +106,3 @@ export const ZEITEN: [number, string, string][] = [
   [60, 'Bis 60 Minuten', 'uhr60'],
   [0, 'Zeit ist egal', 'uhrmehr'],
 ]
-export const SCHAERFEN = ['Nicht scharf', 'Mild', 'Mittelscharf', 'Richtig scharf']

@@ -62,8 +62,6 @@ async function einrichten(x, { plz = '10115', kinder = 0, maerkte = ['Lidl', 'RE
   if (bilder) await bild('allergien'); await weiter(x, allergien.length ? 'Weiter' : 'Überspringen')
   for (const a of nicht) await s.getByRole('button', { name: a, exact: true }).click()
   await s.waitForTimeout(250); if (bilder) await bild('abneigungen'); await breit(x); await weiter(x, nicht.length ? 'Weiter' : 'Überspringen')
-  if (bilder) { await bild('schaerfe-1'); await s.getByLabel('Schärfe').fill('2'); await s.waitForTimeout(400); await bild('schaerfe-2') }
-  await weiter(x)
   if (bilder) await bild('zeit'); await weiter(x)
   await s.getByRole('button', { name: /Pürierstab/ }).click(); await s.waitForTimeout(250); if (bilder) await bild('geraete'); await weiter(x)
   if (bilder) { await s.getByRole('button', { name: 'Italienisch' }).click(); await s.waitForTimeout(300); await bild('kuechen') }
@@ -171,7 +169,7 @@ const laeufe = {
   // Die App läuft in Claude: ein nachgestellter Claude antwortet, erst mit Fehlern, dann richtig
   async claude() {
     const x = await neu('claude'), { s, bild } = x, r = REZEPT['miso-tofu-spitzkohl']
-    const gut = { ...Object.fromEntries(['info', 'kueche', 'zeit', 'aktiv', 'schaerfe', 'kinder', 'geraete', 'zutaten', 'schritte', 'anrichten', 'wissen', 'tipp', 'reste'].map((k) => [k, r[k]])), titel: 'Testgericht <b>Miso</b>' }
+    const gut = { ...Object.fromEntries(['info', 'kueche', 'zeit', 'aktiv', 'kinder', 'geraete', 'zutaten', 'schritte', 'anrichten', 'wissen', 'tipp', 'reste'].map((k) => [k, r[k]])), titel: 'Testgericht <b>Miso</b>' }
     await s.addInitScript((antworten) => {
       window.anfragen = []
       window.claude = { use: async (n) => (n === 'sample' ? { json: (text, o) => new Promise((ja, nein) => {
