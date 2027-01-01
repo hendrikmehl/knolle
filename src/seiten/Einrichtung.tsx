@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { Marke, RundTaste, Taste } from '../bausteine/Bausteine'
 import { passende } from '../logik/planer'
-import { useSpeicher } from '../logik/speicher'
+import { OHNE_ORT, useSpeicher } from '../logik/speicher'
 import { FRAGEN } from './fragen/Fragen'
 import { Karte } from './Karte'
 
@@ -15,7 +15,8 @@ export function Einrichtung({ bauen }: { bauen: () => void }) {
 
   const weiter = () => {
     if (letzte) bauen()
-    else if (frage.id === 'plz') setKarte(true)
+    else if (frage.id === 'plz' && profil.ort) setKarte(true)
+    else if (frage.id === 'plz') { setzeProfil(OHNE_ORT); setze({ schritt: i + 1 }) }
     else setze({ schritt: i + 1 })
   }
   if (karte) return <Karte profil={profil} fertig={() => { setKarte(false); setze({ schritt: 1 }) }} />

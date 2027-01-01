@@ -2,6 +2,8 @@
 
 Wochenplan, Einkaufsliste und Kochmodus für deutsche Supermärkte. Postleitzahl, Märkte und Geschmack eingeben, Budget festlegen, fertig ist die Woche.
 
+Mittag- und Abendessen werden getrennt geplant, jede Mahlzeit mit eigenen Tagen (`src/logik/mahl.ts`). Postleitzahl und Märkte darf man überspringen, dann rechnet Knolle mit Durchschnittspreisen.
+
 Knolle ist eine Web-App ohne Server und ohne Konto. Alle Daten stecken in der App, alle Eingaben bleiben auf dem Gerät.
 
 ## Starten

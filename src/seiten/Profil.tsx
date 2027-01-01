@@ -5,7 +5,8 @@ import { TAGE_KURZ } from '../logik/datum'
 import { KETTE } from '../logik/ketten'
 import { mehrzahl } from '../logik/format'
 import { passende } from '../logik/planer'
-import { allesLoeschen, useSpeicher } from '../logik/speicher'
+import { MAHLNAME, mahle, tageFuer } from '../logik/mahl'
+import { OHNE_ORT, allesLoeschen, useSpeicher } from '../logik/speicher'
 import type { Profil } from '../logik/typen'
 import { gehe, melde, useWeg, zurueck } from '../logik/weg'
 import { FRAGE } from './fragen/Fragen'
@@ -17,10 +18,10 @@ export function ProfilSeite() {
   const p = useSpeicher((s) => s.profil)
   const gruppen: [string, [string, string, string, string][]][] = [
     ['Haushalt & Einkauf', [
-      ['plz', 'pin', 'Wohnort', `${p.plz} ${p.ort}`],
-      ['maerkte', 'store', 'Supermärkte', p.ketten.map((k) => KETTE[k].name).join(', ')],
+      ['plz', 'pin', 'Wohnort', p.ort ? `${p.plz} ${p.ort}` : 'Nicht angegeben'],
+      ['maerkte', 'store', 'Supermärkte', p.ketten.map((k) => KETTE[k].name).join(', ') || 'Egal, mit Durchschnittspreisen'],
       ['personen', 'house', 'Personen', `${p.erwachsene} Erw.${p.kinder ? `, ${mehrzahl(p.kinder, 'Kind', 'Kinder')}` : ''}`],
-      ['tage', 'calendar', 'Kochtage', p.tage.length === 7 ? 'Jeden Tag' : p.tage.map((t) => TAGE_KURZ[t]).join(', ')],
+      ['tage', 'calendar', 'Mahlzeiten', mahle(p).map((m) => `${MAHLNAME[m]}: ${tageFuer(p, m).length === 7 ? 'täglich' : tageFuer(p, m).map((t) => TAGE_KURZ[t]).join(', ')}`).join(' · ')],
       ['budget', 'money', 'Budget', `${p.budget} € ${p.zeitraum === 'monat' ? 'für vier Wochen' : 'pro Woche'}`],
       ['vorrat', 'basket', 'Vorrat', mehrzahl(p.vorrat.length, 'Zutat', 'Zutaten')],
     ]],
@@ -64,8 +65,8 @@ export function FrageSeite({ id }: { id: string }) {
   const [entwurf, setEntwurf] = useState<Profil>(profil)
   const auswahl = useMemo(() => passende(entwurf).length, [entwurf]), hinweis = useMemo(() => zielHinweis(entwurf), [entwurf]), gueltig = (frage.gueltig?.(entwurf) ?? true) && auswahl > 0
   const sichern = () => {
-    const neu = { ...entwurf }
-    if (id === 'plz' && neu.plz !== profil.plz) melde('Gespeichert. Schau, ob deine Märkte noch stimmen.')
+    const neu = { ...entwurf, ...(!entwurf.ort && OHNE_ORT) }
+    if (id === 'plz' && neu.ort && neu.plz !== profil.plz) melde('Gespeichert. Schau, ob deine Märkte noch stimmen.')
     else if (plan && ['ziele', 'diaet', 'zeit', 'kuechen', 'geraete', 'tage', 'abneigungen', 'allergien', 'personen'].includes(id)) melde('Gespeichert', () => window.dispatchEvent(new Event('knolle-bauen')), 'Neu planen')
     else melde('Gespeichert')
     setzeProfil(neu)

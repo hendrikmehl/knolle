@@ -1,4 +1,5 @@
 import { create } from 'zustand'
+import type { Platz } from './typen'
 
 export type Reiter = 'plan' | 'einkauf' | 'rezepte' | 'profil'
 export interface Menuepunkt {
@@ -12,13 +13,13 @@ export interface Menuepunkt {
   tief?: number
 }
 export type Seite =
-  | { art: 'rezept'; id: string; datum?: string }
-  | { art: 'kochen'; id: string; datum?: string; portionen: number }
+  | { art: 'rezept'; id: string; platz?: Platz }
+  | { art: 'kochen'; id: string; platz?: Platz; portionen: number }
   | { art: 'frage'; id: string }
   | { art: 'quellen' }
-  | { art: 'erfinden'; datum?: string; vorlage?: string }
-  | { art: 'tauschen'; datum: string }
-  | { art: 'verschieben'; datum: string }
+  | { art: 'erfinden'; platz?: Platz; vorlage?: string }
+  | { art: 'tauschen'; platz: Platz }
+  | { art: 'verschieben'; platz: Platz }
   | { art: 'einplanen'; id: string }
   | { art: 'posten'; id: string; start: string }
   | { art: 'artikel' }

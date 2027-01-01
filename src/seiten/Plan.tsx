@@ -4,10 +4,11 @@ import { REZEPT } from '../logik/daten'
 import { TAGE_KURZ, heute, kurzDatum, plusTage, tagImMonat, wochentag } from '../logik/datum'
 import { euro, mehrzahl } from '../logik/format'
 import { auswahl, bilanz, zielText } from '../logik/planer'
+import { MAHLNAME, mahlText, mahle, platz, platzVon, tageFuer } from '../logik/mahl'
 import { planeNeu, unpassend, useSpeicher, useWochen, wochenStart, type Woche } from '../logik/speicher'
 import { gehe, melde, zeigeReiter } from '../logik/weg'
 import { portionen } from '../logik/warenkorb'
-import type { Profil } from '../logik/typen'
+import type { Mahl, Profil } from '../logik/typen'
 
 export const wochenName = (start: string, aktuell: string) =>
   start === aktuell ? 'Diese Woche' : start === plusTage(aktuell, 7) ? 'Nächste Woche' : start < aktuell ? 'Vergangene Woche' : `Ab ${kurzDatum(start)}`
@@ -73,20 +74,28 @@ export function PlanSeite() {
   }
   const zeilen = (w: Woche) => {
     const tage = Array.from({ length: 7 }, (_, i) => plusTage(w.start, i)).filter((t) => t >= jetzt || w.essen.some((e) => e.datum === t))
+    const beide = profil.mittag.length > 0 || w.essen.some((e) => e.mahl === 'mittag')
+    const leer = (t: string, m: Mahl) => <button key={m} type="button" onClick={() => gehe({ art: 'tauschen', platz: platz(t, m) })}><Zeichen name="plus" groesse={19} dicke={2.6} />{MAHLNAME[m]}</button>
     return (
       <div className="kasten gerichte">
-        {tage.map((t) => {
-          const e = w.essen.find((x) => x.datum === t), tag = <span className={`tag ${t === jetzt ? 'jetzt' : ''}`}>{t === jetzt ? 'Heute' : TAGE_KURZ[wochentag(t)]}<b>{tagImMonat(t)}</b></span>
-          return e ? (
-            <div key={t} className={`gericht-reihe ${e.gekocht || t < jetzt ? 'vorbei' : ''}`}>
-              <button type="button" className="gericht" onClick={() => gehe({ art: 'rezept', id: e.rezept, datum: t })}>
-                {tag}<RezeptTeller r={REZEPT[e.rezept]} /><span className="gericht-text"><b lang="de">{REZEPT[e.rezept].titel}</b><small>{e.gekocht ? 'Gekocht' : unter(e.rezept)}</small></span>
-              </button>
-              {t >= jetzt && !e.gekocht && <button type="button" className="tauschknopf" aria-label={`${REZEPT[e.rezept].titel} tauschen`} onClick={() => gehe({ art: 'tauschen', datum: t })}><Zeichen name="tausch" groesse={20} /></button>}
-            </div>
-          ) : (
-            <button key={t} type="button" className="gericht leer" onClick={() => gehe({ art: 'tauschen', datum: t })}>{tag}<Zeichen name="plus" groesse={19} dicke={2.6} />Abendessen</button>
-          )
+        {tage.flatMap((t) => {
+          const da = w.essen.filter((e) => e.datum === t)
+          // An freien Tagen kann man jede Mahlzeit ergänzen, sonst nur, was laut Profil fehlt
+          const fehlt = t < jetzt ? [] : mahle(profil).filter((m) => !da.some((e) => e.mahl === m) && (!da.length || tageFuer(profil, m).includes(wochentag(t))))
+          const tag = <span className={`tag ${t === jetzt ? 'jetzt' : ''}`}>{t === jetzt ? 'Heute' : TAGE_KURZ[wochentag(t)]}<b>{tagImMonat(t)}</b></span>
+          if (!da.length) return [<div key={t} className="gericht leer">{tag}{fehlt.map((m) => leer(t, m))}</div>]
+          // Das Datum steht nur an der ersten Mahlzeit des Tages
+          return (['mittag', 'abend'] as const).filter((m) => da.some((e) => e.mahl === m) || fehlt.includes(m)).map((m, i) => {
+            const e = da.find((x) => x.mahl === m), links = i ? <span className="tag" /> : tag
+            return e ? (
+              <div key={platzVon(e)} className={`gericht-reihe ${i ? 'folgt' : ''} ${e.gekocht || t < jetzt ? 'vorbei' : ''}`}>
+                <button type="button" className="gericht" onClick={() => gehe({ art: 'rezept', id: e.rezept, platz: platzVon(e) })}>
+                  {links}<RezeptTeller r={REZEPT[e.rezept]} /><span className="gericht-text">{beide && <small className="mahl">{MAHLNAME[m]}</small>}<b lang="de">{REZEPT[e.rezept].titel}</b><small>{e.gekocht ? 'Gekocht' : unter(e.rezept)}</small></span>
+                </button>
+                {t >= jetzt && !e.gekocht && <button type="button" className="tauschknopf" aria-label={`${REZEPT[e.rezept].titel} tauschen`} onClick={() => gehe({ art: 'tauschen', platz: platzVon(e) })}><Zeichen name="tausch" groesse={20} /></button>}
+              </div>
+            ) : <div key={platz(t, m)} className={`gericht leer ${i ? 'folgt' : ''}`}>{links}{leer(t, m)}</div>
+          })
         })}
       </div>
     )
@@ -100,14 +109,14 @@ export function PlanSeite() {
           <button type="button" onClick={() => { for (const s of new Set(falsch.map((e) => wochenStart(plan, e.datum)))) planeNeu(s, (e) => !unpassend(e, useSpeicher.getState().profil)); melde('Ersetzt') }}>Ersetzen</button></div>
       )}
       {gezeigt.every((w) => !w.essen.length) ? (
-        <div className="leerstand"><Icon name="topf" groesse={74} /><h2>Hier ist noch nichts geplant</h2><p>Soll Knolle {mehrzahl(profil.tage.length, 'Abendessen', 'Abendessen')} vorschlagen?</p><Taste onClick={() => planen(wahl === 'alle' ? aktuell : wahl)}>Woche planen</Taste><div className="abstand" />{wahl !== 'alle' && gezeigt[0] && zeilen(gezeigt[0])}</div>
+        <div className="leerstand"><Icon name="topf" groesse={74} /><h2>Hier ist noch nichts geplant</h2><p>Soll Knolle {mahlText(profil.mittag.length, profil.tage.length)} vorschlagen?</p><Taste onClick={() => planen(wahl === 'alle' ? aktuell : wahl)}>Woche planen</Taste><div className="abstand" />{wahl !== 'alle' && gezeigt[0] && zeilen(gezeigt[0])}</div>
       ) : (
         <>
           {gezeigt.map((w) => <div key={w.start}>{wahl === 'alle' && <h2 className="wochentitel">{wochenName(w.start, aktuell)}<small>{euro(w.korb.summe)}</small></h2>}{zeilen(w)}</div>)}
           <div className="abstand" />
           <BudgetKarte wochen={gezeigt} rechts={`${artikel} Artikel`} onClick={() => zeigeReiter('einkauf')} />
           <div className="kasten"><b>Im Schnitt pro Portion</b><Bilanz wochen={gezeigt} />{hinweis && <p className="leise klein" style={{ marginTop: 12 }}>{hinweis}</p>}</div>
-          <p className="fussnote">Für {mehrzahl(n, 'Portion', 'Portionen')} pro Abend. Preise sind Schätzungen, Nährwerte Richtwerte.</p>
+          <p className="fussnote">Für {mehrzahl(n, 'Portion', 'Portionen')} pro {profil.mittag.length ? 'Mahlzeit' : 'Abend'}. Preise sind Schätzungen, Nährwerte Richtwerte.</p>
         </>
       )}
     </Rollseite>

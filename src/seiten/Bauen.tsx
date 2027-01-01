@@ -2,7 +2,8 @@ import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { Icon, Marke, RezeptTeller, RollZahl, Taste, Zeichen } from '../bausteine/Bausteine'
 import { ABNEIGUNGEN, ALLERGENE, KATALOG, REZEPT, REZEPTE } from '../logik/daten'
 import { euro, euro0, mehrzahl } from '../logik/format'
-import { KETTE } from '../logik/ketten'
+import { KETTE, OHNE_MARKT } from '../logik/ketten'
+import { mahlText } from '../logik/mahl'
 import { passende } from '../logik/planer'
 import { entwerfePlan, hauptmarkt, rechneWochen, useSpeicher } from '../logik/speicher'
 import type { Plan } from '../logik/typen'
@@ -46,7 +47,8 @@ export function Bauen({ fertig, budgetAendern, abbrechen }: { fertig: () => void
   if (abbruch) return (
     <div className="bauen"><Marke /><div className="bauen-text"><h1>Kein Gericht passt zu allen Angaben</h1><p>Lockere zum Beispiel Kochzeit, Geräte oder Abneigungen. An Allergien rütteln wir nicht.</p></div><div style={{ flex: 1 }} /><Taste onClick={abbrechen}>Angaben ändern</Taste></div>
   )
-  const n = plan?.essen.length ?? profil.tage.length * (profil.zeitraum === 'monat' ? 4 : 1)
+  const wochen = profil.zeitraum === 'monat' ? 4 : 1, mittags = plan ? plan.essen.filter((e) => e.mahl === 'mittag').length : profil.mittag.length * wochen
+  const was = mahlText(mittags, plan ? plan.essen.length - mittags : profil.tage.length * wochen)
   const diff = zahlen ? Math.round((profil.budget - zahlen.summe) * 100) / 100 : 0
   const schaut = (laenge: number, tempo = 1) => Math.min(laenge - 1, Math.floor(takt / tempo))
   const weg = [...ALLERGENE.filter(([id]) => profil.allergene.includes(id)), ...ABNEIGUNGEN.filter(([id]) => profil.abneigungen.includes(id))].map((x) => x[2])
@@ -55,7 +57,7 @@ export function Bauen({ fertig, budgetAendern, abbrechen }: { fertig: () => void
   if (phase === 0) {
     const gut = ['pasta', 'broccoli', 'tomato', 'rice', 'cheese', 'potato'].slice(0, Math.max(3, 7 - weg.length))
     const dinge = [...new Set(weg)].slice(0, 4).map((icon) => ({ icon, nein: true })).concat(gut.map((icon) => ({ icon, nein: false }))).slice(0, 7)
-    titel = `Wir planen für ${profil.erwachsene + profil.kinder}`; unter = `${n} Abendessen · ${profil.budget} € Budget`
+    titel = `Wir planen für ${profil.erwachsene + profil.kinder}`; unter = `${was} · ${profil.budget} € Budget`
     innen = <div style={{ width: '100%', height: '100%', position: 'relative' }}>{dinge.map((d, i) => {
       const w = (i / dinge.length) * 2 * Math.PI - 1.2
       return <span key={d.icon} className="schwebe" style={{ left: `calc(${50 + 32 * Math.cos(w)}% - 21px)`, top: `calc(${50 + 32 * Math.sin(w)}% - 21px)`, animationDelay: `${i * 0.14}s` }}><span className={d.nein ? 'verboten' : ''}><Icon name={d.icon} groesse={d.nein ? 34 : 42} /></span></span>
@@ -66,7 +68,7 @@ export function Bauen({ fertig, budgetAendern, abbrechen }: { fertig: () => void
     innen = <div key={id} className="fotokreis"><RezeptTeller r={REZEPT[id]} /></div>
   } else if (phase === 2 && zahlen) {
     const p = zahlen.posten[schaut(Math.min(zahlen.posten.length, 5))]
-    titel = 'Preise werden geschätzt'; unter = `Preisniveau ${KETTE[hauptmarkt(profil)].name}`
+    titel = 'Preise werden geschätzt'; unter = hauptmarkt(profil) === OHNE_MARKT ? 'Durchschnitt der Supermärkte' : `Preisniveau ${KETTE[hauptmarkt(profil)].name}`
     innen = p && <div key={p.id}><Icon name={KATALOG[p.id].icon} groesse={64} /><div style={{ fontSize: 34, fontWeight: 750, letterSpacing: '-.03em' }}><RollZahl wert={euro(p.preis)} /></div><small className="leise">{KATALOG[p.id].name.split(',')[0]}</small></div>
   } else if (phase === 3 && zahlen) {
     titel = 'Blick in deinen Vorrat'; unter = `${mehrzahl(zahlen.daheim.length, 'Zutat', 'Zutaten')} schon zu Hause`
@@ -78,7 +80,7 @@ export function Bauen({ fertig, budgetAendern, abbrechen }: { fertig: () => void
   } else if (zahlen) {
     const ende = phase >= PHASEN.length, teil = ende ? 1 : Math.min(1, (takt + 1) / 6)
     titel = ende ? (diff >= 0 ? `${euro(diff)} unter Budget` : `${euro(-diff)} über Budget`) : 'Alles zusammengerechnet'
-    unter = ende ? (diff >= 0 ? `${n} Abendessen sind geplant` : 'Günstiger geht es mit deinen Angaben kaum.') : `${n} Abendessen für ${profil.erwachsene + profil.kinder}`
+    unter = ende ? (diff >= 0 ? `${was} ${plan?.essen.length === 1 ? 'ist' : 'sind'} geplant` : 'Günstiger geht es mit deinen Angaben kaum.') : `${was} für ${profil.erwachsene + profil.kinder}`
     innen = <div><small className="leise">Geschätzt</small><div className="ring-summe" style={{ color: ende ? (diff >= 0 ? 'var(--gruen)' : 'var(--gelb)') : undefined }}><RollZahl schnell={!ende} wert={euro0(zahlen.summe * teil)} /></div><span className="leise">von {profil.budget} €</span></div>
   }
   const ende = phase >= PHASEN.length && !!zahlen

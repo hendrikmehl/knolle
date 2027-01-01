@@ -1,7 +1,8 @@
 import { ALLERGEN_NAME, KATALOG, KUECHEN, REZEPT, REZEPTE } from './daten'
 import { KETTE } from './ketten'
 import { portionen, summenRechner, warenkorb, type KorbOptionen } from './warenkorb'
-import type { Abendessen, Profil, Rezept, Ziel } from './typen'
+import { mahlVon, proWoche, tagVon } from './mahl'
+import type { Essen, Platz, Profil, Rezept, Ziel } from './typen'
 
 const RANG = { alles: 0, pescetarisch: 1, vegetarisch: 2, vegan: 3 }
 
@@ -40,7 +41,7 @@ const GENUG = 12
 
 export interface Auswahl { rezepte: Rezept[]; stufe: number; /** schafft auch die lockerste Stufe nicht genug */ knapp: boolean }
 /** Alle Gerichte, die zu Angaben und Zielen passen, in der strengsten Stufe mit genug Auswahl. */
-export function auswahl(p: Profil, monat?: number, genug = GENUG): Auswahl {
+export function auswahl(p: Profil, monat?: number, genug = Math.max(GENUG, proWoche(p) + 3)): Auswahl {
   const gut = passende(p).filter((r) => !monat || !r.saison || r.saison.includes(monat))
   if (!p.ziele.length) return { rezepte: gut, stufe: 0, knapp: familien(gut) < 5 }
   let letzte: Rezept[] = []
@@ -59,6 +60,7 @@ export const kuecheVon = (r: Rezept) => KUECHEN_VON[r.kueche]
 const DISCOUNTER = ['lidl', 'aldi-sued', 'aldi-nord', 'penny', 'netto', 'norma']
 /** Zutaten, die es in den gewählten Märkten vermutlich nicht gibt */
 export const schwerZuFinden = (r: Rezept, p: Profil) =>
+  // ohne gewählten Markt gehen wir lieber davon aus, dass es einer mit kleinem Sortiment ist
   p.ketten.filter((k) => KETTE[k]).every((k) => DISCOUNTER.includes(k)) ? r.zutaten.filter((z) => KATALOG[z.id].selten).length : 0
 
 /** Wie gut trifft ein Rezept den Geschmack? */
@@ -109,8 +111,8 @@ export function abwechslung(rs: Rezept[], p: Profil): number {
   for (const r of rs) beilagen.set(r.saettigung, (beilagen.get(r.saettigung) ?? 0) + 1)
   for (const [art, n] of beilagen) s -= (art === 'huelsen' ? 0.45 : 1.1) * (n - 1) ** 1.8
   const n = rs.length, rot = rs.filter(istRot).length, fisch = rs.filter(istFisch).length
-  if (p.diaet === 'alles') s -= 1.6 * Math.max(0, rot - (n >= 6 ? 2 : 1)) ** 1.5
-  if (p.diaet === 'alles' || p.diaet === 'pescetarisch') s -= 1.5 * Math.max(0, fisch - 2) + (n >= 4 && !fisch ? 1.5 : 0)
+  if (p.diaet === 'alles') s -= 1.6 * Math.max(0, rot - (n >= 10 ? 3 : n >= 6 ? 2 : 1)) ** 1.5
+  if (p.diaet === 'alles' || p.diaet === 'pescetarisch') s -= 1.5 * Math.max(0, fisch - (n >= 10 ? 3 : 2)) + (n >= 4 && !fisch ? 1.5 : 0)
   if (n >= 4 && !rs.some(mitHuelsen)) s -= 1.5
   return s
 }
@@ -124,8 +126,8 @@ export function bilanz(rs: Rezept[]) {
 export interface WochenAuftrag {
   profil: Profil
   kette: string
-  /** Tage, die belegt werden sollen */
-  tage: string[]
+  /** Mahlzeiten, die belegt werden sollen, der Reihe nach */
+  plaetze: Platz[]
   budget: number
   saat: number
   favoriten?: ReadonlySet<string>
@@ -135,18 +137,18 @@ export interface WochenAuftrag {
   fest?: string[]
   reste?: Record<string, number>
 }
-export interface WochenErgebnis { essen: Abendessen[]; summe: number; reste: Record<string, number> }
+export interface WochenErgebnis { essen: Essen[]; summe: number; reste: Record<string, number> }
 
 const monatVon = (tag?: string) => (tag ? Number(tag.slice(5, 7)) : undefined)
 
 /** Sucht die Gerichte einer Woche: erst Ziele, dann Geschmack und Ausgewogenheit, immer mit Blick auf den echten Packungspreis. */
 export function planeWoche(a: WochenAuftrag): WochenErgebnis | null {
-  const { profil, tage, budget } = a
+  const { profil, plaetze, budget } = a
   const fest = (a.fest ?? []).map((id) => REZEPT[id]).filter(Boolean)
   const korb: KorbOptionen = { portionen: portionen(profil), kette: a.kette, vorrat: new Set(profil.vorrat), reste: a.reste }
   const fertig = (ids: string[]) => warenkorb([...fest.map((r) => r.id), ...ids], korb)
-  if (!tage.length) { const w = fertig([]); return { essen: [], summe: w.summe, reste: w.reste } }
-  const moeglich = auswahl(profil, monatVon(tage[0])).rezepte
+  if (!plaetze.length) { const w = fertig([]); return { essen: [], summe: w.summe, reste: w.reste } }
+  const moeglich = auswahl(profil, monatVon(plaetze[0])).rezepte
   if (!moeglich.length) return null
 
   const wuerfel = zufall(a.saat)
@@ -182,8 +184,8 @@ export function planeWoche(a: WochenAuftrag): WochenErgebnis | null {
     }
     const sortiert = [...kandidaten].sort((x, y) => wert.get(y.id)! - wert.get(x.id)!)
     for (let runde = 0; runde < runden; runde++) {
-      const spitze = sortiert.slice(0, Math.max(tage.length * 5, 20))
-      let jetzt = tage.map(() => spitze[Math.floor(wuerfel() * spitze.length)])
+      const spitze = sortiert.slice(0, Math.max(plaetze.length * 5, 20))
+      let jetzt = plaetze.map(() => spitze[Math.floor(wuerfel() * spitze.length)])
       let n = note(jetzt)
       for (let i = 0; i < schritte; i++) {
         const neu = [...jetzt]
@@ -203,7 +205,15 @@ export function planeWoche(a: WochenAuftrag): WochenErgebnis | null {
     const sparsam = suche(12, 10, 150, true), s = fertig(sparsam.map((r) => r.id))
     if (s.summe < ergebnis.summe) { wahl = sparsam; ergebnis = s }
   }
-  return { essen: reihenfolge(wahl, tage).map((r, i) => ({ datum: tage[i], rezept: r.id })), summe: ergebnis.summe, reste: ergebnis.reste }
+  return { essen: verteile(wahl, plaetze).map((r, i) => ({ datum: tagVon(plaetze[i]), mahl: mahlVon(plaetze[i]), rezept: r.id })), summe: ergebnis.summe, reste: ergebnis.reste }
+}
+
+/** Mittags muss es schneller gehen: Dort landen die Gerichte mit der kürzesten Kochzeit, der Rest abends. */
+function verteile(rs: Rezept[], plaetze: Platz[]): Rezept[] {
+  const nachTempo = [...rs].sort((a, b) => a.zeit - b.zeit), istMittag = plaetze.map((p) => mahlVon(p) === 'mittag'), n = istMittag.filter(Boolean).length
+  const tageVon = (mittag: boolean) => plaetze.filter((_, i) => istMittag[i] === mittag).map(tagVon)
+  const mittags = reihenfolge(nachTempo.slice(0, n), tageVon(true)), abends = reihenfolge(nachTempo.slice(n), tageVon(false))
+  return istMittag.map((m) => (m ? mittags : abends).shift()!)
 }
 
 /** Frisches zuerst kochen, nicht zweimal hintereinander dieselbe Beilage, Langes lieber am Wochenende. */
@@ -222,7 +232,7 @@ function reihenfolge(rs: Rezept[], tage: string[]): Rezept[] {
   return folge
 }
 
-/** Alternativen für einen Abend, mit Preisunterschied für die ganze Woche. Je Gericht nur die passendste Version. */
+/** Alternativen für eine Mahlzeit, mit Preisunterschied für die ganze Woche. Je Gericht nur die passendste Version. */
 export function alternativen(o: { profil: Profil; kette: string; andere: string[]; bisher?: string; favoriten: ReadonlySet<string>; meiden: ReadonlySet<string>; reste?: Record<string, number>; monat?: number }) {
   const korb: KorbOptionen = { portionen: portionen(o.profil), kette: o.kette, vorrat: new Set(o.profil.vorrat), reste: o.reste }
   const jetzt = warenkorb(o.bisher ? [...o.andere, o.bisher] : o.andere, korb).summe

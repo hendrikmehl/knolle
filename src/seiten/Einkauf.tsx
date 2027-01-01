@@ -3,7 +3,7 @@ import { Icon, Kaestchen, KettenKachel, Mehr, RundTaste, Rollseite, Segment, Tas
 import { ABTEILUNGEN, KATALOG } from '../logik/daten'
 import { TAGE_KURZ, tageZwischen, wochentag } from '../logik/datum'
 import { euro, menge } from '../logik/format'
-import { KETTE, markeIn } from '../logik/ketten'
+import { KETTE, OHNE_MARKT, beiMarkt, markeIn } from '../logik/ketten'
 import { hauptmarkt, rechneWochen, schalteHaken, setzeHabIch, useSpeicher, type Woche } from '../logik/speicher'
 import type { Posten } from '../logik/typen'
 import { gehe, melde } from '../logik/weg'
@@ -20,7 +20,7 @@ const spaet = (w: Woche, p: Posten) => {
 }
 
 function alsText(wochen: Woche[], kette: string, haken: Record<string, boolean>, eigene: { text: string; erledigt: boolean }[]) {
-  const zeilen: string[] = [`Einkaufsliste ${KETTE[kette].name}`]
+  const zeilen: string[] = [kette === OHNE_MARKT ? 'Einkaufsliste' : `Einkaufsliste ${KETTE[kette].name}`]
   for (const w of wochen) for (const [abt, name] of ABTEILUNGEN) {
     const p = w.korb.posten.filter((x) => KATALOG[x.id].abteilung === abt && !haken[`${w.start}:${x.id}`])
     if (p.length) zeilen.push('', name, ...p.map((x) => `- ${KATALOG[x.id].name}: ${packungText(x)}`))
@@ -119,7 +119,7 @@ export function EinkaufSeite() {
         </section>
       )}
       {posten.some((x) => spaet(x.w, x.p)) && <p className="fussnote">Fleisch mit „erst für …“ frierst du am besten ein oder kaufst es später.</p>}
-      {posten.length > 0 && <p className="fussnote">Schätzpreise für Eigenmarken bei {KETTE[markt].name}. Angebote und Preise vor Ort können abweichen.</p>}
+      {posten.length > 0 && <p className="fussnote">Schätzpreise für Eigenmarken {beiMarkt(markt)}. Angebote und Preise vor Ort können abweichen.</p>}
     </Rollseite>
   )
 }

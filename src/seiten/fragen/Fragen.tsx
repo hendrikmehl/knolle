@@ -1,12 +1,13 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { ABNEIGUNGEN, ALLERGENE, DIAETEN, GERAETE, KATALOG, KUECHEN, ZEITEN, ZIELE } from '../../logik/daten'
-import { TAGE, TAGE_KURZ, heute, kochtage } from '../../logik/datum'
-import { euro } from '../../logik/format'
+import { TAGE, TAGE_KURZ, heute } from '../../logik/datum'
+import { euro, mehrzahl } from '../../logik/format'
 import { findePlz, laedenBei, vorladen, type Laden } from '../../logik/geo'
-import { KETTE, KETTEN } from '../../logik/ketten'
+import { KETTE, KETTEN, beiMarkt } from '../../logik/ketten'
+import { MAHLNAME, kochplaetze, mahlText, proWoche } from '../../logik/mahl'
 import { ZIELWERTE, planeWoche } from '../../logik/planer'
 import { GRUNDVORRAT, hauptmarkt } from '../../logik/speicher'
-import type { Profil } from '../../logik/typen'
+import type { Mahl, Profil } from '../../logik/typen'
 import { portionen } from '../../logik/warenkorb'
 import { Icon, Kaestchen, KettenKachel, RollZahl, Schalter, Schieber, Teller, Zeichen } from '../../bausteine/Bausteine'
 
@@ -42,7 +43,7 @@ function Plz({ p, setze }: { p: Profil; setze: Setze }) {
       if (plz.current !== neu) return
       if (t) setze({ plz: neu, ort: t.ort, lat: t.lat, lon: t.lon })
       else setFalsch('Diese Postleitzahl gibt es nicht. Tippst du sie noch mal?')
-    } catch { setFalsch('Die Ortsdaten laden gerade nicht. Prüf deine Verbindung und tipp die letzte Ziffer neu.') }
+    } catch { setFalsch('Die Ortsdaten laden gerade nicht. Lösch eine Ziffer und versuch es noch mal oder überspring die Frage.') }
   }
   const aktuell = useRef(tippe)
   aktuell.current = tippe
@@ -73,6 +74,7 @@ function Maerkte({ p, setze }: { p: Profil; setze: Setze }) {
   const [fehler, setFehler] = useState(false)
   const [alle, setAlle] = useState(false)
   useEffect(() => {
+    if (!p.ort) { setLaeden([]); return } // ohne Postleitzahl gibt es keine Märkte in der Nähe, dafür gleich alle zur Auswahl
     let weg = false
     laedenBei(p).then((x) => !weg && setLaeden(x.laeden)).catch(() => !weg && setFehler(true))
     return () => { weg = true }
@@ -96,10 +98,11 @@ function Maerkte({ p, setze }: { p: Profil; setze: Setze }) {
       {fehler && <p className="warnung">Die Marktdaten laden gerade nicht. Wähl deine Märkte einfach selbst aus.</p>}
       <div className="kacheln">
         {gezeigt.map(kachel)}
-        {alle || fehler ? andere.map((k) => kachel(k.id)) : (
+        {alle || fehler || !p.ort ? andere.map((k) => kachel(k.id)) : (
           <button type="button" className="kachel" onClick={() => setAlle(true)}><Icon name="store" groesse={42} /><span>Anderer Markt</span></button>
         )}
       </div>
+      {!p.ketten.length && <p className="fussnote">Ohne Auswahl rechnet Knolle mit Durchschnittspreisen.</p>}
       {p.ketten.length > 1 && <p className="fussnote">{KETTE[p.ketten[0]].name} ist dein Hauptmarkt. In der Einkaufsliste kannst du die Märkte vergleichen und wechseln.</p>}
     </>
   )
@@ -128,6 +131,21 @@ const Liste = <T extends string | number>({ punkte, an, mehrere, onWahl }: { pun
     ))}
   </div>
 )
+
+// ---------------------------------------------------------------- Mahlzeiten
+/** Eine Mahlzeit an- oder ausschalten und ihre Tage wählen */
+function Mahlzeit({ mahl, icon, tage, onChange }: { mahl: Mahl; icon: string; tage: number[]; onChange: (x: number[]) => void }) {
+  const [an, setAn] = useState(tage.length > 0), gemerkt = useRef(tage.length ? tage : [0, 1, 2, 3, 4])
+  const waehle = (neu: number[]) => { if (neu.length) gemerkt.current = neu; onChange(neu) }
+  const name = MAHLNAME[mahl]
+  return (
+    <section className={`kasten ${an ? 'an' : ''}`} aria-label={name}>
+      <div><Icon name={icon} groesse={36} /><span>{name}<small>{!an ? 'Nicht planen' : tage.length ? `An ${mehrzahl(tage.length, 'Tag', 'Tagen')}` : 'Wähl mindestens einen Tag'}</small></span>
+        <Schalter text={name} an={an} onChange={(x) => { setAn(x); onChange(x ? gemerkt.current : []) }} /></div>
+      {an && <div className="tage">{TAGE_KURZ.map((t, i) => <button key={t} type="button" aria-label={`${name} am ${TAGE[i]}`} aria-pressed={tage.includes(i)} className={tage.includes(i) ? 'an' : ''} onClick={() => waehle(um(tage, i).sort())}>{t}<Kaestchen an={tage.includes(i)} /></button>)}</div>}
+    </section>
+  )
+}
 
 // ---------------------------------------------------------------- Vorrat
 const VORRAT = Object.values(KATALOG).filter((p) => p.vorrat).sort((a, b) => (a.vorrat === b.vorrat ? 0 : a.vorrat === 'basis' ? -1 : 1))
@@ -159,21 +177,21 @@ function Vorrat({ p, setze }: { p: Profil; setze: Setze }) {
 
 // ---------------------------------------------------------------- Budget
 export const budgetRahmen = (p: Profil) => {
-  // Gemessen an echten Wochenplänen: ein Sockel pro Abend (ganze Packungen) plus der Anteil je Portion
-  const n = portionen(p), f = p.tage.length * (p.zeitraum === 'monat' ? 3.6 : 1) * ((KETTE[hauptmarkt(p)]?.faktor[0] ?? 1) + (KETTE[hauptmarkt(p)]?.faktor[1] ?? 1)) / 2
+  // Gemessen an echten Wochenplänen: ein Sockel pro Gericht (ganze Packungen) plus der Anteil je Portion
+  const n = portionen(p), f = proWoche(p) * (p.zeitraum === 'monat' ? 3.6 : 1) * ((KETTE[hauptmarkt(p)]?.faktor[0] ?? 1) + (KETTE[hauptmarkt(p)]?.faktor[1] ?? 1)) / 2
   return { min: Math.max(5, Math.round(f * (3 + 1.3 * n))), max: Math.max(30, Math.round((f * (13 + 3.5 * n)) / 5) * 5), vorschlag: Math.round(f * (7.5 + 1.8 * n)) }
 }
 function Budget({ p, setze }: { p: Profil; setze: Setze }) {
-  const { min, max, vorschlag } = budgetRahmen(p), n = p.tage.length * (p.zeitraum === 'monat' ? 4 : 1)
+  const { min, max, vorschlag } = budgetRahmen(p), n = proWoche(p) * (p.zeitraum === 'monat' ? 4 : 1)
   const [wuerfelt, setWuerfelt] = useState(false)
   const uhr = useRef(0)
   useEffect(() => { if (!p.budget || p.budget < min || p.budget > max) setze({ budget: vorschlag }) }, [min, max])
   useEffect(() => () => clearInterval(uhr.current), [])
-  // Was kosten diese Abende mindestens? Echt gerechnet, damit das Budget realistisch ist.
+  // Was kosten diese Gerichte mindestens? Echt gerechnet, damit das Budget realistisch ist.
   const ab = useMemo(() => {
-    const e = planeWoche({ profil: { ...p, guenstig: true }, kette: hauptmarkt(p), tage: kochtage(heute(), p.tage), budget: 0, saat: 7 })
+    const e = planeWoche({ profil: { ...p, guenstig: true }, kette: hauptmarkt(p), plaetze: kochplaetze(heute(), p), budget: 0, saat: 7 })
     return e ? Math.ceil(e.summe) * (p.zeitraum === 'monat' ? 4 : 1) : null
-  }, [p.zeitraum, p.tage, p.erwachsene, p.kinder, p.ketten, p.vorrat])
+  }, [p.zeitraum, p.tage, p.mittag, p.erwachsene, p.kinder, p.ketten, p.vorrat])
   const losen = () => {
     clearInterval(uhr.current)
     setWuerfelt(true)
@@ -195,11 +213,11 @@ function Budget({ p, setze }: { p: Profil; setze: Setze }) {
       </div>
       <div className="mitte">
         <div className="riesig" style={{ fontSize: p.budget > 999 ? 74 : undefined }}><RollZahl wert={`${p.budget} €`} /></div>
-        <p className="leise" style={{ margin: '4px 0 22px' }}>{euro(p.budget / n)} pro Abendessen{personen > 1 && ` · ${euro(p.budget / n / personen)} pro Person`}</p>
+        <p className="leise" style={{ margin: '4px 0 22px' }}>{euro(p.budget / n)} pro {p.mittag.length ? 'Mahlzeit' : 'Abendessen'}{personen > 1 && ` · ${euro(p.budget / n / personen)} pro Person`}</p>
       </div>
       <Schieber text="Budget" ansage={`${p.budget} Euro`} min={min} max={max} wert={Math.min(max, Math.max(min, p.budget))} onChange={(budget) => { clearInterval(uhr.current); setWuerfelt(false); setze({ budget }) }} />
       <div className="enden"><span>{min} €</span><span>{max} €</span></div>
-      {ab != null && <p className="mitte klein leise" style={{ marginTop: 12, color: p.budget < ab ? 'var(--gelb)' : undefined }}>Mit deinen Angaben bei {KETTE[hauptmarkt(p)].name} ab etwa {ab} € machbar</p>}
+      {ab != null && <p className="mitte klein leise" style={{ marginTop: 12, color: p.budget < ab ? 'var(--gelb)' : undefined }}>Mit deinen Angaben {beiMarkt(hauptmarkt(p))} ab etwa {ab} € machbar</p>}
       <div className="mitte" style={{ margin: '12px 0 20px' }}>
         <button type="button" className="taste leise schmal" style={{ display: 'inline-flex' }} disabled={wuerfelt} onClick={losen}><Icon name="die" groesse={26} />Budget auslosen</button>
       </div>
@@ -208,7 +226,6 @@ function Budget({ p, setze }: { p: Profil; setze: Setze }) {
   )
 }
 
-const abende = (p: Profil) => p.tage.length * (p.zeitraum === 'monat' ? 4 : 1)
 const KUECHENTELLER: Record<string, [string, string[]]> = {
   deutsch: ['#e9d9b8', ['meat', 'potato', 'rotkohl']], italienisch: ['#f1d3c5', ['pasta', 'tomato', 'herb']], asiatisch: ['#d5e6d3', ['noodles', 'shrimp', 'pakchoi']],
   mexikanisch: ['#f4dfa8', ['avocado', 'corn', 'chili']], mediterran: ['#cfe3ea', ['fish', 'lemon', 'olive']], indisch: ['#f6d9a6', ['rice', 'kurkuma', 'greenchili']],
@@ -216,8 +233,9 @@ const KUECHENTELLER: Record<string, [string, string[]]> = {
 }
 
 export const FRAGEN: Frage[] = [
-  { id: 'plz', titel: () => 'Wie lautet deine Postleitzahl?', gueltig: (p) => p.plz.length === 5 && !!p.ort, Rumpf: Plz },
-  { id: 'maerkte', titel: () => 'Wo kaufst du ein?', gueltig: (p) => p.ketten.length > 0, Rumpf: Maerkte },
+  // Beides ist freiwillig. Nur eine volle, aber unbekannte Postleitzahl hält auf, damit ein Tippfehler auffällt.
+  { id: 'plz', titel: () => 'Wie lautet deine Postleitzahl?', unter: () => 'So finden wir Supermärkte in deiner Nähe.', gueltig: (p) => p.plz.length < 5 || !!p.ort, leer: (p) => !p.ort, Rumpf: Plz },
+  { id: 'maerkte', titel: () => 'Wo kaufst du ein?', leer: (p) => !p.ketten.length, Rumpf: Maerkte },
   {
     id: 'personen', titel: () => 'Für wie viele kochst du?', Rumpf: ({ p, setze }) => (
       <>
@@ -228,11 +246,11 @@ export const FRAGEN: Frage[] = [
     ),
   },
   {
-    id: 'tage', titel: () => 'An welchen Abenden kochst du?', gueltig: (p) => p.tage.length > 0, Rumpf: ({ p, setze }) => (
-      <>
-        <div className="mitte"><div className="riesig"><RollZahl wert={String(p.tage.length)} /></div><p className="leise">Abendessen für {p.erwachsene + p.kinder}</p></div>
-        <div className="tage">{TAGE_KURZ.map((t, i) => <button key={t} type="button" aria-label={TAGE[i]} aria-pressed={p.tage.includes(i)} className={p.tage.includes(i) ? 'an' : ''} onClick={() => setze({ tage: um(p.tage, i).sort() })}>{t}<Kaestchen an={p.tage.includes(i)} /></button>)}</div>
-      </>
+    id: 'tage', titel: () => 'Was sollen wir planen?', unter: () => 'Mittag- und Abendessen haben jeweils eigene Tage.', gueltig: (p) => proWoche(p) > 0, Rumpf: ({ p, setze }) => (
+      <div className="mahlzeiten">
+        <Mahlzeit mahl="mittag" icon="salad" tage={p.mittag} onChange={(mittag) => setze({ mittag })} />
+        <Mahlzeit mahl="abend" icon="topf" tage={p.tage} onChange={(tage) => setze({ tage })} />
+      </div>
     ),
   },
   { id: 'diaet', titel: () => 'Wie isst du?', Rumpf: ({ p, setze }) => <Liste punkte={DIAETEN} an={(x) => p.diaet === x} onWahl={(diaet) => setze({ diaet })} /> },
@@ -271,7 +289,7 @@ export const FRAGEN: Frage[] = [
     ),
   },
   { id: 'vorrat', titel: () => 'Was hast du schon zu Hause?', unter: () => 'Das landet nicht auf der Einkaufsliste.', leer: (p) => !p.vorrat.length, Rumpf: Vorrat },
-  { id: 'budget', titel: (p) => `Wie viel ${abende(p) === 1 ? 'darf 1' : `dürfen ${abende(p)}`} Abendessen kosten?`, gueltig: (p) => p.budget > 0, Rumpf: Budget },
+  { id: 'budget', titel: (p) => { const w = p.zeitraum === 'monat' ? 4 : 1, n = proWoche(p) * w; return `Wie viel ${n === 1 ? 'darf' : 'dürfen'} ${mahlText(p.mittag.length * w, p.tage.length * w)} kosten?` }, gueltig: (p) => p.budget > 0, Rumpf: Budget },
 ]
 export const FRAGE = Object.fromEntries(FRAGEN.map((f) => [f.id, f]))
 

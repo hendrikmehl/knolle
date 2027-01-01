@@ -1,10 +1,12 @@
 import { describe, expect, it } from 'vitest'
 import { KATALOG, REZEPT, REZEPTE } from './daten'
-import { kochtage, plusTage, tageZwischen, wochentag } from './datum'
+import { heute, kochtage, plusTage, tageZwischen, wochentag } from './datum'
 import { menge, schrittText, zeitenIn } from './format'
 import { findePlz, laedenBei } from './geo'
 import { KETTEN, preisIn } from './ketten'
 import { auftrag, pruefeErfundenes } from './erfinden'
+import { KETTE, OHNE_MARKT, markeIn } from './ketten'
+import { kochplaetze, mahlText, mahlVon, nochOffen, platz, platzVon } from './mahl'
 import { alternativen, auswahl, erfuelltZiele, hindernisse, istRot, mitHuelsen, passende, planeWoche } from './planer'
 import { pruefeTeller, REGELN } from './teller.mjs'
 import type { Profil } from './typen'
@@ -12,12 +14,14 @@ import { besterKauf, portionen, rezeptPreis, summenRechner, warenkorb } from './
 
 const BASIS = Object.values(KATALOG).filter((p) => p.vorrat === 'basis').map((p) => p.id)
 const profil = (x: Partial<Profil> = {}): Profil => ({
-  plz: '10115', ort: 'Berlin', lat: 52.53, lon: 13.38, ketten: ['lidl'], erwachsene: 2, kinder: 0, kindgerecht: false, tage: [0, 1, 2, 3, 4],
+  plz: '10115', ort: 'Berlin', lat: 52.53, lon: 13.38, ketten: ['lidl'], erwachsene: 2, kinder: 0, kindgerecht: false, tage: [0, 1, 2, 3, 4], mittag: [],
   diaet: 'alles', ziele: [], allergene: [], abneigungen: [], zeit: 0, geraete: ['herd', 'ofen', 'mixer'], kuechen: [], vorrat: BASIS,
   budget: 60, zeitraum: 'woche', guenstig: false, ...x,
 })
 const tage = kochtage('2027-01-04', [0, 1, 2, 3, 4])
-const woche = (p: Profil, x = {}) => planeWoche({ profil: p, kette: 'lidl', tage, budget: p.budget, saat: 1, ...x })
+/** Plätze der Woche ab Montag, 4. Januar 2027 */
+const abends = (...t: number[]) => kochplaetze('2027-01-04', { ...profil(), tage: t })
+const woche = (p: Profil, x = {}) => planeWoche({ profil: p, kette: 'lidl', plaetze: kochplaetze('2027-01-04', p), budget: p.budget, saat: 1, ...x })
 
 describe('Einkauf', () => {
   it('kauft ganze Packungen und die günstigste Mischung', () => {
@@ -155,7 +159,7 @@ describe('Planer', () => {
   it('plant ausgewogen: kein Gericht doppelt, rotes Fleisch selten, Hülsenfrüchte dabei', () => {
     let huelsen = 0
     for (let saat = 1; saat <= 10; saat++) {
-      const rs = planeWoche({ profil: profil({ budget: 100 }), kette: 'rewe', tage: kochtage('2027-01-04', [0, 1, 2, 3, 4, 5, 6]), budget: 100, saat })!.essen.map((e) => REZEPT[e.rezept])
+      const rs = planeWoche({ profil: profil({ budget: 100 }), kette: 'rewe', plaetze: abends(0, 1, 2, 3, 4, 5, 6), budget: 100, saat })!.essen.map((e) => REZEPT[e.rezept])
       expect(new Set(rs.map((r) => r.familie)).size).toBe(7)
       expect(rs.filter(istRot).length).toBeLessThanOrEqual(2)
       if (rs.some(mitHuelsen)) huelsen++
@@ -175,7 +179,7 @@ describe('Planer', () => {
   })
   it('plant eine Woche in unter einer Sekunde', () => {
     const t = performance.now()
-    planeWoche({ profil: profil(), kette: 'rewe', tage: kochtage('2027-01-04', [0, 1, 2, 3, 4, 5, 6]), budget: 70, saat: 3 })
+    planeWoche({ profil: profil(), kette: 'rewe', plaetze: abends(0, 1, 2, 3, 4, 5, 6), budget: 70, saat: 3 })
     expect(performance.now() - t).toBeLessThan(1000)
   })
   it('Alternativen passen zum Profil und nennen den richtigen Preisunterschied', () => {
@@ -269,5 +273,48 @@ describe('Orte und Märkte', () => {
       expect(new Set(laeden.map((l) => l.kette)).size, plz).toBeGreaterThanOrEqual(4)
     }
     expect(await findePlz('00000')).toBeNull()
+  })
+})
+
+describe('Mittag- und Abendessen', () => {
+  it('plant beide Mahlzeiten getrennt, jede an ihren eigenen Tagen', () => {
+    const p = profil({ mittag: [5, 6], tage: [0, 2, 5], budget: 120 }), e = woche(p)!
+    expect(e.essen.map(platzVon)).toEqual(['2027-01-04/abend', '2027-01-06/abend', '2027-01-09/mittag', '2027-01-09/abend', '2027-01-10/mittag'])
+    expect(new Set(e.essen.map((x) => REZEPT[x.rezept].familie)).size).toBe(5)
+  })
+  it('kommt mit nur Mittagessen und mit vierzehn Mahlzeiten zurecht', () => {
+    expect(woche(profil({ mittag: [0, 1, 2], tage: [] }))!.essen.map((x) => x.mahl)).toEqual(['mittag', 'mittag', 'mittag'])
+    const alle = [0, 1, 2, 3, 4, 5, 6]
+    for (const x of [{}, { ziele: ['eiweiss'] }, { diaet: 'vegan', zeit: 45 }] as Partial<Profil>[]) {
+      const p = profil({ mittag: alle, tage: alle, budget: 200, ...x }), von = performance.now(), e = woche(p)!
+      const rs = e.essen.map((y) => REZEPT[y.rezept]), zeit = (m: string) => e.essen.filter((y) => y.mahl === m).map((y) => REZEPT[y.rezept].zeit)
+      expect(rs).toHaveLength(14)
+      expect(new Set(rs.map((r) => r.familie)).size).toBe(14)
+      expect(Math.max(...zeit('mittag'))).toBeLessThanOrEqual(Math.min(...zeit('abend'))) // mittags geht es schneller
+      expect(rs.filter(istRot).length).toBeLessThanOrEqual(4)
+      expect(performance.now() - von).toBeLessThan(4000)
+    }
+  })
+  it('plant nachmittags kein Mittagessen mehr für heute', () => {
+    const h = heute(), m = platz(h, 'mittag'), a = platz(h, 'abend')
+    expect(nochOffen([m, a], new Date(2027, 0, 1, 15))).toEqual([a])
+    expect(nochOffen([m, a], new Date(2027, 0, 1, 10))).toEqual([m, a])
+    expect(nochOffen([m], new Date(2027, 0, 1, 15))).toEqual([m])
+    expect(mahlVon(m)).toBe('mittag')
+  })
+  it('benennt die Mahlzeiten richtig', () => {
+    expect([mahlText(0, 5), mahlText(2, 0), mahlText(2, 5)]).toEqual(['5 Abendessen', '2 Mittagessen', '2 Mittag- und 5 Abendessen'])
+  })
+})
+
+describe('Ohne Postleitzahl und Supermarkt', () => {
+  it('plant mit Durchschnittspreisen und ohne Eigenmarken', () => {
+    const p = profil({ plz: '', ort: '', ketten: [] }), e = planeWoche({ profil: p, kette: OHNE_MARKT, plaetze: kochplaetze('2027-01-04', p), budget: 60, saat: 2 })!
+    expect(e.essen).toHaveLength(5)
+    const ids = e.essen.map((x) => x.rezept), summe = (kette: string) => warenkorb(ids, { portionen: 2, kette, vorrat: new Set(BASIS) }).summe
+    expect(summe(OHNE_MARKT)).toBeGreaterThan(summe('lidl'))
+    expect(summe(OHNE_MARKT)).toBeLessThan(summe('edeka'))
+    expect(Object.values(KATALOG).every((k) => !markeIn(OHNE_MARKT, k))).toBe(true)
+    expect(KETTE[OHNE_MARKT]).toBeTruthy()
   })
 })

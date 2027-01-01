@@ -43,7 +43,11 @@ export const KETTEN: Kette[] = [
   { id: 'denns', name: 'denns BioMarkt', kurz: 'denns', farbe: '#7ab51d', schrift: '#ffffff', marken: 'denns', faktor: [1.55, 1.65] },
   { id: 'biocompany', name: 'BIO COMPANY', kurz: 'BioCo', farbe: '#00683a', schrift: '#ffffff', marken: 'alnatura', faktor: [1.6, 1.7] },
 ]
-export const KETTE: Record<string, Kette> = Object.fromEntries(KETTEN.map((k) => [k.id, k]))
+/** Wer keinen Markt angibt, bekommt Durchschnittspreise aus Discountern und Supermärkten, ohne Markennamen. */
+export const OHNE_MARKT = 'ohne'
+export const KETTE: Record<string, Kette> = Object.fromEntries([...KETTEN, { id: OHNE_MARKT, name: 'Supermarkt', kurz: 'Markt', farbe: '#6f6b62', schrift: '#ffffff', faktor: [1, 1.06] } satisfies Kette].map((k) => [k.id, k]))
+/** „bei Lidl“ oder „im Durchschnitt“ */
+export const beiMarkt = (kette: string) => (kette === OHNE_MARKT ? 'im Durchschnitt' : `bei ${KETTE[kette].name}`)
 
 const FRISCHE: Abteilung[] = ['obst', 'brot', 'fleisch', 'fisch']
 

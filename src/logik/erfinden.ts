@@ -1,7 +1,7 @@
 import { KATALOG, KUECHEN, REZEPT } from './daten'
 import { hindernisse, ZIELWERTE } from './planer'
 import { berechne, inBasis, pruefeTeller, REGELN } from './teller.mjs'
-import type { Produkt, Profil, Rezept, RezeptZutat } from './typen'
+import type { Mahl, Produkt, Profil, Rezept, RezeptZutat } from './typen'
 
 // Claude schlägt vor, die App prüft: Jede Zutat muss im Katalog stehen, Nährwerte und Allergene rechnet die App selbst.
 // So passen auch erfundene Gerichte in Einkaufsliste, Preise und Plan.
@@ -24,14 +24,14 @@ const alsVorlage = (r: Rezept) => JSON.stringify({
   schritte: r.schritte, anrichten: r.anrichten, wissen: r.wissen, tipp: r.tipp, reste: r.reste,
 })
 
-export function auftrag(wunsch: string, p: Profil, monat: number, vorlage?: string): string {
+export function auftrag(wunsch: string, p: Profil, monat: number, vorlage?: string, mahl: Mahl = 'abend'): string {
   const hatOfen = p.geraete.includes('ofen'), muster = REZEPT[p.diaet === 'vegan' ? 'miso-tofu-spitzkohl' : 'miso-lachs-spitzkohl'] ?? Object.values(REZEPT)[0]
   const geraete = [p.geraete.includes('herd') && 'herd', hatOfen && 'ofen', p.geraete.includes('mixer') && 'mixer'].filter(Boolean)
   return [
     'Du bist Küchenchef einer modernen, gesunden Alltagsküche und schreibst ein Rezept für Menschen, die in Deutschland zu Hause kochen.',
     vorlage && REZEPT[vorlage]
       ? `Wandle dieses Gericht ab: ${alsVorlage(REZEPT[vorlage])}\nWas anders werden soll: „${wunsch || 'Überrasch mich mit einer eigenständigen Variante.'}“`
-      : `Erfinde genau ein Abendessen. Wunsch: „${wunsch || 'Überrasch mich.'}“`,
+      : `Erfinde genau ein ${mahl === 'mittag' ? 'Mittagessen, das mittags nicht müde macht' : 'Abendessen'}. Wunsch: „${wunsch || 'Überrasch mich.'}“`,
     `So soll es werden:
 - Ein eigenständiges Gericht mit einer klaren Idee. Arbeite mit Gegensätzen (cremig, knusprig, frisch), mit Säure, Röstaromen und Kräutern. Nichts Beliebiges, kein Fast Food, keine Pizza.
 - Ausgewogen, je Portion: mindestens ${p.ziele.includes('eiweiss') ? 42 : 34} g Eiweiß, mindestens 250 g Gemüse oder Obst, mindestens 9 g Ballaststoffe, 420 bis 700 kcal.${p.ziele.length ? ` Außerdem: ${p.ziele.map((z) => ZIELWERTE[z].text(ZIELWERTE[z].stufen[0])).join(', ')}.` : ''} Rechne es mit den Angaben in der Zutatenliste nach.

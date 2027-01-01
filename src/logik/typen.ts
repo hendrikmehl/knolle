@@ -82,13 +82,15 @@ export interface Profil {
   ort: string
   lat: number
   lon: number
-  /** ausgewählte Ketten; die erste ist der Hauptmarkt */
+  /** ausgewählte Ketten; die erste ist der Hauptmarkt, leer = Durchschnittspreise */
   ketten: string[]
   erwachsene: number
   kinder: number
   kindgerecht: boolean
-  /** Wochentage 0 = Montag … 6 = Sonntag */
+  /** Wochentage mit Abendessen, 0 = Montag … 6 = Sonntag; leer = kein Abendessen planen */
   tage: number[]
+  /** Wochentage mit Mittagessen; leer = kein Mittagessen planen */
+  mittag: number[]
   diaet: Diaet
   ziele: Ziel[]
   allergene: string[]
@@ -103,12 +105,15 @@ export interface Profil {
   guenstig: boolean
 }
 
-export interface Abendessen { datum: string; rezept: string; gekocht?: boolean }
+export type Mahl = 'mittag' | 'abend'
+/** ein Tag samt Mahlzeit, siehe mahl.ts */
+export type Platz = `${string}/${Mahl}`
+export interface Essen { datum: string; mahl: Mahl; rezept: string; gekocht?: boolean }
 
 export interface Plan {
   /** erster Tag des Plans; Wochen zählen ab hier in 7-Tage-Schritten */
   start: string
-  essen: Abendessen[]
+  essen: Essen[]
   budgetProWoche: number
 }
 

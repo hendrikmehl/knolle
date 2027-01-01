@@ -35,11 +35,11 @@ async function neu(name, groesse = { width: 390, height: 844 }, extra = {}) {
 const breit = async (x) => pruefe(await x.s.evaluate(() => [...document.querySelectorAll('.seite,.frage,.blatt-inhalt,.kochen-mitte')].every((e) => e.scrollWidth <= e.clientWidth + 1)), `${x.name}: nichts ragt seitlich heraus`)
 const weiter = async (x, text = 'Weiter') => { await x.taste(text).click(); await x.s.waitForTimeout(450) }
 
-async function einrichten(x, { plz = '10115', kinder = 0, maerkte = ['Lidl', 'REWE'], diaet, ziele = [], allergien = [], nicht = [], budget, monat, bilder } = {}) {
+async function einrichten(x, { plz = '10115', kinder = 0, maerkte = ['Lidl', 'REWE'], diaet, ziele = [], allergien = [], nicht = [], mittag = [], budget, monat, bilder } = {}) {
   const { s, bild } = x
   await s.goto(URL_)
   await s.getByText('Wie lautet deine Postleitzahl?').waitFor()
-  pruefe(await x.taste('Weiter').isDisabled(), `${x.name}: ohne PLZ geht es nicht weiter`)
+  if (plz) {
   for (const z of plz) await s.getByRole('button', { name: z, exact: true }).click()
   await s.waitForFunction(() => !document.querySelector('.fuss .taste').disabled)
   if (bilder) await bild('plz')
@@ -51,8 +51,19 @@ async function einrichten(x, { plz = '10115', kinder = 0, maerkte = ['Lidl', 'RE
   for (const m of maerkte) await s.getByRole('button', { name: new RegExp(m) }).first().click()
   await s.waitForTimeout(300); if (bilder) await bild('wo'); await breit(x)
   await weiter(x)
+  } else { // beides überspringen, auch mit halb getippter Postleitzahl
+    await s.getByRole('button', { name: '1', exact: true }).click(); await bild('plz-leer'); await x.taste('Überspringen').click()
+    await s.getByText('Wo kaufst du ein?').waitFor(); await s.waitForTimeout(400); await bild('maerkte-ohne-ort'); await breit(x)
+    pruefe(await s.getByRole('button', { name: 'REWE' }).count() === 1, `${x.name}: ohne PLZ stehen alle Märkte zur Wahl`)
+    await weiter(x, 'Überspringen')
+  }
   for (let i = 0; i < kinder; i++) await s.getByLabel('Mehr: Kinder unter 13').click()
   await s.waitForTimeout(350); if (bilder) await bild('personen'); await weiter(x)
+  if (mittag.length) { // Mittagessen einschalten und nur die gewünschten Tage lassen
+    await s.getByRole('switch', { name: 'Mittagessen' }).click()
+    for (const [i, t] of ['Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag', 'Sonntag'].entries()) if (mittag.includes(t) !== i < 5) await s.getByLabel(`Mittagessen am ${t}`).click()
+    await s.waitForTimeout(250); await bild('mahlzeiten')
+  }
   if (bilder) await bild('tage'); await breit(x); await weiter(x)
   if (diaet) await s.getByRole('radio', { name: diaet, exact: true }).click()
   if (bilder) await bild('diaet'); await weiter(x)
@@ -206,6 +217,53 @@ const laeufe = {
     const z = await zustand(s)
     pruefe(z.plan.essen.length === 3 && z.plan.essen.every((e) => REZEPT[e.rezept].eiweiss >= 40), 'umzug: Angaben bleiben, neuer Plan statt alter Rezepte')
     pruefe(z.favoriten.length === 0 && !z.profil.vorrat.includes('pommes') && z.eigene.length === 1, 'umzug: Gestrichenes verschwindet, eigene Artikel bleiben')
+  },
+  // Ohne Postleitzahl und Markt, Mittagessen nur am Wochenende, Abendessen unter der Woche und am Samstag
+  async mittag() {
+    const x = await neu('mittag', { width: 360, height: 740 }), { s, bild } = x
+    await s.clock.setFixedTime(new Date('2027-01-04T09:00:00+01:00'))
+    await einrichten(x, { plz: '', mittag: ['Montag', 'Samstag', 'Sonntag'], budget: 110 })
+    await bild('plan'); await breit(x)
+    const plaetze = async () => (await zustand(s)).plan.essen.map((e) => `${e.datum.slice(8)} ${e.mahl}`).join(', ')
+    pruefe(await plaetze() === '04 mittag, 04 abend, 05 abend, 06 abend, 07 abend, 08 abend, 09 mittag, 10 mittag', `mittag: jede Mahlzeit an ihren Tagen (${await plaetze()})`)
+    pruefe(await s.locator('.gericht-reihe').count() === 8 && await s.locator('.gericht.leer').count() === 0, 'mittag: acht Zeilen, keine unnötigen Lücken')
+    const vor = (await zustand(s)).plan.essen
+    await s.locator('.tauschknopf').first().click(); await s.waitForTimeout(600); await bild('tauschen'); await s.locator('.blatt .zeile').first().click(); await s.waitForTimeout(600)
+    const nach = (await zustand(s)).plan.essen
+    pruefe(vor[0].rezept !== nach[0].rezept && vor.slice(1).every((e, i) => e.rezept === nach[i + 1].rezept), 'mittag: Tauschen ändert nur das Mittagessen')
+    // Mittagessen und Abendessen am Montag tauschen den Platz
+    await s.locator('.gericht').first().click(); await s.waitForTimeout(600); await bild('rezept')
+    await s.getByLabel('Mehr', { exact: true }).last().click(); await s.waitForTimeout(400); await s.getByRole('button', { name: 'Verschieben' }).click(); await s.waitForTimeout(400); await bild('verschieben')
+    await s.locator('.blatt .zeile').nth(1).click(); await s.waitForTimeout(600)
+    const neuer = (await zustand(s)).plan.essen
+    pruefe(neuer[0].rezept === nach[1].rezept && neuer[1].rezept === nach[0].rezept, 'mittag: Verschieben tauscht Mittag und Abend')
+    pruefe(/Heute Abend/.test(await s.locator('.rezept-karte > .leise').first().textContent()), 'mittag: Rezept zeigt Tag und Mahlzeit')
+    await s.getByRole('button', { name: 'Zurück', exact: true }).last().click(); await s.waitForTimeout(500)
+    await s.locator('.leiste button').nth(1).click(); await s.waitForTimeout(400); await bild('einkauf'); await breit(x)
+    pruefe((await s.locator('.seite').textContent()).includes('im Durchschnitt') && await s.locator('.maerkte').count() === 0, 'mittag: Einkauf ohne Markt zeigt Durchschnittspreise')
+    await s.locator('.posten-haupt').first().click(); await s.waitForTimeout(400); await bild('posten'); await s.getByLabel('Schließen').click(); await s.waitForTimeout(300)
+    await s.locator('.leiste button').nth(3).click(); await s.waitForTimeout(300); await bild('profil')
+    // Abendessen ganz abschalten
+    await s.getByRole('button', { name: /Mahlzeiten/ }).click(); await s.waitForTimeout(400); await s.getByRole('switch', { name: 'Abendessen' }).click(); await s.waitForTimeout(200); await bild('nur-mittag')
+    await s.getByRole('switch', { name: 'Mittagessen' }).click(); pruefe(await x.taste('Speichern').isDisabled(), 'mittag: ganz ohne Mahlzeit geht es nicht weiter')
+    await s.getByRole('switch', { name: 'Mittagessen' }).click(); await x.taste('Speichern').click(); await s.waitForTimeout(400)
+    await s.getByRole('button', { name: 'Neu planen' }).click(); await x.taste('Zum Wochenplan').waitFor({ timeout: 20000 }); await x.taste('Zum Wochenplan').click(); await s.waitForTimeout(400)
+    await bild('plan-nur-mittag')
+    pruefe(await plaetze() === '04 mittag, 09 mittag, 10 mittag', `mittag: nur Mittagessen geplant (${await plaetze()})`)
+  },
+  // Wer schon einen Plan aus der Zeit vor dem Mittagessen hat
+  async altplan() {
+    const x = await neu('altplan'), { s } = x, ids = ['miso-lachs-spitzkohl', 'linsen-bolognese']
+    await s.addInitScript((ids) => {
+      const tag = (n) => { const d = new Date(); d.setDate(d.getDate() + n); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}` }
+      if (!localStorage.getItem('knolle')) localStorage.setItem('knolle', JSON.stringify({ version: 2, state: { profil: { plz: '10115', ort: 'Berlin', lat: 52.53, lon: 13.38, ketten: ['lidl'], erwachsene: 2, kinder: 0, kindgerecht: true, tage: [0, 2, 4], diaet: 'alles', ziele: [], allergene: [], abneigungen: [], schaerfe: 1, zeit: 45, geraete: ['herd', 'ofen'], kuechen: [], vorrat: [], budget: 60, zeitraum: 'woche', guenstig: false }, fertig: true, schritt: 12, plan: { start: tag(0), budgetProWoche: 60, essen: [{ datum: tag(0), rezept: ids[0] }, { datum: tag(2), rezept: ids[1] }] }, haken: {}, habIch: {}, eigene: [], favoriten: [], erfunden: [] } }))
+    }, ids)
+    await s.goto(URL_); await s.locator('.gericht-reihe').first().waitFor(); await s.waitForTimeout(300); await x.bild('plan')
+    pruefe((await s.locator('.gericht-text b').allTextContents()).join() === ids.map((i) => REZEPT[i].titel).join(), 'altplan: gespeicherter Plan bleibt und zeigt die neuen Titel')
+    pruefe(await s.locator('.mahl').count() === 0, 'altplan: ohne Mittagessen bleibt die Ansicht wie bisher')
+    await s.locator('.tauschknopf').first().click(); await s.waitForTimeout(600); await s.locator('.blatt .zeile').first().click(); await s.waitForTimeout(500)
+    const e = (await zustand(s)).plan.essen
+    pruefe(e.length === 2 && e.every((y) => y.mahl === 'abend') && e[0].rezept !== ids[0], 'altplan: alte Einträge zählen als Abendessen')
   },
   async single() {
     const x = await neu('single', { width: 360, height: 640 })

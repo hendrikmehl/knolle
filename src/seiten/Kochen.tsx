@@ -3,6 +3,7 @@ import { Herz, Icon, RundTaste, Taste, Zeichen } from '../bausteine/Bausteine'
 import { KATALOG, REZEPT } from '../logik/daten'
 import { menge, schrittText, zeitenIn } from '../logik/format'
 import { schalteFavorit, setzeGekocht, useSpeicher } from '../logik/speicher'
+import type { Platz } from '../logik/typen'
 import { useWeg, zurueck } from '../logik/weg'
 
 interface Wecker { schluessel: string; name: string; ende: number; gemeldet?: boolean }
@@ -24,7 +25,7 @@ function klingeln() {
 /** Wörter, an denen eine Zutat im Schritt zu erkennen ist */
 const stamm = (name: string) => name.toLowerCase().replace(/,.*$/, '').split(/[\s-]+/).filter((w) => w.length > 3).map((w) => w.slice(0, Math.max(4, w.length - 2)))
 
-export function Kochen({ id, datum, portionen }: { id: string; datum?: string; portionen: number }) {
+export function Kochen({ id, platz, portionen }: { id: string; platz?: Platz; portionen: number }) {
   const r = REZEPT[id], f = portionen / r.portionen, [i, setI] = useState(0), [wecker, setWecker] = useState<Wecker[]>([]), [jetzt, setJetzt] = useState(Date.now())
   const favorit = useSpeicher((s) => s.favoriten.includes(id))
   const schritte = useMemo(() => [...r.schritte, ...(r.anrichten ? [r.anrichten] : [])].map((s) => schrittText(s, f)), [r, f]), anrichten = !!r.anrichten && i === r.schritte.length
@@ -64,7 +65,7 @@ export function Kochen({ id, datum, portionen }: { id: string; datum?: string; p
         <Icon name="party" groesse={96} /><h1 style={{ fontSize: 32 }}>Guten Appetit!</h1><p className="leise">{r.reste}</p>
         <button type="button" className="taste leise schmal" style={{ marginTop: 16 }} aria-pressed={favorit} onClick={() => schalteFavorit(id)}><Herz voll={favorit} />{favorit ? 'Ist ein Favorit' : 'Hat geschmeckt? Merken'}</button>
       </div>
-      <div className="kochen-fuss"><Taste onClick={() => { if (datum) setzeGekocht(datum, true); zurueck(useWeg.getState().stapel.length) }}>Fertig</Taste></div>
+      <div className="kochen-fuss"><Taste onClick={() => { if (platz) setzeGekocht(platz, true); zurueck(useWeg.getState().stapel.length) }}>Fertig</Taste></div>
     </div>
   )
   const text = schritte[i].toLowerCase()
