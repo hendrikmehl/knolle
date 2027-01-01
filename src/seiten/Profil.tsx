@@ -88,7 +88,7 @@ export function QuellenSeite() {
   return (
     <Rollseite darueber titel="Daten & Bildnachweise" links={<RundTaste name="zurueck" text="Zurück" onClick={() => zurueck()} />}>
       <div className="quellen">
-        <h2 style={{ marginTop: 4 }}>Preise</h2><p>Alle Preise sind Schätzungen für Eigenmarken. Sie werden nicht live aus den Märkten abgerufen. Knolle steht in keiner Verbindung zu den genannten Supermärkten; Namen und Marken gehören ihren Inhabern.</p>
+        <h2 style={{ marginTop: 4 }}>Preise</h2><p>Alle Preise sind Schätzungen für Eigenmarken, abgeglichen mit Kassenbons aus <Verweis href="https://prices.openfoodfacts.org">Open Prices</Verweis> (Open Database License, Stand Januar 2027). Sie werden nicht live aus den Märkten abgerufen. Knolle steht in keiner Verbindung zu den genannten Supermärkten; Namen und Marken gehören ihren Inhabern.</p>
         <h2>Rezepte</h2><p>Mengen, Allergene, Kalorien und Packungsgrößen werden automatisch aus den Zutaten berechnet. Nährwerte sind Richtwerte.</p>
         <h2>Märkte & Orte</h2><p>Standorte: <Verweis href="https://overturemaps.org">Overture Maps Foundation</Verweis> (CDLA Permissive 2.0). Postleitzahlen: <Verweis href="https://www.geonames.org">GeoNames</Verweis> (CC BY 4.0). Umrisse: Natural Earth (gemeinfrei).</p>
         <h2>Produkte</h2><p>Zuordnung der Eigenmarken: <Verweis href="https://de.openfoodfacts.org">Open Food Facts</Verweis> (Open Database License).</p>

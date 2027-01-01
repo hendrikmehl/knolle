@@ -59,7 +59,7 @@ Neues Rezept: Text ergänzen, Foto als `public/rezepte/<id>.webp` (880 × 660) a
 
 ## Preise
 
-Preise sind **Schätzungen** auf Eigenmarken-Niveau, keine Live-Preise. Basis ist der Discounter-Preis in `daten/katalog.txt`; `src/logik/ketten.ts` enthält je Kette einen Faktor für verpackte und frische Ware. Für deutsche Supermärkte gibt es keine freie Schnittstelle mit allen Regalpreisen. Wer eine Quelle hat, tauscht `preisIn` in `src/logik/ketten.ts` aus.
+Preise sind **Schätzungen** auf Eigenmarken-Niveau, keine Live-Preise. Basis ist der Discounter-Preis in `daten/katalog.txt`. Er wurde mit rund 10.000 Kassenbon-Preisen aus Deutschland (Open Prices, Oktober 2025 bis Dezember 2026) abgeglichen; wo es für ein Produkt keinen vergleichbaren Beleg gibt, bleibt es eine freie Schätzung. `src/logik/ketten.ts` enthält je Kette einen Faktor für verpackte und frische Ware. Für deutsche Supermärkte gibt es keine freie Schnittstelle mit allen Regalpreisen. Wer eine Quelle hat, tauscht `preisIn` in `src/logik/ketten.ts` aus.
 
 ## Aufbau
 
