@@ -1,0 +1,101 @@
+import { useMemo, useState } from 'react'
+import { Icon, RundTaste, Rollseite, Taste, Zeichen } from '../bausteine/Bausteine'
+import bilder from '../daten/bildnachweise.json'
+import { ABNEIGUNGEN, ALLERGENE, DIAETEN, GERAETE, KUECHEN, REZEPT, REZEPTE, SCHAERFEN, ZIELE } from '../logik/daten'
+import { TAGE_KURZ } from '../logik/datum'
+import { KETTE } from '../logik/ketten'
+import { mehrzahl } from '../logik/format'
+import { passende } from '../logik/planer'
+import { allesLoeschen, useSpeicher } from '../logik/speicher'
+import type { Profil } from '../logik/typen'
+import { gehe, melde, useWeg, zurueck } from '../logik/weg'
+import { FRAGE } from './fragen/Fragen'
+
+const namen = (liste: [string | number, string, string][], an: string[]) => liste.filter(([id]) => an.includes(String(id))).map((x) => x[1]).join(', ')
+
+export function ProfilSeite() {
+  const p = useSpeicher((s) => s.profil)
+  const gruppen: [string, [string, string, string, string][]][] = [
+    ['Haushalt & Einkauf', [
+      ['plz', 'pin', 'Wohnort', `${p.plz} ${p.ort}`],
+      ['maerkte', 'store', 'Supermärkte', p.ketten.map((k) => KETTE[k].name).join(', ')],
+      ['personen', 'house', 'Personen', `${p.erwachsene} Erw.${p.kinder ? `, ${mehrzahl(p.kinder, 'Kind', 'Kinder')}` : ''}`],
+      ['tage', 'calendar', 'Kochtage', p.tage.length === 7 ? 'Jeden Tag' : p.tage.map((t) => TAGE_KURZ[t]).join(', ')],
+      ['budget', 'money', 'Budget', `${p.budget} € ${p.zeitraum === 'monat' ? 'für vier Wochen' : 'pro Woche'}`],
+      ['vorrat', 'basket', 'Vorrat', mehrzahl(p.vorrat.length, 'Zutat', 'Zutaten')],
+    ]],
+    ['Geschmack', [
+      ['diaet', 'topf', 'Ernährung', DIAETEN.find((d) => d[0] === p.diaet)![1]],
+      ['allergien', 'peanut', 'Allergien', namen(ALLERGENE, p.allergene) || 'Keine'],
+      ['abneigungen', 'mushroom', 'Mag ich nicht', namen(ABNEIGUNGEN, p.abneigungen) || 'Nichts'],
+      ['kuechen', 'pizza', 'Lieblingsküchen', KUECHEN.filter((k) => p.kuechen.includes(k.id)).map((k) => k.name).join(', ') || 'Alle'],
+      ['schaerfe', 'chili', 'Schärfe', SCHAERFEN[p.schaerfe]],
+      ['ziele', 'salad', 'Darauf achten', namen(ZIELE, p.ziele) || 'Nichts Besonderes'],
+      ['zeit', 'hourglass', 'Kochzeit', p.zeit ? `Bis ${p.zeit} Minuten` : 'Egal'],
+      ['geraete', 'pan', 'Geräte', namen(GERAETE, p.geraete)],
+    ]],
+  ]
+  const loeschen = () => gehe({
+    art: 'menue', titel: 'Alles löschen?', hinweis: 'Plan, Einkaufsliste, Favoriten und Angaben werden von diesem Gerät entfernt. Das lässt sich nicht rückgängig machen.',
+    punkte: [{ text: 'Ja, alles löschen', icon: 'fire', rot: true, tu: () => setTimeout(() => { useWeg.setState({ reiter: 'plan', stapel: [] }); allesLoeschen() }, 150) }],
+  })
+  return (
+    <Rollseite titel="Profil">
+      {gruppen.map(([titel, zeilen]) => (
+        <section key={titel} className="gruppe" style={{ marginTop: titel === 'Geschmack' ? undefined : 0 }}>
+          <h2>{titel}</h2>
+          <div className="kasten liste">{zeilen.map(([id, icon, name, wert]) => <button key={id} type="button" className="zeile" onClick={() => gehe({ art: 'frage', id })}><Icon name={icon} groesse={30} /><span>{name}<small>{wert}</small></span><Zeichen name="weiter" groesse={18} /></button>)}</div>
+        </section>
+      ))}
+      <section className="gruppe">
+        <div className="kasten liste">
+          <button type="button" className="zeile" onClick={() => window.dispatchEvent(new Event('knolle-bauen'))}><Icon name="die" groesse={30} /><span>Neuen Plan erstellen<small>Ab heute, mit deinen aktuellen Angaben</small></span><Zeichen name="weiter" groesse={18} /></button>
+          <button type="button" className="zeile" onClick={() => gehe({ art: 'quellen' })}><Icon name="sparkles" groesse={30} /><span>Daten & Bildnachweise</span><Zeichen name="weiter" groesse={18} /></button>
+          <button type="button" className="zeile rot" onClick={loeschen}><Icon name="fire" groesse={30} /><span>Alles löschen</span></button>
+        </div>
+      </section>
+      <p className="fussnote">{REZEPTE.length} Rezepte, davon {passende(p).length} passend für dich. Deine Angaben bleiben auf diesem Gerät.</p>
+    </Rollseite>
+  )
+}
+
+/** Eine einzelne Frage aus der Einrichtung bearbeiten */
+export function FrageSeite({ id }: { id: string }) {
+  const { profil, setzeProfil, plan } = useSpeicher(), frage = FRAGE[id]
+  const [entwurf, setEntwurf] = useState<Profil>(profil)
+  const auswahl = useMemo(() => passende(entwurf).length, [entwurf]), gueltig = (frage.gueltig?.(entwurf) ?? true) && auswahl > 0
+  const sichern = () => {
+    const neu = { ...entwurf }
+    if (id === 'plz' && neu.plz !== profil.plz) melde('Gespeichert. Schau, ob deine Märkte noch stimmen.')
+    else melde('Gespeichert')
+    setzeProfil(neu)
+    if (id === 'budget' && plan) useSpeicher.setState({ plan: { ...plan, budgetProWoche: neu.zeitraum === 'monat' ? neu.budget / 4 : neu.budget } })
+    zurueck()
+  }
+  return (
+    <div className="huelle darueber einrichten">
+      <div className="einrichten-kopf" style={{ paddingTop: 0 }}><RundTaste name="zurueck" text="Zurück ohne Speichern" onClick={() => zurueck()} /></div>
+      <div className="frage"><h1>{frage.titel(entwurf)}</h1>{frage.unter && <p className="unter">{frage.unter(entwurf)}</p>}
+        {auswahl < 12 && <p className="warnung" style={{ marginTop: 16, marginBottom: 0 }}><span>{auswahl ? `Damit passen nur noch ${auswahl} Gerichte.` : 'Damit passt kein Gericht mehr.'}</span></p>}
+        <div className="rumpf"><frage.Rumpf p={entwurf} setze={(x) => setEntwurf((e) => ({ ...e, ...x }))} /></div></div>
+      <div className="fuss"><Taste aus={!gueltig} onClick={sichern}>Speichern</Taste></div>
+    </div>
+  )
+}
+
+const Verweis = ({ href, children }: { href: string; children: string }) => <a href={href} target="_blank" rel="noopener noreferrer">{children}</a>
+export function QuellenSeite() {
+  return (
+    <Rollseite darueber titel="Daten & Bildnachweise" links={<RundTaste name="zurueck" text="Zurück" onClick={() => zurueck()} />}>
+      <div className="quellen">
+        <h2 style={{ marginTop: 4 }}>Preise</h2><p>Alle Preise sind Schätzungen für Eigenmarken. Sie werden nicht live aus den Märkten abgerufen. Knolle steht in keiner Verbindung zu den genannten Supermärkten; Namen und Marken gehören ihren Inhabern.</p>
+        <h2>Rezepte</h2><p>Mengen, Allergene, Kalorien und Packungsgrößen werden automatisch aus den Zutaten berechnet. Nährwerte sind Richtwerte.</p>
+        <h2>Märkte & Orte</h2><p>Standorte: <Verweis href="https://overturemaps.org">Overture Maps Foundation</Verweis> (CDLA Permissive 2.0). Postleitzahlen: <Verweis href="https://www.geonames.org">GeoNames</Verweis> (CC BY 4.0). Umrisse: Natural Earth (gemeinfrei).</p>
+        <h2>Produkte</h2><p>Zuordnung der Eigenmarken: <Verweis href="https://de.openfoodfacts.org">Open Food Facts</Verweis> (Open Database License).</p>
+        <h2>Symbole</h2><p>Zum Teil aus <Verweis href="https://github.com/microsoft/fluentui-emoji">Fluent Emoji</Verweis> von Microsoft (MIT-Lizenz).</p>
+        <h2>Fotos</h2><p>Die Fotos zeigen Beispiele. Alle stehen unter <Verweis href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</Verweis> und wurden zugeschnitten und verkleinert.</p>
+        <ul>{Object.entries(bilder as unknown as Record<string, [string, string, string]>).map(([id, [autor, titel, quelle]]) => REZEPT[id] && <li key={id}><b>{REZEPT[id].titel}</b><br />„{titel || 'Ohne Titel'}“ von {autor} · <Verweis href={quelle}>Quelle</Verweis></li>)}</ul>
+      </div>
+    </Rollseite>
+  )
+}

@@ -1,0 +1,111 @@
+export type Diaet = 'alles' | 'pescetarisch' | 'vegetarisch' | 'vegan'
+export type Abteilung = 'obst' | 'brot' | 'fleisch' | 'fisch' | 'kuehl' | 'trocken' | 'konserven' | 'tk' | 'backen' | 'gewuerze'
+export type Ziel = 'eiweiss' | 'kohlenhydratarm' | 'kalorienarm' | 'ballaststoffe'
+export type Geraet = 'herd' | 'ofen' | 'airfryer' | 'mixer'
+
+export interface Packung { menge: number; preis: number; text: string }
+
+export interface Produkt {
+  id: string
+  name: string
+  abteilung: Abteilung
+  icon: string
+  /** Einheit, in der Mengen und Packungen gerechnet werden (g, ml, stk, bund, scheibe, zehe) */
+  basis: string
+  /** je Basiseinheit */
+  kcal: number
+  packungen: Packung[]
+  einheiten: Record<string, number>
+  allergene: string[]
+  abneigungen: string[]
+  art: 'fleisch' | 'fisch' | 'tier' | 'pflanze'
+  vorrat: 'basis' | 'oft' | null
+  /** Eigenmarke je Handelsgruppe, z. B. lidl → Milbona */
+  marken?: Record<string, string>
+}
+
+export interface RezeptZutat { id: string; menge: number; einheit: string; hinweis?: string; basis: number }
+
+export interface Rezept {
+  id: string
+  titel: string
+  info: string
+  zeit: number
+  aktiv: number
+  kueche: string
+  schaerfe: number
+  kinder: boolean
+  geraete: string[]
+  tipp: string
+  reste: string
+  airfryer?: string
+  portionen: number
+  zutaten: RezeptZutat[]
+  schritte: string[]
+  kcal: number
+  eiweiss: number
+  kohlenhydrate: number
+  ballaststoffe: number
+  saettigung: string
+  eiweissart: string
+  frische: number
+  diaet: Diaet
+  allergene: string[]
+  abneigungen: string[]
+}
+
+export interface Profil {
+  plz: string
+  ort: string
+  lat: number
+  lon: number
+  /** ausgewählte Ketten; die erste ist der Hauptmarkt */
+  ketten: string[]
+  erwachsene: number
+  kinder: number
+  kindgerecht: boolean
+  /** Wochentage 0 = Montag … 6 = Sonntag */
+  tage: number[]
+  diaet: Diaet
+  ziele: Ziel[]
+  allergene: string[]
+  abneigungen: string[]
+  schaerfe: number
+  /** maximale Kochzeit in Minuten, 0 = egal */
+  zeit: number
+  geraete: Geraet[]
+  kuechen: string[]
+  vorrat: string[]
+  budget: number
+  zeitraum: 'woche' | 'monat'
+  guenstig: boolean
+}
+
+export interface Abendessen { datum: string; rezept: string; gekocht?: boolean }
+
+export interface Plan {
+  /** erster Tag des Plans; Wochen zählen ab hier in 7-Tage-Schritten */
+  start: string
+  essen: Abendessen[]
+  budgetProWoche: number
+}
+
+export interface Posten {
+  id: string
+  /** benötigte Menge in Basiseinheit */
+  bedarf: number
+  /** aus einer früheren Woche übrig */
+  rest: number
+  kauf: { packung: Packung; anzahl: number }[]
+  preis: number
+  rezepte: string[]
+}
+
+export interface Warenkorb {
+  posten: Posten[]
+  summe: number
+  /** wird gebraucht, ist aber laut Vorrat oder Haken zu Hause */
+  vorhanden: Posten[]
+  /** haltbare Reste nach dieser Woche */
+  reste: Record<string, number>
+}

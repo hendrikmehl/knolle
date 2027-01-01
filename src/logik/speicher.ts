@@ -1,0 +1,154 @@
+import { create } from 'zustand'
+import { createJSONStorage, persist, type StateStorage } from 'zustand/middleware'
+import { useMemo } from 'react'
+import { KATALOG, REZEPT } from './daten'
+import { heute, kochtage, plusTage, tageZwischen } from './datum'
+import { hindernisse, planeWoche } from './planer'
+import type { Abendessen, Plan, Profil, Warenkorb } from './typen'
+import { portionen, warenkorb } from './warenkorb'
+
+// localStorage kann gesperrt sein (privater Modus, eingebettete Seite): dann läuft die App ohne Speichern weiter.
+const ersatz = new Map<string, string>()
+const sicher: StateStorage = {
+  getItem: (k) => { try { return localStorage.getItem(k) } catch { return ersatz.get(k) ?? null } },
+  setItem: (k, v) => { try { localStorage.setItem(k, v) } catch { ersatz.set(k, v) } },
+  removeItem: (k) => { try { localStorage.removeItem(k) } catch { ersatz.delete(k) } },
+}
+
+export const GRUNDVORRAT = Object.values(KATALOG).filter((p) => p.vorrat === 'basis').map((p) => p.id)
+
+export const LEERES_PROFIL: Profil = {
+  plz: '', ort: '', lat: 0, lon: 0, ketten: [], erwachsene: 2, kinder: 0, kindgerecht: true, tage: [0, 1, 2, 3, 4], diaet: 'alles', ziele: [], allergene: [],
+  abneigungen: [], schaerfe: 1, zeit: 45, geraete: ['herd', 'ofen'], kuechen: [], vorrat: GRUNDVORRAT, budget: 0, zeitraum: 'woche', guenstig: false,
+}
+
+export interface EigenerArtikel { id: string; text: string; erledigt: boolean }
+
+interface Zustand {
+  profil: Profil
+  schritt: number
+  fertig: boolean
+  plan: Plan | null
+  /** abgehakt im Einkauf: "<Wochenstart>:<Produkt>" */
+  haken: Record<string, boolean>
+  /** „hab ich schon" für eine einzelne Woche */
+  habIch: Record<string, boolean>
+  eigene: EigenerArtikel[]
+  favoriten: string[]
+  setze: (x: Partial<Zustand>) => void
+  setzeProfil: (x: Partial<Profil>) => void
+}
+
+export const useSpeicher = create<Zustand>()(
+  persist(
+    (set) => ({
+      profil: LEERES_PROFIL, schritt: 0, fertig: false, plan: null, haken: {}, habIch: {}, eigene: [], favoriten: [],
+      setze: (x) => set(x),
+      setzeProfil: (x) => set((s) => ({ profil: { ...s.profil, ...x } })),
+    }),
+    {
+      name: 'knolle', version: 1, storage: createJSONStorage(() => sicher),
+      partialize: ({ setze: _a, setzeProfil: _b, ...rest }) => rest,
+      // neue Felder aus Updates bekommen ihren Standardwert
+      merge: (alt, neu) => { const a = (alt ?? {}) as Partial<Zustand>; return { ...neu, ...a, profil: { ...neu.profil, ...a.profil } } },
+    },
+  ),
+)
+const hole = useSpeicher.getState
+
+export const hauptmarkt = (p: Profil) => p.ketten[0] ?? 'lidl'
+export const wochenBudget = (p: Profil) => (p.zeitraum === 'monat' ? p.budget / 4 : p.budget)
+/** Anfang der 7-Tage-Woche des Plans, in der ein Tag liegt */
+export const wochenStart = (plan: Plan, tag: string) => plusTage(plan.start, Math.floor(tageZwischen(plan.start, tag) / 7) * 7)
+
+export interface Woche { start: string; essen: Abendessen[]; korb: Warenkorb; budget: number; resteVorher: Record<string, number> }
+
+/** Alle Wochen des Plans mit Einkauf; haltbare Reste wandern in die nächste Woche. */
+export function rechneWochen(plan: Plan, profil: Profil, habIch: Record<string, boolean>, kette = hauptmarkt(profil)): Woche[] {
+  const jetzt = wochenStart(plan, heute())
+  const letzte = plan.essen.reduce((m, e) => (e.datum > m ? e.datum : m), jetzt)
+  const anzahl = Math.max(tageZwischen(plan.start, jetzt) / 7 + 2, Math.floor(tageZwischen(plan.start, letzte) / 7) + 1)
+  const wochen: Woche[] = []
+  let reste: Record<string, number> = {}
+  for (let i = 0; i < anzahl; i++) {
+    const start = plusTage(plan.start, i * 7), ende = plusTage(start, 7)
+    const essen = plan.essen.filter((e) => e.datum >= start && e.datum < ende).sort((a, b) => a.datum.localeCompare(b.datum))
+    const vorrat = new Set(profil.vorrat)
+    for (const k in habIch) if (habIch[k] && k.startsWith(start + ':')) vorrat.add(k.slice(start.length + 1))
+    const korb = warenkorb(essen.map((e) => e.rezept), { portionen: portionen(profil), kette, vorrat, reste })
+    wochen.push({ start, essen, korb, budget: plan.budgetProWoche, resteVorher: reste })
+    reste = korb.reste
+  }
+  return wochen
+}
+
+export function useWochen(): Woche[] {
+  const plan = useSpeicher((s) => s.plan), profil = useSpeicher((s) => s.profil), habIch = useSpeicher((s) => s.habIch)
+  return useMemo(() => (plan ? rechneWochen(plan, profil, habIch) : []), [plan, profil, habIch])
+}
+
+const neueSaat = () => Math.floor(Math.random() * 2 ** 31)
+
+/** Neuer Plan ab heute, für eine Woche oder vier. */
+export function entwerfePlan(profil: Profil, favoriten: string[], zuletzt: string[] = []): Plan | null {
+  const start = heute(), proWoche = wochenBudget(profil)
+  const plan: Plan = { start, essen: [], budgetProWoche: proWoche }
+  const meiden = new Set(zuletzt)
+  let reste: Record<string, number> = {}, gespart = 0
+  for (let i = 0; i < (profil.zeitraum === 'monat' ? 4 : 1); i++) {
+    const e = planeWoche({
+      profil, kette: hauptmarkt(profil), tage: kochtage(plusTage(start, i * 7), profil.tage), budget: proWoche + Math.min(gespart, proWoche * 0.25),
+      saat: neueSaat(), favoriten: new Set(favoriten), meiden, reste,
+    })
+    if (!e) return null
+    plan.essen.push(...e.essen)
+    e.essen.forEach((x) => meiden.add(x.rezept))
+    reste = e.reste
+    gespart += proWoche - e.summe
+  }
+  return plan
+}
+
+const aendere = (f: (essen: Abendessen[]) => Abendessen[]) => {
+  const { plan, setze } = hole()
+  if (plan) setze({ plan: { ...plan, essen: f(plan.essen).sort((a, b) => a.datum.localeCompare(b.datum)) } })
+}
+export const setzeEssen = (datum: string, rezept: string) => aendere((e) => [...e.filter((x) => x.datum !== datum), { datum, rezept }])
+export const entferneEssen = (datum: string) => aendere((e) => e.filter((x) => x.datum !== datum))
+export const setzeGekocht = (datum: string, gekocht: boolean) => aendere((e) => e.map((x) => (x.datum === datum ? { ...x, gekocht } : x)))
+/** Gericht verschieben; liegt am Zieltag schon eins, tauschen beide. */
+export const verschiebe = (von: string, nach: string) =>
+  aendere((e) => e.map((x) => (x.datum === von ? { ...x, datum: nach } : x.datum === nach ? { ...x, datum: von } : x)))
+
+/** Plant die offenen Abende einer Woche neu. Gekochtes, Vergangenes und `behalten` bleibt stehen. */
+export function planeNeu(start: string, behalten: (e: Abendessen) => boolean = () => false): boolean {
+  const { plan, profil, favoriten, habIch, setze } = hole()
+  if (!plan) return false
+  const wochen = rechneWochen(plan, profil, habIch), woche = wochen.find((w) => w.start === start)
+  const bleibt = (woche?.essen ?? []).filter((e) => e.gekocht || e.datum < heute() || behalten(e))
+  const ersetzt = (woche?.essen ?? []).filter((e) => !bleibt.includes(e))
+  const geplant = new Set(ersetzt.map((e) => e.datum))
+  const tage = [...new Set([...kochtage(start, profil.tage).filter((t) => !ersetzt.length || geplant.has(t)), ...geplant])]
+    .filter((t) => t >= heute() && !bleibt.some((e) => e.datum === t)).sort()
+  const ergebnis = planeWoche({
+    profil, kette: hauptmarkt(profil), tage, budget: wochenBudget(profil), saat: neueSaat(), favoriten: new Set(favoriten),
+    meiden: new Set(plan.essen.map((e) => e.rezept)), fest: bleibt.map((e) => e.rezept), reste: woche?.resteVorher,
+  })
+  if (!ergebnis) return false
+  const ende = plusTage(start, 7)
+  const essen = [...plan.essen.filter((e) => e.datum < start || e.datum >= ende), ...bleibt, ...ergebnis.essen].sort((a, b) => a.datum.localeCompare(b.datum))
+  setze({ plan: { ...plan, budgetProWoche: wochenBudget(profil), essen } })
+  return true
+}
+
+/** Geplante Gerichte, die wegen geänderter Allergien, Ernährung oder Abneigungen nicht mehr passen */
+export const unpassend = (e: Abendessen, p: Profil) =>
+  e.datum >= heute() && !e.gekocht && hindernisse(REZEPT[e.rezept], { ...p, zeit: 0, schaerfe: 3, geraete: ['herd', 'ofen', 'mixer'] }).length > 0
+
+export const schalteFavorit = (id: string) => {
+  const { favoriten, setze } = hole()
+  setze({ favoriten: favoriten.includes(id) ? favoriten.filter((x) => x !== id) : [id, ...favoriten] })
+}
+export const schalteHaken = (k: string) => { const { haken, setze } = hole(); setze({ haken: { ...haken, [k]: !haken[k] } }) }
+export const setzeHabIch = (k: string, an: boolean) => { const { habIch, setze } = hole(); setze({ habIch: { ...habIch, [k]: an } }) }
+export const allesLoeschen = () => hole().setze({ profil: LEERES_PROFIL, schritt: 0, fertig: false, plan: null, haken: {}, habIch: {}, eigene: [], favoriten: [] })

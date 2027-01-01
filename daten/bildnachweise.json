@@ -1,0 +1,674 @@
+{
+ "antipasti-gemuese": {
+  "autor": "ilovebutter",
+  "titel": "Grilled Vegetables, Polenta and Fresh Mozzarella",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/jdickert/570558489"
+ },
+ "arme-ritter": {
+  "autor": "snowpea&amp;bokchoi",
+  "titel": "Jane Restaurant French Toast",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/bokchoi-snowpea/4295433850"
+ },
+ "bibimbap": {
+  "autor": "Bonbon",
+  "titel": "bibimbap at Gahm Mi Oak",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/justbecause/482172327"
+ },
+ "blechpizza": {
+  "autor": "Gunnar Grimnes",
+  "titel": "Today's homemade pizza",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/gromgull/3414760755"
+ },
+ "blumenkohl-gratin": {
+  "autor": "Andrew",
+  "titel": "cauliflower cheese",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/polandeze/403648948"
+ },
+ "bohnen-bowl": {
+  "autor": "Gaurav Mishra",
+  "titel": "I was craving for a #Chipotle burrito bowl last night, so I made my own variation on it. The leftovers make for a yummy post-run breakfast.",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/gauravonomics/12447884924"
+ },
+ "bohnen-frikadellen": {
+  "autor": "rusvaplauke",
+  "titel": "Seitan-Black Bean Corn Burgers",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/rusvaplauke/1072387596/"
+ },
+ "bratkartoffeln": {
+  "autor": "jeffreyw",
+  "titel": "Mmm... breakfast porn - American fries and smoked brisket",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/jeffreyww/8772305770"
+ },
+ "bratnudeln": {
+  "autor": "Beck",
+  "titel": "Beef and Vegetable Stir Fry",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/beckayork/3669405882"
+ },
+ "bratreis": {
+  "autor": "jeffreyw",
+  "titel": "Mmm... orange chicken with bacon fried rice",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/jeffreyww/16241424778"
+ },
+ "bratwurst-pueree": {
+  "autor": "Andy Bullock",
+  "titel": "Bangers and Mash",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/andybullock77/3451014214"
+ },
+ "brokkoli-rigatoni": {
+  "autor": "jeffreyw",
+  "titel": "Mmm... pretty summer salad",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/jeffreyww/6005733739"
+ },
+ "burger": {
+  "autor": "Håkan Dahlström",
+  "titel": "Homemade Hamburger",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/dahlstroms/16175781631"
+ },
+ "burrito-bowl": {
+  "autor": "Stacy Spensley",
+  "titel": "late-night burrito bowls",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/notahipster/4386813348"
+ },
+ "burritos": {
+  "autor": "jeffreyw",
+  "titel": "Mmm...steak n peppers",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/jeffreyww/4921509381"
+ },
+ "caesar": {
+  "autor": "Debbie Tingzon",
+  "titel": "Iftar at Chili's: Grilled Chicken Salad",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/ilove9and23/14420757207"
+ },
+ "chili-con-carne": {
+  "autor": "jules",
+  "titel": "veggie chilli",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/stone-soup/5907648023"
+ },
+ "chili-sin-carne": {
+  "autor": "Amazing Almonds",
+  "titel": "Aromatic Lamb & Almonds",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/71430589@N02/8595623743"
+ },
+ "couscous-kichererbsen": {
+  "autor": "Rooey202",
+  "titel": "Chickpea and Spinach Stew",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/rooey/5160746327"
+ },
+ "couscous-ragout": {
+  "autor": "Ivana Sokolović",
+  "titel": "cufte sa kuskusom",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/105392694@N02/16456637710"
+ },
+ "croque": {
+  "autor": "jeffreyw",
+  "titel": "Mmm... inside out grilled cheese",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/jeffreyww/6071900948"
+ },
+ "currywurst": {
+  "autor": "Mover el Bigote",
+  "titel": "Ibiza | Can Pau | Restaurante",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/moverelbigote/17046507929"
+ },
+ "dal": {
+  "autor": "Ken Hawkins",
+  "titel": "Brocoli and cheddar soup with focaccia at City Java",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/khawkins04/5247005994"
+ },
+ "djuvec": {
+  "autor": "Javier Lastras",
+  "titel": "Arroz con Bogavante",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/jlastras/2524468778"
+ },
+ "eiersalat-sandwich": {
+  "autor": "cheeseslave",
+  "titel": "Late lunch: chopped liver and egg salad on rye. This is what's left after I ate -- enough for 2-3 more meals!",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/ammichaels/10953660544"
+ },
+ "enchiladas": {
+  "autor": "jeffreyw",
+  "titel": "Mmm... chicken enchiladas",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/jeffreyww/8477692394"
+ },
+ "erbsen-pesto-penne": {
+  "autor": "Beck",
+  "titel": "Pasta with Peas Broad Beans and Feta and Spinach Pesto",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/beckayork/5856170726"
+ },
+ "erbsensuppe": {
+  "autor": "Arnold Gatilao",
+  "titel": "Green gazpacho, blistered corn relish, lemon whip, chili oil, cilantro",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/arndog/9460414525"
+ },
+ "faecherkartoffeln": {
+  "autor": "jules",
+  "titel": "Hassel Back Spuds-2",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/stone-soup/17216321731"
+ },
+ "fajitas": {
+  "autor": "Clotee Allochuku",
+  "titel": "Chili's Chicken & Pork Fajitas",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/clotee_allochuku/15168721028"
+ },
+ "falafel": {
+  "autor": "Stephan Mosel",
+  "titel": "Yam",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/moe/2785963559"
+ },
+ "fischfilet": {
+  "autor": "Kate Hopkins",
+  "titel": "Baked Fish in Olive Oil",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/accidentalhedonist/5218056347"
+ },
+ "fischstaebchen-sandwich": {
+  "autor": "Jeremy Keith",
+  "titel": "Fish finger sandwich",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/adactio/6001241499"
+ },
+ "frittata": {
+  "autor": "jeffreyw",
+  "titel": "Mmm... pizza frittata",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/jeffreyww/8390173840"
+ },
+ "garnelen-brokkoli-penne": {
+  "autor": "jeffreyw",
+  "titel": "Mmm...shrimp alfredo with broccoli",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/jeffreyww/4640313012"
+ },
+ "gefuellte-paprika": {
+  "autor": "jeffreyw",
+  "titel": "Mmm... stuffed peppers",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/jeffreyww/15301994655"
+ },
+ "gemuese-curry": {
+  "autor": "Miran  Rijavec",
+  "titel": "India : Delhi : Pahar Ganj // भारत  नई दिल्ली  पहाड़गंज - Reloaded // Kang Phed Pak // A hot Thai red curry with vegetables",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/miran/6227412428"
+ },
+ "gemueseauflauf": {
+  "autor": "sonyanews",
+  "titel": "Vegetable lasagna. #sonyacooks",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/sonyanews/16098502552"
+ },
+ "gnocchi-spinat": {
+  "autor": "Adriel Hampton",
+  "titel": "Lemon gnocchi with spinach and peas. I totally zested the lemons and brought the water to a boil.",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/adrielhampton/15977744163"
+ },
+ "gnocchi-tomate": {
+  "autor": "Joy",
+  "titel": "Mashed potato gnocchi and vodka sauce",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/joyosity/9368122212"
+ },
+ "gulasch": {
+  "autor": "Fiona Henderson",
+  "titel": "Stroganoff and parsley fettuccine",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/fifikins/4708878264"
+ },
+ "gyros-pita": {
+  "autor": "jeffreyw",
+  "titel": "Mmm... gyro with a Greek salad",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/jeffreyww/9355336836"
+ },
+ "hackbaellchen": {
+  "autor": "Kirk McMurray",
+  "titel": "Colombian Meatballs",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/mcmurrak/6281907184"
+ },
+ "haehnchen-bohnen": {
+  "autor": "jeffreyw",
+  "titel": "Mmm... baked chicken with sesame garlic green beans",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/jeffreyww/19267262715"
+ },
+ "haehnchenschnitzel": {
+  "autor": "mtthff",
+  "titel": "Schnitzel mit Kartoffelsalat",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/mtthff/4252267250"
+ },
+ "huehnersuppe": {
+  "autor": "shankar s.",
+  "titel": "Clear chicken soup",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/shankaronline/11968429276"
+ },
+ "kaiserschmarrn": {
+  "autor": "Diego",
+  "titel": "Vacanze 2011 - Val Gardena",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/dags1974/6108046779"
+ },
+ "kartoffel-curry": {
+  "autor": "Elaine Vigneault",
+  "titel": "Vegan Food",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/elainevigneault/1731067942"
+ },
+ "kartoffelsuppe": {
+  "autor": "jeffreyw",
+  "titel": "Mmm... potato leek soup",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/jeffreyww/5849815506"
+ },
+ "kichererbsen-curry": {
+  "autor": "jules",
+  "titel": "eggplant chickpea curry",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/stone-soup/15268870949"
+ },
+ "kichererbsen-suppe": {
+  "autor": "trenttsd",
+  "titel": "Finished Moorish-Style Chickpea And Spinach Stew",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/84335369@N00/3661598964"
+ },
+ "kohlrouladen": {
+  "autor": "Arnold Gatilao",
+  "titel": "Stuffed cabbage with kishka and mashed potatoes.",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/arndog/11525654994"
+ },
+ "kuerbissuppe": {
+  "autor": "Ula  Gillion",
+  "titel": "Emma's Butternut Soup",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/ulagillion/6580754211"
+ },
+ "kung-pao": {
+  "autor": "snowpea&amp;bokchoi",
+  "titel": "SichuanGourmet Kung Pao Chicken",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/bokchoi-snowpea/4581525478"
+ },
+ "lachs-kartoffeln": {
+  "autor": "William Beutler",
+  "titel": "Roasted salmon w/ garlic grape tomatoes, potatoes, green beans #hellofresh",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/washingtoncanard/12255073275"
+ },
+ "lachs-spinat-nudeln": {
+  "autor": "ayako",
+  "titel": "salmon & spinach",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/ayk/66422528"
+ },
+ "lasagne": {
+  "autor": "jules",
+  "titel": "almost 15 minute lasagne2",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/stone-soup/6115011516"
+ },
+ "linseneintopf": {
+  "autor": "Salvatore D&#x27;Alia",
+  "titel": "lentil soup",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/saldalia/8252384965"
+ },
+ "mapo-tofu": {
+  "autor": "T M",
+  "titel": "今日のランチは麻婆豆腐刀削麺。¥930 #lunch RT @tomoth: 一六八にタッチ！ http://tou.ch/SB5cYw",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/tomoth/5963230444"
+ },
+ "maultaschen-ei": {
+  "autor": "Stephan Mosel",
+  "titel": "You say #Feldstern, I say #Maultaschen!",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/moe/9523559154"
+ },
+ "maultaschen-zwiebel": {
+  "autor": "Jeremy Keith",
+  "titel": "Maultaschen",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/adactio/13879055795"
+ },
+ "mediterran-haehnchen": {
+  "autor": "Naotake Murayama",
+  "titel": "Roasted monkfish with a quinoa pilaf アンコウのロースト、キヌアのピラフ添え",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/naotakem/8761635186"
+ },
+ "minestrone": {
+  "autor": "jules",
+  "titel": "simple minestrone",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/stone-soup/8533712420"
+ },
+ "moehren-linsen-suppe": {
+  "autor": "jeffreyw",
+  "titel": "Sweet potato/chorizo soup",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/jeffreyww/5058084454"
+ },
+ "moussaka": {
+  "autor": "Javier Lastras",
+  "titel": "Lasaña de Calabacín",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/jlastras/2462858670"
+ },
+ "nachos": {
+  "autor": "jeffreyw",
+  "titel": "Mmm... chorizo nachos",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/jeffreyww/7746445720"
+ },
+ "nasi-goreng": {
+  "autor": "KidItamae",
+  "titel": "Purple Pig: Pig's Ear",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/kiditamae/4645131851"
+ },
+ "nizza-salat": {
+  "autor": "Lian Chang",
+  "titel": "@zuspan made some Niçoise, bitçhoises",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/diametrik/21015594508"
+ },
+ "nudelauflauf": {
+  "autor": "Meaghan O&#x27;Malley",
+  "titel": "Baked Ziti",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/ohmeaghan/4468790798"
+ },
+ "nudelsalat": {
+  "autor": "jeffreyw",
+  "titel": "Mmm... pasta salad",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/jeffreyww/5902861222"
+ },
+ "ofengemuese": {
+  "autor": "jules",
+  "titel": "roast root veg-2",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/stone-soup/7108621363"
+ },
+ "ofenkartoffel": {
+  "autor": "Stephanie",
+  "titel": "Twice baked potato with chorizo...",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/sbogdanich/9215208363"
+ },
+ "pad-thai": {
+  "autor": "insatiablemunch",
+  "titel": "Pad Thai",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/insatiablemunchies/16064155790"
+ },
+ "pancakes": {
+  "autor": "m01229",
+  "titel": "Blueberry pancakes @ Miss Shirley's (Baltimore)",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/39908901@N06/8410286566"
+ },
+ "penne-arrabbiata": {
+  "autor": "Vegan Feast Catering",
+  "titel": "Penne alla Vodka",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/veganfeast/4707914239"
+ },
+ "pesto-nudeln": {
+  "autor": "tomatoes and friends",
+  "titel": "Avocado Pesto Pasta",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/tomatoesandfriends/7891158180"
+ },
+ "pilz-quiche": {
+  "autor": "B. Carlson",
+  "titel": "Quiche aux champignons",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/bcinfrance/176131769"
+ },
+ "pilz-rahm-nudeln": {
+  "autor": "Jun Seita",
+  "titel": "FOIADE DI FUNGI, Organic buckwheat pasta, mixed wild mushrooms, garlic, parsley & Grana Padano",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/jseita/6764343289"
+ },
+ "pizza-margherita": {
+  "autor": "Shoichi Iwashita",
+  "titel": "Quando você mora numa cidade com milhares de pizzarias e só encontra uma autêntica pizza margherita não num restaurante, mas num mercado. Aqui na filial do Eataly de São Paulo, são duas opções de pizza margherita: uma &quot;básica&quot; a R$ 25 e uma &quot;verdadeira&quot;,",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/iwashitashoichi/22132311531"
+ },
+ "putengeschnetzeltes": {
+  "autor": "jeffreyw",
+  "titel": "Beef Stroganoff, sorta",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/jeffreyww/4360825644"
+ },
+ "puttanesca": {
+  "autor": "Steve Johnson",
+  "titel": "spicy food",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/artbystevejohnson/5704304142"
+ },
+ "quesadillas": {
+  "autor": "jeffreyw",
+  "titel": "Mmm... quesadilla con salsas rojo y verde",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/jeffreyww/6085843538/"
+ },
+ "quiche-lorraine": {
+  "autor": "Jessica Spengler",
+  "titel": "Fennel tart",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/wordridden/15310208881"
+ },
+ "ramen": {
+  "autor": "yoppy",
+  "titel": "Untitled",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/spilt-milk/18262781091"
+ },
+ "ratatouille": {
+  "autor": "Naotake Murayama",
+  "titel": "Ratatouille",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/naotakem/4149389034"
+ },
+ "reispfanne": {
+  "autor": "Blowing Puffer Fish",
+  "titel": "台北 / Taipei - HowFun 好飯食堂",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/changyisheng/16091222026"
+ },
+ "risotto": {
+  "autor": "Tom Purves",
+  "titel": "Tonight's Mushroom Risotto",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/thomaspurves/4260454799"
+ },
+ "schnitzel": {
+  "autor": "Christian Cable",
+  "titel": "Schnitzel mit Pommes",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/nexus_icon/1277851411"
+ },
+ "shakshuka": {
+  "autor": "Joy",
+  "titel": "Shakshuka",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/joyosity/14288893837"
+ },
+ "shepherds-pie": {
+  "autor": "jules",
+  "titel": "cheesey potatoes-2",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/stone-soup/15508653211"
+ },
+ "spaetzle-pilzrahm": {
+  "autor": "Jeremy Keith",
+  "titel": "Spaetzle und Pfifferlinge",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/adactio/9710684528"
+ },
+ "spaghetti-aglio-olio": {
+  "autor": "Herry Lawford",
+  "titel": "Tempo",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/herry/4728641052"
+ },
+ "spaghetti-bolognese": {
+  "autor": "Naotake Murayama",
+  "titel": "Spaghetti al Ragù o alla Bolognesr スパゲッティのボロネーゼソース",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/naotakem/11767688323"
+ },
+ "spaghetti-carbonara": {
+  "autor": "Joy",
+  "titel": "Spaghetti Carbonara",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/joyosity/8974664332"
+ },
+ "spaghetti-tomate": {
+  "autor": "Naotake Murayama",
+  "titel": "Spaghetti with a chunky tomato basil sauce ぶつ切りトマトとバジルソースのスパゲッティ",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/naotakem/9031190726"
+ },
+ "spinat-omelett": {
+  "autor": "Alan Levine",
+  "titel": "2014/365/67 Special Omelette Randall House",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/cogdog/13005188685"
+ },
+ "suess-sauer": {
+  "autor": "Yvette  Tan",
+  "titel": "King Chef",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/glossmania/8986780208"
+ },
+ "taboule": {
+  "autor": "Lablascovegmenu",
+  "titel": "Vegan quinoa tabbouleh - Tabulé de quinoa",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/lablasco/6916828023"
+ },
+ "tacos": {
+  "autor": "jeffreyw",
+  "titel": "Mmm... breakfast pr0n - bacon and egg soft taco",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/jeffreyww/7684223174"
+ },
+ "teriyaki": {
+  "autor": "martymcpadden",
+  "titel": "chicken teriyaki hanami japanese restaurant",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/marty0518/7779029548"
+ },
+ "thai-curry": {
+  "autor": "yoppy",
+  "titel": "white stew",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/spilt-milk/402002955"
+ },
+ "thunfisch-nudeln": {
+  "autor": "Wapster",
+  "titel": "Tuna & Anchovies with Pasta #food #pasta #tuna #anchovies #parsley #oliveoil #iphoneography #instagram ;)",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/wapster/8295843071"
+ },
+ "tikka-masala": {
+  "autor": "Joy",
+  "titel": "Tofu tikka masala",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/joyosity/17914432634"
+ },
+ "tofu-pfanne": {
+  "autor": "Nha Le Hoan",
+  "titel": "Today: Miso soup with Soba",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/vietnamfriendly/2268081138"
+ },
+ "tomatensuppe": {
+  "autor": "Arnold Gatilao",
+  "titel": "Ultimate Grilled Cheese and tomato soup.",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/arndog/11158953646"
+ },
+ "tortellini": {
+  "autor": "Lineke Van den Bout",
+  "titel": "Eerste avond: eten bij La Famiglia",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/122899416@N08/13933823196"
+ },
+ "tortilla-espanola": {
+  "autor": "jeffreyw",
+  "titel": "Mmm...ham and cheese frittata",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/jeffreyww/5151600874"
+ },
+ "veggie-burger": {
+  "autor": "Jennifer",
+  "titel": "I &lt;3 Veggie Burgers",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/sweetonveg/5841255378"
+ },
+ "wuerstchen-sauerkraut": {
+  "autor": "Jeremy Keith",
+  "titel": "Sauerkraut und Wurst",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/adactio/3409884793"
+ },
+ "zitronen-haehnchen": {
+  "autor": "Naotake Murayama",
+  "titel": "Finished - rosemary roast chicken legs with kohlrabi, yellow carrots, onions, and garlic",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/naotakem/8574009864"
+ },
+ "zucchini-puffer": {
+  "autor": "David Blaine",
+  "titel": "Cheese Fritters and Toimato Jam",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/39718079@N00/4074681031"
+ },
+ "zucchini-spaghetti": {
+  "autor": "Maggie Hoffman",
+  "titel": "Pasta with Lots of Zucchini and Beaten Egg",
+  "lizenz": "https://creativecommons.org/licenses/by/2.0/",
+  "quelle": "https://www.flickr.com/photos/maggiejane/3658195873"
+ }
+}

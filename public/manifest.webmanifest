@@ -1,0 +1,17 @@
+{
+  "name": "Knolle – Abendessen planen",
+  "short_name": "Knolle",
+  "description": "Abendessen planen nach Budget, Geschmack und Supermarkt – mit fertiger Einkaufsliste.",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f2ee",
+  "theme_color": "#f4f2ee",
+  "icons": [
+    { "src": "symbol-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "symbol-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "symbol-maskiert.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
