@@ -9,6 +9,8 @@ permissions:
 jobs:
   bauen:
     runs-on: ubuntu-latest
+    outputs:
+      bereit: ${{ steps.tuer.outputs.bereit }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -18,13 +20,24 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run build
+      # Ohne Passwort geht nichts online, außer jemand öffnet die Seite ausdrücklich
+      - id: tuer
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          PASSWORT: ${{ secrets.PASSWORT }}
+          OFFEN: ${{ vars.OFFEN }}
+        run: |
+          if [ "$OFFEN" = ja ]; then echo "Die Seite geht ohne Passwort online."
+          elif [ -n "$PASSWORT" ]; then npm run tuer
+          else echo "Nicht veröffentlicht: Das Secret PASSWORT fehlt." | tee -a "$GITHUB_STEP_SUMMARY"; exit 0; fi
+          echo "bereit=ja" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@v3
-        if: github.ref == 'refs/heads/main' && vars.PAGES == 'an'
+        if: steps.tuer.outputs.bereit == 'ja'
         with:
           path: dist
   veroeffentlichen:
-    if: github.ref == 'refs/heads/main' && vars.PAGES == 'an'
     needs: bauen
+    if: needs.bauen.outputs.bereit == 'ja'
     runs-on: ubuntu-latest
     permissions:
       pages: write

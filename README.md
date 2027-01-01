@@ -18,7 +18,17 @@ npm run test:e2e   # kompletter Durchlauf im Browser (vorher bauen, braucht Play
 
 `dist/` ist eine statische Seite und läuft auf jedem Webspace, auch in einem Unterordner.
 
-**GitHub Pages:** Unter *Settings → Pages* als Quelle „GitHub Actions“ wählen und unter *Settings → Secrets and variables → Actions → Variables* die Variable `PAGES` mit dem Wert `an` anlegen. Danach geht jeder Push auf `main` online. Auf dem Handy über „Zum Home-Bildschirm“ installieren, dann läuft die App auch ohne Netz.
+### Ins Netz stellen
+
+GitHub Pages, mit Passwort davor. Einmalig in den Einstellungen des Repos:
+
+1. *Settings → Pages → Source*: „GitHub Actions“ wählen. Bei kostenlosen Konten muss das Repo dafür öffentlich sein.
+2. *Settings → Secrets and variables → Actions → New repository secret*: Name `PASSWORT`, als Wert das Passwort (mindestens 10 Zeichen).
+3. *Actions → Prüfen und auf GitHub Pages veröffentlichen → Run workflow*. Danach geht jeder Push auf `main` online.
+
+Ohne das Secret wird nur geprüft und nichts hochgeladen. Soll die Seite offen sein, statt des Secrets die Variable `OFFEN` mit dem Wert `ja` anlegen.
+
+`npm run tuer` verschlüsselt dafür das fertige Programm mit dem Passwort (`skripte/tuer.mjs`). Das hält Fremde von der Seite fern, versteckt aber nichts, was im Repo steht. Auf dem Handy über „Zum Home-Bildschirm“ installieren, dann läuft die App auch ohne Netz.
 
 ## Rezepte: Sammlung und Claude
 

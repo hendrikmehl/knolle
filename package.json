@@ -10,6 +10,7 @@
     "build": "npm run daten && tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "vitest run",
+    "tuer": "node skripte/tuer.mjs",
     "test:e2e": "node skripte/durchlauf.mjs"
   },
   "dependencies": {

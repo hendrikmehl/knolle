@@ -1,8 +1,8 @@
 // Kompletter Durchlauf in Handygröße: Einrichtung → Plan → Einkauf → Kochen → Profil.
 // Aufruf: npm run build && npm run test:e2e   (braucht Playwright mit Chromium)
 import { createRequire } from 'node:module'
-import { execSync } from 'node:child_process'
-import { existsSync, mkdirSync, readFileSync } from 'node:fs'
+import { execFileSync, execSync } from 'node:child_process'
+import { cpSync, existsSync, mkdirSync, readFileSync, rmSync } from 'node:fs'
 import { createServer } from 'node:http'
 import { extname, join } from 'node:path'
 import { WURZEL } from './lesen.mjs'
@@ -12,11 +12,12 @@ const { chromium } = lade()
 const REZEPT = Object.fromEntries(JSON.parse(readFileSync(join(WURZEL, 'src/daten/rezepte.json'), 'utf8')).map((r) => [r.id, r]))
 const AUS = join(WURZEL, 'test-ausgabe'); mkdirSync(AUS, { recursive: true })
 const ART = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.webp': 'image/webp', '.png': 'image/png', '.svg': 'image/svg+xml', '.webmanifest': 'application/manifest+json' }
-const server = createServer((q, a) => {
-  const pfad = join(WURZEL, 'dist', decodeURIComponent(new URL(q.url, 'http://x').pathname).replace(/\/$/, '/index.html'))
+const diene = (ordner) => createServer((q, a) => {
+  const pfad = join(ordner, decodeURIComponent(new URL(q.url, 'http://x').pathname).replace(/\/$/, '/index.html'))
   if (!existsSync(pfad)) { a.writeHead(404).end(); return }
   a.writeHead(200, { 'content-type': ART[extname(pfad)] ?? 'application/octet-stream' }).end(readFileSync(pfad))
 }).listen(0)
+const server = diene(join(WURZEL, 'dist'))
 const URL_ = `http://localhost:${server.address().port}/`
 const browser = await chromium.launch()
 const fehler = []
@@ -264,6 +265,29 @@ const laeufe = {
     await s.locator('.tauschknopf').first().click(); await s.waitForTimeout(600); await s.locator('.blatt .zeile').first().click(); await s.waitForTimeout(500)
     const e = (await zustand(s)).plan.essen
     pruefe(e.length === 2 && e.every((y) => y.mahl === 'abend') && e[0].rezept !== ids[0], 'altplan: alte Einträge zählen als Abendessen')
+  },
+  // Dieselbe Seite mit Passwort davor, wie sie auf GitHub Pages liegt
+  async tuer() {
+    const ordner = join(AUS, 'tuer'), wort = 'Kartoffel-Test-äöü'
+    rmSync(ordner, { recursive: true, force: true }); cpSync(join(WURZEL, 'dist'), ordner, { recursive: true })
+    const baue = (p) => { try { execFileSync(process.execPath, [join(WURZEL, 'skripte/tuer.mjs'), ordner], { env: { ...process.env, PASSWORT: p }, stdio: 'pipe' }); return true } catch { return false } }
+    pruefe(!baue('') && !baue('kurz') && baue(wort), 'tuer: verlangt ein ausreichend langes Passwort')
+    const haus = diene(ordner), adresse = `http://localhost:${haus.address().port}/`
+    try {
+      const x = await neu('tuer', undefined, { serviceWorkers: 'allow' }), { s, bild, k } = x
+      await s.goto(adresse); await s.getByLabel('Passwort').waitFor(); await bild('zu')
+      pruefe(!(await s.content()).includes('Postleitzahl') && await s.locator('meta[name=robots][content=noindex]').count() === 1, 'tuer: vor dem Passwort ist von der App nichts zu sehen')
+      await s.getByLabel('Passwort').fill('falsches-wort'); await s.getByRole('button', { name: 'Öffnen' }).click()
+      await s.getByText('Das Passwort stimmt nicht.').waitFor(); await bild('falsch')
+      await s.getByLabel('Passwort').fill(wort); await s.keyboard.press('Enter')
+      await s.getByText('Wie lautet deine Postleitzahl?').waitFor(); await s.waitForTimeout(500); await bild('offen')
+      for (const t of '10115') await s.getByRole('button', { name: t, exact: true }).click()
+      await s.getByText('Berlin').first().waitFor()
+      pruefe(true, 'tuer: richtiges Passwort öffnet die App, Ortsdaten laden nach')
+      await s.evaluate(() => navigator.serviceWorker.ready); await s.reload(); await s.getByText('Wie lautet deine Postleitzahl?').waitFor(); await s.waitForTimeout(800)
+      await k.setOffline(true); await s.reload(); await s.getByText('Wie lautet deine Postleitzahl?').waitFor(); await k.setOffline(false)
+      pruefe(await s.locator('#tuer').count() === 0, 'tuer: danach fragt sie nicht noch mal, auch ohne Netz')
+    } finally { haus.close() }
   },
   async single() {
     const x = await neu('single', { width: 360, height: 640 })

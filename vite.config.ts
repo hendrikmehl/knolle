@@ -5,6 +5,7 @@ import react from '@vitejs/plugin-react'
 export default defineConfig({
   base: './',
   plugins: [react()],
-  build: { target: 'es2022', chunkSizeWarningLimit: 900 },
+  // Lizenztexte der mitgelieferten Bibliotheken gehören zur ausgelieferten Seite
+  build: { target: 'es2022', license: { fileName: 'lizenzen.txt' }, chunkSizeWarningLimit: 900 },
   test: { include: ['src/**/*.test.ts'] },
 })

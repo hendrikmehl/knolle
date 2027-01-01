@@ -1,7 +1,7 @@
 {
-  "name": "Knolle – Abendessen planen",
+  "name": "Knolle – Wochenplan fürs Essen",
   "short_name": "Knolle",
-  "description": "Abendessen planen nach Budget, Geschmack und Supermarkt – mit fertiger Einkaufsliste.",
+  "description": "Mittag- und Abendessen planen nach Budget, Geschmack und Supermarkt – mit fertiger Einkaufsliste.",
   "lang": "de",
   "start_url": "./",
   "scope": "./",
