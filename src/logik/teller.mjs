@@ -76,6 +76,27 @@ function teller(teile) {
   return wahl.slice(0, 4)
 }
 
+// ---------------------------------------------------------------- Kategorien
+/** „Einfach & simpel“: wenige Zutaten (Öl, Salz und Grundgewürze zählen nicht), wenig Arbeit, wenige Schritte */
+export const EINFACH = { zutaten: 8, aktiv: 30, schritte: 5 }
+export const istEinfach = (r, katalog) => r.aktiv <= EINFACH.aktiv && r.schritte.length <= EINFACH.schritte
+  && new Set(r.zutaten.filter((z) => katalog[z.id].vorrat !== 'basis').map((z) => z.id)).size <= EINFACH.zutaten
+
+const GEFAESSE = { Topf: /topf\b|topfes\b/i, Pfanne: /pfanne\b|\bwok\b/i, Blech: /blech\b/i, Form: /\b(auflauf)?form\b/i }
+/** Stimmt, was eine Kategorie verspricht? Liste der Verstöße, leer = gut. */
+export function pruefeArten(r) {
+  const f = [], text = r.schritte.join(' '), gefaesse = Object.keys(GEFAESSE).filter((g) => GEFAESSE[g].test(text))
+  if (r.arten.includes('topf') && gefaesse.length > 1) f.push(`soll mit einem Gefäß auskommen, braucht aber ${gefaesse.join(' und ')}`)
+  // Ein zweites Gefäß versteckt sich gern in Nebensätzen: Kerne rösten oder Eier kochen, während der Topf schon voll ist.
+  const spaet = r.schritte.slice(1).join(' ').match(/(Mandeln|Cashews|kerne|Walnüsse|Erdnüsse|Sesam)[^.]*rösten|Eier \d+ Minuten kochen|Linsen in [^.]*abgießen/)
+  if (r.arten.includes('topf') && spaet) f.push(`soll mit einem Gefäß auskommen, aber „${spaet[0].slice(0, 40)}“ kommt erst nach Schritt 1`)
+  if (r.arten.includes('vorkochen')) {
+    if (Math.max(0, ...[...r.reste.matchAll(/(\d+) Tage/g)].map((m) => Number(m[1]))) < 3) f.push('ist zum Vorkochen gedacht, hält laut „reste“ aber keine 3 Tage')
+    if (r.eiweissart === 'fisch') f.push('ist mit Fisch nichts zum Vorkochen')
+  }
+  return f
+}
+
 /** Ist das ein ausgewogener Teller? Liste der Verstöße, leer = gut. */
 export function pruefeTeller(r, regeln = REGELN) {
   const f = []

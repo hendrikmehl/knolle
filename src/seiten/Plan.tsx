@@ -3,7 +3,7 @@ import { Icon, Mehr, RezeptTeller, RollZahl, Rollseite, Segment, Taste, Zeichen 
 import { REZEPT } from '../logik/daten'
 import { TAGE_KURZ, heute, kurzDatum, plusTage, tagImMonat, wochentag } from '../logik/datum'
 import { euro, mehrzahl } from '../logik/format'
-import { auswahl, bilanz, zielText } from '../logik/planer'
+import { artHinweis, auswahl, bilanz, zielText } from '../logik/planer'
 import { MAHLNAME, mahlText, mahle, platz, platzVon, tageFuer } from '../logik/mahl'
 import { planeNeu, unpassend, useSpeicher, useWochen, wochenStart, type Woche } from '../logik/speicher'
 import { gehe, melde, zeigeReiter } from '../logik/weg'
@@ -115,7 +115,7 @@ export function PlanSeite() {
           {gezeigt.map((w) => <div key={w.start}>{wahl === 'alle' && <h2 className="wochentitel">{wochenName(w.start, aktuell)}<small>{euro(w.korb.summe)}</small></h2>}{zeilen(w)}</div>)}
           <div className="abstand" />
           <BudgetKarte wochen={gezeigt} rechts={`${artikel} Artikel`} onClick={() => zeigeReiter('einkauf')} />
-          <div className="kasten"><b>Im Schnitt pro Portion</b><Bilanz wochen={gezeigt} />{hinweis && <p className="leise klein" style={{ marginTop: 12 }}>{hinweis}</p>}</div>
+          <div className="kasten"><b>Im Schnitt pro Portion</b><Bilanz wochen={gezeigt} />{[hinweis, artHinweis(profil, gezeigt.flatMap((w) => w.essen).map((e) => REZEPT[e.rezept]))].map((h) => h && <p key={h} className="leise klein" style={{ marginTop: 12 }}>{h}</p>)}</div>
           <p className="fussnote">Für {mehrzahl(n, 'Portion', 'Portionen')} pro {profil.mittag.length ? 'Mahlzeit' : 'Abend'}. Preise sind Schätzungen, Nährwerte Richtwerte.</p>
         </>
       )}

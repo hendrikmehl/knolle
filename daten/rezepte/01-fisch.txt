@@ -131,6 +131,7 @@ info: Ein Topf, zarter Fisch, viel Spinat. Die Schärfe bringt Harissa, eine Chi
 zeit: 30
 aktiv: 20
 kueche: orientalisch
+art: topf
 scharf: ja
 geraete: herd
 = Sud
@@ -218,6 +219,7 @@ id: thunfisch-bohnen-salat
 info: Nizza-Salat neu gedacht: grüne Bohnen, Artischocken, Kapern und wachsweiches Ei.
 zeit: 25
 kueche: franzoesisch
+art: bowl
 geraete: herd
 = Salat
 - 600 g bohnen-tk
@@ -295,6 +297,7 @@ info: Rauchig, säuerlich, knackig. Ein kompletter Salat, der richtig satt macht
 zeit: 30
 aktiv: 20
 kueche: deutsch
+art: bowl
 geraete: herd
 = Linsen
 - 260 g tellerlinsen
@@ -482,6 +485,7 @@ info: Klare Tomatenbrühe wie in Südfrankreich. Der Paprika-Knoblauch-Dip dazu 
 zeit: 40
 aktiv: 25
 kueche: franzoesisch
+art: topf
 geraete: herd, mixer
 = Suppe
 - 500 g fenchel | in feinen Streifen
@@ -520,6 +524,7 @@ id: senf-lachs-kohlrabi
 info: Frühlingsküche das ganze Jahr: zarter Lachs mit Dill auf cremigem Kohlrabi.
 zeit: 35
 kueche: deutsch
+art: hausmannskost
 kinder: ja
 geraete: herd, ofen
 = Lachs
@@ -667,6 +672,7 @@ id: lachsfrikadellen
 info: Außen kross, innen saftig. Dazu ein kühler Salat mit Dill.
 zeit: 40
 kueche: deutsch
+art: hausmannskost
 kinder: ja
 geraete: herd
 = Frikadellen
@@ -762,6 +768,7 @@ id: raeucherlachs-spargel-bowl
 info: Frühling in einer Schale: Quinoa, grüner Spargel, wachsweiches Ei und Zitronen-Dill-Dip.
 zeit: 30
 kueche: deutsch
+art: bowl
 geraete: herd
 = Quinoa
 - 200 g quinoa

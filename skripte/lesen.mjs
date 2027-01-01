@@ -2,12 +2,14 @@
 import { readFileSync, readdirSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { berechne, inBasis, pruefeTeller } from '../src/logik/teller.mjs'
+import { berechne, inBasis, istEinfach, pruefeArten, pruefeTeller } from '../src/logik/teller.mjs'
 
 export const WURZEL = join(dirname(fileURLToPath(import.meta.url)), '..')
 const ALLERGENE = ['milch', 'ei', 'gluten', 'erdnuss', 'nuesse', 'soja', 'sesam', 'fisch', 'krebstiere', 'sellerie', 'senf']
 const KUECHEN = ['deutsch', 'italienisch', 'mexikanisch', 'asiatisch', 'indisch', 'orientalisch', 'griechisch', 'mediterran', 'spanisch', 'franzoesisch', 'amerikanisch', 'britisch', 'balkan']
 const GERAETE = ['herd', 'ofen', 'mixer']
+// Kategorien von Hand; „einfach“ ergibt sich aus Zutaten und Arbeitszeit
+const ARTEN = ['topf', 'hausmannskost', 'bowl', 'vorkochen']
 
 export function leseKatalog(text = readFileSync(join(WURZEL, 'daten/katalog.txt'), 'utf8'), naehrtext = readFileSync(join(WURZEL, 'daten/naehrwerte.txt'), 'utf8')) {
   const katalog = {}
@@ -78,7 +80,7 @@ export function leseZusatz(katalog, ersatz = readFileSync(join(WURZEL, 'daten/er
   return katalog
 }
 
-const KOPF = ['id', 'info', 'zeit', 'aktiv', 'kueche', 'kinder', 'scharf', 'geraete', 'airfryer', 'anrichten', 'wissen', 'tipp', 'reste']
+const KOPF = ['id', 'info', 'zeit', 'aktiv', 'kueche', 'art', 'kinder', 'scharf', 'geraete', 'airfryer', 'anrichten', 'wissen', 'tipp', 'reste']
 // Titel sollen alle verstehen, auch ohne Küchenwissen. Diese Wörter gehören in die Beschreibung.
 const FACHWORT = /belugalinse|rouille|kachumber|saganaki|puttanesca|livornese|romesco|edamame|shawarma|tikka|larb|piccata|jerk|pho\b|ramen|saltimbocca|köfte|kofta|stir-fry|caprese|chimichurri|bulgogi|stroganoff|tabouleh|tahini|tagliata|milanese|souvlaki|moussaka|çılbır|nocken|harissa|ribollita|okonomiyaki|bibimbap|radicchio|huevos|raita|\bdal\b|frittata|caponata|ratatouille|mujaddara|gado|soba|quesadilla|graup|mapo|satay|cassoulet|kung pao|miso|patties|katsu|masala|harira|fajita|enchilada|albóndigas|carne asada|keema|saag|sambar|cobb|cajun|coleslaw|jambalaya|chowder|niçoise|basquais|pistou|soufflé|bourguignon|shakshuka|involtini|scramble|arrabbiata|norma|ceci|fagioli|ajvar|đuveč|ajillo|tonnato|sud\b|pochiert|slaw|skyr|halloumi|pak choi|seitling|topping|crunch/i
 // Komponenten mit fremdem Namen bekommen eine Übersetzung dazu, weil die Schritte den Namen weiter benutzen.
@@ -152,7 +154,7 @@ export function leseRezepte(katalog, dateien) {
     for (const [id, menge] of [['salz', 2], ['pfeffer', 0.5]]) if (!zutaten.some((z) => z.id === id) && (txt.includes(id) || (id === 'salz' && /salz|würz/.test(txt)))) zutaten.push({ id, menge, einheit: 'tl', teil: 'Zum Würzen' })
     const r = {
       id: kopf.id, titel, info: kopf.info, zeit: Number(kopf.zeit), aktiv: Number(kopf.aktiv ?? kopf.zeit), kueche: kopf.kueche,
-      ...(kopf.scharf === 'ja' && { scharf: true }), kinder: kopf.kinder === 'ja', geraete: (kopf.geraete ?? '').split(',').map((s) => s.trim()).filter(Boolean),
+      ...(kopf.scharf === 'ja' && { scharf: true }), kinder: kopf.kinder === 'ja', geraete: (kopf.geraete ?? '').split(',').map((s) => s.trim()).filter((s) => s && s !== 'keine'),
       anrichten: kopf.anrichten, wissen: kopf.wissen, tipp: kopf.tipp, reste: kopf.reste, ...(kopf.airfryer && { airfryer: kopf.airfryer }),
       portionen: 4, zutaten, schritte, familie: grund ?? kopf.id,
     }
@@ -174,6 +176,10 @@ export function leseRezepte(katalog, dateien) {
     const doppelt = r.zutaten.map((z) => `${z.id}|${z.teil ?? ''}`)
     if (new Set(doppelt).size !== doppelt.length) melde('Zutat in derselben Gruppe doppelt')
     Object.assign(r, berechne(r, katalog))
+    const arten = (kopf.art ?? '').split(',').map((s) => s.trim()).filter((s) => s && s !== 'keine')
+    for (const a of arten) if (!ARTEN.includes(a)) melde(`unbekannte Art ${a}`)
+    r.arten = [...(istEinfach(r, katalog) ? ['einfach'] : []), ...arten]
+    for (const v of pruefeArten(r)) melde(v)
     const monate = r.zutaten.map((z) => katalog[z.id].saison).filter(Boolean)
     if (monate.length) r.saison = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].filter((m) => monate.every((x) => x.includes(m)))
     for (const v of pruefeTeller(r)) melde(v)
@@ -183,6 +189,7 @@ export function leseRezepte(katalog, dateien) {
     // Nutzen die Schritte den Ofen oder Pürierstab, muss das Gerät angegeben sein
     if (/\bofen\b|backblech|überback/i.test(txt) && !r.geraete.includes('ofen')) melde('Ofen im Text, aber nicht bei den Geräten')
     if (!/\bofen\b|backblech|blech/i.test(txt) && r.geraete.includes('ofen')) melde('Ofen angegeben, kommt aber nicht vor')
+    if (!r.geraete.includes('herd') && !r.geraete.includes('ofen') && /pfanne|\btopf\b|braten|köcheln|dünsten|\bgaren\b|herd/i.test(txt)) melde('braucht einen Herd, der bei den Geräten fehlt')
     if (/pürier|mixen|mixer|pürierstab/.test(txt) !== r.geraete.includes('mixer')) melde('Mixer: Text und Geräte passen nicht zusammen')
     // Mengen in Worten lassen sich nicht auf andere Portionen umrechnen
     for (const s of r.schritte) { const m = s.match(/\b(zwei|drei|vier|sechs|acht|zehn|zwölf) (?!Hälften|Drittel|Minuten|Portionen|Runden|Seiten|Fingern|Pfannen|Gabeln|Stunden|Bleche|Schüsseln|Lagen|Scheiben)(flache |große |kleine |dünne )?[A-ZÄÖÜ]\w+/); if (m && !/pro Person|je /.test(s)) hinweise.push(`${r.id}: feste Anzahl „${m[0]}"`) }
@@ -218,8 +225,8 @@ const WOERTER = {
   haehnchen: ['hähnchen'], sojasauce: ['sojasauce'], chilisauce: ['chilisauce'], mayo: ['mayonnaise'], essig: ['essig'], balsamico: ['balsamico'], staerke: ['stärke'], frischkaese: ['frischkäse'],
   'creme-fraiche': ['crème'], gouda: ['gouda'], cheddar: ['cheddar'], olive: ['oliven'], kaper: ['kapern'], sprossen: ['sprossen'], erdnuss: ['erdnüsse'], roestzwiebel: ['röstzwiebel'], milch: ['milch'],
   quicheteig: ['teig'], pizzateig: ['teig'], pesto: ['pesto'], muskat: ['muskat'], chili: ['chili'], kreuzkuemmel: ['kreuzkümmel'], limette: ['limette'], zitrone: ['zitrone'],
-  quark: ['quark'], haferflocken: ['haferflocken', 'flocken'], gefluegelhack: ['hack', 'putenhack', 'bällchen'], rinderhueft: ['steak', 'rind', 'fleisch'], schweinefilet: ['filet', 'fleisch', 'medaillon'], serrano: ['schinken'],
-  kabeljau: ['kabeljau', 'fisch'], raeucherlachs: ['lachs'], raeucherforelle: ['forelle'], skyr: ['skyr'], huettenkaese: ['körnig', 'frischkäse'], ziegenkaese: ['ziegenkäse'], raeuchertofu: ['tofu'], sojajoghurt: ['joghurt'], hafersahne: ['hafer'],
+  huettenkaese: ['hüttenkäse', 'körnig', 'frischkäse'], quark: ['quark'], haferflocken: ['haferflocken', 'flocken'], gefluegelhack: ['hack', 'putenhack', 'bällchen'], rinderhueft: ['steak', 'rind', 'fleisch'], schweinefilet: ['filet', 'fleisch', 'medaillon'], serrano: ['schinken'],
+  kabeljau: ['kabeljau', 'fisch'], raeucherlachs: ['lachs'], raeucherforelle: ['forelle'], skyr: ['skyr'], ziegenkaese: ['ziegenkäse'], raeuchertofu: ['tofu'], sojajoghurt: ['joghurt'], hafersahne: ['hafer'],
   belugalinse: ['linsen'], linsennudel: ['nudeln'], vollkornspaghetti: ['spaghetti', 'nudeln'], vollkornpenne: ['penne', 'nudeln'], naturreis: ['reis'], graupen: ['graupen'], soba: ['soba', 'nudeln'], sojagranulat: ['granulat'],
   mandel: ['mandel'], walnuss: ['walnüsse', 'walnuss'], haselnuss: ['haselnüsse', 'haselnuss'], kuerbiskern: ['kürbiskern'], sonnenblumenkern: ['sonnenblumenkern'], artischocke: ['artischocken'], roestpaprika: ['paprika'], dijon: ['senf'],
   reisessig: ['essig'], raeucherpaprika: ['räucherpaprika', 'paprikapulver'], koriandersaat: ['koriander', 'gewürz'], 'ras-el-hanout': ['ras el hanout'], 'rote-bete': ['bete'], 'pak-choi': ['pak choi', 'pak-choi'], babyspinat: ['spinat'],

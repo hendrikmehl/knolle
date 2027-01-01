@@ -3,6 +3,7 @@ id: putengeschnetzeltes-kohlrabi
 info: Der Klassiker in leicht: knackiger Kohlrabi, cremige Senfsauce ohne Sahne.
 zeit: 25
 kueche: deutsch
+art: hausmannskost
 kinder: ja
 geraete: herd
 = Pfanne
@@ -41,6 +42,7 @@ id: senfeier-spinat-linsen
 info: DDR-Klassiker mit Linsen statt Kartoffelbrei und Skyr statt Mehlschwitze.
 zeit: 30
 kueche: deutsch
+art: hausmannskost
 kinder: ja
 geraete: herd
 = Eier und Linsen
@@ -74,6 +76,7 @@ id: bratkartoffeln-forelle
 info: Knusprige Kartoffeln, lauwarmer Fisch, sahniger Gurkensalat mit Dill.
 zeit: 30
 kueche: deutsch
+art: hausmannskost
 kinder: ja
 geraete: herd
 = Pfanne
@@ -142,6 +145,7 @@ id: bohnen-birnen-raeuchertofu
 info: Norddeutscher Klassiker ohne Speck: süße Birne, rauchige Würfel, ein Spritzer Essig.
 zeit: 30
 kueche: deutsch
+art: topf, hausmannskost, vorkochen
 kinder: ja
 geraete: herd
 = Eintopf
@@ -212,6 +216,7 @@ id: brotzeit-teller
 info: Abendbrot, aber richtig gut: schneller Aufstrich, Ei, eingelegtes Gemüse, gutes Brot.
 zeit: 20
 kueche: deutsch
+art: hausmannskost
 kinder: ja
 geraete: herd, mixer
 = Aufstrich
@@ -248,6 +253,7 @@ id: gruene-shakshuka
 info: Grüne Shakshuka: Die Eier garen direkt im Gemüse. Leicht und doch sättigend.
 zeit: 25
 kueche: orientalisch
+art: topf
 kinder: ja
 geraete: herd
 = Pfanne
@@ -282,6 +288,7 @@ info: In Italien heißen sie Involtini: zart, gefüllt und überbacken. Wenig Ko
 zeit: 50
 aktiv: 30
 kueche: italienisch
+art: vorkochen
 geraete: herd, ofen
 = Röllchen
 - 3 stk aubergine | längs in 5 mm dicken Scheiben
@@ -390,6 +397,7 @@ id: tofu-scramble
 info: Veganes Rührei, cremig statt krümelig, mit geröstetem Brot.
 zeit: 20
 kueche: amerikanisch
+art: topf
 kinder: ja
 geraete: herd
 = Scramble
@@ -546,6 +554,7 @@ id: pasta-e-ceci
 info: Pasta e Ceci aus Rom: dicke Suppe oder flüssige Pasta, niemand weiß es genau.
 zeit: 30
 kueche: italienisch
+art: topf
 kinder: ja
 geraete: herd
 = Topf
@@ -572,6 +581,7 @@ tipp: Zu dick? Heißes Wasser. Zu dünn? Zwei Minuten warten.
 reste: Zieht stark an, mit Wasser lockern. Hält 2 Tage.
 ~ Nudeltopf mit weißen Bohnen und Ei
 id: pasta-e-fagioli-ei
+art: keine
 info: Pasta e Fagioli aus Italien, mit Parmesan und wachsweichem Ei.
 tausch: kichererbse > 500 g weisse-bohne | samt Flüssigkeit
 dazu: Topf > 4 stk ei
@@ -585,6 +595,7 @@ id: brokkoli-bohnen-mozzarella
 info: Dunkel gebratener Brokkoli, warme weiße Bohnen, zerzupfter Mozzarella. Wenig Aufwand.
 zeit: 25
 kueche: italienisch
+art: topf
 geraete: herd
 = Pfanne
 - 1000 g brokkoli | in langen Röschen mit Stiel
@@ -598,11 +609,10 @@ geraete: herd
 - 250 g mozzarella
 - 30 g mandel | gehackt
 - 0.5 bund basilikum
-1. Brokkoli in zwei Dritteln vom Öl bei starker Hitze 5 Minuten braten, bis er schwarze Stellen hat. 60 ml Wasser angießen, zugedeckt 3 Minuten dämpfen und herausnehmen.
+1. Mandeln in der trockenen Pfanne goldbraun rösten und herausnehmen. Brokkoli in zwei Dritteln vom Öl bei starker Hitze 5 Minuten braten, bis er schwarze Stellen hat. 60 ml Wasser angießen, zugedeckt 3 Minuten dämpfen und herausnehmen.
 2. Knoblauch und Chiliflocken im restlichen Öl 1 Minute goldgelb braten.
 3. Tomaten und Bohnen zugeben, 5 Minuten schmoren, ein paar Bohnen zerdrücken. Mit Zitronensaft und Salz abschmecken.
-4. Mandeln ohne Fett rösten.
-5. Brokkoli auf die Bohnen legen und vom Herd nehmen.
+4. Brokkoli auf die Bohnen legen und vom Herd nehmen.
 anrichten: Mozzarella zerzupfen und auf das heiße Gemüse geben, Zitronenabrieb, Mandeln und Basilikum darüber.
 wissen: Mozzarella 30 Minuten vorher aus dem Kühlschrank nehmen. Kalt schmeckt er nach nichts.
 tipp: Den Stiel schälen und mitbraten, er ist der beste Teil.
@@ -657,6 +667,7 @@ info: Zucchinischiffchen mit dunkler, würziger Füllung und cremigem Käse.
 zeit: 45
 aktiv: 25
 kueche: mediterran
+art: vorkochen
 geraete: herd, ofen
 = Zucchini
 - 1200 g zucchini | längs halbiert, ausgehöhlt
@@ -741,6 +752,7 @@ info: Đuveč vom Balkan, hier mit mehr Gemüse als Reis und einer Haube aus Fet
 zeit: 45
 aktiv: 15
 kueche: balkan
+art: topf, vorkochen
 kinder: ja
 geraete: herd
 = Reis

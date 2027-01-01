@@ -40,6 +40,8 @@ export interface Rezept {
   zeit: number
   aktiv: number
   kueche: string
+  /** Kategorien wie „einfach“ oder „vorkochen“, siehe ARTEN */
+  arten: string[]
   /** deutlich scharf: steht im Titel oder in der info und wird Kindern nicht vorgeschlagen */
   scharf?: true
   kinder: boolean
@@ -98,6 +100,7 @@ export interface Profil {
   /** maximale Kochzeit in Minuten, 0 = egal */
   zeit: number
   geraete: Geraet[]
+  /** Vorlieben: Küchen und Kategorien (ids aus KUECHEN und ARTEN) */
   kuechen: string[]
   vorrat: string[]
   budget: number

@@ -36,7 +36,7 @@ async function neu(name, groesse = { width: 390, height: 844 }, extra = {}) {
 const breit = async (x) => pruefe(await x.s.evaluate(() => [...document.querySelectorAll('.seite,.frage,.blatt-inhalt,.kochen-mitte')].every((e) => e.scrollWidth <= e.clientWidth + 1)), `${x.name}: nichts ragt seitlich heraus`)
 const weiter = async (x, text = 'Weiter') => { await x.taste(text).click(); await x.s.waitForTimeout(450) }
 
-async function einrichten(x, { plz = '10115', kinder = 0, maerkte = ['Lidl', 'REWE'], diaet, ziele = [], allergien = [], nicht = [], mittag = [], budget, monat, bilder } = {}) {
+async function einrichten(x, { plz = '10115', kinder = 0, maerkte = ['Lidl', 'REWE'], diaet, ziele = [], allergien = [], nicht = [], mittag = [], arten = [], budget, monat, bilder } = {}) {
   const { s, bild } = x
   await s.goto(URL_)
   await s.getByText('Wie lautet deine Postleitzahl?').waitFor()
@@ -77,7 +77,9 @@ async function einrichten(x, { plz = '10115', kinder = 0, maerkte = ['Lidl', 'RE
   if (bilder) await bild('zeit'); await weiter(x)
   await s.getByRole('button', { name: /Pürierstab/ }).click(); await s.waitForTimeout(250); if (bilder) await bild('geraete'); await weiter(x)
   if (bilder) { await s.getByRole('button', { name: 'Italienisch' }).click(); await s.waitForTimeout(300); await bild('kuechen') }
-  await breit(x); await weiter(x, bilder ? 'Weiter' : 'Überspringen')
+  for (const a of arten) await s.getByRole('checkbox', { name: new RegExp(a) }).click()
+  if (arten.length) { await s.locator('.rumpf, .seite').first().waitFor(); await bild('arten') }
+  await breit(x); await weiter(x, bilder || arten.length ? 'Weiter' : 'Überspringen')
   if (bilder) await bild('vorrat'); await breit(x); await weiter(x)
   if (monat) await s.getByRole('tab', { name: 'Vier Wochen' }).click()
   if (budget) await s.getByLabel('Budget', { exact: true }).fill(String(budget))
@@ -158,6 +160,9 @@ const laeufe = {
     await s.getByLabel('Rezepte suchen').fill('linsen'); await s.waitForTimeout(300)
     pruefe(await s.locator('.rezeptzeile').count() >= 8, 'familie: Suche findet Linsengerichte')
     await s.locator('.merken').first().click(); await s.getByLabel('Rezepte suchen').fill('')
+    await s.getByRole('tab', { name: 'Alles aus einem Topf' }).click(); await s.waitForTimeout(300); await bild('rezepte-topf')
+    const titel = await s.locator('.rezeptzeile b').allTextContents()
+    pruefe(titel.length >= 10 && titel.every((t) => Object.values(REZEPT).some((r) => r.titel === t.trim() && r.arten.includes('topf'))), `familie: Filter „Alles aus einem Topf“ zeigt ${titel.length} passende Gerichte`)
     await s.getByRole('tab', { name: 'Favoriten' }).click(); await s.waitForTimeout(200)
     pruefe(await s.locator('.rezeptzeile').count() === 1, 'familie: Favorit gespeichert')
     // Profil
@@ -223,8 +228,10 @@ const laeufe = {
   async mittag() {
     const x = await neu('mittag', { width: 360, height: 740 }), { s, bild } = x
     await s.clock.setFixedTime(new Date('2027-01-04T09:00:00+01:00'))
-    await einrichten(x, { plz: '', mittag: ['Montag', 'Samstag', 'Sonntag'], budget: 110 })
+    await einrichten(x, { plz: '', mittag: ['Montag', 'Samstag', 'Sonntag'], arten: ['Einfach & simpel', 'Bowls & Salate'], budget: 110 })
     await bild('plan'); await breit(x)
+    const geplant = (await zustand(s)).plan.essen.map((e) => REZEPT[e.rezept]), passend = geplant.filter((r) => r.arten.some((a) => a === 'einfach' || a === 'bowl'))
+    pruefe(passend.length >= geplant.length * 0.9, `mittag: ${passend.length} von ${geplant.length} Gerichten sind einfach oder eine Bowl`)
     const plaetze = async () => (await zustand(s)).plan.essen.map((e) => `${e.datum.slice(8)} ${e.mahl}`).join(', ')
     pruefe(await plaetze() === '04 mittag, 04 abend, 05 abend, 06 abend, 07 abend, 08 abend, 09 mittag, 10 mittag', `mittag: jede Mahlzeit an ihren Tagen (${await plaetze()})`)
     pruefe(await s.locator('.gericht-reihe').count() === 8 && await s.locator('.gericht.leer').count() === 0, 'mittag: acht Zeilen, keine unnötigen Lücken')

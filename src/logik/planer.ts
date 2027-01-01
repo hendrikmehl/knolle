@@ -1,4 +1,4 @@
-import { ALLERGEN_NAME, KATALOG, KUECHEN, REZEPT, REZEPTE } from './daten'
+import { ALLERGEN_NAME, ART_NAME, KATALOG, KUECHEN, REZEPT, REZEPTE } from './daten'
 import { KETTE } from './ketten'
 import { portionen, summenRechner, warenkorb, type KorbOptionen } from './warenkorb'
 import { mahlVon, proWoche, tagVon } from './mahl'
@@ -57,6 +57,16 @@ const kappe = (x: number, von: number, bis: number) => Math.min(bis, Math.max(vo
 const KUECHEN_VON = Object.fromEntries(KUECHEN.flatMap((k) => k.enthaelt.map((e) => [e, k.id])))
 export const kuecheVon = (r: Rezept) => KUECHEN_VON[r.kueche]
 
+/** Was jemand am liebsten mag, getrennt nach Kategorien (Einfach, Bowls …) und Küchen */
+export const vorlieben = (p: Profil) => ({ arten: p.kuechen.filter((k) => k in ART_NAME), laender: p.kuechen.filter((k) => !(k in ART_NAME)) })
+
+/** Passen trotz Auswahl viele Gerichte nicht zur gewählten Kategorie, liegt es an Budget oder Angaben. Das sagen wir dann auch. */
+export function artHinweis(p: Profil, rs: Rezept[]): string | null {
+  const { arten } = vorlieben(p), n = rs.filter((r) => r.arten.some((a) => arten.includes(a))).length
+  if (!arten.length || !rs.length || n >= rs.length * 0.7) return null
+  return `Mit deinem Budget und deinen Angaben passen gerade nur ${n} von ${rs.length} Gerichten zu ${arten.map((a) => `„${ART_NAME[a]}“`).join(' oder ')}.`
+}
+
 const DISCOUNTER = ['lidl', 'aldi-sued', 'aldi-nord', 'penny', 'netto', 'norma']
 /** Zutaten, die es in den gewählten Märkten vermutlich nicht gibt */
 export const schwerZuFinden = (r: Rezept, p: Profil) =>
@@ -66,7 +76,10 @@ export const schwerZuFinden = (r: Rezept, p: Profil) =>
 /** Wie gut trifft ein Rezept den Geschmack? */
 export function geschmack(r: Rezept, p: Profil, favoriten: ReadonlySet<string>): number {
   let s = 0
-  if (p.kuechen.length) s += p.kuechen.includes(kuecheVon(r)) ? 2.4 : -0.8
+  const { arten, laender } = vorlieben(p)
+  if (laender.length) s += laender.includes(kuecheVon(r)) ? 2.4 : -0.8
+  // Wer „Einfach & simpel“ ankreuzt, will das nicht nur ab und zu. Deshalb wiegen Kategorien schwerer als Küchen.
+  if (arten.length) s += r.arten.some((a) => arten.includes(a)) ? 3 : -3
   if (p.kinder > 0 && p.kindgerecht) s += r.kinder ? 1.8 : -3
   // innerhalb der erlaubten Gerichte noch etwas mehr vom Gewünschten
   if (p.ziele.includes('eiweiss')) s += kappe((r.eiweiss - 42) / 8, -1.5, 1.5)
@@ -98,7 +111,8 @@ export const mitHuelsen = (r: Rezept) => r.zutaten.some((z) => HUELSEN.includes(
 /** Was ernährt gut und wird nicht langweilig? Fisch ein- bis zweimal, rotes Fleisch selten, Gemüse, Beilage und Küche wechseln. */
 export function abwechslung(rs: Rezept[], p: Profil): number {
   let s = 0
-  const kuecheEgal = p.kuechen.length > 0 && p.kuechen.length < 3
+  const { arten, laender } = vorlieben(p)
+  const kuecheEgal = (laender.length > 0 && laender.length < 3) || (arten.length > 0 && arten.length < 3)
   for (let i = 0; i < rs.length; i++) for (let j = i + 1; j < rs.length; j++) {
     const a = rs[i], b = rs[j]
     if (a.familie === b.familie) s -= 500
@@ -200,9 +214,10 @@ export function planeWoche(a: WochenAuftrag): WochenErgebnis | null {
   }
   let wahl = suche(profil.guenstig ? 0.9 : 0.05, 4, 450)
   let ergebnis = fertig(wahl.map((r) => r.id))
-  if (ergebnis.summe > budget) {
-    // Budget zu knapp: dann wenigstens so günstig wie möglich
-    const sparsam = suche(12, 10, 150, true), s = fertig(sparsam.map((r) => r.id))
+  // Budget zu knapp? Erst günstige Gerichte suchen, die noch zum Geschmack passen, und nur notfalls so günstig wie möglich.
+  for (const proEuro of [1.2, 12]) {
+    if (ergebnis.summe <= budget) break
+    const sparsam = proEuro < 5 ? suche(proEuro, 4, 150, true) : suche(proEuro, 10, 150, true), s = fertig(sparsam.map((r) => r.id))
     if (s.summe < ergebnis.summe) { wahl = sparsam; ergebnis = s }
   }
   return { essen: verteile(wahl, plaetze).map((r, i) => ({ datum: tagVon(plaetze[i]), mahl: mahlVon(plaetze[i]), rezept: r.id })), summe: ergebnis.summe, reste: ergebnis.reste }

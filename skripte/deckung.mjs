@@ -17,4 +17,6 @@ console.log()
 for (const k of new Set(Object.values(KUECHEN))) zeile(k, rezepte.filter((r) => KUECHEN[r.kueche] === k))
 console.log()
 for (const k of new Set(Object.values(KUECHEN))) zeile(`${k.slice(0, 7)} veg.`, rezepte.filter((r) => KUECHEN[r.kueche] === k && RANG[r.diaet] >= 2))
+const ARTEN = ['einfach', 'topf', 'hausmannskost', 'bowl', 'vorkochen']
+for (const d of Object.keys(RANG)) { console.log(); for (const a of ARTEN) zeile(`${a.slice(0, 8)} ${d.slice(0, 5)}`, rezepte.filter((r) => r.arten.includes(a) && RANG[r.diaet] >= RANG[d])) }
 console.log(`\n${rezepte.length} Gerichte in ${familien(rezepte)} Familien`)

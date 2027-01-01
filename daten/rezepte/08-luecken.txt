@@ -3,6 +3,7 @@ id: gambas-bohnen-spinat
 info: Gambas al Ajillo, Spaniens schnellste Pfanne, zum vollen Essen gemacht.
 zeit: 20
 kueche: spanisch
+art: topf
 geraete: herd
 = Pfanne
 - 700 g garnele | aufgetaut, sehr trocken getupft
@@ -26,6 +27,7 @@ tipp: Der Saft der zerdrückten Bohnen bindet das Öl zu einer cremigen Sauce.
 reste: Bohnen und Spinat halten 2 Tage.
 ~ Knoblauch-Champignons mit Bohnen, Spinat und Ei
 id: champignons-ajillo-bohnen
+art: keine
 info: Nach dem spanischen Tapas-Klassiker al Ajillo, also mit viel Knoblauch.
 zeit: 25
 tausch: garnele > 600 g champignon | halbiert
@@ -40,6 +42,7 @@ id: griechischer-linsensalat
 info: Was im Bauernsalat gut ist, hier mit Linsen und Skyr als ganzes Essen.
 zeit: 30
 kueche: griechisch
+art: bowl, vorkochen
 kinder: ja
 geraete: herd
 = Salat
@@ -85,6 +88,7 @@ id: zucchini-tortilla-kichererbsen
 info: Spanische Tortilla ohne Kartoffeln, dafür mit süß geschmorten Zucchini.
 zeit: 30
 kueche: spanisch
+art: topf
 kinder: ja
 geraete: herd
 = Tortilla
@@ -237,6 +241,7 @@ id: raeuchertofu-kartoffel-salat
 info: Lauwarmer Kartoffelsalat, der satt macht, mit Senf-Kräuter-Dressing und viel Grün.
 zeit: 30
 kueche: deutsch
+art: hausmannskost, bowl
 kinder: ja
 geraete: herd
 = Salat
@@ -268,6 +273,7 @@ id: tempeh-rotkohl-erdnuss
 info: Tempeh sind gepresste Sojabohnen, nussig und fest im Biss. Über 35 g Eiweiß.
 zeit: 25
 kueche: asiatisch
+art: bowl
 geraete: herd
 = Tempeh
 - 400 g tempeh | in dünnen Streifen
@@ -302,6 +308,7 @@ info: Erdig, süß, kräftig. Vegan, ohne Soja, ohne Gluten.
 zeit: 45
 aktiv: 15
 kueche: deutsch
+art: topf, hausmannskost, vorkochen
 kinder: ja
 geraete: herd
 = Eintopf
@@ -321,11 +328,10 @@ geraete: herd
 = Obenauf
 - 40 g kuerbiskern
 - 0.5 bund petersilie | gehackt
-1. Zwiebeln, Möhren und Sellerie im Öl 8 Minuten braten. Tomatenmark 2 Minuten mitrösten.
+1. Kürbiskerne im trockenen Topf rösten, bis sie springen, und herausnehmen. Zwiebeln, Möhren und Sellerie im Öl 8 Minuten braten. Tomatenmark 2 Minuten mitrösten.
 2. Linsen, Lorbeer, Thymian und 1,6 Liter Wasser zugeben und 15 Minuten köcheln.
 3. Wirsing zugeben und 12 Minuten weitergaren. Bohnen, Brühe und Rote Bete die letzten 5 Minuten mitkochen.
-4. Kürbiskerne ohne Fett rösten, bis sie springen.
-5. Mit Essig, Salz und Pfeffer kräftig abschmecken, Lorbeer entfernen.
+4. Mit Essig, Salz und Pfeffer kräftig abschmecken, Lorbeer entfernen.
 anrichten: In tiefe Teller, Kerne und Petersilie darüber, ein paar Betewürfel nach oben holen.
 wissen: Ein kräftiger Schuss Essig am Ende weckt jeden Eintopf auf. Er ersetzt die Hälfte vom Salz.
 tipp: Rote Bete erst spät zugeben, sonst wird alles pink.
@@ -370,6 +376,7 @@ info: Alles, was Lasagne kann, in einer Pfanne und mit Kohlblättern statt Teig.
 zeit: 40
 aktiv: 20
 kueche: italienisch
+art: topf, vorkochen
 kinder: ja
 geraete: herd
 = Pfanne
@@ -475,6 +482,7 @@ id: rind-spinat-kichererbsen
 info: Kurz gebratenes Rind, viel Spinat, in 20 Minuten auf dem Tisch.
 zeit: 20
 kueche: mediterran
+art: topf
 kinder: ja
 geraete: herd
 = Pfanne

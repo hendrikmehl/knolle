@@ -49,6 +49,7 @@ info: Rauchige Brühe, schwarze Bohnen, Mais und obenauf knusprige Tortilla-Stre
 zeit: 35
 aktiv: 20
 kueche: mexikanisch
+art: vorkochen
 kinder: ja
 geraete: herd, mixer
 = Suppe
@@ -93,6 +94,7 @@ id: garnelen-mais-salsa
 info: Heiß gebratene Garnelen, kühler Salat, warme schwarze Bohnen. Sommer in 20 Minuten.
 zeit: 20
 kueche: mexikanisch
+art: bowl
 geraete: herd
 = Garnelen
 - 700 g garnele | aufgetaut, sehr trocken getupft
@@ -139,6 +141,7 @@ info: Albóndigas aus Pute, mild rauchig und in der Sauce gar gezogen.
 zeit: 45
 aktiv: 25
 kueche: mexikanisch
+art: vorkochen
 kinder: ja
 geraete: herd, mixer
 = Bällchen
@@ -178,6 +181,7 @@ id: carne-asada-salat
 info: Mexikanisch, im Original Carne asada: rosa gebratenes Steak auf einem Salat, der satt macht.
 zeit: 30
 kueche: mexikanisch
+art: bowl
 geraete: herd
 = Steak
 - 600 g rinderhueft | zimmerwarm
@@ -288,6 +292,7 @@ info: Tiefschwarz, samtig, mit frischer Salsa obenauf.
 zeit: 35
 aktiv: 15
 kueche: mexikanisch
+art: vorkochen
 geraete: herd, mixer
 = Suppe
 - 2 el rapsoel
@@ -322,6 +327,7 @@ info: Butter Chicken in leicht: samtige Tomatensauce, mit Cashews und Skyr statt
 zeit: 45
 aktiv: 30
 kueche: indisch
+art: vorkochen
 kinder: ja
 geraete: herd, mixer
 = Hähnchen
@@ -360,6 +366,7 @@ id: keema-matar
 info: Keema Matar aus Indien, kräftig gewürzt, mit kühlem Minz-Dip. In 25 Minuten fertig.
 zeit: 25
 kueche: indisch
+art: topf, vorkochen
 scharf: ja
 geraete: herd
 = Curry
@@ -485,6 +492,7 @@ info: Chana Masala aus Indien in dunkler Gewürzsauce. Vegan, ohne Soja und ohne
 zeit: 40
 aktiv: 20
 kueche: indisch
+art: vorkochen
 geraete: herd, ofen
 = Blech
 - 1000 g blumenkohl | in Röschen
@@ -523,6 +531,7 @@ info: Sambar, das Alltagsessen in Südindien: säuerlich, würzig, voller Gemüs
 zeit: 40
 aktiv: 15
 kueche: indisch
+art: vorkochen
 kinder: ja
 geraete: herd
 = Topf
@@ -560,6 +569,7 @@ id: chicken-saag
 info: Chicken Saag aus Indien: viel Spinat, wenig Kohlenhydrate, in 30 Minuten auf dem Tisch.
 zeit: 30
 kueche: indisch
+art: topf, vorkochen
 kinder: ja
 geraete: herd, mixer
 = Curry
@@ -578,10 +588,10 @@ geraete: herd, mixer
 = Dazu
 - 265 g kichererbse | abgespült
 - 30 g cashew
-1. Hähnchen salzen und in der Hälfte vom Öl bei starker Hitze 4 Minuten bräunen, herausnehmen.
+1. Cashews im trockenen Topf goldbraun rösten und herausnehmen. Hähnchen salzen und in der Hälfte vom Öl bei starker Hitze 4 Minuten bräunen, herausnehmen.
 2. Zwiebeln im restlichen Öl 6 Minuten braten. Ingwer, Knoblauch, Garam Masala, Kreuzkümmel und Kurkuma 1 Minute mitrösten.
 3. Tomaten, Spinat und 200 ml Wasser zugeben, 8 Minuten köcheln und grob pürieren.
-4. Hähnchen und Kichererbsen zugeben und 5 Minuten gar ziehen lassen. Cashews ohne Fett rösten.
+4. Hähnchen und Kichererbsen zugeben und 5 Minuten gar ziehen lassen.
 5. Vom Herd nehmen, Skyr einrühren, mit Limettensaft und Salz abschmecken.
 anrichten: In flachen Schalen, ein paar Hähnchenstücke obenauf, Skyr-Faden und Cashews.
 wissen: Ein Spritzer Limette zum Schluss hält das Grün frisch und hebt den Spinat.
@@ -630,6 +640,7 @@ id: cobb-salad
 info: Cobb Salad, der Klassiker aus den USA: alles in Streifen, nichts versteckt.
 zeit: 30
 kueche: amerikanisch
+art: bowl
 kinder: ja
 geraete: herd
 = Salat
@@ -759,6 +770,7 @@ info: Kleine Hackbraten aus Pute mit Gemüse im Teig. Kinder zählen mit.
 zeit: 45
 aktiv: 25
 kueche: amerikanisch
+art: hausmannskost
 kinder: ja
 geraete: herd, ofen, mixer
 = Hackbraten
@@ -795,6 +807,7 @@ info: Jambalaya aus New Orleans: alles in einem Topf, mit Rauch und Schärfe.
 zeit: 45
 aktiv: 20
 kueche: amerikanisch
+art: topf
 scharf: ja
 geraete: herd
 = Topf
@@ -831,6 +844,7 @@ id: caesar-kichererbsen
 info: Römersalat mit cremigem Parmesan-Dressing ohne Mayo. Die Croûtons sind Kichererbsen.
 zeit: 25
 kueche: amerikanisch
+art: bowl
 kinder: ja
 geraete: herd
 = Salat
@@ -874,6 +888,7 @@ info: Chowder von der US-Ostküste, hier ohne Sahne und mit doppelt Gemüse.
 zeit: 35
 aktiv: 20
 kueche: amerikanisch
+art: topf
 kinder: ja
 geraete: herd, mixer
 = Suppe
@@ -906,6 +921,7 @@ id: salade-nicoise
 info: Lauwarm angerichtet, jede Zutat einzeln gewürzt. So wird aus Salat ein Essen.
 zeit: 30
 kueche: franzoesisch
+art: bowl
 geraete: herd
 = Salat
 - 450 g thunfisch | abgetropft
@@ -949,6 +965,7 @@ info: Poulet basquaise aus dem Baskenland: süß von der Paprika, mild rauchig.
 zeit: 45
 aktiv: 20
 kueche: franzoesisch
+art: topf, vorkochen
 kinder: ja
 geraete: herd
 = Schmortopf
@@ -1037,6 +1054,7 @@ info: Soupe au Pistou aus Südfrankreich: Ein Löffel Basilikumpaste verändert 
 zeit: 35
 aktiv: 20
 kueche: franzoesisch
+art: topf
 kinder: ja
 geraete: herd, mixer
 = Suppe
@@ -1056,10 +1074,10 @@ geraete: herd, mixer
 - 50 g kuerbiskern
 - 3 el olivenoel
 - 0.5 stk zitrone
-1. Lauch, Möhren und Sellerie im Öl 6 Minuten dünsten. Brühe und 1,5 Liter Wasser zugeben und 8 Minuten köcheln.
+1. Kürbiskerne im trockenen Topf rösten, bis sie springen, und herausnehmen. Lauch, Möhren und Sellerie im Öl 6 Minuten dünsten. Brühe und 1,5 Liter Wasser zugeben und 8 Minuten köcheln.
 2. Zucchini, grüne Bohnen und Tomaten zugeben und 6 Minuten weitergaren.
 3. Nudeln und weiße Bohnen zugeben und garen, bis die Nudeln bissfest sind.
-4. Kürbiskerne rösten und abkühlen lassen. Mit Basilikum, Knoblauch, Öl, Zitronensaft und Salz zu einer Paste mixen.
+4. Kürbiskerne mit Basilikum, Knoblauch, Öl, Zitronensaft und Salz zu einer Paste mixen.
 5. Suppe mit Salz und Pfeffer abschmecken.
 anrichten: In tiefe Teller, einen großen Löffel Pistou in die Mitte, erst am Tisch einrühren.
 wissen: Basilikum verliert sein Aroma beim Kochen. Deshalb kommt das Pistou erst im Teller dazu.
@@ -1070,6 +1088,7 @@ id: soupe-au-pistou-parmesan
 info: Soupe au Pistou aus Südfrankreich, mit Paste aus Basilikum und Parmesan.
 tausch: kuerbiskern > 80 g hartkaese
 tausch: olivenoel@Pistou > 2 el olivenoel
+schritt 1: Lauch, Möhren und Sellerie im Öl 6 Minuten dünsten. Brühe und 1,5 Liter Wasser zugeben und 8 Minuten köcheln.
 schritt 4: Basilikum, Hartkäse, Knoblauch, Öl, Zitronensaft und Salz mit 3 EL Suppe zu einer Paste mixen.
 
 # Luftiges Omelett mit Pilzen und Salat
@@ -1112,6 +1131,7 @@ info: Boeuf bourguignon ohne Wein: lange geschmort, dunkel und kräftig. Trauben
 zeit: 150
 aktiv: 35
 kueche: franzoesisch
+art: hausmannskost, vorkochen
 kinder: ja
 geraete: herd, mixer
 = Schmorfleisch
@@ -1149,6 +1169,7 @@ id: linsensalat-pochiertes-ei
 info: Bistroküche: kräftige Linsen, knackiges Gemüse, ein Ei, das zur Sauce wird.
 zeit: 30
 kueche: franzoesisch
+art: bowl
 geraete: herd
 = Linsen
 - 320 g belugalinse

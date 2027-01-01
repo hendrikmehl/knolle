@@ -1,0 +1,1661 @@
+Alltagsküche: einfach, aus einem Topf, Hausmannskost, Bowls & Salate, zum Vorkochen.
+
+# Lachs mit Brokkoli und Kartoffeln vom Blech
+id: lachs-brokkoli-blech
+info: Alles gart nacheinander auf einem Blech. Ein kalter Zitronen-Dill-Dip macht es frisch.
+zeit: 40
+aktiv: 15
+kueche: deutsch
+art: topf
+kinder: ja
+geraete: ofen
+= Vom Blech
+- 600 g lachs | in 4 Stücken
+- 800 g kartoffel | in dünnen Spalten
+- 800 g brokkoli | in Röschen, Strunk in Scheiben
+- 3 el olivenoel
+= Zitronen-Dill-Dip
+- 400 g skyr
+- 1 stk zitrone
+- 0.5 bund dill | gehackt
+1. Ofen auf 210 °C Ober-/Unterhitze vorheizen. Kartoffeln mit zwei Dritteln vom Öl und Salz auf einem Blech verteilen und 18 Minuten rösten.
+2. Brokkoli im restlichen Öl wenden, salzen und dazugeben. Lachs salzen und zwischen das Gemüse legen.
+3. 12 bis 14 Minuten weiterbacken, bis der Brokkoli dunkle Spitzen hat und der Lachs sich leicht zerteilen lässt.
+4. Skyr mit Dill, etwas Zitronenabrieb, Zitronensaft und Salz verrühren.
+anrichten: Dip auf die Teller streichen, Kartoffeln und Brokkoli darauf, Lachs obenauf, Zitronenspalten dazu.
+wissen: Kartoffeln brauchen doppelt so lange wie Lachs. Deshalb bekommen sie Vorsprung, und am Ende ist beides auf den Punkt.
+tipp: Den Strunk vom Brokkoli mitessen. Geschält und in Scheiben schmeckt er süßer als die Röschen.
+reste: Kalt mit dem Dip ein gutes Mittagessen, am nächsten Tag aufessen.
+~ Räuchertofu mit Brokkoli und Kartoffeln vom Blech
+id: raeuchertofu-brokkoli-blech
+info: Ein Blech, wenige Zutaten. Der Räuchertofu wird an den Kanten knusprig.
+tausch: lachs > 600 g raeuchertofu | in dicken Scheiben
+tausch: skyr > 400 g sojajoghurt
+wort: Lachs > Tofu
+wort: Skyr > Sojajoghurt
+schritt 2: Brokkoli und Räuchertofu im restlichen Öl wenden und dazugeben, den Brokkoli salzen.
+schritt 3: 15 Minuten weiterbacken, bis der Brokkoli dunkle Spitzen und der Tofu knusprige Kanten hat.
+wissen: Kartoffeln brauchen doppelt so lange wie Brokkoli. Deshalb bekommen sie Vorsprung, und am Ende ist beides auf den Punkt.
+reste: Hält 3 Tage und schmeckt kalt mit dem Dip.
+art: topf, vorkochen
+
+# Hähnchen mit Paprika, Kichererbsen und Feta vom Blech
+id: haehnchen-paprika-feta-blech
+info: Zehn Minuten schneiden, den Rest macht der Ofen. Der Saft vom Blech ist die Sauce.
+zeit: 40
+aktiv: 15
+kueche: griechisch
+art: topf
+kinder: ja
+geraete: ofen
+= Vom Blech
+- 500 g haehnchenbrust | in großen Würfeln
+- 4 stk paprika | in breiten Streifen
+- 500 g kichererbse | abgespült und trocken getupft
+- 2 stk zwiebel-rot | in Spalten
+- 3 el olivenoel
+- 2 tl oregano
+- 2 tl paprikapulver
+= Obenauf
+- 150 g feta
+- 1 stk zitrone
+- 0.5 bund petersilie | gehackt
+1. Ofen auf 220 °C Ober-/Unterhitze vorheizen. Paprika, Zwiebeln und Kichererbsen mit zwei Dritteln vom Öl, der Hälfte der Gewürze und Salz auf einem Blech mischen und 14 Minuten rösten.
+2. Hähnchen mit restlichem Öl, restlichen Gewürzen und Salz mischen und obenauf verteilen.
+3. 14 bis 16 Minuten weitergaren, bis das Hähnchen innen nicht mehr rosa ist.
+4. Zitronensaft über das heiße Blech träufeln und alles darin wenden, damit sich die Röststoffe lösen. Feta und Petersilie darüberbröseln.
+anrichten: Das Blech in die Mitte stellen, Zitronenspalten dazu, jeder nimmt sich.
+wissen: Hähnchenbrust wird trocken, wenn sie so lange gart wie Paprika. Sie kommt erst dazu, wenn das Gemüse schon Farbe hat.
+tipp: Nicht stapeln. Liegt alles in einer Lage, röstet es, sonst dämpft es nur.
+reste: Kalt mit etwas Zitrone ein Salat. Hält 2 Tage.
+~ Ofentofu mit Paprika und Kichererbsen vom Blech
+id: ofentofu-paprika-blech
+info: Knuspriger Tofu, süße Ofenpaprika und geröstete Kürbiskerne von einem Blech.
+tausch: haehnchenbrust > 700 g tofu | trocken getupft, in Würfeln
+tausch: feta > 60 g kuerbiskern
+wort: Hähnchen > Tofu
+wort: Feta > Kürbiskerne
+schritt 2: Tofu mit restlichem Öl, restlichen Gewürzen und Salz mischen und obenauf verteilen. Kürbiskerne darüberstreuen.
+schritt 3: 16 Minuten weitergaren, bis der Tofu goldbraune Kanten hat.
+schritt 4: Zitronensaft über das heiße Blech träufeln und alles darin wenden, damit sich die Röststoffe lösen. Petersilie darüberstreuen.
+wissen: Trockener Tofu röstet, nasser dämpft. Zwei Minuten in einem Küchentuch ausdrücken reicht.
+reste: Hält 3 Tage und schmeckt kalt als Salat.
+art: topf, vorkochen
+
+# Eier in Tomaten-Paprika-Sauce mit weißen Bohnen
+id: eier-tomaten-bohnen
+info: Nach dem israelischen Frühstück Shakshuka, mit Bohnen und Hüttenkäse zum Abendessen gemacht.
+zeit: 30
+aktiv: 20
+kueche: orientalisch
+art: topf
+kinder: ja
+geraete: herd
+= Pfanne
+- 2 stk zwiebel | in Streifen
+- 3 stk paprika | in Streifen
+- 3 zehe knoblauch | in Scheiben
+- 2 el olivenoel
+- 2 tl paprikapulver
+- 800 g tomaten-dose
+- 500 g weisse-bohne | abgespült
+- 8 stk ei
+= Obenauf
+- 300 g huettenkaese
+- 0.5 bund petersilie | gehackt
+1. Zwiebeln und Paprika im Öl in einer großen Pfanne bei mittlerer Hitze 8 Minuten braten, bis sie süß duften. Knoblauch und Paprikapulver 30 Sekunden mitrösten.
+2. Tomaten und Bohnen zugeben, salzen und 8 Minuten dick einkochen.
+3. Mulden in die Sauce drücken und die Eier hineinschlagen.
+4. Deckel auflegen und bei kleiner Hitze 6 bis 7 Minuten garen, bis das Eiweiß fest und das Eigelb noch weich ist.
+5. Hüttenkäse in Klecksen daraufsetzen, Petersilie und Pfeffer darüber.
+anrichten: In der Pfanne auf den Tisch stellen, mit einem großen Löffel.
+wissen: Nur wenn die Sauce dick ist, bleiben die Mulden stehen und die Eier liegen nicht im Wasser.
+tipp: Jedes Ei erst in eine Tasse schlagen, dann landet keine Schale in der Sauce.
+reste: Sauce hält 3 Tage. Eier immer frisch hineinschlagen.
+
+# Kohlrouladen-Pfanne mit Hack und Reis
+id: kohlrouladen-pfanne
+info: Alles, was an Kohlrouladen gut ist, ohne Wickeln und in einer Pfanne.
+zeit: 45
+aktiv: 20
+kueche: deutsch
+art: topf, hausmannskost, vorkochen
+kinder: ja
+geraete: herd
+= Pfanne
+- 600 g hack-rind
+- 800 g weisskohl | in fingerbreiten Streifen
+- 300 g moehre | grob geraspelt
+- 2 stk zwiebel | gewürfelt
+- 2 el rapsoel
+- 3 el tomatenmark
+- 2 tl paprikapulver
+- 200 g reis
+- 4 tl bruehe
+- 1 el senf
+= Obenauf
+- 200 g skyr
+- 0.5 bund petersilie | gehackt
+1. Hack im Öl in einer großen, hohen Pfanne 6 Minuten ohne viel Rühren dunkel braten.
+2. Zwiebeln und Weißkohl zugeben und 6 Minuten kräftig mitbraten, bis der Kohl braune Ränder hat. Tomatenmark und Paprikapulver 1 Minute mitrösten.
+3. Reis, Möhren, Brühe und 700 ml Wasser unterrühren, aufkochen und zugedeckt bei kleiner Hitze 18 Minuten garen.
+4. Vom Herd nehmen und 5 Minuten ruhen lassen. Mit Senf, Salz und Pfeffer abschmecken.
+5. Skyr mit Salz glatt rühren.
+anrichten: In tiefe Teller geben, Skyr in die Mitte, Petersilie darüber.
+wissen: Gebräunter Kohl schmeckt nussig statt nach Kantine. Die dunklen Ränder sind der ganze Trick.
+tipp: Der Reis gart in der Sauce und bindet sie. Deshalb beim Garen nicht rühren und den Deckel zulassen.
+reste: Hält 3 Tage, schmeckt am zweiten Tag noch besser und lässt sich einfrieren.
+~ Kohlrouladen-Pfanne mit Räuchertofu und Reis
+id: kohlrouladen-pfanne-tofu
+info: Kohlrouladen ohne Wickeln und ohne Fleisch. Der Räuchertofu bringt die Würze.
+tausch: hack-rind > 550 g raeuchertofu | fein zerbröselt
+tausch: skyr > 200 g sojajoghurt
+wort: Hack > Räuchertofu
+wort: Skyr > Sojajoghurt
+
+# Nudeln mit Thunfisch, Erbsen und Zitrone aus einem Topf
+id: nudeltopf-thunfisch-erbsen
+info: Die Nudeln kochen direkt in ihrer Sauce. Kein Abgießen, ein Topf, 25 Minuten.
+zeit: 25
+aktiv: 15
+kueche: italienisch
+art: topf
+kinder: ja
+geraete: herd
+= Topf
+- 1 stk zwiebel | fein gewürfelt
+- 2 el olivenoel
+- 320 g vollkornpenne
+- 3 tl bruehe
+- 500 g erbsen-tk
+- 200 g babyspinat
+- 390 g thunfisch | abgetropft
+- 100 g frischkaese
+- 1 stk zitrone
+- 0.5 bund petersilie | gehackt
+1. Zwiebel im Öl 3 Minuten glasig dünsten. Nudeln, Brühe und 1 Liter Wasser zugeben und aufkochen.
+2. Offen 10 bis 11 Minuten kochen und immer wieder umrühren, bis die Nudeln bissfest sind und nur noch wenig Flüssigkeit da ist.
+3. Erbsen zugeben und 2 Minuten mitkochen. Spinat unterheben, bis er zusammenfällt.
+4. Vom Herd nehmen, Frischkäse und Zitronenabrieb einrühren, Thunfisch grob unterheben. Mit Zitronensaft, Salz und Pfeffer abschmecken.
+anrichten: In tiefe Teller geben, Petersilie und viel Pfeffer darüber.
+wissen: Die Stärke der Nudeln bleibt im Topf und macht die Sauce sämig. So reicht wenig Frischkäse.
+tipp: Wird es zu trocken, bevor die Nudeln gar sind, schluckweise heißes Wasser zugeben.
+reste: Hält 1 Tag. Mit etwas Wasser erwärmen.
+~ Nudeln mit Hähnchen, Erbsen und Zitrone aus einem Topf
+id: nudeltopf-haehnchen-erbsen
+info: Nudeln, Hähnchen und Sauce garen zusammen. Kein Abgießen, kaum Abwasch.
+zeit: 30
+tausch: thunfisch > 500 g haehnchenbrust | in kleinen Würfeln
+schritt 1: Hähnchen salzen, im Öl bei starker Hitze 3 Minuten anbraten. Zwiebel 2 Minuten mitbraten. Nudeln, Brühe und 1 Liter Wasser zugeben und aufkochen.
+schritt 4: Vom Herd nehmen, Frischkäse und Zitronenabrieb einrühren. Mit Zitronensaft, Salz und Pfeffer abschmecken.
+reste: Hält 2 Tage. Mit etwas Wasser erwärmen.
+
+# Linsennudeln mit Spinat und Tomaten aus einem Topf
+id: linsennudel-topf-spinat
+info: Linsennudeln bringen das Eiweiß schon mit. In 20 Minuten fertig, in einem Topf.
+zeit: 20
+aktiv: 15
+kueche: italienisch
+art: topf
+kinder: ja
+geraete: herd
+= Topf
+- 1 stk zwiebel | fein gewürfelt
+- 3 zehe knoblauch | in Scheiben
+- 3 el olivenoel
+- 500 g kirschtomate | halbiert
+- 400 g linsennudel
+- 3 tl bruehe
+- 500 g spinat-tk | angetaut
+= Obenauf
+- 70 g sonnenblumenkern
+- 1 stk zitrone
+- 0.5 bund basilikum
+1. Sonnenblumenkerne im trockenen Topf 3 Minuten rösten und herausnehmen. Zwiebel und Knoblauch im Öl 3 Minuten dünsten, Tomaten 2 Minuten mitbraten.
+2. Nudeln, Brühe und 900 ml heißes Wasser zugeben, aufkochen und 7 bis 8 Minuten sanft kochen, dabei oft umrühren.
+3. Spinat zugeben und 2 Minuten mitgaren, bis die Sauce die Nudeln überzieht.
+4. Mit Zitronensaft, Zitronenabrieb, Salz und Pfeffer abschmecken.
+anrichten: In tiefe Teller geben, Basilikum darüberzupfen und die gerösteten Kerne darüberstreuen.
+wissen: Linsennudeln haben fast doppelt so viel Eiweiß wie Weizennudeln, werden aber schnell weich. Eine Minute vor der Packungsangabe probieren.
+tipp: Sanft kochen statt sprudeln, dann zerfallen die Nudeln nicht.
+reste: Am nächsten Tag kalt als Nudelsalat mit etwas Zitrone.
+~ Linsennudeln mit Hähnchen, Spinat und Tomaten
+id: linsennudel-topf-haehnchen
+info: Viel Eiweiß, ein Topf und in einer halben Stunde auf dem Tisch.
+zeit: 25
+aktiv: 20
+tausch: sonnenblumenkern > 400 g haehnchenbrust | in dünnen Streifen
+schritt 1: Hähnchen salzen, in einem Drittel vom Öl bei starker Hitze 4 Minuten bräunen und herausnehmen. Zwiebel und Knoblauch im restlichen Öl 3 Minuten dünsten, Tomaten 2 Minuten mitbraten.
+schritt 3: Spinat und Hähnchen zugeben und 3 Minuten mitgaren, bis das Fleisch durch ist und die Sauce die Nudeln überzieht.
+anrichten: In tiefe Teller geben und Basilikum darüberzupfen.
+
+# Bohnenpfanne mit Räuchertofu, Paprika und Mais
+id: bohnenpfanne-raeuchertofu
+info: Rauchig, süß und sättigend wie ein Chili, aber in 25 Minuten fertig und mild.
+zeit: 25
+aktiv: 20
+kueche: mexikanisch
+art: topf, vorkochen
+kinder: ja
+geraete: herd
+= Pfanne
+- 500 g raeuchertofu | grob zerbröselt
+- 3 el rapsoel
+- 1 stk zwiebel | gewürfelt
+- 3 stk paprika | gewürfelt
+- 280 g mais | abgetropft
+- 2 el tomatenmark
+- 2 tl paprikapulver
+- 1 tl oregano
+- 400 g tomaten-dose
+- 500 g kidneybohne | abgespült
+= Zum Schluss
+- 1 stk limette
+1. Räuchertofu in der Hälfte vom Öl bei starker Hitze 6 Minuten braten, bis er knusprige Kanten hat, und herausnehmen.
+2. Mais im restlichen Öl 2 Minuten ohne Rühren rösten. Zwiebel und Paprika 5 Minuten mitbraten.
+3. Tomatenmark, Paprikapulver und Oregano 1 Minute mitrösten. Tomaten und Bohnen zugeben, salzen und 6 Minuten einkochen.
+4. Tofu unterheben, mit Limettensaft und Salz abschmecken.
+anrichten: In Schalen geben, Limettenspalten dazu.
+wissen: Gerösteter Mais schmeckt nach Grillfest. Dafür muss die Pfanne heiß sein und der Mais trocken.
+tipp: Ein paar Bohnen mit dem Löffel zerdrücken, das macht die Sauce cremig.
+reste: Hält 4 Tage, lässt sich einfrieren und schmeckt auch kalt im Wrap.
+~ Bohnenpfanne mit Putenhack, Paprika und Mais
+id: bohnenpfanne-putenhack
+info: Wie ein mildes Chili, nur schneller und mit magerem Hack.
+tausch: raeuchertofu > 600 g gefluegelhack
+wort: Räuchertofu > Hack
+wort: Tofu > Hack
+schritt 1: Hack in der Hälfte vom Öl bei starker Hitze 7 Minuten krümelig braten, bis es dunkle Stellen hat, salzen und herausnehmen.
+schritt 4: Hack unterheben, 2 Minuten mitschmoren, mit Limettensaft und Salz abschmecken.
+
+# Fischfilet auf Lauch-Kartoffeln aus der Pfanne
+id: fisch-lauch-kartoffeln
+info: Cremiger Lauch, zarte Kartoffeln und Fisch, der obendrauf im Dampf gart.
+zeit: 40
+aktiv: 20
+kueche: deutsch
+art: topf, hausmannskost
+kinder: ja
+geraete: herd
+= Pfanne
+- 700 g kartoffel | in dünnen Scheiben
+- 2 el rapsoel
+- 3 stk lauch | in Ringen
+- 3 tl bruehe
+- 300 g erbsen-tk
+- 120 g frischkaese
+- 1 el senf
+= Fisch
+- 700 g seelachs | in 4 Stücken
+- 1 stk zitrone
+- 0.5 bund dill | gehackt
+1. Kartoffeln im Öl in einer großen Pfanne bei mittlerer Hitze 8 Minuten braten und ab und zu wenden. Lauch 3 Minuten mitbraten.
+2. Brühe und 300 ml Wasser zugeben und zugedeckt 10 Minuten garen, bis die Kartoffeln fast weich sind.
+3. Erbsen, Frischkäse und Senf unterrühren, salzen und pfeffern.
+4. Seelachs salzen, auf das Gemüse legen und zugedeckt bei kleiner Hitze 7 bis 8 Minuten garen, bis er sich in Blätter teilen lässt.
+5. Mit Zitronensaft beträufeln und Dill darüberstreuen.
+anrichten: Gemüse in tiefe Teller geben, Fisch darauf, Zitronenspalten dazu.
+wissen: Im Dampf über dem Gemüse wird Fisch nie zu heiß. So bleibt er saftig, auch wenn du eine Minute zu spät kommst.
+tipp: Den Lauch längs halbieren und unter Wasser auffächern, dann ist der Sand weg.
+reste: Gemüse hält 2 Tage. Fisch am selben Tag aufessen.
+~ Eier auf Lauch-Kartoffeln aus der Pfanne
+id: eier-lauch-kartoffeln
+info: Cremiges Lauchgemüse mit Kartoffeln, darin Eier mit weichem Eigelb.
+tausch: seelachs > 8 stk ei
+tausch: frischkaese > 400 g huettenkaese
+wort: Frischkäse > Hüttenkäse
+schritt 4: Mulden in das Gemüse drücken, Eier hineinschlagen, salzen und zugedeckt bei kleiner Hitze 6 bis 7 Minuten garen, bis das Eiweiß fest ist.
+anrichten: Mit einem großen Löffel auf die Teller heben, Zitronenspalten dazu.
+wissen: Im Dampf unter dem Deckel stockt das Eiweiß von oben, das Eigelb bleibt weich.
+reste: Gemüse hält 2 Tage. Eier frisch hineinschlagen.
+wort: Fisch > Eier
+
+# Putenschnitzel mit Gurkensalat und Erbsen-Kartoffeln
+id: putenschnitzel-gurkensalat
+info: Dünn, knusprig und in der Pfanne gebacken, mit dem Gurkensalat von Oma.
+zeit: 40
+aktiv: 30
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd
+= Schnitzel
+- 600 g pute | in dünnen Schnitzeln
+- 3 el mehl
+- 2 stk ei
+- 80 g paniermehl
+- 4 el rapsoel
+= Gurkensalat
+- 2 stk gurke | in dünnen Scheiben
+- 200 g joghurt
+- 2 el essig
+- 0.5 bund dill | gehackt
+= Erbsen-Kartoffeln
+- 700 g kartoffel | in Würfeln
+- 300 g erbsen-tk
+1. Gurken mit Salz mischen und 10 Minuten ziehen lassen. Kartoffeln in Salzwasser 14 Minuten kochen, die Erbsen die letzten 2 Minuten mitgaren, abgießen.
+2. Schnitzel flach drücken, salzen, erst in Mehl, dann in verquirlten Eiern und zuletzt in Paniermehl wenden.
+3. Öl in einer großen Pfanne erhitzen und die Schnitzel bei mittlerer Hitze je Seite 3 Minuten goldbraun braten, bis sie innen nicht mehr rosa sind.
+4. Gurken ausdrücken, mit Joghurt, Essig, Dill und Pfeffer mischen.
+5. Kartoffeln und Erbsen mit etwas Salz leicht andrücken.
+anrichten: Schnitzel neben die Erbsen-Kartoffeln legen, Gurkensalat in ein Schälchen.
+wissen: Gesalzene Gurken verlieren Wasser. Danach bleibt das Dressing cremig und wird nicht zur Suppe.
+tipp: Die Panade nur locker andrücken. Dann wirft sie Wellen und wird knusprig.
+reste: Schnitzel kalt aufs Brot, Gurkensalat am selben Tag essen.
+~ Kohlrabischnitzel mit Kräuterquark und Erbsen-Kartoffeln
+id: kohlrabischnitzel-kraeuterquark
+info: Außen Kruste, innen zart und leicht süß, dazu viel Kräuterquark.
+tausch: pute > 3 stk kohlrabi | in fingerdicken Scheiben
+tausch: joghurt > 600 g quark
+tausch: ei > 4 stk ei
+wort: Schnitzel flach drücken, salzen, > Kohlrabi trocken tupfen, salzen,
+wort: bis sie innen nicht mehr rosa sind > bis sie rundum knusprig sind
+wort: Joghurt > Quark
+schritt 1: Gurken mit Salz mischen und 10 Minuten ziehen lassen. Kartoffeln in Salzwasser 14 Minuten kochen, Kohlrabi die ersten 5 Minuten mitgaren und herausheben, Erbsen die letzten 2 Minuten zugeben, abgießen.
+wort: Schnitzel bei mittlerer Hitze > Kohlrabi bei mittlerer Hitze
+anrichten: Kräuterquark mit Gurken auf die Teller streichen, Kohlrabi darauf, Erbsen-Kartoffeln daneben.
+reste: Kalt ins Brötchen, mit etwas Quark.
+
+# Hühnerfrikassee mit Champignons, Erbsen und Reis
+id: huehnerfrikassee
+info: Der Klassiker in leicht: mit viel Gemüse und einer Sauce, die ohne Sahne cremig ist.
+zeit: 40
+aktiv: 30
+kueche: deutsch
+art: hausmannskost, vorkochen
+kinder: ja
+geraete: herd
+= Frikassee
+- 600 g haehnchenbrust
+- 4 tl bruehe
+- 300 g moehre | in Scheiben
+- 400 g champignon | in Scheiben
+- 2 el rapsoel
+- 3 el staerke
+- 300 ml milch
+- 300 g erbsen-tk
+- 80 g frischkaese
+- 1 stk zitrone
+= Reis
+- 220 g reis
+1. Brühe in 900 ml Wasser aufkochen. Hähnchen und Möhren hineingeben und bei kleiner Hitze 14 Minuten gar ziehen lassen, nicht sprudelnd kochen. Reis in Salzwasser nach Packung garen.
+2. Champignons im Öl bei starker Hitze 6 Minuten goldbraun braten.
+3. Hähnchen herausnehmen und in Stücke zupfen. Möhren abschöpfen, 500 ml Brühe aufheben.
+4. Brühe mit der Milch aufkochen, Stärke in etwas kaltem Wasser glatt rühren, einrühren und 2 Minuten köcheln, bis die Sauce bindet.
+5. Frischkäse, Erbsen, Möhren, Pilze und Hähnchen zugeben und 3 Minuten erwärmen. Mit Zitronensaft, Salz und Pfeffer abschmecken.
+anrichten: Reis in die Mitte, Frikassee darüber, etwas Zitronenabrieb obenauf.
+wissen: Das Hähnchen gart in der Brühe, die später zur Sauce wird. So geht kein Geschmack verloren.
+tipp: Zitrone erst am Schluss, sonst kann die Milch gerinnen.
+reste: Hält 3 Tage. Sanft erwärmen und mit etwas Milch lockern.
+~ Frikassee mit Tofu, Champignons und Reis
+id: tofu-frikassee
+info: Das cremige Frikassee ganz ohne Tier, mit gebratenem Räuchertofu.
+zeit: 35
+tausch: haehnchenbrust > 500 g raeuchertofu | in Würfeln
+tausch: milch > 300 g sojajoghurt
+ohne: frischkaese
+wort: Hähnchen > Tofu
+schritt 1: Brühe in 600 ml Wasser aufkochen, Möhren darin 10 Minuten weich garen. Reis in Salzwasser nach Packung garen.
+schritt 2: Räuchertofu im Öl 5 Minuten knusprig braten und herausnehmen. Champignons im selben Fett bei starker Hitze 6 Minuten goldbraun braten.
+schritt 3: Stärke in etwas kaltem Wasser glatt rühren, in die Brühe mit den Möhren rühren und 2 Minuten köcheln, bis die Sauce bindet.
+schritt 4: Erbsen und Pilze zugeben und 3 Minuten erwärmen, vom Herd nehmen.
+schritt 5: Sojajoghurt mit etwas Sauce glatt rühren und mit dem Tofu unterheben, nicht mehr kochen. Mit Zitronensaft, Salz und Pfeffer abschmecken.
+wissen: Joghurt flockt, wenn er kocht. Erst mit etwas heißer Sauce verrühren, dann bleibt alles glatt.
+tipp: Räuchertofu erst knusprig braten und zuletzt zugeben, dann behält er Biss.
+reste: Hält 3 Tage. Sanft erwärmen und mit etwas Wasser lockern.
+
+# Frikadellen mit Möhren, Kohlrabi und Kartoffelstampf
+id: frikadellen-moehren-kohlrabi
+info: Quark und Haferflocken machen die Frikadellen saftig. Dazu glasiertes Gemüse.
+zeit: 45
+aktiv: 35
+kueche: deutsch
+art: hausmannskost, vorkochen
+kinder: ja
+geraete: herd
+= Frikadellen
+- 500 g hack-gemischt
+- 250 g quark
+- 5 el haferflocken
+- 1 stk ei
+- 1 stk zwiebel | fein gerieben
+- 1 el senf
+- 2 el rapsoel
+= Gemüse
+- 500 g moehre | in schrägen Scheiben
+- 2 stk kohlrabi | in Stiften
+- 1 tl zucker
+- 0.5 bund petersilie | gehackt
+= Kartoffelstampf
+- 700 g kartoffel-mehlig | in Würfeln
+- 100 ml milch
+1. Kartoffeln in Salzwasser 18 Minuten weich kochen.
+2. Hack, Quark, Haferflocken, Ei, Zwiebel, Senf, Salz und Pfeffer verkneten, 5 Minuten quellen lassen und Frikadellen formen.
+3. Im Öl bei mittlerer Hitze je Seite 5 bis 6 Minuten braun braten, bis sie innen nicht mehr rosa sind, und herausnehmen.
+4. Möhren und Kohlrabi mit Zucker im Bratfett 3 Minuten braten, 150 ml Wasser angießen und zugedeckt 8 Minuten garen. Petersilie unterheben.
+5. Kartoffeln abgießen, mit Milch und Salz stampfen.
+anrichten: Stampf auf die Teller geben, Gemüse daneben, Frikadellen anlehnen und den Saft aus der Pfanne darüber.
+wissen: Haferflocken halten den Saft im Fleisch fest, besser als ein altes Brötchen.
+tipp: Hände kurz unter kaltes Wasser halten, dann klebt die Masse nicht.
+reste: Hält 3 Tage. Frikadellen schmecken auch kalt aus der Hand.
+~ Bohnen-Frikadellen mit Möhren, Kohlrabi und Stampf
+id: bohnen-frikadellen-kohlrabi
+info: Vegane Frikadellen aus Kidneybohnen und Räuchertofu, außen knusprig, innen saftig.
+tausch: hack-gemischt > 500 g kidneybohne | abgespült, gut abgetropft
+tausch: quark > 400 g raeuchertofu | fein gerieben
+tausch: haferflocken > 8 el haferflocken
+ohne: ei, milch
+schritt 2: Bohnen mit einer Gabel fein zerdrücken, mit Räuchertofu, Haferflocken, Zwiebel, Senf, Salz und Pfeffer verkneten, 10 Minuten quellen lassen und Frikadellen formen.
+schritt 3: Im Öl bei mittlerer Hitze je Seite 4 Minuten knusprig braten und herausnehmen.
+schritt 5: Kartoffeln abgießen, etwas Kochwasser aufheben und beides mit Salz cremig stampfen.
+wissen: Die Haferflocken brauchen ihre zehn Minuten. Erst dann hält die Masse ohne Ei zusammen.
+
+# Grüner Erbseneintopf mit Räuchertofu
+id: erbseneintopf-raeuchertofu
+info: Omas Erbsensuppe in frisch: leuchtend grün, mit knusprigem Räuchertofu statt Speck.
+zeit: 35
+aktiv: 20
+kueche: deutsch
+art: topf, hausmannskost, vorkochen
+kinder: ja
+geraete: herd
+= Eintopf
+- 450 g raeuchertofu | in kleinen Würfeln
+- 2 el rapsoel
+- 1 stk lauch | in Ringen
+- 300 g moehre | in Würfeln
+- 500 g kartoffel | in Würfeln
+- 2 tl majoran
+- 5 tl bruehe
+- 1000 g erbsen-tk
+= Zum Schluss
+- 1 el senf
+- 1 el essig
+- 0.5 bund petersilie | gehackt
+1. Räuchertofu im Öl in einem großen Topf 6 Minuten knusprig braten und herausnehmen.
+2. Lauch und Möhren im selben Fett 4 Minuten dünsten. Majoran kurz mitrösten.
+3. Kartoffeln, Brühe und 1 Liter Wasser zugeben und 12 Minuten köcheln.
+4. Erbsen zugeben und 4 Minuten mitgaren. Ein Drittel mit dem Kartoffelstampfer zerdrücken, bis der Eintopf sämig ist.
+5. Mit Senf, Essig, Salz und Pfeffer abschmecken, Tofu und Petersilie darüber.
+anrichten: In tiefe Teller geben, den Tofu erst am Tisch darüberstreuen.
+wissen: Tiefgekühlte Erbsen brauchen nur vier Minuten. Länger gekocht werden sie grau und mehlig.
+tipp: Essig zum Schluss hebt die Süße der Erbsen. Ohne ihn schmeckt der Eintopf flach.
+reste: Hält 4 Tage und lässt sich einfrieren. Tofu getrennt aufheben, dann bleibt er knusprig.
+~ Grüner Erbseneintopf mit Putenstreifen
+id: erbseneintopf-pute
+info: Omas Erbsensuppe in frisch: leuchtend grün und mit magerem Putenfleisch.
+tausch: raeuchertofu > 500 g pute | in dünnen Streifen
+wort: Tofu > Pute
+schritt 1: Pute salzen, im Öl in einem großen Topf bei starker Hitze 4 Minuten bräunen und herausnehmen.
+schritt 5: Pute 3 Minuten im Eintopf gar ziehen lassen. Mit Senf, Essig, Salz und Pfeffer abschmecken, Petersilie darüber.
+anrichten: In tiefe Teller geben und mit Petersilie und Pfeffer bestreuen.
+reste: Hält 3 Tage und lässt sich einfrieren.
+
+# Kartoffelgulasch mit Paprika und Räuchertofu
+id: kartoffelgulasch-raeuchertofu
+info: Ein Gulasch, das nach langem Schmoren schmeckt und in 40 Minuten fertig ist.
+zeit: 40
+aktiv: 20
+kueche: deutsch
+art: topf, hausmannskost, vorkochen
+kinder: ja
+geraete: herd
+= Gulasch
+- 450 g raeuchertofu | in Würfeln
+- 3 el rapsoel
+- 3 stk zwiebel | in Streifen
+- 4 stk paprika | in Streifen
+- 3 el tomatenmark
+- 2 el paprikapulver
+- 2 tl majoran
+- 800 g kartoffel | in großen Würfeln
+- 4 tl bruehe
+- 500 g weisse-bohne | abgespült
+= Zum Schluss
+- 1 el essig
+- 0.5 bund petersilie | gehackt
+1. Räuchertofu im Öl in einem großen Topf 5 Minuten braun braten und herausnehmen. Zwiebeln im selben Fett 7 Minuten goldbraun braten, Paprika 3 Minuten mitbraten.
+2. Tomatenmark 1 Minute mitrösten. Topf vom Herd ziehen, Paprikapulver und Majoran einrühren und sofort mit 900 ml Wasser ablöschen.
+3. Kartoffeln und Brühe zugeben und zugedeckt 16 Minuten köcheln.
+4. Bohnen und Tofu zugeben und offen 5 Minuten einkochen, bis die Sauce glänzt.
+5. Mit Essig, Salz und Pfeffer abschmecken.
+anrichten: In tiefe Teller geben und Petersilie darüberstreuen.
+wissen: Paprikapulver verbrennt in Sekunden und wird dann bitter. Deshalb erst vom Herd ziehen, dann einrühren.
+tipp: Zwiebeln wirklich goldbraun braten. Sie geben der Sauce Farbe, Süße und Bindung.
+reste: Hält 4 Tage und wird jeden Tag besser.
+~ Kartoffelgulasch mit Paprika und Putenfleisch
+id: kartoffelgulasch-pute
+info: Mageres Gulasch, das nach langem Schmoren schmeckt und in 40 Minuten fertig ist.
+tausch: raeuchertofu > 600 g pute | in Würfeln
+tausch: weisse-bohne > 300 g weisse-bohne | abgespült
+wort: Räuchertofu > Pute
+wort: und Tofu > und Pute
+reste: Hält 3 Tage und wird jeden Tag besser.
+
+# Sauerkraut-Auflauf mit Hack und Kartoffelhaube
+id: sauerkraut-auflauf-hack
+info: Saftiges Hack, mildes Sauerkraut mit Apfel und eine goldene Kartoffelhaube.
+zeit: 65
+aktiv: 30
+kueche: deutsch
+art: hausmannskost, vorkochen
+kinder: ja
+geraete: herd, ofen
+= Füllung
+- 500 g hack-rind
+- 1 el rapsoel
+- 1 stk zwiebel | gewürfelt
+- 2 tl paprikapulver
+- 2 tl majoran
+- 800 g sauerkraut | abgetropft
+- 1 stk apfel | grob geraspelt
+= Kartoffelhaube
+- 800 g kartoffel-mehlig | in Würfeln
+- 250 g quark
+- 2 stk ei
+- 60 g reibekaese
+1. Kartoffeln in Salzwasser 15 Minuten weich kochen. Ofen auf 200 °C Ober-/Unterhitze vorheizen.
+2. Hack im Öl bei starker Hitze 6 Minuten dunkel braten. Zwiebel 3 Minuten mitbraten, Paprikapulver und Majoran unterrühren, salzen.
+3. Sauerkraut und Apfel untermischen und in eine Auflaufform füllen.
+4. Kartoffeln abgießen, ausdampfen lassen und mit Quark, Eiern und Salz stampfen. Auf die Füllung streichen, mit einer Gabel Rillen ziehen und mit Käse bestreuen.
+5. 25 Minuten backen, bis die Rillen goldbraun sind. 5 Minuten ruhen lassen.
+anrichten: In Stücke stechen und mit dem Saft aus der Form servieren.
+wissen: Die Rillen vergrößern die Oberfläche. Mehr Oberfläche heißt mehr Kruste.
+tipp: Ist das Sauerkraut sehr sauer, kurz unter kaltem Wasser abspülen und gut ausdrücken.
+reste: Hält 3 Tage und lässt sich portionsweise einfrieren.
+~ Sauerkraut-Auflauf mit Linsen und Kartoffelhaube
+id: sauerkraut-auflauf-linsen
+info: Würzige Linsen, mildes Sauerkraut mit Apfel und eine goldene Kartoffelhaube.
+zeit: 75
+tausch: hack-rind > 280 g tellerlinsen
+tausch: reibekaese > 80 g reibekaese
+tausch: rapsoel > 2 el rapsoel
+schritt 2: Linsen in reichlich ungesalzenem Wasser 25 Minuten garen und abgießen. Zwiebel im Öl 4 Minuten goldgelb braten, Paprikapulver, Majoran und Linsen unterrühren, salzen.
+
+# Grüne Käsespätzle mit Spinat und Lauch
+id: gruene-kaesespaetzle
+info: Käsespätzle, nach denen man nicht einschläft: halb Spätzle, halb Gemüse, dazu viel Eiweiß.
+zeit: 30
+aktiv: 25
+kueche: deutsch
+art: topf, hausmannskost
+kinder: ja
+geraete: herd
+= Pfanne
+- 2 stk zwiebel | in dünnen Ringen
+- 2 el rapsoel
+- 1 stk lauch | in feinen Ringen
+- 500 g spaetzle
+- 600 g spinat-tk | angetaut, ausgedrückt
+- 100 ml milch
+- 0.5 tl muskat
+- 400 g huettenkaese
+- 160 g reibekaese
+1. Zwiebeln im Öl in einer großen Pfanne bei mittlerer Hitze 9 Minuten dunkelbraun braten, salzen und herausnehmen.
+2. Lauch im selben Fett 3 Minuten dünsten. Spätzle zugeben und 5 Minuten braten, bis sie erste braune Stellen haben.
+3. Spinat, Milch und Muskat zugeben und 3 Minuten erhitzen.
+4. Hüttenkäse unterheben und heiß werden lassen. Reibekäse in zwei Portionen unterziehen, bis er Fäden zieht. Mit Salz und Pfeffer abschmecken.
+anrichten: In der Pfanne auf den Tisch, die Zwiebeln obenauf.
+wissen: Hüttenkäse schmilzt zu einer milden Sauce. So reicht halb so viel Käse wie sonst.
+tipp: Den Spinat gut ausdrücken, sonst wird die Sauce wässrig.
+reste: Hält 2 Tage. In der Pfanne braten, bis die Spätzle knusprig sind.
+
+# Rouladen-Topf mit Gewürzgurken und Möhren
+id: rouladen-topf
+info: Schmeckt wie Rinderrouladen, nur ohne Rollen und Binden: Senf, Gurke, Zwiebel, dunkle Sauce.
+zeit: 120
+aktiv: 25
+kueche: deutsch
+art: topf, hausmannskost, vorkochen
+kinder: ja
+geraete: herd
+= Topf
+- 700 g gulasch | trocken getupft
+- 2 el rapsoel
+- 3 stk zwiebel | in Streifen
+- 2 el tomatenmark
+- 2 el senf
+- 4 tl bruehe
+- 2 stk lorbeer
+- 600 g moehre | in dicken Scheiben
+- 600 g kartoffel | in Würfeln
+= Zum Schluss
+- 6 stk gewuerzgurke | in Streifen
+- 0.5 bund petersilie | gehackt
+1. Fleisch im Öl in einem schweren Topf bei starker Hitze in zwei Runden je 4 Minuten dunkel anbraten und herausnehmen.
+2. Zwiebeln im selben Fett 8 Minuten braun braten. Tomatenmark und Senf 1 Minute mitrösten.
+3. Fleisch, Brühe, Lorbeer und 1 Liter Wasser zugeben und zugedeckt bei kleiner Hitze 70 Minuten schmoren.
+4. Möhren und Kartoffeln zugeben und weitere 25 Minuten garen, bis alles weich ist und die Sauce dick wird.
+5. Gurken unterheben, mit etwas Gurkenwasser, Salz und Pfeffer abschmecken.
+anrichten: In tiefe Teller geben, ein paar Gurkenstreifen und Petersilie obenauf.
+wissen: Fleisch braucht Platz und Hitze zum Bräunen. Liegt alles auf einmal im Topf, kocht es im eigenen Saft.
+tipp: Am Vortag kochen. Über Nacht wird die Sauce runder und das Fleisch zarter.
+reste: Hält 4 Tage und lässt sich gut einfrieren.
+~ Pilz-Topf mit Gewürzgurken, Möhren und Kartoffeln
+id: pilz-topf-gewuerzgurken
+info: Die Sauce schmeckt wie bei Rouladen, hier mit Champignons und Räuchertofu.
+zeit: 55
+aktiv: 25
+tausch: gulasch > 600 g champignon | halbiert
+tausch: moehre > 400 g moehre | in dicken Scheiben
+dazu: Topf > 550 g raeuchertofu | in Würfeln
+schritt 1: Champignons und Räuchertofu im Öl in einem schweren Topf bei starker Hitze in zwei Runden je 5 Minuten dunkel anbraten und herausnehmen.
+schritt 3: Möhren, Kartoffeln, Brühe, Lorbeer und 800 ml Wasser zugeben und zugedeckt 18 Minuten garen.
+schritt 4: Pilze und Tofu zugeben und offen 5 Minuten einkochen, bis die Sauce dick wird.
+wissen: Pilze brauchen Platz und Hitze zum Bräunen. Liegt alles auf einmal im Topf, kochen sie im eigenen Saft.
+tipp: Am Vortag kochen. Über Nacht wird die Sauce runder.
+
+# Fisch mit Kräuterkruste und Möhren-Erbsen-Stampf
+id: fisch-kraeuterkruste-stampf
+info: Das Schlemmerfilet aus der Kindheit, selbst gemacht und mit buntem Gemüsestampf.
+zeit: 40
+aktiv: 25
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd, ofen
+= Fisch mit Kruste
+- 750 g seelachs | in 4 Stücken, trocken getupft
+- 60 g paniermehl
+- 1 bund petersilie | fein gehackt
+- 1 stk zitrone
+- 2 el senf
+- 4 el olivenoel
+= Möhren-Erbsen-Stampf
+- 600 g kartoffel-mehlig | in Würfeln
+- 400 g moehre | in Scheiben
+- 400 g erbsen-tk
+1. Ofen auf 200 °C Ober-/Unterhitze vorheizen. Kartoffeln und Möhren in Salzwasser 18 Minuten weich kochen.
+2. Paniermehl mit Petersilie, Zitronenabrieb, zwei Dritteln vom Öl und Salz mischen, bis es wie feuchter Sand aussieht.
+3. Seelachs salzen, auf ein Blech legen, mit Senf bestreichen und die Kruste andrücken. 13 bis 15 Minuten backen, bis sie goldbraun ist.
+4. Erbsen die letzten 3 Minuten zu den Kartoffeln geben. Alles abgießen, etwas Kochwasser aufheben.
+5. Mit restlichem Öl, einem Schuss Kochwasser und Salz grob stampfen.
+anrichten: Stampf auf die Teller geben, Fisch darauf, mit Zitronensaft beträufeln.
+wissen: Senf klebt die Kruste fest und würzt zugleich. Trockener Fisch ist die zweite Bedingung, sonst rutscht sie ab.
+tipp: Nur grob stampfen. Ganze Erbsen und Möhrenstücke machen den Stampf interessanter.
+reste: Stampf hält 2 Tage und wird mit Brühe zur Suppe.
+
+# Kartoffelpuffer mit Kräuterquark und Räucherlachs
+id: kartoffelpuffer-raeucherlachs
+info: Knusprige Puffer wie vom Weihnachtsmarkt, mit Lachs, Quark und Gurkensalat zum vollen Essen.
+zeit: 45
+aktiv: 40
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd
+= Puffer
+- 900 g kartoffel | geschält, grob gerieben
+- 1 stk zwiebel | gerieben
+- 2 stk ei
+- 5 el haferflocken
+- 5 el rapsoel
+= Kräuterquark
+- 500 g quark
+- 1 bund schnittlauch | in Röllchen
+= Dazu
+- 2 stk gurke | in dünnen Scheiben
+- 2 el essig
+- 1 tl senf
+- 250 g raeucherlachs
+1. Gurken mit Salz, Essig und Senf mischen und ziehen lassen.
+2. Kartoffeln und Zwiebel in einem Tuch kräftig ausdrücken. Mit Eiern, Haferflocken, Salz und Pfeffer mischen und 5 Minuten quellen lassen.
+3. Öl portionsweise in einer großen Pfanne erhitzen. Masse in flachen Häufchen hineingeben und je Seite 4 Minuten bei mittlerer Hitze goldbraun braten.
+4. Quark mit Schnittlauch, einem Schuss Wasser und Salz cremig rühren.
+anrichten: Puffer auf die Teller legen, Quark und Lachs darauf, Gurkensalat daneben.
+wissen: Wasser ist der Feind der Kruste. Je kräftiger du drückst, desto knuspriger wird der Puffer.
+tipp: Fertige Puffer auf einem Gitter abkühlen lassen statt auf Küchenpapier, dann weichen sie nicht auf.
+reste: Puffer am nächsten Tag im Toaster aufbacken.
+~ Kartoffelpuffer mit Kräuterquark, Ei und Gurkensalat
+id: kartoffelpuffer-ei
+info: Knusprige Puffer wie vom Weihnachtsmarkt, mit viel Quark und wachsweichen Eiern.
+ohne: raeucherlachs
+dazu: Dazu > 6 stk ei
+tausch: quark > 600 g quark
+schritt 1: Gurken mit Salz, Essig und Senf mischen und ziehen lassen. Eier für die Beilage 7 Minuten kochen, abschrecken und pellen.
+anrichten: Puffer auf die Teller legen, Quark und halbierte Eier darauf, Gurkensalat daneben.
+
+# Sushi-Bowl mit Räucherlachs, Gurke und Avocado
+id: sushi-bowl-raeucherlachs
+info: Alles, was in eine gute Sushirolle gehört, nur ohne Rollen und ohne rohen Fisch.
+zeit: 30
+aktiv: 20
+kueche: asiatisch
+art: bowl
+kinder: ja
+geraete: herd
+= Reis
+- 240 g reis
+- 3 el essig
+- 1 tl zucker
+- 2 el sesam
+= Bowl
+- 400 g raeucherlachs | in Streifen
+- 300 g erbsen-tk
+- 1 stk gurke | in Stiften
+- 300 g moehre | in feinen Streifen
+- 1 stk avocado | in Spalten
+= Sauce
+- 4 el sojasauce
+1. Reis abspülen, mit 480 ml Salzwasser aufkochen und zugedeckt bei kleinster Hitze 14 Minuten garen. Erbsen obenauf geben und 4 Minuten mitdämpfen.
+2. Sesam in einer trockenen Pfanne 2 Minuten rösten, bis er duftet.
+3. Essig mit Zucker und Salz verrühren und unter den heißen Reis heben, 5 Minuten ausdampfen lassen.
+4. Möhren mit etwas Sojasauce mischen und kurz ziehen lassen.
+anrichten: Reis in Schalen geben, Lachs, Gurke, Möhren und Avocado in Gruppen darauf, Sojasauce darüber und mit Sesam bestreuen.
+wissen: Der Essig gehört in den heißen Reis. Nur dann zieht er ein, und der Reis schmeckt nach Sushi.
+tipp: Gurke kalt aus dem Kühlschrank auf warmen Reis: Dieser Gegensatz macht die Bowl aus.
+reste: Reis und Gemüse halten 1 Tag. Avocado immer frisch schneiden.
+~ Sushi-Bowl mit Räuchertofu, Gurke und Avocado
+id: sushi-bowl-raeuchertofu
+info: Alles, was in eine gute Sushirolle gehört, mit knusprigem Räuchertofu statt Fisch.
+tausch: raeucherlachs > 500 g raeuchertofu | in dünnen Scheiben
+wort: Lachs > Tofu
+schritt 2: Sesam in einer trockenen Pfanne 2 Minuten rösten und herausnehmen. Räuchertofu in derselben Pfanne ohne Fett je Seite 3 Minuten knusprig braten.
+
+# Nudelsalat mit Hähnchen, Erbsen und Kräuterdressing
+id: nudelsalat-haehnchen
+info: Der Partyklassiker ohne Mayonnaise: mit saftigem Hähnchen, knackigem Gemüse und viel Eiweiß.
+zeit: 35
+aktiv: 20
+kueche: deutsch
+art: topf, bowl, vorkochen
+kinder: ja
+geraete: herd
+= Salat
+- 500 g haehnchenbrust
+- 240 g vollkornpenne
+- 300 g erbsen-tk
+- 2 stk paprika | gewürfelt
+- 1 stk gurke | gewürfelt
+- 4 stk gewuerzgurke | gewürfelt
+= Dressing
+- 300 g skyr
+- 2 el senf
+- 2 el olivenoel
+- 2 el essig
+- 1 bund schnittlauch | in Röllchen
+1. Reichlich Salzwasser in einem großen Topf aufkochen. Hähnchen hineinlegen, Hitze klein stellen und 14 Minuten gar ziehen lassen. Herausnehmen.
+2. Nudeln im selben Wasser bissfest kochen, die Erbsen die letzten 2 Minuten mitgaren. Abgießen und kalt abspülen.
+3. Skyr, Senf, Öl, Essig, Schnittlauch, Salz und Pfeffer verrühren, mit etwas Gurkenwasser verdünnen.
+4. Hähnchen in Stücke zupfen und mit Nudeln, Erbsen, Paprika, Gurken und Dressing mischen. 5 Minuten ziehen lassen und nachwürzen.
+anrichten: In eine große Schüssel geben und Schnittlauch darüberstreuen.
+wissen: Nudeln saugen Dressing auf. Deshalb wird Nudelsalat immer zweimal gewürzt: beim Mischen und vor dem Essen.
+tipp: Das Hähnchen würzt das Nudelwasser. So schmecken die Nudeln schon, bevor das Dressing dazukommt.
+reste: Hält 3 Tage im Kühlschrank und ist ideal zum Mitnehmen.
+~ Nudelsalat mit Räuchertofu und Erbsen
+id: nudelsalat-raeuchertofu
+info: Der Partyklassiker vegan und glutenfrei, mit Linsennudeln und über 40 g Eiweiß.
+zeit: 25
+tausch: haehnchenbrust > 350 g raeuchertofu | in kleinen Würfeln
+tausch: vollkornpenne > 300 g linsennudel
+tausch: skyr > 300 g sojajoghurt
+wort: Skyr > Sojajoghurt
+schritt 1: Nudeln in einem großen Topf in reichlich Salzwasser bissfest kochen, die Erbsen die letzten 2 Minuten mitgaren.
+schritt 2: Abgießen und gründlich kalt abspülen, damit die Nudeln nicht weitergaren.
+schritt 4: Räuchertofu, Nudeln, Erbsen, Paprika, Gurken und Dressing mischen. 5 Minuten ziehen lassen und nachwürzen.
+tipp: Linsennudeln eine Minute kürzer kochen als angegeben. Im Dressing werden sie noch weicher.
+
+# Couscous-Salat mit Kichererbsen und Hüttenkäse
+id: couscous-salat-huettenkaese
+info: Nichts braten, nichts kochen: nur Wasser aufgießen, schneiden und mischen.
+zeit: 15
+aktiv: 15
+kueche: orientalisch
+art: topf, bowl, vorkochen
+kinder: ja
+geraete: keine
+= Salat
+- 220 g couscous
+- 2 tl bruehe
+- 500 g kichererbse | abgespült
+- 2 stk paprika | klein gewürfelt
+- 1 stk gurke | klein gewürfelt
+- 300 g kirschtomate | geviertelt
+- 1 bund petersilie | fein gehackt
+- 1 stk zitrone
+- 3 el olivenoel
+= Obenauf
+- 500 g huettenkaese
+1. Couscous und Brühe in einer großen Schüssel mit 280 ml kochendem Wasser übergießen und zugedeckt 6 Minuten quellen lassen.
+2. Zitronensaft, Zitronenabrieb, Öl, Salz und Pfeffer verrühren.
+3. Couscous mit einer Gabel auflockern. Kichererbsen, Paprika, Gurke, Tomaten, Petersilie und Dressing untermischen.
+4. Hüttenkäse salzen und pfeffern.
+anrichten: Salat in Schalen geben und den Hüttenkäse in die Mitte setzen.
+wissen: Couscous wird mit wenig Wasser locker und mit viel Wasser matschig. Lieber knapp messen, das Gemüse gibt noch Saft ab.
+tipp: Gemüse so klein schneiden wie die Kichererbsen. Dann hast du von allem etwas auf dem Löffel.
+reste: Hält 3 Tage. Hüttenkäse getrennt mitnehmen.
+~ Couscous-Salat mit Kichererbsen und Räuchertofu
+id: couscous-salat-raeuchertofu
+info: In 15 Minuten fertig, vegan und ideal für die Brotdose.
+tausch: huettenkaese > 400 g raeuchertofu | in kleinen Würfeln
+schritt 4: Räuchertofu mit etwas Paprikapulver mischen.
+dazu: Obenauf > 1 tl paprikapulver
+anrichten: Salat in Schalen geben und den Räuchertofu darüberstreuen.
+reste: Hält 3 Tage und ist ideal zum Mitnehmen.
+~ Quinoa-Salat mit Kichererbsen und Hähnchen
+id: quinoa-salat-haehnchen
+geraete: herd
+info: Saftiges Hähnchen auf einem frischen Salat mit viel Petersilie, glutenfrei.
+zeit: 30
+aktiv: 25
+tausch: couscous > 220 g quinoa | heiß abgespült
+tausch: huettenkaese > 500 g haehnchenbrust | in Streifen
+wort: Couscous > Quinoa
+schritt 1: Quinoa mit Brühe und 450 ml Wasser aufkochen, zugedeckt 14 Minuten garen und 5 Minuten ausdampfen lassen.
+schritt 4: Hähnchen salzen, in einer Pfanne mit etwas vom Öl 6 Minuten goldbraun und durchbraten.
+anrichten: Salat in Schalen geben und das Hähnchen darauflegen.
+wissen: Quinoa heiß abspülen, das nimmt die Bitterstoffe. Danach offen ausdampfen lassen, dann wird sie locker.
+reste: Hält 3 Tage und ist ideal zum Mitnehmen.
+art: bowl, vorkochen
+
+# Kartoffelsalat mit Ei, Radieschen und Gurke
+id: kartoffelsalat-ei-radieschen
+info: Cremig durch Hüttenkäse statt Mayonnaise. Eier und Kartoffeln kochen im selben Topf.
+zeit: 35
+aktiv: 20
+kueche: deutsch
+art: topf, bowl, hausmannskost, vorkochen
+kinder: ja
+geraete: herd
+= Salat
+- 900 g kartoffel | in dicken Scheiben
+- 8 stk ei
+- 2 bund radieschen | in Scheiben
+- 1 stk gurke | in halben Scheiben
+- 1 stk apfel | in kleinen Würfeln
+= Dressing
+- 2 tl bruehe
+- 3 el essig
+- 2 el senf
+- 2 el rapsoel
+- 400 g huettenkaese
+- 1 bund schnittlauch | in Röllchen
+1. Kartoffeln in einem großen Topf mit Salzwasser aufkochen und 14 Minuten garen. Die Eier die letzten 8 Minuten mitkochen.
+2. Brühe in 100 ml heißem Kochwasser auflösen, mit Essig, Senf und Öl verrühren.
+3. Kartoffeln abgießen, heiß mit dem Dressing mischen und 10 Minuten ziehen lassen. Eier abschrecken und pellen.
+4. Hüttenkäse, Gurke, Radieschen, Apfel und Schnittlauch unterheben, mit Salz und Pfeffer abschmecken.
+anrichten: In eine flache Schale geben, Eier vierteln und darauflegen.
+wissen: Nur heiße Kartoffeln saugen Brühe und Essig auf. Kalt bleibt das Dressing außen hängen.
+tipp: Radieschengrün ist essbar. Gehackt schmeckt es wie milder Rucola.
+reste: Hält 3 Tage im Kühlschrank. Radieschen am besten frisch zugeben.
+~ Kartoffelsalat mit Räucherforelle und Radieschen
+id: kartoffelsalat-raeucherforelle
+info: Norddeutsche Brotzeit als Salat: rauchiger Fisch, warme Kartoffeln, knackige Radieschen.
+tausch: ei > 400 g raeucherforelle | in Stücke gezupft
+schritt 1: Kartoffeln in einem großen Topf mit Salzwasser aufkochen und 14 Minuten garen.
+schritt 3: Kartoffeln abgießen, heiß mit dem Dressing mischen und 10 Minuten ziehen lassen.
+anrichten: In eine flache Schale geben und die Räucherforelle darauflegen.
+reste: Hält 1 Tag im Kühlschrank.
+art: topf, bowl, hausmannskost
+
+# Taco-Salat mit Hack, Bohnen und Mais
+id: taco-salat-hack
+info: Die Füllung von Tacos auf knackigem Salat. Der Mais röstet, bis er springt.
+zeit: 25
+aktiv: 25
+kueche: mexikanisch
+art: topf, bowl
+kinder: ja
+geraete: herd
+= Hack und Bohnen
+- 280 g mais | abgetropft, trocken getupft
+- 2 el rapsoel
+- 500 g hack-rind
+- 3 tl paprikapulver
+- 2 tl oregano
+- 400 g kidneybohne | abgespült
+= Salat
+- 2 stk romana | in Streifen
+- 400 g kirschtomate | halbiert
+- 1 stk zwiebel-rot | in feinen Ringen
+= Limetten-Dressing
+- 200 g skyr
+- 2 stk limette
+1. Mais in einer trockenen Pfanne bei starker Hitze 4 Minuten rösten, bis er dunkle Stellen hat, und herausnehmen.
+2. Hack im Öl 7 Minuten krümelig und dunkel braten. Paprikapulver, Oregano und Salz 30 Sekunden mitrösten, Bohnen und 60 ml Wasser zugeben und 2 Minuten schmoren.
+3. Zwiebel mit etwas Limettensaft und Salz kneten, bis sie rosa wird.
+4. Skyr mit restlichem Limettensaft, etwas Abrieb und Salz verrühren.
+anrichten: Salat und Tomaten in Schalen geben, warmes Hack mit Bohnen darauf, Mais und Zwiebel darüber, Dressing zum Schluss.
+wissen: Säure macht rohe Zwiebeln mild und pink. Nach fünf Minuten beißen sie nicht mehr.
+tipp: Salat und Warmes erst am Tisch zusammenbringen, sonst fällt der Salat zusammen.
+reste: Die warme Mischung hält 3 Tage und schmeckt im Wrap.
+~ Taco-Salat mit Sojahack, Bohnen und Mais
+id: taco-salat-vegan
+info: Würziges Sojahack auf knackigem Salat. Der Mais röstet, bis er springt.
+tausch: hack-rind > 170 g sojagranulat
+tausch: skyr > 200 g sojajoghurt
+wort: Skyr > Sojajoghurt
+schritt 2: Sojagranulat mit 400 ml kochendem Wasser übergießen, 8 Minuten quellen lassen und ausdrücken. Im Öl 6 Minuten dunkel braten. Paprikapulver, Oregano und Salz 30 Sekunden mitrösten, Bohnen und 60 ml Wasser zugeben und 2 Minuten schmoren.
+anrichten: Salat und Tomaten in Schalen geben, Sojagranulat mit Bohnen darauf, Mais und Zwiebel darüber, Dressing zum Schluss.
+
+# Rotkohl-Apfel-Salat mit Linsen und Räuchertofu
+id: rotkohl-apfel-linsen
+info: Knackiger Wintersalat, der satt macht: fruchtig, nussig und rauchig.
+zeit: 30
+aktiv: 20
+kueche: deutsch
+art: topf, bowl, vorkochen
+kinder: ja
+geraete: herd
+= Salat
+- 320 g belugalinse
+- 600 g rotkohl | fein gehobelt
+- 2 stk apfel | in Stiften
+- 300 g raeuchertofu | in dünnen Streifen
+- 60 g walnuss | grob gehackt
+- 0.5 bund petersilie | gehackt
+= Orangen-Dressing
+- 1 stk orange
+- 3 el essig
+- 1 el senf
+- 3 el olivenoel
+1. Linsen in 1,2 Liter ungesalzenem Wasser 22 Minuten garen und abgießen.
+2. Rotkohl mit Salz und Essig 2 Minuten kräftig kneten, bis er weich und leuchtend wird.
+3. Orange auspressen, Saft mit Senf, Öl, Salz und Pfeffer verrühren und über die heißen Linsen geben.
+4. Linsen, Äpfel, Räuchertofu und Petersilie unter den Rotkohl heben.
+anrichten: In tiefe Teller geben und die Walnüsse darüberstreuen.
+wissen: Kneten bricht die Zellen im Kohl auf. So wird er ohne Kochen zart, und die Säure färbt ihn pink.
+tipp: Salz erst nach dem Kochen an die Linsen geben, sonst bleiben sie hart.
+reste: Hält 4 Tage und wird immer besser. Walnüsse frisch darüber.
+~ Rotkohl-Apfel-Salat mit Linsen und Feta
+id: rotkohl-apfel-linsen-feta
+info: Knackiger Wintersalat, der satt macht: fruchtig, nussig und salzig.
+tausch: raeuchertofu > 220 g feta | zerbröselt
+wort: Räuchertofu > Feta
+
+# Brokkolisalat mit Pute, Trauben und Mandeln
+id: brokkolisalat-pute
+info: In Amerika steht er auf jedem Sommerfest. Hier mit magerem Putenfleisch und ohne Mayonnaise.
+zeit: 25
+aktiv: 25
+kueche: amerikanisch
+art: topf, bowl, vorkochen
+kinder: ja
+geraete: herd
+= Salat
+- 800 g brokkoli | in sehr kleinen Röschen
+- 2 el rapsoel
+- 500 g pute | in Streifen
+- 50 g mandel | grob gehackt
+- 300 g trauben | halbiert
+- 1 stk zwiebel-rot | fein gewürfelt
+= Dressing
+- 300 g skyr
+- 1 el senf
+- 1 stk zitrone
+1. Mandeln in einer großen trockenen Pfanne 3 Minuten rösten und herausnehmen.
+2. Brokkoli in der Hälfte vom Öl bei starker Hitze 3 Minuten braten, 50 ml Wasser angießen und zugedeckt 2 Minuten dämpfen, bis er grün leuchtet. Herausnehmen und abkühlen lassen.
+3. Pute salzen und im restlichen Öl 5 Minuten goldbraun und durchbraten.
+4. Skyr mit Senf, Zitronensaft, Salz und Pfeffer verrühren.
+5. Brokkoli, Pute, Trauben und Zwiebel mit dem Dressing mischen.
+anrichten: Auf eine Platte geben und die Mandeln darüberstreuen.
+wissen: Zwei Minuten Dampf nehmen dem Brokkoli den rohen Geschmack, der Biss bleibt.
+tipp: Sind die Trauben eiskalt, schmeckt der Salat doppelt so frisch.
+reste: Hält 3 Tage. Mandeln erst vor dem Essen darüberstreuen.
+~ Brokkolisalat mit Kichererbsen, Trauben und Mandeln
+id: brokkolisalat-kichererbsen
+info: Amerikanischer Sommersalat in vegan, mit Kichererbsen und Räuchertofu.
+tausch: pute > 280 g raeuchertofu | in Streifen
+dazu: Salat > 450 g kichererbse | abgespült
+tausch: skyr > 300 g sojajoghurt
+wort: Skyr > Sojajoghurt
+schritt 3: Räuchertofu und Kichererbsen im restlichen Öl 6 Minuten braten, bis sie Farbe haben.
+schritt 5: Brokkoli, Räuchertofu, Kichererbsen, Trauben und Zwiebel mit dem Dressing mischen.
+
+# Quinoa-Salat mit Garnelen, Mango und Bohnen
+id: quinoa-mango-garnelen
+info: Süße Mango, rauchige Garnelen und Limette. Schmeckt nach Urlaub und macht satt.
+zeit: 30
+aktiv: 20
+kueche: mexikanisch
+art: bowl
+kinder: ja
+geraete: herd
+= Salat
+- 220 g quinoa | heiß abgespült
+- 400 g schwarze-bohne | abgespült
+- 2 stk mango | gewürfelt
+- 2 stk paprika | gewürfelt
+- 1 bund fruehlingszwiebel | in Ringen
+- 0.5 bund minze | gehackt
+- 2 stk limette
+- 2 el olivenoel
+= Garnelen
+- 550 g garnele | aufgetaut, trocken getupft
+- 1 el rapsoel
+- 2 tl paprikapulver
+1. Quinoa mit 450 ml Salzwasser aufkochen, zugedeckt 14 Minuten garen und offen 5 Minuten ausdampfen lassen.
+2. Limettensaft, Olivenöl, Salz und Pfeffer verrühren.
+3. Quinoa, Bohnen, Mango, Paprika, Frühlingszwiebeln und Minze mit dem Dressing mischen.
+4. Garnelen mit Paprikapulver und Salz würzen und im heißen Rapsöl je Seite 1 bis 2 Minuten braten, bis sie rosa sind.
+anrichten: Salat in Schalen geben, Garnelen obenauf, Limettenspalten dazu.
+wissen: Garnelen sind gar, wenn sie ein C formen. Rollen sie sich zum O, sind sie zu lange gebraten.
+tipp: Eine reife Mango gibt auf leichten Druck nach und duftet am Stiel.
+reste: Salat hält 2 Tage. Garnelen am selben Tag essen.
+~ Quinoa-Salat mit Tofu, Mango und Bohnen
+id: quinoa-mango-tofu
+info: Süße Mango, knuspriger Tofu und Limette. Schmeckt nach Urlaub und macht satt.
+tausch: garnele > 600 g tofu | trocken getupft, in Würfeln
+tausch: rapsoel > 2 el rapsoel
+wort: Garnelen > Tofu
+schritt 4: Tofu mit Paprikapulver und Salz würzen und im heißen Rapsöl 8 Minuten rundum goldbraun braten.
+wissen: Trockener Tofu wird knusprig, nasser klebt an. Kurz in einem Küchentuch ausdrücken hilft.
+reste: Hält 3 Tage und ist ideal zum Mitnehmen.
+art: bowl, vorkochen
+
+# Hähnchenschenkel mit Möhren und Kartoffeln vom Blech
+id: haehnchenschenkel-moehren-blech
+info: Sonntagsessen mit 15 Minuten Arbeit. Das Gemüse gart im Saft der Schenkel.
+zeit: 65
+aktiv: 15
+kueche: deutsch
+art: topf, hausmannskost
+kinder: ja
+geraete: ofen
+= Vom Blech
+- 1000 g haehnchenschenkel | trocken getupft
+- 700 g kartoffel | in Spalten
+- 800 g moehre | längs geviertelt
+- 2 stk zwiebel-rot | in Spalten
+- 4 zehe knoblauch | ungeschält
+- 2 el olivenoel
+- 2 tl thymian
+- 2 tl paprikapulver
+= Zum Schluss
+- 1 stk zitrone
+- 0.5 bund petersilie | gehackt
+1. Ofen auf 200 °C Ober-/Unterhitze vorheizen. Kartoffeln, Möhren, Zwiebeln und Knoblauch mit Öl, Thymian und Salz auf einem Blech mischen.
+2. Schenkel mit Paprikapulver, Salz und Pfeffer einreiben und mit der Haut nach oben auf das Gemüse legen.
+3. 45 bis 50 Minuten garen, bis die Haut knusprig ist und beim Einstechen klarer Saft austritt. Das Gemüse nach der Hälfte der Zeit wenden.
+4. Weichen Knoblauch aus der Schale drücken, mit Zitronensaft unter das Gemüse mischen.
+anrichten: Gemüse auf eine Platte geben, Schenkel darauf, Petersilie darüber.
+wissen: Trockene Haut wird knusprig. Zweimal mit Küchenpapier abtupfen bringt mehr als jede Marinade.
+tipp: Die Schenkel tropfen auf das Gemüse. Deshalb liegen sie oben und nicht daneben.
+reste: Fleisch vom Knochen zupfen und am nächsten Tag kalt mit dem Gemüse essen.
+
+# Ofentofu mit Süßkartoffel, Brokkoli und Erdnusssauce
+id: ofentofu-suesskartoffel-erdnuss
+info: Knuspriger Tofu und süße Kartoffeln vom Blech, dazu eine Sauce aus vier Zutaten.
+zeit: 45
+aktiv: 20
+kueche: asiatisch
+art: topf, vorkochen
+kinder: ja
+geraete: ofen
+= Vom Blech
+- 800 g tofu | trocken getupft, in Würfeln
+- 600 g suesskartoffel | in Würfeln
+- 800 g brokkoli | in Röschen
+- 2 el rapsoel
+- 2 tl curry
+= Erdnusssauce
+- 90 g erdnussmus
+- 2 stk limette
+- 20 g ingwer | fein gerieben
+- 1 bund fruehlingszwiebel | in Ringen
+1. Ofen auf 220 °C Ober-/Unterhitze vorheizen. Süßkartoffeln und Tofu mit Currypulver, Salz und dem meisten Öl auf einem Blech mischen und 18 Minuten rösten.
+2. Brokkoli im restlichen Öl wenden, salzen und dazugeben. 14 Minuten weiterrösten, bis die Röschen dunkle Spitzen haben.
+3. Erdnussmus mit Limettensaft, Ingwer, Salz und 80 ml heißem Wasser glatt rühren, bis die Sauce vom Löffel läuft.
+anrichten: Tofu und Gemüse auf die Teller geben, Sauce darüberziehen, Frühlingszwiebeln obenauf.
+wissen: Erdnussmus wird mit wenig Wasser erst fest. Weiterrühren und schluckweise Wasser zugeben, dann wird es plötzlich cremig.
+tipp: Blech beim Vorheizen im Ofen lassen. Auf heißem Metall wird Tofu sofort knusprig.
+reste: Hält 3 Tage. Sauce getrennt aufheben.
+
+# Käse-Lauch-Suppe mit Hack und weißen Bohnen
+id: kaese-lauch-suppe
+info: Der Partyklassiker in ausgewogen: Zerdrückte Bohnen machen ihn cremig, nicht der Schmelzkäse.
+zeit: 35
+aktiv: 20
+kueche: deutsch
+art: topf, hausmannskost, vorkochen
+kinder: ja
+geraete: herd
+= Suppe
+- 500 g hack-rind
+- 1 el rapsoel
+- 1 stk zwiebel | gewürfelt
+- 4 stk lauch | in Ringen
+- 4 tl bruehe
+- 500 g weisse-bohne | abgespült
+- 150 g frischkaese
+- 0.25 tl muskat
+- 1 el senf
+= Obenauf
+- 0.5 bund petersilie | gehackt
+1. Hack im Öl in einem großen Topf 6 Minuten ohne viel Rühren dunkel braten. Zwiebel 2 Minuten mitbraten.
+2. Lauch zugeben und 4 Minuten dünsten. Brühe und 900 ml Wasser angießen und 10 Minuten köcheln.
+3. Bohnen mit dem Kartoffelstampfer fein zerdrücken, in die Suppe rühren und 3 Minuten mitkochen, bis sie bindet.
+4. Frischkäse und Senf einrühren, nicht mehr kochen. Mit Muskat, Salz und Pfeffer abschmecken.
+anrichten: In tiefe Teller geben, Petersilie und Pfeffer darüber.
+wissen: Die Stärke der Bohnen bindet die Suppe und bringt Eiweiß mit. Man schmeckt sie kaum.
+tipp: Auch das Grün vom Lauch verwenden. Es hat den kräftigsten Geschmack.
+reste: Hält 3 Tage und lässt sich einfrieren.
+~ Lauchsuppe mit Räuchertofu und weißen Bohnen
+id: lauchsuppe-raeuchertofu
+info: Die Käse-Lauch-Suppe ohne Käse: cremig durch Bohnen, würzig durch Räuchertofu.
+tausch: hack-rind > 500 g raeuchertofu | fein zerbröselt
+tausch: frischkaese > 200 ml hafersahne
+tausch: weisse-bohne > 600 g weisse-bohne | abgespült
+wort: Hack > Räuchertofu
+wort: Frischkäse und Senf einrühren, nicht mehr kochen. > Hafercreme und Senf einrühren und kurz erhitzen.
+
+# Reisfleisch mit Pute und Paprika
+id: reisfleisch-pute
+info: Serbisches Kantinengericht in richtig gut: Alles gart in einem Topf, der Reis nimmt die Sauce auf.
+zeit: 45
+aktiv: 20
+kueche: balkan
+art: topf, hausmannskost, vorkochen
+kinder: ja
+geraete: herd
+= Topf
+- 600 g pute | in Würfeln
+- 3 el rapsoel
+- 2 stk zwiebel | gewürfelt
+- 4 stk paprika | gewürfelt
+- 3 zehe knoblauch | gehackt
+- 2 el tomatenmark
+- 1 el paprikapulver
+- 220 g reis
+- 400 g tomaten-dose
+- 3 tl bruehe
+- 250 g erbsen-tk
+- 1 el essig
+1. Pute salzen und in der Hälfte vom Öl in einem großen Topf bei starker Hitze 4 Minuten bräunen. Herausnehmen.
+2. Zwiebeln und Paprika im restlichen Öl 7 Minuten braten. Knoblauch, Tomatenmark und Paprikapulver 1 Minute mitrösten.
+3. Reis 1 Minute mitrühren. Tomaten, Brühe und 400 ml Wasser zugeben und aufkochen.
+4. Pute unterheben und zugedeckt bei kleinster Hitze 16 Minuten garen, ohne zu rühren.
+5. Erbsen daraufgeben, Deckel wieder auflegen und 5 Minuten ziehen lassen. Auflockern, mit Salz und Pfeffer abschmecken.
+anrichten: In tiefe Teller geben, mit einem Spritzer Essig und Pfeffer.
+wissen: Wer rührt, bekommt Brei. Reis gart im Dampf und bleibt nur körnig, wenn der Deckel zubleibt.
+tipp: Am Topfboden darf es leicht ansetzen. Diese Kruste ist das Beste daran.
+reste: Hält 3 Tage. In der Pfanne gebraten schmeckt es fast noch besser.
+~ Paprikareis mit Räuchertofu und Bohnen
+id: paprikareis-raeuchertofu
+info: Herzhafter Reistopf nach serbischer Art, ganz ohne Fleisch.
+tausch: pute > 450 g raeuchertofu | in Würfeln
+tausch: erbsen-tk > 400 g kidneybohne | abgespült
+wort: Erbsen > Bohnen
+schritt 1: Räuchertofu in der Hälfte vom Öl in einem großen Topf bei starker Hitze 5 Minuten bräunen. Herausnehmen.
+schritt 4: Zugedeckt bei kleinster Hitze 16 Minuten garen, ohne zu rühren.
+schritt 5: Bohnen und Räuchertofu daraufgeben, Deckel wieder auflegen und 5 Minuten ziehen lassen. Auflockern, mit Salz und Pfeffer abschmecken.
+
+# Rote-Linsen-Topf mit Kokos, Spinat und Tofu
+id: linsentopf-kokos-spinat
+info: Cremig, mild und in einer halben Stunde fertig. Über 40 g Eiweiß, rein pflanzlich.
+zeit: 30
+aktiv: 15
+kueche: indisch
+art: topf, vorkochen
+kinder: ja
+geraete: herd
+= Topf
+- 1 stk zwiebel | gewürfelt
+- 25 g ingwer | fein gerieben
+- 2 el rapsoel
+- 1 el curry
+- 380 g rote-linsen
+- 4 tl bruehe
+- 400 g tomaten-dose
+- 200 ml kokosmilch
+- 600 g spinat-tk
+- 350 g tofu | in kleinen Würfeln
+= Zum Schluss
+- 1 stk limette
+1. Zwiebel im Öl 4 Minuten goldgelb braten. Ingwer und Currypulver 30 Sekunden mitrösten.
+2. Linsen, Brühe, Tomaten und 1 Liter Wasser zugeben und 12 Minuten köcheln, dabei öfter umrühren.
+3. Kokosmilch, Spinat und Tofu zugeben und 6 Minuten sanft weitergaren, bis der Spinat heiß ist.
+4. Mit Limettensaft und Salz abschmecken.
+anrichten: In Schalen geben, Limettenspalten dazu.
+wissen: Curry gibt sein Aroma an Fett ab, nicht an Wasser. Dreißig Sekunden im heißen Öl genügen.
+tipp: Der Topf dickt nach. Mit etwas Wasser wird er wieder cremig.
+reste: Hält 4 Tage und lässt sich einfrieren.
+~ Rote-Linsen-Topf mit Kokos, Spinat und Hähnchen
+id: linsentopf-kokos-haehnchen
+info: Cremig, mild und mit saftigem Hähnchen. Ein Topf, eine halbe Stunde.
+tausch: tofu > 400 g haehnchenbrust | in kleinen Würfeln
+tausch: rote-linsen > 320 g rote-linsen
+schritt 3: Kokosmilch, Spinat und Hähnchen zugeben und 8 Minuten sanft weitergaren, bis das Hähnchen durch ist.
+reste: Hält 3 Tage und lässt sich einfrieren.
+
+# Gemüse-Omelett vom Blech mit Paprika und Erbsen
+id: blech-omelett-paprika
+info: Zehn Minuten vorbereiten, einmal backen, tagelang essen. Kalt so gut wie warm.
+zeit: 40
+aktiv: 15
+kueche: spanisch
+art: topf, vorkochen
+kinder: ja
+geraete: ofen
+= Vom Blech
+- 3 stk paprika | klein gewürfelt
+- 2 el olivenoel
+- 400 g erbsen-tk
+- 1 bund fruehlingszwiebel | in Ringen
+- 10 stk ei
+- 500 g huettenkaese
+- 80 g reibekaese
+- 1 tl paprikapulver
+1. Ofen auf 190 °C Ober-/Unterhitze vorheizen. Ein tiefes Blech mit Backpapier auslegen, Paprika mit Öl und Salz darauf verteilen und 10 Minuten vorbacken.
+2. Eier, Hüttenkäse, Paprikapulver, Salz und Pfeffer verquirlen.
+3. Erbsen und Frühlingszwiebeln über die Paprika streuen, Eimasse angießen und Reibekäse darüberstreuen.
+4. 20 bis 22 Minuten backen, bis die Mitte nicht mehr wackelt. 5 Minuten ruhen lassen.
+anrichten: In große Stücke schneiden, warm oder kalt auf einem Brett servieren.
+wissen: Hüttenkäse hält das Ei saftig. Ohne ihn wird ein Omelett aus dem Ofen schnell gummiartig.
+tipp: In Streifen geschnitten passt es in jede Brotdose.
+reste: Hält 3 Tage im Kühlschrank.
+
+# Grillkäse-Pfanne mit Zucchini, Tomaten und Bohnen
+id: grillkaese-zucchini-bohnen
+info: Zwanzig Minuten, eine Pfanne: außen knuspriger Halloumi, darunter saftiges Gemüse.
+zeit: 20
+aktiv: 20
+kueche: griechisch
+art: topf
+kinder: ja
+geraete: herd
+= Pfanne
+- 380 g halloumi | in dicken Scheiben
+- 2 el olivenoel
+- 600 g zucchini | in halben Scheiben
+- 1 stk zwiebel-rot | in Streifen
+- 400 g kirschtomate | halbiert
+- 500 g weisse-bohne | abgespült
+- 1 tl oregano
+= Zum Schluss
+- 1 stk zitrone
+- 0.5 bund basilikum
+1. Halloumi in einer großen Pfanne ohne Fett je Seite 2 Minuten goldbraun braten und herausnehmen.
+2. Zucchini und Zwiebel im Öl bei starker Hitze 6 Minuten braten, bis sie braune Stellen haben.
+3. Tomaten, Bohnen und Oregano zugeben und 4 Minuten schmoren, bis die Tomaten platzen. Mit Zitronensaft und Pfeffer abschmecken.
+4. Halloumi darauflegen und 1 Minute erwärmen.
+anrichten: In der Pfanne servieren, Basilikum darüberzupfen, Zitronenspalten dazu.
+wissen: Halloumi schmilzt nicht, er bräunt. Er braucht kein Fett, nur eine heiße Pfanne.
+tipp: Erst am Ende salzen. Der Käse bringt schon viel Salz mit.
+reste: Gemüse hält 2 Tage. Halloumi frisch braten.
+
+# Filetpfanne mit Champignons und grünen Bohnen
+id: filetpfanne-champignons
+info: Zartes Schweinefilet in Pilzrahm, leicht gemacht. Eine Pfanne, eine halbe Stunde.
+zeit: 30
+aktiv: 30
+kueche: deutsch
+art: topf, hausmannskost
+kinder: ja
+geraete: herd
+= Pfanne
+- 600 g schweinefilet | in fingerdicken Scheiben
+- 3 el rapsoel
+- 500 g champignon | geviertelt
+- 1 stk zwiebel | in Streifen
+- 1 tl thymian
+- 600 g bohnen-tk
+- 2 tl bruehe
+- 400 g weisse-bohne | abgespült
+- 120 g frischkaese
+- 1 el senf
+- 0.5 bund petersilie | gehackt
+1. Filet salzen, im Öl in einer großen Pfanne bei starker Hitze je Seite 2 Minuten bräunen und herausnehmen.
+2. Champignons im selben Fett 6 Minuten braten, bis sie dunkel sind. Zwiebel und Thymian 3 Minuten mitbraten.
+3. Grüne Bohnen, Brühe und 250 ml Wasser zugeben und zugedeckt 7 Minuten garen.
+4. Weiße Bohnen, Frischkäse und Senf einrühren, Filet zugeben und bei kleiner Hitze 4 Minuten gar ziehen lassen. Mit Salz und Pfeffer abschmecken.
+anrichten: In tiefe Teller geben und Petersilie darüberstreuen.
+wissen: Pilze erst salzen, wenn sie braun sind. Salz zieht Wasser, und dann dünsten sie nur.
+tipp: Das Filet nur anbraten und in der Sauce zu Ende garen. So bleibt es zart.
+reste: Hält 2 Tage. Sanft erwärmen.
+
+# Bauernsalat mit Zitronen-Tofu und Kichererbsen
+id: bauernsalat-zitronen-tofu
+info: Der Tofu zieht in Zitrone, Oregano und Salz und schmeckt danach fast wie Feta. Ganz ohne Herd.
+zeit: 25
+aktiv: 20
+kueche: griechisch
+art: topf, bowl, vorkochen
+kinder: ja
+geraete: keine
+= Zitronen-Tofu
+- 750 g tofu | ausgedrückt, grob zerbröselt
+- 1 stk zitrone
+- 2 tl oregano
+= Salat
+- 400 g kichererbse | abgespült
+- 2 stk gurke | in groben Stücken
+- 400 g kirschtomate | halbiert
+- 1 stk paprika | in Stücken
+- 1 stk zwiebel-rot | in feinen Ringen
+- 80 g olive
+- 3 el olivenoel
+- 2 el essig
+1. Tofu mit Zitronensaft, Zitronenabrieb, der Hälfte vom Oregano, reichlich Salz und 1 EL Öl mischen und mindestens 10 Minuten ziehen lassen.
+2. Zwiebel mit Essig und Salz mischen, damit sie mild wird.
+3. Gurken, Tomaten, Paprika, Kichererbsen und Oliven zugeben, restliches Öl und Oregano unterheben.
+anrichten: Salat in Schalen geben und den Zitronen-Tofu darüberbröseln.
+wissen: Tofu hat Poren wie ein Schwamm. Ausgedrückt saugt er die Zitrone auf, nass stößt er sie ab.
+tipp: Den Tofu schon am Vorabend einlegen, dann schmeckt er noch kräftiger.
+reste: Hält 3 Tage. Der Tofu wird mit jedem Tag besser.
+~ Bauernsalat mit Oregano-Hähnchen und Kichererbsen
+id: bauernsalat-haehnchen
+geraete: herd
+info: Griechischer Salat mit warmem Hähnchen, Zitrone und viel Oregano.
+zeit: 30
+aktiv: 25
+tausch: tofu > 600 g haehnchenbrust | in Streifen
+wort: Zitronen-Tofu > Oregano-Hähnchen
+schritt 1: Hähnchen mit Zitronenabrieb, der Hälfte vom Oregano und Salz mischen. In 1 EL Öl bei starker Hitze 6 Minuten goldbraun und durchbraten, mit Zitronensaft ablöschen.
+anrichten: Salat in Schalen geben und das warme Hähnchen darauflegen.
+wissen: Zitrone erst nach dem Braten zugeben. Vorher macht sie das Fleisch außen grau statt braun.
+tipp: Den Bratensaft mit über den Salat geben, er gehört zum Dressing.
+reste: Hält 2 Tage. Fleisch kalt dazu essen.
+art: topf, bowl
+
+# Linseneintopf mit Kartoffeln, Möhren und Kürbiskernen
+id: linseneintopf-kuerbiskerne
+info: Der Klassiker ohne Wurst. Geröstete Kürbiskerne geben Biss und noch mehr Eiweiß.
+zeit: 50
+aktiv: 20
+kueche: deutsch
+art: topf, hausmannskost, vorkochen
+kinder: ja
+geraete: herd
+= Eintopf
+- 80 g kuerbiskern
+- 2 stk lauch | in Ringen
+- 400 g moehre | in Würfeln
+- 2 el rapsoel
+- 2 el tomatenmark
+- 2 tl majoran
+- 400 g tellerlinsen
+- 5 tl bruehe
+- 500 g kartoffel | in Würfeln
+= Zum Schluss
+- 3 el essig
+- 1 el senf
+- 1 bund petersilie | gehackt
+1. Kürbiskerne in einem großen trockenen Topf rösten, bis sie springen, und herausnehmen.
+2. Lauch und Möhren im Öl 5 Minuten braten. Tomatenmark und Majoran 1 Minute mitrösten.
+3. Linsen und 1,6 Liter Wasser zugeben und 20 Minuten köcheln.
+4. Kartoffeln und Brühe zugeben und weitere 15 Minuten garen, bis beides weich ist.
+5. Mit Essig, Senf, Salz und Pfeffer kräftig abschmecken, Petersilie unterrühren.
+anrichten: In tiefe Teller geben, Kürbiskerne darüber und die Essigflasche dazustellen.
+wissen: Brühe und Salz kommen erst spät dazu. In salzigem Wasser brauchen Linsen viel länger.
+tipp: Linseneintopf lebt von der Säure. Nach dem Erwärmen noch einen Schuss Essig zugeben.
+reste: Hält 4 Tage und lässt sich einfrieren.
+~ Linseneintopf mit Putenbällchen und Kartoffeln
+id: linseneintopf-putenbaellchen
+info: Der Klassiker mit kleinen Fleischbällchen, die direkt im Eintopf gar ziehen.
+tausch: kuerbiskern > 400 g gefluegelhack
+tausch: tellerlinsen > 300 g tellerlinsen
+schritt 1: Hack mit Salz, Pfeffer und etwas Senf verkneten und walnussgroße Bällchen formen.
+schritt 4: Kartoffeln und Brühe zugeben und 7 Minuten garen. Bällchen hineinlegen und weitere 9 Minuten sanft mitgaren, bis sie innen nicht mehr rosa sind.
+anrichten: In tiefe Teller geben und die Essigflasche dazustellen.
+reste: Hält 3 Tage und lässt sich einfrieren.
+
+# Linsennudel-Salat mit Erbsen, Tomaten und Kernen
+id: linsennudel-salat-kerne
+info: Viel Eiweiß ganz ohne Fleisch, Milch, Soja und Gluten. In 25 Minuten fertig.
+zeit: 25
+aktiv: 20
+kueche: italienisch
+art: topf, bowl, vorkochen
+kinder: ja
+geraete: herd
+= Salat
+- 70 g kuerbiskern
+- 360 g linsennudel
+- 400 g erbsen-tk
+- 400 g kirschtomate | geviertelt
+- 100 g rucola
+= Zitronen-Dressing
+- 1 stk zitrone
+- 4 el olivenoel
+- 2 tl senf
+- 1 bund basilikum
+1. Kürbiskerne in einem großen trockenen Topf rösten, bis sie springen, und herausnehmen.
+2. Reichlich Salzwasser im Topf aufkochen, Nudeln bissfest kochen, die Erbsen die letzten 2 Minuten mitgaren. Abgießen und kalt abspülen.
+3. Zitronensaft, Zitronenabrieb, Öl, Senf, Salz und Pfeffer verrühren. Tomaten darin 3 Minuten ziehen lassen.
+4. Nudeln, Erbsen, Rucola und gezupftes Basilikum unterheben.
+anrichten: In Schalen geben und die Kürbiskerne darüberstreuen.
+wissen: Gesalzene Tomaten geben Saft ab. Der wird Teil vom Dressing, deshalb liegen sie zuerst darin.
+tipp: Linsennudeln eine Minute kürzer kochen als angegeben und gut abspülen, dann kleben sie nicht.
+reste: Hält 3 Tage. Rucola und Kerne frisch dazugeben.
+
+# Jägerpfanne mit Pilzen, Bohnen und Räuchertofu
+id: jaegerpfanne-raeuchertofu
+info: Alles, was eine gute Jägersauce kann, mit viel Gemüse und ganz ohne Schnitzel.
+zeit: 30
+aktiv: 30
+kueche: deutsch
+art: topf, hausmannskost
+kinder: ja
+geraete: herd
+= Pfanne
+- 500 g raeuchertofu | in Streifen
+- 3 el rapsoel
+- 600 g champignon | in dicken Scheiben
+- 2 stk zwiebel | in Streifen
+- 2 tl paprikapulver
+- 500 g bohnen-tk
+- 3 tl bruehe
+- 500 g weisse-bohne | abgespült
+- 150 ml hafersahne
+- 1 el senf
+- 0.5 bund petersilie | gehackt
+1. Räuchertofu im Öl in einer großen Pfanne bei starker Hitze 5 Minuten knusprig braten und herausnehmen.
+2. Champignons im selben Fett 6 Minuten braten, bis sie dunkel sind. Zwiebeln 3 Minuten mitbraten, Paprikapulver kurz einrühren.
+3. Grüne Bohnen, Brühe und 300 ml Wasser zugeben und zugedeckt 7 Minuten garen.
+4. Weiße Bohnen, Hafercreme und Senf einrühren und 3 Minuten sämig einkochen. Mit Salz und Pfeffer abschmecken, Tofu unterheben.
+anrichten: In tiefe Teller geben und Petersilie darüberstreuen.
+wissen: Pilze brauchen Hitze und Ruhe. Wer erst nach drei Minuten rührt, bekommt Röstaromen statt Brühe.
+tipp: Den Tofu erst zum Schluss unterheben, dann bleibt er außen knusprig.
+reste: Hält 2 Tage. Sanft erwärmen.
+~ Jägerpfanne mit Pilzen, Bohnen und Putenstreifen
+id: jaegerpfanne-pute
+info: Jägerschnitzel zum Löffeln: zarte Pute in Pilzsauce mit viel grünen Bohnen.
+tausch: raeuchertofu > 550 g pute | in Streifen
+tausch: hafersahne > 120 g frischkaese
+wort: Tofu > Pute
+wort: Hafercreme > Frischkäse
+schritt 1: Pute salzen, im Öl in einer großen Pfanne bei starker Hitze 4 Minuten bräunen und herausnehmen.
+schritt 4: Weiße Bohnen, Frischkäse und Senf einrühren, Pute zugeben und 4 Minuten sanft gar ziehen lassen. Mit Salz und Pfeffer abschmecken.
+tipp: Die Pute nur kurz anbraten und in der Sauce fertig garen, dann bleibt sie saftig.
+
+# Bratkartoffeln mit Spitzkohl und Räuchertofu
+id: bratkartoffeln-spitzkohl-tofu
+info: Bratkartoffeln als ganzes Essen: mit karamellisiertem Kohl und rauchigem Tofu statt Speck.
+zeit: 30
+aktiv: 30
+kueche: deutsch
+art: topf, hausmannskost
+kinder: ja
+geraete: herd
+= Pfanne
+- 700 g kartoffel | in sehr dünnen Scheiben
+- 4 el rapsoel
+- 500 g raeuchertofu | in kleinen Würfeln
+- 1 stk zwiebel | in Streifen
+- 700 g spitzkohl | in Streifen
+- 300 g erbsen-tk
+- 1 tl majoran
+= Zum Schluss
+- 1 el senf
+- 2 el essig
+- 1 bund schnittlauch | in Röllchen
+1. Kartoffelscheiben trocken tupfen. In der Hälfte vom Öl in einer großen Pfanne zugedeckt 7 Minuten braten, wenden und offen 5 Minuten weiterbraten, bis sie goldbraun sind. Salzen und herausnehmen.
+2. Räuchertofu und Zwiebel im restlichen Öl 5 Minuten kross braten.
+3. Spitzkohl und Majoran zugeben und bei starker Hitze 5 Minuten braten, bis der Kohl braune Stellen hat. Erbsen 2 Minuten miterhitzen.
+4. Senf und Essig mit einem Schuss Wasser verrühren und darübergeben. Kartoffeln unterheben, mit Salz und Pfeffer abschmecken.
+anrichten: In der Pfanne servieren und Schnittlauch darüberstreuen.
+wissen: Unter dem Deckel garen die Kartoffeln, ohne Deckel werden sie knusprig. Erst das eine, dann das andere.
+tipp: Hast du gekochte Kartoffeln vom Vortag, sparst du dir den Deckel und fünf Minuten.
+reste: Hält 2 Tage. In der Pfanne wieder knusprig braten.
+~ Bratkartoffeln mit Spitzkohl, Ei und Hüttenkäse
+id: bratkartoffeln-spitzkohl-ei
+info: Bratkartoffeln als ganzes Essen: mit karamellisiertem Kohl und Spiegeleiern.
+zeit: 35
+tausch: raeuchertofu > 8 stk ei
+dazu: Zum Schluss > 300 g huettenkaese
+aktiv: 30
+schritt 2: Zwiebel in einem Drittel vom restlichen Öl 3 Minuten goldgelb braten.
+schritt 4: Senf und Essig mit einem Schuss Wasser verrühren und darübergeben. Kartoffeln und Hüttenkäse unterheben, mit Salz und Pfeffer abschmecken und auf die Teller verteilen.
+schritt 5: Eier im letzten Öl in derselben Pfanne 4 Minuten als Spiegeleier braten, bis das Eiweiß fest ist.
+anrichten: Spiegeleier auf die Bratkartoffeln setzen und Schnittlauch darüberstreuen.
+reste: Hält 2 Tage. Eier frisch braten.
+
+# Erdnuss-Nudelsalat mit Tofu, Gurke und Spitzkohl
+id: erdnuss-nudelsalat-tofu
+info: Kalt, knackig und cremig zugleich. Die Reisnudeln brauchen nur heißes Wasser.
+zeit: 30
+aktiv: 25
+kueche: asiatisch
+art: topf, bowl
+kinder: ja
+geraete: herd
+= Salat
+- 750 g tofu | trocken getupft, in Würfeln
+- 2 el rapsoel
+- 160 g reisnudel
+- 500 g spitzkohl | in feinen Streifen
+- 1 stk gurke | in Stiften
+- 300 g moehre | grob geraspelt
+= Erdnuss-Dressing
+- 100 g erdnussmus
+- 4 el sojasauce
+- 2 stk limette
+- 1 tl zucker
+1. Reisnudeln in einer Schüssel mit kochendem Wasser übergießen, nach Packung ziehen lassen, abgießen und kalt abspülen.
+2. Tofu im Öl in einer großen Pfanne 9 Minuten rundum goldbraun braten. Mit einem Viertel der Sojasauce ablöschen.
+3. Erdnussmus mit restlicher Sojasauce, Limettensaft, Zucker und 60 ml warmem Wasser glatt rühren.
+4. Spitzkohl mit etwas Salz 1 Minute kneten. Gurke, Möhren, Nudeln und Dressing untermischen.
+anrichten: Salat in Schalen geben, warmen Tofu darauf, mit etwas Limettenabrieb bestreuen.
+wissen: Kalt abgespülte Reisnudeln verlieren Stärke und kleben nicht zu einem Klumpen zusammen.
+tipp: Das Dressing darf ruhig kräftig schmecken. Nudeln und Kohl nehmen viel Würze weg.
+reste: Hält 2 Tage. Vor dem Essen mit etwas Limettensaft auffrischen.
+~ Erdnuss-Nudelsalat mit Hähnchen und Gurke
+id: erdnuss-nudelsalat-haehnchen
+info: Kalt, knackig und cremig zugleich, mit warmem Hähnchen obenauf.
+tausch: tofu > 550 g haehnchenbrust | in Streifen
+tausch: erdnussmus > 80 g erdnussmus
+wort: Tofu > Hähnchen
+schritt 2: Hähnchen salzen und im Öl in einer großen Pfanne 6 Minuten goldbraun und durchbraten. Mit einem Viertel der Sojasauce ablöschen.
+
+# Blumenkohl und Kartoffeln in Senfsauce mit Räuchertofu
+id: blumenkohl-senfsauce-tofu
+info: Blumenkohl in heller Sauce wie früher, nur vegan, mit viel Senf und knusprigem Tofu.
+zeit: 30
+aktiv: 20
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd
+= Gemüse
+- 600 g kartoffel | in kleinen Würfeln
+- 1000 g blumenkohl | in Röschen
+- 300 g erbsen-tk
+= Senfsauce
+- 2 el mehl
+- 2 el rapsoel
+- 200 ml hafersahne
+- 2 tl bruehe
+- 3 el senf
+- 1 stk zitrone
+= Obenauf
+- 500 g raeuchertofu | in kleinen Würfeln
+- 1 bund schnittlauch | in Röllchen
+1. Kartoffeln in Salzwasser 6 Minuten kochen. Blumenkohl zugeben und 7 Minuten mitgaren, die Erbsen die letzten 2 Minuten. 350 ml Kochwasser aufheben, den Rest abgießen.
+2. Räuchertofu in der Hälfte vom Öl bei starker Hitze 7 Minuten rundum knusprig braten.
+3. Mehl im restlichen Öl im Topf 1 Minute anschwitzen. Kochwasser, Brühe und Hafercreme mit dem Schneebesen einrühren und 3 Minuten köcheln.
+4. Vom Herd nehmen, Senf und etwas Zitronensaft einrühren, das Gemüse unterheben. Mit Salz und Pfeffer abschmecken.
+anrichten: In tiefe Teller geben, Tofu und Schnittlauch darüber.
+wissen: Senf verliert beim Kochen seine Schärfe und wird bitter. Deshalb kommt er erst neben dem Herd dazu.
+tipp: Die zarten Blätter vom Blumenkohl mitkochen. Sie schmecken wie milder Kohlrabi.
+reste: Hält 2 Tage. Sanft erwärmen und mit etwas Wasser lockern.
+
+# Krautnudeln mit Räuchertofu und Apfel
+id: krautnudeln-raeuchertofu
+info: Ein Klassiker aus Österreich: süß gebratener Weißkohl und Nudeln, hier mit rauchigem Tofu.
+zeit: 30
+aktiv: 25
+kueche: deutsch
+art: hausmannskost, vorkochen
+kinder: ja
+geraete: herd
+= Krautnudeln
+- 260 g vollkornpenne
+- 500 g raeuchertofu | in kleinen Würfeln
+- 4 el rapsoel
+- 2 stk zwiebel | in Streifen
+- 1 tl zucker
+- 900 g weisskohl | in feinen Streifen
+- 1 stk apfel | in kleinen Würfeln
+- 2 tl majoran
+- 2 el essig
+= Obenauf
+- 0.5 bund petersilie | gehackt
+1. Räuchertofu in der Hälfte vom Öl in einer großen Pfanne 6 Minuten knusprig braten und herausnehmen. Nudeln in Salzwasser bissfest kochen, etwas Kochwasser aufheben.
+2. Zwiebeln im restlichen Öl mit dem Zucker 3 Minuten goldbraun braten.
+3. Weißkohl zugeben, salzen und bei starker Hitze 10 Minuten braten, bis er zusammenfällt und braune Stellen hat. Apfel und Majoran 2 Minuten mitbraten.
+4. Mit Essig und einem Schuss Kochwasser ablöschen. Nudeln und Tofu unterheben, mit Salz und viel Pfeffer abschmecken.
+anrichten: In tiefe Teller geben, Petersilie und Pfeffer darüber.
+wissen: Zucker und Hitze machen den Kohl süß und nussig. Ohne braune Stellen schmeckt er nur nach gekochtem Kohl.
+tipp: Den Kohl sehr fein schneiden, so breit wie die Nudeln dick sind. Dann wickelt sich beides ineinander.
+reste: Hält 3 Tage. In der Pfanne gebraten werden die Nudeln knusprig.
+
+# Sauerkraut-Kartoffel-Pfanne mit Räuchertofu
+id: sauerkraut-kartoffel-pfanne
+info: Knusprige Kartoffeln, mildes Kraut, rauchiger Tofu. Schmeckt nach Berghütte und dauert 30 Minuten.
+zeit: 30
+aktiv: 25
+kueche: deutsch
+art: topf, hausmannskost
+kinder: ja
+geraete: herd
+= Pfanne
+- 800 g kartoffel | in kleinen Würfeln
+- 4 el rapsoel
+- 500 g raeuchertofu | in kleinen Würfeln
+- 1 stk zwiebel | in Streifen
+- 2 stk paprika | in Streifen
+- 2 tl paprikapulver
+- 700 g sauerkraut | gut ausgedrückt
+= Obenauf
+- 200 g sojajoghurt
+- 1 bund schnittlauch | in Röllchen
+1. Kartoffeln im Öl in einer großen Pfanne zugedeckt 9 Minuten braten, dabei einmal wenden.
+2. Räuchertofu, Zwiebel und Paprika zugeben und offen bei starker Hitze 8 Minuten braten, bis alles Farbe hat.
+3. Paprikapulver 30 Sekunden mitrösten. Sauerkraut unterheben und 4 Minuten mitbraten, bis es an den Spitzen bräunt. Mit Salz und Pfeffer abschmecken.
+4. Sojajoghurt mit Salz und der Hälfte vom Schnittlauch verrühren.
+anrichten: In der Pfanne servieren, Joghurt in Klecksen und restlichen Schnittlauch darüber.
+wissen: Gebratenes Sauerkraut verliert seine Schärfe und wird süßlich. Dafür muss es vorher gut ausgedrückt sein.
+tipp: Kleine Würfel, kurze Zeit: Mit 1 cm Kantenlänge sind die Kartoffeln in neun Minuten durch.
+reste: Hält 2 Tage. In der Pfanne wieder knusprig braten.
+
+# Cremiger Gemüsetopf mit Bohnen und Räuchertofu
+id: cremiger-gemuesetopf-tofu
+info: Norddeutscher Gemüsetopf mit jungem Gemüse in cremiger Sauce, dazu weiße Bohnen für das Eiweiß.
+zeit: 30
+aktiv: 15
+kueche: deutsch
+art: topf, hausmannskost
+kinder: ja
+geraete: herd
+= Gemüsetopf
+- 400 g raeuchertofu | in kleinen Würfeln
+- 2 el rapsoel
+- 500 g kartoffel | in kleinen Würfeln
+- 400 g moehre | in Scheiben
+- 2 stk kohlrabi | in Würfeln
+- 4 tl bruehe
+- 300 g erbsen-tk
+- 400 g weisse-bohne | abgespült
+- 200 ml hafersahne
+- 0.25 tl muskat
+= Obenauf
+- 1 bund petersilie | gehackt
+1. Räuchertofu im Öl in einem großen Topf 5 Minuten knusprig braten und herausnehmen.
+2. Kartoffeln, Möhren, Kohlrabi, Brühe und 600 ml Wasser in den Topf geben und zugedeckt 13 Minuten garen.
+3. Erbsen, Bohnen und Hafercreme zugeben und 4 Minuten offen köcheln. Ein paar Kartoffeln am Rand zerdrücken, damit die Sauce bindet.
+4. Mit Muskat, Salz und Pfeffer abschmecken, Petersilie unterrühren.
+anrichten: In tiefe Teller geben und den knusprigen Tofu darüberstreuen.
+wissen: Wenig Wasser, viel Gemüse: So schmeckt die Sauce nach Gemüse und nicht nach Brühwürfel.
+tipp: Alles gleich klein schneiden, dann ist auch alles zur gleichen Zeit weich.
+reste: Hält 2 Tage. Tofu getrennt aufheben.

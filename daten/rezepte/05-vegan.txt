@@ -3,6 +3,7 @@ id: mapo-tofu
 info: Mapo Tofu aus China: seidiger Tofu in feuriger Sauce. Das schärfste Gericht der Sammlung.
 zeit: 30
 kueche: asiatisch
+art: vorkochen
 scharf: ja
 geraete: herd
 = Reis
@@ -83,6 +84,7 @@ info: Maafe aus Westafrika: cremig, nussig und unglaublich sättigend.
 zeit: 45
 aktiv: 20
 kueche: orientalisch
+art: topf, vorkochen
 geraete: herd
 = Eintopf
 - 1 el rapsoel
@@ -120,6 +122,7 @@ info: Mercimek Köftesi aus der Türkei: lauwarm, würzig, mit der Hand gegessen
 zeit: 40
 aktiv: 25
 kueche: orientalisch
+art: vorkochen
 geraete: herd
 = Köfte
 - 300 g rote-linsen | abgespült
@@ -172,6 +175,7 @@ info: Wurzelgemüse mit Roter Bete auf warmen Linsen, dazu Senfdressing. Winter 
 zeit: 45
 aktiv: 20
 kueche: deutsch
+art: vorkochen
 geraete: herd, ofen
 = Wurzeln
 - 600 g moehre | längs geviertelt
@@ -207,6 +211,7 @@ id: bun-tofu-schale
 info: Warm und kalt zugleich: krosser Tofu, kühle Nudeln, rohes Gemüse, viel Minze.
 zeit: 30
 kueche: asiatisch
+art: bowl
 geraete: herd
 = Tofu
 - 600 g raeuchertofu | in 2 cm großen Würfeln
@@ -253,6 +258,7 @@ info: Tief geröstet und lange genug geschmort, damit niemand nach dem Hack frag
 zeit: 45
 aktiv: 25
 kueche: italienisch
+art: vorkochen
 kinder: ja
 geraete: herd
 = Ragù
@@ -288,6 +294,7 @@ info: Cassoulet aus Südfrankreich, rein pflanzlich: weiße Bohnen, Wirsing, Thy
 zeit: 50
 aktiv: 20
 kueche: franzoesisch
+art: vorkochen
 geraete: herd, ofen
 = Topf
 - 400 g raeuchertofu | in dicken Scheiben
@@ -472,6 +479,7 @@ info: Samtig, leicht scharf, mit krossen Würfeln obendrauf. Richtig sättigend.
 zeit: 35
 aktiv: 15
 kueche: asiatisch
+art: vorkochen
 geraete: herd, mixer
 = Suppe
 - 1 el rapsoel
@@ -553,6 +561,7 @@ info: Tikka Masala in vegan: würzig geröstetes Gemüse, Kichererbsen und Cashe
 zeit: 45
 aktiv: 25
 kueche: indisch
+art: vorkochen
 geraete: herd, ofen, mixer
 = Blech
 - 800 g blumenkohl | in Röschen
@@ -660,6 +669,7 @@ info: Harira, die Suppe zum Fastenbrechen: nahrhaft, duftend, zitronig.
 zeit: 45
 aktiv: 20
 kueche: orientalisch
+art: topf, vorkochen
 geraete: herd
 = Suppe
 - 2 el olivenoel
@@ -705,6 +715,7 @@ info: Nachts um drei, aber gesund: gewürzter Tofu, drei Salate, zwei Saucen.
 zeit: 40
 aktiv: 30
 kueche: orientalisch
+art: bowl
 kinder: ja
 geraete: herd, ofen
 = Tofu
@@ -753,6 +764,7 @@ info: Cremig ohne Sahne, rauchig ohne Speck.
 zeit: 35
 aktiv: 15
 kueche: deutsch
+art: hausmannskost, vorkochen
 kinder: ja
 geraete: herd, mixer
 = Suppe
@@ -786,6 +798,7 @@ info: Ratatouille aus Aubergine, Zucchini und Paprika auf warmer Creme mit Rosma
 zeit: 45
 aktiv: 25
 kueche: franzoesisch
+art: vorkochen
 geraete: herd, mixer
 = Ratatouille
 - 1 stk aubergine | in 1 cm großen Würfeln
@@ -824,6 +837,7 @@ info: Spanische Reispfanne mit Artischocken und Erbsen, unten schön knusprig.
 zeit: 45
 aktiv: 20
 kueche: spanisch
+art: topf
 kinder: ja
 geraete: herd
 = Paella
@@ -865,6 +879,7 @@ id: chana-saag
 info: Kokos, Ingwer, Limette. Ein Topf, 30 Minuten, fertig.
 zeit: 30
 kueche: indisch
+art: topf, vorkochen
 kinder: ja
 geraete: herd
 = Curry
@@ -902,13 +917,15 @@ info: Kokos, Ingwer, Limette. Ein Topf, 30 Minuten, ohne Soja und ohne Gluten.
 ohne: mango
 tausch: sojajoghurt > 40 g cashew
 wort: Joghurt und Mango in die Mitte > Cashews in die Mitte
-schritt 5: Cashews in einer trockenen Pfanne goldbraun rösten.
+schritt 1: Cashews im trockenen Topf goldbraun rösten und herausnehmen. Zwiebeln im Öl 6 Minuten goldgelb braten. Ingwer, Knoblauch, Currypulver, Kreuzkümmel und Kurkuma 1 Minute mitrösten.
+schritt 5: -
 
 # Quinoa-Bowl mit Räuchertofu und Avocado
 id: quinoa-edamame-bowl
 info: Frisch und knackig, mit Edamame (grünen Sojabohnen) und Orangen-Sesam-Dressing.
 zeit: 30
 kueche: amerikanisch
+art: bowl, vorkochen
 kinder: ja
 geraete: herd
 = Bowl
@@ -939,6 +956,7 @@ tipp: Quinoa vor dem Kochen trocken anrösten, dann schmeckt sie nussig.
 reste: Ohne Avocado und Dressing 3 Tage haltbar.
 ~ Quinoa-Bowl mit Lachs und Avocado
 id: quinoa-lachs-bowl
+art: bowl
 info: Frisch und knackig, mit Edamame (grünen Sojabohnen) und Orangen-Sesam-Dressing.
 tausch: raeuchertofu > 375 g lachs | aufgetaut, trocken getupft
 tausch: avocado > 0.5 stk avocado | in Scheiben
@@ -951,6 +969,7 @@ info: Tempeh sind gepresste Sojabohnen, nussig und fest im Biss. Mit süß-schar
 zeit: 40
 aktiv: 25
 kueche: asiatisch
+art: vorkochen
 geraete: herd
 = Reis
 - 200 g naturreis
@@ -978,6 +997,7 @@ tipp: Tempeh gibt es im Kühlregal beim Tofu, oft nur in größeren Märkten.
 reste: Hält 3 Tage und schmeckt kalt im Wrap.
 ~ Lachs mit süß-scharfer Glasur, Brokkoli und Reis
 id: chili-lachs-sesam-brokkoli
+art: keine
 info: Glänzend glasierter Lachs, mit viel Brokkoli und Reis.
 tausch: tempeh > 500 g lachs | aufgetaut, in Portionsstücken
 wort: Tempeh > Lachs

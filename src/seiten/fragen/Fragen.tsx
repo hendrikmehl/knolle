@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
-import { ABNEIGUNGEN, ALLERGENE, DIAETEN, GERAETE, KATALOG, KUECHEN, ZEITEN, ZIELE } from '../../logik/daten'
+import { ABNEIGUNGEN, ALLERGENE, ARTEN, DIAETEN, GERAETE, KATALOG, KUECHEN, ZEITEN, ZIELE } from '../../logik/daten'
 import { TAGE, TAGE_KURZ, heute } from '../../logik/datum'
 import { euro, mehrzahl } from '../../logik/format'
 import { findePlz, laedenBei, vorladen, type Laden } from '../../logik/geo'
@@ -282,10 +282,12 @@ export const FRAGEN: Frage[] = [
     ),
   },
   {
-    id: 'kuechen', titel: () => 'Welche Küchen magst du am liebsten?', leer: (p) => !p.kuechen.length, Rumpf: ({ p, setze }) => (
+    id: 'kuechen', titel: () => 'Was kochst du am liebsten?', unter: () => 'Such dir aus, was du magst. Beides lässt sich mischen.', leer: (p) => !p.kuechen.length, Rumpf: ({ p, setze }) => (
+      <><Liste mehrere punkte={ARTEN} an={(x) => p.kuechen.includes(x)} onWahl={(x) => setze({ kuechen: um(p.kuechen, x) })} />
+      <h2 className="zwischen">Küchen</h2>
       <div className="kacheln">
         {KUECHEN.map((k) => <button key={k.id} type="button" className={`kachel bild ${p.kuechen.includes(k.id) ? 'an' : ''}`} aria-pressed={p.kuechen.includes(k.id)} onClick={() => setze({ kuechen: um(p.kuechen, k.id) })}>{p.kuechen.includes(k.id) && <Ecke />}<Teller icons={KUECHENTELLER[k.id][1]} ton={KUECHENTELLER[k.id][0]} /><b>{k.name}</b></button>)}
-      </div>
+      </div></>
     ),
   },
   { id: 'vorrat', titel: () => 'Was hast du schon zu Hause?', unter: () => 'Das landet nicht auf der Einkaufsliste.', leer: (p) => !p.vorrat.length, Rumpf: Vorrat },

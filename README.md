@@ -32,7 +32,7 @@ Ohne das Secret wird nur geprüft und nichts hochgeladen. Soll die Seite offen s
 
 ## Rezepte: Sammlung und Claude
 
-Beides zusammen. Der Wochenplan kommt aus einer festen Sammlung mit **302 Gerichten** (193 Grundgerichte, viele davon auch mit Fisch, Tofu oder Hülsenfrüchten statt Fleisch). Läuft Knolle als Artefakt in Claude, kommt „Gericht erfinden“ dazu.
+Beides zusammen. Der Wochenplan kommt aus einer festen Sammlung mit **378 Gerichten** (237 Grundgerichte, viele davon auch mit Fisch, Tofu oder Hülsenfrüchten statt Fleisch). Läuft Knolle als Artefakt in Claude, kommt „Gericht erfinden“ dazu.
 
 | | Sammlung | Claude erfindet |
 |---|---|---|
@@ -45,6 +45,16 @@ Beides zusammen. Der Wochenplan kommt aus einer festen Sammlung mit **302 Gerich
 
 **Ziele sind Grenzen.** „Viel Eiweiß“ heißt: nur Gerichte ab 40 g. Lässt das zusammen mit den übrigen Angaben zu wenig Auswahl, geht der Planer auf 35 g und sagt es (`ZIELWERTE` in `src/logik/planer.ts`).
 
+**Kategorien halten, was sie versprechen.** Neben den Küchen gibt es fünf Kategorien (`ARTEN` in `src/logik/daten.ts`). Der Build prüft sie, und ein Test verlangt je Kategorie mindestens 12 verschiedene Gerichte, auch vegan, vegetarisch, ohne Gluten, ohne Milch und bis 30 Minuten.
+
+| Kategorie | `art:` | Regel |
+|---|---|---|
+| Einfach & simpel | wird berechnet | höchstens 8 Zutaten ohne Öl, Salz und Grundgewürze, höchstens 30 Minuten Arbeit, höchstens 5 Schritte |
+| Alles aus einem Topf | `topf` | ein Topf, eine Pfanne oder ein Blech, dazu höchstens Schüssel und Wasserkocher |
+| Hausmannskost | `hausmannskost` | von Hand vergeben |
+| Bowls & Salate | `bowl` | von Hand vergeben |
+| Zum Vorkochen | `vorkochen` | hält laut `reste` mindestens 3 Tage, kein Fisch |
+
 ### Ein Rezept schreiben
 
 `daten/rezepte/*.txt`, Mengen für 4 Portionen:
@@ -56,6 +66,7 @@ info: Ein Satz, der Lust macht.
 zeit: 40
 aktiv: 20
 kueche: asiatisch
+art: bowl, vorkochen
 kinder: ja
 geraete: herd, ofen
 = Lachs
@@ -73,6 +84,8 @@ id: miso-tofu-spitzkohl
 tausch: lachs > 600 g tofu | in Scheiben
 schritt 2: …
 ```
+
+`art` ist freiwillig. Varianten erben sie, `art: keine` hebt sie auf. `geraete: keine` heißt: ohne Herd und Ofen.
 
 `~` ist eine Variante: Sie übernimmt alles vom Gericht darüber und ändert nur, was dasteht (`tausch`, `ohne`, `dazu`, `wort`, `schritt`). Der Planer legt nie zwei Varianten desselben Gerichts in eine Woche.
 

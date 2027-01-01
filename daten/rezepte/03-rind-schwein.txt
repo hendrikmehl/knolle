@@ -37,6 +37,7 @@ id: thai-rindfleischsalat
 info: Thailändisch: heiß gebratenes Rind, eiskaltes Gemüse und ein Dressing, das wach macht.
 zeit: 30
 kueche: asiatisch
+art: bowl
 scharf: ja
 geraete: herd
 = Rind
@@ -91,6 +92,7 @@ info: Halb Rind, halb Linsen. Schmeckt wie lange geschmort und bringt viel mehr 
 zeit: 50
 aktiv: 20
 kueche: italienisch
+art: vorkochen
 kinder: ja
 geraete: herd
 = Ragù
@@ -187,6 +189,7 @@ id: stroganoff-pilze-bete
 info: Stroganoff in leicht: viel Pilze, Senf und Gewürzgurke, mit Quark statt Sahne. Dazu Kartoffeln.
 zeit: 35
 kueche: deutsch
+art: hausmannskost
 geraete: herd
 = Fleisch
 - 550 g rinderhueft | in dünnen Streifen
@@ -233,6 +236,7 @@ info: Szegediner Art: zartes Rind, milde Säure, tiefes Paprikaaroma. Der Herd m
 zeit: 120
 aktiv: 25
 kueche: balkan
+art: hausmannskost, vorkochen
 geraete: herd
 = Gulasch
 - 600 g gulasch | in 3 cm großen Würfeln
@@ -317,6 +321,7 @@ info: Dunkel, rauchig und angenehm scharf. Zwei Sorten Bohnen, geröstete Paprik
 zeit: 55
 aktiv: 20
 kueche: mexikanisch
+art: topf, vorkochen
 scharf: ja
 geraete: herd
 = Chili
@@ -363,6 +368,7 @@ id: tagliata-balsamico-linsen
 info: Toskanische Tagliata in 30 Minuten: Steak, Rucola, Parmesanspäne, Linsen.
 zeit: 35
 kueche: italienisch
+art: bowl
 geraete: herd
 = Linsen
 - 200 g belugalinse
@@ -467,6 +473,7 @@ info: Omas Gericht, orientalisch gewürzt, mit Bulgur statt Brötchen.
 zeit: 60
 aktiv: 25
 kueche: orientalisch
+art: hausmannskost, vorkochen
 kinder: ja
 geraete: herd, ofen
 = Paprika
@@ -514,6 +521,7 @@ info: Rosa Filet, buttriger Spitzkohl, eine Sauce zwischen süß und scharf.
 zeit: 45
 aktiv: 30
 kueche: deutsch
+art: hausmannskost
 kinder: ja
 geraete: herd, ofen
 = Filet
@@ -734,6 +742,7 @@ info: Alles, was am Burger schmeckt, auf einem Berg Salat statt zwischen Brötch
 zeit: 40
 aktiv: 20
 kueche: amerikanisch
+art: bowl
 kinder: ja
 geraete: herd, ofen
 = Süßkartoffeln
@@ -785,6 +794,7 @@ id: koenigsberger-klopse-leicht
 info: Der Klassiker in leicht: Klopse aus Pute, helle Kapernsauce ohne Sahne, dazu Kartoffeln.
 zeit: 45
 kueche: deutsch
+art: hausmannskost
 kinder: ja
 geraete: herd
 = Klopse
@@ -824,6 +834,7 @@ info: Zucchini ersetzt die Hälfte der Nudelplatten, körniger Frischkäse die B
 zeit: 65
 aktiv: 30
 kueche: italienisch
+art: vorkochen
 kinder: ja
 geraete: herd, ofen
 = Ragù
@@ -867,6 +878,7 @@ info: Griechische Moussaka in leicht: Tomate, etwas Zimt und eine luftige Haube 
 zeit: 70
 aktiv: 30
 kueche: griechisch
+art: vorkochen
 geraete: herd, ofen
 = Gemüse
 - 3 stk aubergine | in 1 cm dicken Scheiben
@@ -911,6 +923,7 @@ info: Wie Kohlroulade, nur ohne Rollen und in der halben Zeit.
 zeit: 45
 aktiv: 25
 kueche: deutsch
+art: topf, hausmannskost, vorkochen
 kinder: ja
 geraete: herd, ofen
 = Pfanne
@@ -941,6 +954,7 @@ tipp: Keine ofenfeste Pfanne? Einfach in eine Auflaufform umfüllen.
 reste: Hält 3 Tage. Im Ofen erwärmen, dann wird die Kruste wieder knusprig.
 ~ Wirsing-Linsen-Pfanne mit Kartoffelkruste
 id: wirsing-linsen-pfanne
+art: hausmannskost, vorkochen
 info: Herzhafter Wirsing mit Linsen, obenauf eine knusprige Kartoffelkruste.
 tausch: hack-rind > 200 g tellerlinsen
 tausch: frischkaese > 100 g frischkaese

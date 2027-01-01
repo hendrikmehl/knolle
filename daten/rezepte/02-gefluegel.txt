@@ -147,6 +147,7 @@ info: Alles schmort in einer Pfanne, die Bohnen nehmen den ganzen Geschmack auf.
 zeit: 40
 aktiv: 20
 kueche: italienisch
+art: topf
 geraete: herd
 = Hähnchen
 - 600 g haehnchenbrust | in Portionsstücken
@@ -241,6 +242,7 @@ info: Alles, was Gyros gut macht, nur mit doppelt Gemüse und halb so viel Fett.
 zeit: 45
 aktiv: 25
 kueche: griechisch
+art: bowl
 kinder: ja
 geraete: herd, ofen
 = Kartoffeln
@@ -375,6 +377,7 @@ id: haehnchen-senf-lauch
 info: Französische Landküche mit cremiger Senfsauce, ganz ohne Sahne.
 zeit: 35
 kueche: franzoesisch
+art: hausmannskost
 kinder: ja
 geraete: herd
 = Hähnchen
@@ -407,6 +410,7 @@ id: haehnchen-burrito-bowl
 info: Alles aus dem Burrito, nur ohne Fladen: Limettenreis, rauchiges Hähnchen, Bohnen, gerösteter Mais.
 zeit: 35
 kueche: mexikanisch
+art: bowl, vorkochen
 kinder: ja
 geraete: herd
 = Limettenreis
@@ -491,6 +495,7 @@ info: Duftet nach Zimt und Kreuzkümmel, süß von Möhren, frisch durch Orange 
 zeit: 40
 aktiv: 20
 kueche: orientalisch
+art: topf, vorkochen
 kinder: ja
 geraete: herd
 = Schmortopf
@@ -512,11 +517,11 @@ geraete: herd
 = Joghurt
 - 200 g skyr
 - 0.5 stk zitrone
-1. Hähnchen salzen und in der Hälfte vom Öl 3 Minuten scharf anbraten, herausnehmen.
+1. Mandeln im trockenen Topf goldbraun rösten und herausnehmen. Hähnchen salzen und in der Hälfte vom Öl 3 Minuten scharf anbraten, herausnehmen.
 2. Zwiebeln und Möhren im restlichen Öl 8 Minuten braten, bis sie am Rand bräunen. Ingwer, Ras el Hanout, Kurkuma und Tomatenmark 1 Minute mitrösten.
 3. Brühe in 350 ml Wasser auflösen, angießen. Kichererbsen, 2 Streifen Orangenschale und den Orangensaft zugeben. Zugedeckt 12 Minuten schmoren.
 4. Hähnchen in den Topf geben und bei kleiner Hitze 6 Minuten gar ziehen lassen. Couscous mit 200 ml kochendem Salzwasser übergießen, 5 Minuten zugedeckt quellen lassen, mit der Gabel lockern.
-5. Mandeln ohne Fett rösten und mit Minze unter den Couscous heben. Skyr mit Zitronensaft und Salz verrühren.
+5. Mandeln und Minze unter den Couscous heben. Skyr mit Zitronensaft und Salz verrühren.
 anrichten: Couscous als Ring, Schmorgemüse und Hähnchen in die Mitte, Skyr und Minze darüber.
 wissen: Hähnchenbrust schmort man nicht, sie zieht nur. Darum kommt sie erst für die letzten Minuten in den Topf.
 tipp: Schneide die Möhren groß. Sie sollen weich sein, aber ihre Form behalten.
@@ -530,7 +535,7 @@ tausch: couscous > 150 g couscous
 tausch: olivenoel > 1 el olivenoel
 tausch: skyr > 400 g skyr
 wort: Hähnchen > Eier
-schritt 1: Eier in kochendem Wasser 7 Minuten kochen, kalt abschrecken und pellen.
+schritt 1: Mandeln im trockenen Topf goldbraun rösten und herausnehmen. Eier im selben Topf in kochendem Wasser 7 Minuten kochen, kalt abschrecken und pellen.
 schritt 2: Zwiebeln und Möhren im Öl 8 Minuten braten, bis sie am Rand bräunen. Ingwer, Ras el Hanout, Kurkuma und Tomatenmark 1 Minute mitrösten.
 schritt 4: Couscous mit 200 ml kochendem Salzwasser übergießen, 5 Minuten zugedeckt quellen lassen, mit der Gabel lockern. Eier halbieren und in den Schmortopf legen.
 wissen: Möhren und Orange bringen Süße, Zitrone und Joghurt Säure, die Gewürze Tiefe. Erst alle drei zusammen machen das Gericht rund.
@@ -702,6 +707,7 @@ id: haehnchen-granatapfel-salat
 info: Warme Linsen, kühler Minz-Dip, knackige Kerne. Ein Salat als Hauptgericht.
 zeit: 35
 kueche: orientalisch
+art: bowl
 geraete: herd
 = Linsen
 - 200 g belugalinse
@@ -937,6 +943,7 @@ info: Herbst aus dem Ofen: weicher Kürbis und saftiges Hähnchen unter knusprig
 zeit: 60
 aktiv: 20
 kueche: deutsch
+art: hausmannskost, vorkochen
 kinder: ja
 geraete: herd, ofen
 = Auflauf

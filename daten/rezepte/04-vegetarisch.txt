@@ -119,6 +119,7 @@ info: Dicke Selleriescheiben, innen cremig, außen knusprig. Mehr braucht es nic
 zeit: 50
 aktiv: 30
 kueche: deutsch
+art: hausmannskost
 kinder: ja
 geraete: herd
 = Schnitzel
@@ -199,6 +200,7 @@ info: Leuchtend rote Kichererbsenbällchen, außen kross, innen saftig. Aus Pfan
 zeit: 45
 aktiv: 25
 kueche: orientalisch
+art: vorkochen
 kinder: ja
 geraete: herd, ofen, mixer
 = Falafel
@@ -238,6 +240,7 @@ info: Knusprig, grün und bei Kindern erstaunlich beliebt.
 zeit: 45
 aktiv: 25
 kueche: deutsch
+art: hausmannskost, vorkochen
 kinder: ja
 geraete: herd, ofen
 = Kartoffeln
@@ -277,6 +280,7 @@ info: Ein Blech, wenig Arbeit. Gewürzt mit Harissa, einer Chilipaste aus Nordaf
 zeit: 40
 aktiv: 15
 kueche: orientalisch
+art: topf
 geraete: ofen
 = Blech
 - 2 stk paprika | in Stücken
@@ -353,6 +357,7 @@ info: Ribollita heißt er dort: so dick, dass der Löffel steht. Mit Brot und Pa
 zeit: 50
 aktiv: 20
 kueche: italienisch
+art: vorkochen
 geraete: herd
 = Eintopf
 - 2 el olivenoel
@@ -430,6 +435,7 @@ id: bibimbap
 info: Bibimbap: fünf Sorten Gemüse, ein Spiegelei und eine Sauce, die alles verbindet.
 zeit: 40
 kueche: asiatisch
+art: bowl
 geraete: herd
 = Reis
 - 220 g basmati
@@ -466,6 +472,7 @@ info: Der Klassiker aus Schwaben mit viel Gemüse und rauchigem Tofu statt Würs
 zeit: 45
 aktiv: 20
 kueche: deutsch
+art: hausmannskost, vorkochen
 kinder: ja
 geraete: herd
 = Linsen
@@ -507,6 +514,7 @@ id: ziegenkaese-birne-radicchio
 info: Warm, süß, cremig und leicht bitter vom Radicchio, einem roten Salat.
 zeit: 35
 kueche: franzoesisch
+art: bowl
 geraete: herd, ofen
 = Linsen
 - 260 g belugalinse
@@ -724,6 +732,7 @@ id: dal-spinat-ei
 info: Indisches Dal aus roten Linsen mit Gewürzbutter, dazu wachsweiches Ei und Reis.
 zeit: 35
 kueche: indisch
+art: vorkochen
 geraete: herd
 = Dal
 - 280 g rote-linsen | abgespült
@@ -775,6 +784,7 @@ info: In Italien heißt es Frittata: ein dickes Omelett aus Pfanne und Ofen, inn
 zeit: 40
 aktiv: 20
 kueche: spanisch
+art: topf, vorkochen
 kinder: ja
 geraete: herd, ofen
 = Frittata
@@ -808,6 +818,7 @@ info: Einfacher geht es nicht: knusprige Schale, kühler Quark, dazu Radieschen-
 zeit: 60
 aktiv: 15
 kueche: deutsch
+art: hausmannskost
 kinder: ja
 geraete: herd, ofen
 = Kartoffeln
@@ -878,6 +889,7 @@ info: Sizilianische Caponata mit Kapern und Oliven. Polenta ist weich gekochter 
 zeit: 50
 aktiv: 30
 kueche: italienisch
+art: vorkochen
 geraete: herd, ofen
 = Caponata
 - 2 stk aubergine | in 2 cm großen Würfeln
@@ -915,6 +927,7 @@ info: Ratatouille vom Blech: geröstet statt gekocht, jedes Gemüse behält sein
 zeit: 50
 aktiv: 20
 kueche: franzoesisch
+art: vorkochen
 geraete: herd, ofen
 = Ratatouille
 - 1 stk aubergine | in 2 cm großen Würfeln
@@ -993,6 +1006,7 @@ info: Mujaddara aus dem Libanon: einfache Zutaten, tief gebräunte Zwiebeln, gro
 zeit: 50
 aktiv: 25
 kueche: orientalisch
+art: vorkochen
 geraete: herd
 = Linsen und Reis
 - 240 g tellerlinsen
@@ -1038,6 +1052,7 @@ id: gado-gado
 info: Gado-Gado aus Indonesien: knackig, warm und kalt, mit einer Sauce zum Auslöffeln.
 zeit: 35
 kueche: asiatisch
+art: bowl
 geraete: herd
 = Platte
 - 400 g kartoffel | in Scheiben
@@ -1077,6 +1092,7 @@ id: soba-salat-edamame
 info: Kühle japanische Nudeln, viel rohes Gemüse und Edamame (grüne Sojabohnen).
 zeit: 25
 kueche: asiatisch
+art: bowl
 geraete: herd
 = Salat
 - 220 g soba

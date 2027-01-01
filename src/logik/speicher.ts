@@ -67,7 +67,7 @@ const hole = useSpeicher.getState
 
 /** Gespeichertes an die aktuelle Sammlung anpassen: gestrichene Rezepte und Produkte verschwinden, statt die App abstürzen zu lassen. */
 function bereinige(z: Zustand): Zustand {
-  const erfunden = z.erfunden.filter((r) => r.zutaten?.every((x) => KATALOG[x.id]))
+  const erfunden = z.erfunden.filter((r) => r.zutaten?.every((x) => KATALOG[x.id])).map((r) => ({ ...r, arten: r.arten ?? [] }))
   setzeErfundene(erfunden)
   // ältere Pläne kannten nur Abendessen
   const essen = (z.plan?.essen ?? []).filter((e) => REZEPT[e.rezept]).map((e): Essen => ({ ...e, mahl: e.mahl ?? 'abend' }))

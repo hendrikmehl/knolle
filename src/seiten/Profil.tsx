@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { Icon, RundTaste, Rollseite, Taste, Zeichen } from '../bausteine/Bausteine'
-import { ABNEIGUNGEN, ALLERGENE, DIAETEN, GERAETE, KUECHEN, REZEPTE, ZIELE } from '../logik/daten'
+import { ABNEIGUNGEN, ALLERGENE, ARTEN, DIAETEN, GERAETE, KUECHEN, REZEPTE, ZIELE } from '../logik/daten'
 import { TAGE_KURZ } from '../logik/datum'
 import { KETTE } from '../logik/ketten'
 import { mehrzahl } from '../logik/format'
@@ -29,7 +29,7 @@ export function ProfilSeite() {
       ['diaet', 'topf', 'Ernährung', DIAETEN.find((d) => d[0] === p.diaet)![1]],
       ['allergien', 'peanut', 'Allergien', namen(ALLERGENE, p.allergene) || 'Keine'],
       ['abneigungen', 'mushroom', 'Mag ich nicht', namen(ABNEIGUNGEN, p.abneigungen) || 'Nichts'],
-      ['kuechen', 'pizza', 'Lieblingsküchen', KUECHEN.filter((k) => p.kuechen.includes(k.id)).map((k) => k.name).join(', ') || 'Alle'],
+      ['kuechen', 'pizza', 'Am liebsten', [...ARTEN.map((a) => [a[0], a[1]]), ...KUECHEN.map((k) => [k.id, k.name])].filter(([id]) => p.kuechen.includes(id)).map((x) => x[1]).join(', ') || 'Alles'],
       ['ziele', 'salad', 'Darauf achten', namen(ZIELE, p.ziele) || 'Nichts Besonderes'],
       ['zeit', 'hourglass', 'Kochzeit', p.zeit ? `Bis ${p.zeit} Minuten` : 'Egal'],
       ['geraete', 'pan', 'Geräte', namen(GERAETE, p.geraete)],

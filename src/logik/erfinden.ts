@@ -1,6 +1,6 @@
-import { KATALOG, KUECHEN, REZEPT } from './daten'
-import { hindernisse, ZIELWERTE } from './planer'
-import { berechne, inBasis, pruefeTeller, REGELN } from './teller.mjs'
+import { ART_NAME, ARTEN, KATALOG, KUECHEN, REZEPT } from './daten'
+import { hindernisse, vorlieben, ZIELWERTE } from './planer'
+import { berechne, inBasis, istEinfach, pruefeArten, pruefeTeller, REGELN } from './teller.mjs'
 import type { Mahl, Produkt, Profil, Rezept, RezeptZutat } from './typen'
 
 // Claude schlägt vor, die App prüft: Jede Zutat muss im Katalog stehen, Nährwerte und Allergene rechnet die App selbst.
@@ -19,12 +19,13 @@ function zeile(k: Produkt) {
 }
 /** ein Gericht so, wie Claude es schreiben soll */
 const alsVorlage = (r: Rezept) => JSON.stringify({
-  titel: r.titel, info: r.info, kueche: r.kueche, zeit: r.zeit, aktiv: r.aktiv, scharf: !!r.scharf, kinder: r.kinder, geraete: r.geraete,
+  titel: r.titel, info: r.info, kueche: r.kueche, arten: r.arten.filter((a) => a !== 'einfach'), zeit: r.zeit, aktiv: r.aktiv, scharf: !!r.scharf, kinder: r.kinder, geraete: r.geraete,
   zutaten: r.zutaten.map((z) => ({ teil: z.teil, id: z.id, menge: z.menge, einheit: z.einheit, hinweis: z.hinweis })),
   schritte: r.schritte, anrichten: r.anrichten, wissen: r.wissen, tipp: r.tipp, reste: r.reste,
 })
 
 export function auftrag(wunsch: string, p: Profil, monat: number, vorlage?: string, mahl: Mahl = 'abend'): string {
+  const { arten } = vorlieben(p)
   const hatOfen = p.geraete.includes('ofen'), muster = REZEPT[p.diaet === 'vegan' ? 'miso-tofu-spitzkohl' : 'miso-lachs-spitzkohl'] ?? Object.values(REZEPT)[0]
   const geraete = [p.geraete.includes('herd') && 'herd', hatOfen && 'ofen', p.geraete.includes('mixer') && 'mixer'].filter(Boolean)
   return [
@@ -37,12 +38,12 @@ export function auftrag(wunsch: string, p: Profil, monat: number, vorlage?: stri
 - Ausgewogen, je Portion: mindestens ${p.ziele.includes('eiweiss') ? 42 : 34} g Eiweiß, mindestens 250 g Gemüse oder Obst, mindestens 9 g Ballaststoffe, 420 bis 700 kcal.${p.ziele.length ? ` Außerdem: ${p.ziele.map((z) => ZIELWERTE[z].text(ZIELWERTE[z].stufen[0])).join(', ')}.` : ''} Rechne es mit den Angaben in der Zutatenliste nach.
 - Mengen für genau 4 Portionen.
 - Höchstens ${p.zeit || 75} Minuten insgesamt. Geräte: nur ${geraete.join(', ')}.${p.kinder && p.kindgerecht ? ' Kinder essen mit: mild würzen, „scharf“ ist false.' : ' „scharf“ ist true, wenn man die Schärfe deutlich merkt. Dann steht das auch in „info“.'} ${DIAETTEXT[p.diaet]}
-- Es ist ${MONATE[monat - 1]}.
+${arten.length && !wunsch ? `- Die Person mag besonders: ${arten.map((a) => `${ART_NAME[a]} (${ARTEN.find((x) => x[0] === a)![3]})`).join('; ')}. Erfülle mindestens eins davon.\n` : ''}- Es ist ${MONATE[monat - 1]}.
 - Nur Zutaten aus der Liste unten, mit genau diesen ids und Einheiten. Nenne in den Texten keine Zutat, die nicht in „zutaten“ steht. Wasser ist frei.
 - 4 bis 7 Schritte, per Du und im Imperativ, mit Hitze, Zeiten („8 Minuten“), Temperaturen in °C und woran man erkennt, dass etwas gar ist. Geflügel, Hackfleisch und Schwein ganz durchgaren.
 - Teile das Gericht in 2 bis 4 Komponenten („teil“), Salz und Pfeffer unter „Zum Würzen“.
 - Klare, kurze Sätze ohne Werbesprache. Der Titel nennt in Alltagswörtern, was auf dem Teller liegt, mit höchstens 55 Zeichen. Keine Fachbegriffe und keine fremdsprachigen Gerichtnamen: Die gehören mit einer kurzen Erklärung in „info“.`,
-    `Antworte nur mit einem JSON-Objekt in genau dieser Form. „kueche“ ist eine von: ${KUECHEN.flatMap((k) => k.enthaelt).join(', ')}. „hinweis“ darf fehlen. Ein Beispiel für Form und Niveau, nicht für den Inhalt:\n${alsVorlage(muster)}`,
+    `Antworte nur mit einem JSON-Objekt in genau dieser Form. „kueche“ ist eine von: ${KUECHEN.flatMap((k) => k.enthaelt).join(', ')}. „arten“ enthält, was wirklich zutrifft, sonst ist es leer: topf (ein einziges Gefäß: Topf, Pfanne oder Blech), hausmannskost, bowl (Bowl oder Salat), vorkochen (hält mindestens 3 Tage, kein Fisch, „reste“ nennt die Tage). „hinweis“ darf fehlen. Ein Beispiel für Form und Niveau, nicht für den Inhalt:\n${alsVorlage(muster)}`,
     `Zutatenliste (id | Name | erlaubte Einheiten | Nährwerte):\n${Object.values(KATALOG).filter((k) => darf(k, p) && inSaison(k, monat)).map(zeile).join('\n')}`,
   ].join('\n\n')
 }
@@ -87,10 +88,12 @@ export function pruefeErfundenes(roh: unknown, p: Profil): { rezept?: Rezept; fe
   const id = `eigen-${Date.now().toString(36)}`, zeit = zahl(o.zeit, 5, 240, 40)
   const rezept: Rezept = {
     id, familie: id, erfunden: true, titel, info: text(o.info, 220), zeit, aktiv: zahl(o.aktiv, 5, zeit, Math.min(zeit, 25)),
-    kueche: KUECHEN.some((k) => k.enthaelt.includes(kueche)) ? kueche : 'mediterran', ...(o.scharf === true && { scharf: true }), kinder: o.kinder === true,
+    kueche: KUECHEN.some((k) => k.enthaelt.includes(kueche)) ? kueche : 'mediterran', arten: [], ...(o.scharf === true && { scharf: true }), kinder: o.kinder === true,
     geraete: geraete.length ? geraete : ['herd'], portionen: 4, zutaten, schritte,
     anrichten: text(o.anrichten, 400), wissen: text(o.wissen, 400), tipp: text(o.tipp, 400), reste: text(o.reste, 400), ...werte,
   }
+  // Kategorien nur, wenn sie halten, was sie versprechen. Daran scheitert kein Rezept.
+  for (const a of ARTEN.map((x) => x[0])) if (a === 'einfach' ? istEinfach(rezept, KATALOG) : Array.isArray(o.arten) && o.arten.includes(a) && !pruefeArten({ ...rezept, arten: [a] }).length) rezept.arten.push(a)
   // Ausgewogen genug? Dieselben Regeln wie für die Sammlung.
   for (const v of pruefeTeller(werte, REGELN)) fehler.push(`Je Portion ${v}.`)
   for (const z of p.ziele) { const grenze = ZIELWERTE[z].stufen[1]; if (!ZIELWERTE[z].erfuellt(rezept, grenze)) fehler.push(`Je Portion sollen es ${ZIELWERTE[z].text(grenze)} sein, es sind ${{ eiweiss: `${rezept.eiweiss} g`, kohlenhydratarm: `${rezept.kohlenhydrate} g`, kalorienarm: `${rezept.kcal} kcal`, ballaststoffe: `${rezept.ballaststoffe} g` }[z]}.`) }

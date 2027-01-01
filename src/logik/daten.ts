@@ -40,6 +40,16 @@ export const KUECHEN: { id: string; name: string; enthaelt: string[] }[] = [
   { id: 'amerikanisch', name: 'Amerikanisch', enthaelt: ['amerikanisch', 'britisch'] },
 ]
 
+/** Kategorien quer zu den Küchen: id, Name, Icon, was sie verspricht. Der Build prüft das (pruefeArten, istEinfach). */
+export const ARTEN: [string, string, string, string][] = [
+  ['einfach', 'Einfach & simpel', 'sparkles', 'Höchstens 8 Zutaten, wenig Arbeit'],
+  ['topf', 'Alles aus einem Topf', 'pan', 'Ein Topf, eine Pfanne oder ein Blech'],
+  ['hausmannskost', 'Hausmannskost', 'potato', 'Klassiker, leichter und mit mehr Gemüse'],
+  ['bowl', 'Bowls & Salate', 'salad', 'Alles in einer Schüssel, macht trotzdem satt'],
+  ['vorkochen', 'Zum Vorkochen', 'calendar', 'Hält mindestens 3 Tage'],
+]
+export const ART_NAME = Object.fromEntries(ARTEN.map((a) => [a[0], a[1]]))
+
 export const ALLERGENE: [string, string, string][] = [
   ['milch', 'Milch & Laktose', 'milk'],
   ['ei', 'Eier', 'egg'],

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { KATALOG, REZEPT, REZEPTE } from './daten'
+import { ARTEN, KATALOG, REZEPT, REZEPTE } from './daten'
 import { heute, kochtage, plusTage, tageZwischen, wochentag } from './datum'
 import { menge, schrittText, zeitenIn } from './format'
 import { findePlz, laedenBei } from './geo'
@@ -7,8 +7,8 @@ import { KETTEN, preisIn } from './ketten'
 import { auftrag, pruefeErfundenes } from './erfinden'
 import { KETTE, OHNE_MARKT, markeIn } from './ketten'
 import { kochplaetze, mahlText, mahlVon, nochOffen, platz, platzVon } from './mahl'
-import { alternativen, auswahl, erfuelltZiele, hindernisse, istRot, mitHuelsen, passende, planeWoche } from './planer'
-import { pruefeTeller, REGELN } from './teller.mjs'
+import { alternativen, artHinweis, auswahl, erfuelltZiele, hindernisse, istRot, kuecheVon, mitHuelsen, passende, planeWoche } from './planer'
+import { EINFACH, istEinfach, pruefeArten, pruefeTeller, REGELN } from './teller.mjs'
 import type { Profil } from './typen'
 import { besterKauf, portionen, rezeptPreis, summenRechner, warenkorb } from './warenkorb'
 
@@ -139,7 +139,7 @@ describe('Planer', () => {
     expect(mittel(true)).toBeLessThan(mittel(false) * 0.8)
   })
   it('gibt null zurück, wenn nichts passt', () => {
-    expect(woche(profil({ geraete: [] }))).toBeNull()
+    expect(woche(profil({ geraete: [], allergene: ['soja', 'milch'] }))).toBeNull()
   })
   it('Ziele gelten für jedes Gericht im Plan, nicht nur ungefähr', () => {
     for (const ziele of [['eiweiss'], ['kohlenhydratarm'], ['kalorienarm'], ['ballaststoffe'], ['eiweiss', 'kohlenhydratarm']] as Profil['ziele'][]) for (const diaet of ['alles', 'vegetarisch'] as const) {
@@ -316,5 +316,48 @@ describe('Ohne Postleitzahl und Supermarkt', () => {
     expect(summe(OHNE_MARKT)).toBeLessThan(summe('edeka'))
     expect(Object.values(KATALOG).every((k) => !markeIn(OHNE_MARKT, k))).toBe(true)
     expect(KETTE[OHNE_MARKT]).toBeTruthy()
+  })
+})
+
+describe('Kategorien', () => {
+  const ids = ARTEN.map((a) => a[0])
+  const treffer = (p: Profil, ok: (r: (typeof REZEPTE)[number]) => boolean) => {
+    const rs = [1, 2, 3].flatMap((saat) => planeWoche({ profil: p, kette: 'lidl', plaetze: abends(0, 1, 2, 3, 4, 5, 6), budget: p.budget, saat })!.essen.map((e) => REZEPT[e.rezept]))
+    return rs.filter(ok).length / rs.length
+  }
+  it('halten, was sie versprechen', () => {
+    for (const r of REZEPTE) {
+      expect(r.arten.every((a) => ids.includes(a)), r.id).toBe(true)
+      expect(pruefeArten(r), r.id).toEqual([])
+      expect(r.arten.includes('einfach'), r.id).toBe(istEinfach(r, KATALOG))
+      if (r.arten.includes('einfach')) expect(r.aktiv, r.id).toBeLessThanOrEqual(EINFACH.aktiv)
+    }
+  })
+  it('haben für jede Ernährungsweise genug Auswahl für eine Woche ohne Wiederholung', () => {
+    for (const a of ids) for (const x of [{}, { diaet: 'pescetarisch' }, { diaet: 'vegetarisch' }, { diaet: 'vegan' }, { allergene: ['gluten'] }, { allergene: ['milch'] }, { zeit: 30 }] as Partial<Profil>[])
+      expect(new Set(passende(profil(x)).filter((r) => r.arten.includes(a)).map((r) => r.familie)).size, `${a} ${JSON.stringify(x)}`).toBeGreaterThanOrEqual(12)
+  })
+  it('bestimmen den Plan wirklich, auch vegan und mit wenig Geld', () => {
+    for (const a of ids) {
+      expect(treffer(profil({ kuechen: [a], budget: 90 }), (r) => r.arten.includes(a)), a).toBeGreaterThanOrEqual(0.9)
+      expect(treffer(profil({ kuechen: [a], budget: 90, diaet: 'vegan' }), (r) => r.arten.includes(a)), `${a} vegan`).toBeGreaterThanOrEqual(0.8)
+      expect(treffer(profil({ kuechen: [a], budget: 60 }), (r) => r.arten.includes(a)), `${a} 60 €`).toBeGreaterThanOrEqual(0.75)
+    }
+  })
+  it('bieten ohne Herd und Ofen nur Gerichte, die wirklich ohne auskommen', () => {
+    const kalt = passende(profil({ geraete: [] }))
+    expect(kalt.length).toBeGreaterThan(0)
+    for (const r of kalt) expect(r.schritte.join(' '), r.id).not.toMatch(/Pfanne|\bTopf|braten|köcheln|backen/i)
+  })
+  it('lassen sich mit Küchen mischen', () => {
+    const p = profil({ kuechen: ['einfach', 'italienisch'], budget: 90 })
+    expect(treffer(p, (r) => r.arten.includes('einfach'))).toBeGreaterThanOrEqual(0.9)
+    expect(treffer(p, (r) => kuecheVon(r) === 'italienisch')).toBeGreaterThan(treffer(profil({ kuechen: ['einfach'], budget: 90 }), (r) => kuecheVon(r) === 'italienisch'))
+  })
+  it('sagen Bescheid, wenn zu wenig passt', () => {
+    const ohne = REZEPTE.filter((r) => !r.arten.includes('bowl')).slice(0, 4), mit = REZEPTE.filter((r) => r.arten.includes('bowl')).slice(0, 4)
+    expect(artHinweis(profil({ kuechen: ['bowl'] }), [...ohne, mit[0]])).toContain('nur 1 von 5')
+    expect(artHinweis(profil({ kuechen: ['bowl'] }), mit)).toBeNull()
+    expect(artHinweis(profil({ kuechen: ['italienisch'] }), ohne)).toBeNull()
   })
 })
