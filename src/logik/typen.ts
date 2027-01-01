@@ -71,6 +71,14 @@ export interface Rezept {
   teller: string[]
   /** id des Grundgerichts; Varianten desselben Gerichts teilen sie */
   familie: string
+  /** wie ausgefallen, 1 (Nudeln mit Tomatensauce) bis 5, siehe skala.mjs */
+  ausgefallen: number
+  /** grober Warenwert je Portion, nur zum Vorsortieren */
+  preis: number
+  /** Bohnen, Linsen oder Kichererbsen sind dabei */
+  huelsen: boolean
+  /** Grundrezept im Baukasten; fehlt bei einzeln geschriebenen Gerichten */
+  grund?: string
   /** Monate, in denen alle Zutaten Saison haben; fehlt = immer */
   saison?: number[]
   /** Zutaten (Index) je Schritt */
@@ -102,6 +110,8 @@ export interface Profil {
   geraete: Geraet[]
   /** Vorlieben: Küchen und Kategorien (ids aus KUECHEN und ARTEN) */
   kuechen: string[]
+  /** Schieberegler 1 (ganz klassisch) bis 5 (ausgefallen), Mitte = 3 */
+  ausgefallen: number
   vorrat: string[]
   budget: number
   zeitraum: 'woche' | 'monat'

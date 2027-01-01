@@ -1,5 +1,6 @@
-import { ART_NAME, ARTEN, KATALOG, KUECHEN, REZEPT } from './daten'
+import { ART_NAME, ARTEN, KATALOG, KUECHEN, REZEPT, REZEPTE } from './daten'
 import { hindernisse, vorlieben, ZIELWERTE } from './planer'
+import { ausgefallen, istSalat } from './skala.mjs'
 import { berechne, inBasis, istEinfach, pruefeArten, pruefeTeller, REGELN } from './teller.mjs'
 import type { Mahl, Produkt, Profil, Rezept, RezeptZutat } from './typen'
 
@@ -24,9 +25,20 @@ const alsVorlage = (r: Rezept) => JSON.stringify({
   schritte: r.schritte, anrichten: r.anrichten, wissen: r.wissen, tipp: r.tipp, reste: r.reste,
 })
 
+/** Ein einzeln geschriebenes Gericht als Vorbild, das zur Ernährung und zum Schieberegler passt */
+const beispiel = (p: Profil) => REZEPTE.filter((r) => !r.grund && !r.erfunden && !istSalat(r) && ERLAUBT[r.diaet] >= ERLAUBT[p.diaet])
+  .reduce((a, b) => (Math.abs(b.ausgefallen - p.ausgefallen) < Math.abs(a.ausgefallen - p.ausgefallen) ? b : a))
+const KUEHN = [
+  'Ganz klassisch: ein Gericht, das in Deutschland jeder kennt, mit Zutaten, die fast jeder zu Hause hat. Keine Experimente.',
+  'Eher klassisch: ein bekanntes Gericht, höchstens mit einem kleinen Dreh.',
+  'Die Mitte: normale Alltagsküche mit einer Idee, die neugierig macht. Keine Zutat, für die man lange suchen muss, und nichts, was nach Diät klingt.',
+  'Gern etwas anders: eine neue Kombination oder ein kräftiges Gewürz darf dabei sein.',
+  'Ausgefallen: Überrasche mit ungewöhnlichen Zutaten und Kombinationen.',
+]
+
 export function auftrag(wunsch: string, p: Profil, monat: number, vorlage?: string, mahl: Mahl = 'abend'): string {
   const { arten } = vorlieben(p)
-  const hatOfen = p.geraete.includes('ofen'), muster = REZEPT[p.diaet === 'vegan' ? 'miso-tofu-spitzkohl' : 'miso-lachs-spitzkohl'] ?? Object.values(REZEPT)[0]
+  const hatOfen = p.geraete.includes('ofen'), muster = beispiel(p)
   const geraete = [p.geraete.includes('herd') && 'herd', hatOfen && 'ofen', p.geraete.includes('mixer') && 'mixer'].filter(Boolean)
   return [
     'Du bist Küchenchef einer modernen, gesunden Alltagsküche und schreibst ein Rezept für Menschen, die in Deutschland zu Hause kochen.',
@@ -34,8 +46,9 @@ export function auftrag(wunsch: string, p: Profil, monat: number, vorlage?: stri
       ? `Wandle dieses Gericht ab: ${alsVorlage(REZEPT[vorlage])}\nWas anders werden soll: „${wunsch || 'Überrasch mich mit einer eigenständigen Variante.'}“`
       : `Erfinde genau ein ${mahl === 'mittag' ? 'Mittagessen, das mittags nicht müde macht' : 'Abendessen'}. Wunsch: „${wunsch || 'Überrasch mich.'}“`,
     `So soll es werden:
-- Ein eigenständiges Gericht mit einer klaren Idee. Arbeite mit Gegensätzen (cremig, knusprig, frisch), mit Säure, Röstaromen und Kräutern. Nichts Beliebiges, kein Fast Food, keine Pizza.
-- Ausgewogen, je Portion: mindestens ${p.ziele.includes('eiweiss') ? 42 : 34} g Eiweiß, mindestens 250 g Gemüse oder Obst, mindestens 9 g Ballaststoffe, 420 bis 700 kcal.${p.ziele.length ? ` Außerdem: ${p.ziele.map((z) => ZIELWERTE[z].text(ZIELWERTE[z].stufen[0])).join(', ')}.` : ''} Rechne es mit den Angaben in der Zutatenliste nach.
+- ${KUEHN[p.ausgefallen - 1]}${wunsch ? ' Der Wunsch oben geht vor.' : ''}
+- Gut gekocht: mit Röstaromen, etwas Säure und Kräutern, cremig neben knusprig. ${p.kuechen.includes('bowl') || wunsch ? '' : 'Ein warmes Gericht, kein Salat als Hauptsache. '}Kein Fast Food, keine Pizza.
+- Ausgewogen, je Portion: mindestens ${p.ziele.includes('eiweiss') ? 42 : 25} g Eiweiß, mindestens 200 g Gemüse oder Obst, mindestens 7 g Ballaststoffe, 420 bis 750 kcal.${p.ziele.length ? ` Außerdem: ${p.ziele.map((z) => ZIELWERTE[z].text(ZIELWERTE[z].stufen[0])).join(', ')}.` : ''} Rechne es mit den Angaben in der Zutatenliste nach.
 - Mengen für genau 4 Portionen.
 - Höchstens ${p.zeit || 75} Minuten insgesamt. Geräte: nur ${geraete.join(', ')}.${p.kinder && p.kindgerecht ? ' Kinder essen mit: mild würzen, „scharf“ ist false.' : ' „scharf“ ist true, wenn man die Schärfe deutlich merkt. Dann steht das auch in „info“.'} ${DIAETTEXT[p.diaet]}
 ${arten.length && !wunsch ? `- Die Person mag besonders: ${arten.map((a) => `${ART_NAME[a]} (${ARTEN.find((x) => x[0] === a)![3]})`).join('; ')}. Erfülle mindestens eins davon.\n` : ''}- Es ist ${MONATE[monat - 1]}.
@@ -88,12 +101,13 @@ export function pruefeErfundenes(roh: unknown, p: Profil): { rezept?: Rezept; fe
   const id = `eigen-${Date.now().toString(36)}`, zeit = zahl(o.zeit, 5, 240, 40)
   const rezept: Rezept = {
     id, familie: id, erfunden: true, titel, info: text(o.info, 220), zeit, aktiv: zahl(o.aktiv, 5, zeit, Math.min(zeit, 25)),
-    kueche: KUECHEN.some((k) => k.enthaelt.includes(kueche)) ? kueche : 'mediterran', arten: [], ...(o.scharf === true && { scharf: true }), kinder: o.kinder === true,
+    kueche: KUECHEN.some((k) => k.enthaelt.includes(kueche)) ? kueche : 'mediterran', arten: [], ausgefallen: 3, ...(o.scharf === true && { scharf: true }), kinder: o.kinder === true,
     geraete: geraete.length ? geraete : ['herd'], portionen: 4, zutaten, schritte,
     anrichten: text(o.anrichten, 400), wissen: text(o.wissen, 400), tipp: text(o.tipp, 400), reste: text(o.reste, 400), ...werte,
   }
   // Kategorien nur, wenn sie halten, was sie versprechen. Daran scheitert kein Rezept.
   for (const a of ARTEN.map((x) => x[0])) if (a === 'einfach' ? istEinfach(rezept, KATALOG) : Array.isArray(o.arten) && o.arten.includes(a) && !pruefeArten({ ...rezept, arten: [a] }).length) rezept.arten.push(a)
+  rezept.ausgefallen = ausgefallen(rezept, KATALOG)
   // Ausgewogen genug? Dieselben Regeln wie für die Sammlung.
   for (const v of pruefeTeller(werte, REGELN)) fehler.push(`Je Portion ${v}.`)
   for (const z of p.ziele) { const grenze = ZIELWERTE[z].stufen[1]; if (!ZIELWERTE[z].erfuellt(rezept, grenze)) fehler.push(`Je Portion sollen es ${ZIELWERTE[z].text(grenze)} sein, es sind ${{ eiweiss: `${rezept.eiweiss} g`, kohlenhydratarm: `${rezept.kohlenhydrate} g`, kalorienarm: `${rezept.kcal} kcal`, ballaststoffe: `${rezept.ballaststoffe} g` }[z]}.`) }

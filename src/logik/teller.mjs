@@ -5,20 +5,24 @@ export const DIAET_NAME = ['alles', 'pescetarisch', 'vegetarisch', 'vegan']
 const DIAET = { fleisch: 0, fisch: 1, tier: 2, pflanze: 3 }
 
 /** Mindestmaße je Portion. Was sie nicht schafft, kommt nicht in die Sammlung. */
-export const REGELN = { eiweiss: 30, gemuese: 200, ballaststoffe: 6, kcalVon: 380, kcalBis: 800 }
+export const REGELN = { eiweiss: 20, gemuese: 150, ballaststoffe: 5, kcalVon: 380, kcalBis: 850 }
+
+export const AIRFRYER = 'Was hier aufs Blech kommt, gelingt auch darin: 20 °C weniger einstellen, etwa ein Viertel kürzer garen und einmal schütteln. Lieber in zwei Runden als den Korb überfüllen.'
 
 // Wovon lebt das Gericht? Für Abwechslung in der Woche.
 const SAETTIGUNG = {
-  nudeln: ['spaghetti', 'penne', 'fusilli', 'farfalle', 'rigatoni', 'bandnudel', 'lasagneplatte', 'mienudel', 'reisnudel', 'tortellini', 'maultasche', 'spaetzle', 'gnocchi', 'vollkornspaghetti', 'vollkornpenne', 'linsennudel', 'soba'],
-  reis: ['reis', 'basmati', 'risottoreis', 'naturreis'], kartoffel: ['kartoffel', 'kartoffel-mehlig', 'suesskartoffel'], getreide: ['couscous', 'bulgur', 'quinoa', 'graupen', 'polenta', 'haferflocken'],
+  nudeln: ['spaghetti', 'penne', 'fusilli', 'farfalle', 'rigatoni', 'bandnudel', 'lasagneplatte', 'mienudel', 'reisnudel', 'tortellini', 'maultasche', 'spaetzle', 'gnocchi', 'schupfnudel', 'vollkornspaghetti', 'vollkornpenne', 'linsennudel', 'soba'],
+  reis: ['reis', 'basmati', 'risottoreis', 'naturreis'], kartoffel: ['kartoffel', 'kartoffel-mehlig', 'suesskartoffel', 'knoedel'], getreide: ['couscous', 'bulgur', 'quinoa', 'graupen', 'polenta', 'haferflocken', 'mehl'],
   brot: ['toastbrot', 'vollkorntoast', 'mischbrot', 'baguette', 'burgerbroetchen', 'wrap', 'pita', 'naan', 'pizzateig', 'quicheteig'],
-  huelsen: ['rote-linsen', 'tellerlinsen', 'belugalinse', 'kichererbse', 'kidneybohne', 'weisse-bohne', 'schwarze-bohne', 'erbsen-tk'],
+  huelsen: ['rote-linsen', 'tellerlinsen', 'belugalinse', 'linsen-dose', 'kichererbse', 'kidneybohne', 'weisse-bohne', 'schwarze-bohne', 'erbsen-tk'],
 }
 // Woher kommt das Eiweiß?
 const QUELLEN = {
   tofu: ['tofu', 'raeuchertofu', 'tempeh', 'sojagranulat'],
-  huelsen: ['rote-linsen', 'tellerlinsen', 'belugalinse', 'kichererbse', 'kidneybohne', 'weisse-bohne', 'schwarze-bohne', 'erbsen-tk', 'linsennudel', 'edamame'],
+  huelsen: ['rote-linsen', 'tellerlinsen', 'belugalinse', 'linsen-dose', 'kichererbse', 'kidneybohne', 'weisse-bohne', 'schwarze-bohne', 'erbsen-tk', 'linsennudel', 'edamame'],
 }
+/** Zählen für „einmal die Woche Hülsenfrüchte“ */
+export const HUELSEN = ['kichererbse', 'kidneybohne', 'weisse-bohne', 'schwarze-bohne', 'rote-linsen', 'tellerlinsen', 'belugalinse', 'linsen-dose', 'linsennudel']
 const ZART = ['salatmix', 'rucola', 'basilikum', 'petersilie', 'koriander', 'schnittlauch', 'champignon', 'romana', 'radieschen', 'blaubeere', 'sprossen', 'avocado', 'babyspinat', 'feldsalat', 'dill', 'minze', 'kraeuterseitling', 'pak-choi', 'spargel-gruen']
 
 // Was als Gemüse und Obst zählt. Kartoffeln, Kräuter, Zitrusfrüchte zum Würzen, Knoblauch und Ingwer nicht.
@@ -60,7 +64,9 @@ export function berechne(r, katalog) {
     gemuese: Math.round(teile.filter(({ k }) => istGemuese(k)).reduce((s, { z, k }) => s + gramm(k, z.basis), 0) / P / 10) * 10,
     saettigung: saettigung[0], eiweissart: beste(tier) ?? beste(Object.keys(quellen)) ?? 'huelsen',
     frische: teile.reduce((s, { z, k }) => s + (k.abteilung === 'fleisch' ? 3 : ZART.includes(z.id) ? 1 : 0), 0),
-    diaet: DIAET_NAME[diaet], allergene: sammle('allergene'), abneigungen: sammle('abneigungen'), teller: teller(teile),
+    diaet: DIAET_NAME[diaet], allergene: sammle('allergene'), abneigungen: sammle('abneigungen'), teller: teller(teile), huelsen: teile.some(({ z }) => HUELSEN.includes(z.id)),
+    // grober Warenwert je Portion ohne Markt und ohne Grundvorrat: zum schnellen Vorsortieren
+    preis: Math.round(teile.reduce((s, { z, k }) => s + (k.vorrat === 'basis' ? 0 : z.basis * Math.min(...k.packungen.map((x) => x.preis / x.menge))), 0) / r.portionen * 100) / 100,
   }
 }
 

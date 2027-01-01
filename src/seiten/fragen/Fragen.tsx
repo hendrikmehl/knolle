@@ -5,7 +5,8 @@ import { euro, mehrzahl } from '../../logik/format'
 import { findePlz, laedenBei, vorladen, type Laden } from '../../logik/geo'
 import { KETTE, KETTEN, beiMarkt } from '../../logik/ketten'
 import { MAHLNAME, kochplaetze, mahlText, proWoche } from '../../logik/mahl'
-import { ZIELWERTE, planeWoche } from '../../logik/planer'
+import { ZIELWERTE, los, passende, planeWoche } from '../../logik/planer'
+import { STUFEN, istSalat } from '../../logik/skala.mjs'
 import { GRUNDVORRAT, hauptmarkt } from '../../logik/speicher'
 import type { Mahl, Profil } from '../../logik/typen'
 import { portionen } from '../../logik/warenkorb'
@@ -175,6 +176,27 @@ function Vorrat({ p, setze }: { p: Profil; setze: Setze }) {
   )
 }
 
+// ---------------------------------------------------------------- Wie ausgefallen
+function Ausgefallen({ p, setze }: { p: Profil; setze: Setze }) {
+  const [, name, text] = STUFEN[p.ausgefallen - 1]
+  // Echte Gerichte, die zu den bisherigen Angaben passen. So sieht man sofort, was eine Stufe bedeutet.
+  const moeglich = useMemo(() => passende(p).filter((r) => !istSalat(r)), [p.diaet, p.allergene, p.abneigungen, p.zeit, p.geraete, p.kinder, p.kindgerecht])
+  const beispiele = useMemo(() => {
+    const da = new Set<string>()
+    return moeglich.map((r) => ({ r, n: Math.abs(r.ausgefallen - p.ausgefallen) * 2 - (r.kueche === 'deutsch' || p.kuechen.includes(r.kueche) ? 0.3 : 0) + los(r.id) * 0.8 })).sort((a, b) => a.n - b.n)
+      .filter(({ r }) => { const k = r.grund ?? r.familie; return !da.has(k) && !!da.add(k) }).slice(0, 4).map((x) => x.r)
+  }, [moeglich, p.ausgefallen, p.kuechen])
+  return (
+    <>
+      <div className="mitte stufe"><h2>{name}</h2><p className="leise">{text}</p></div>
+      <Schieber text="Wie ausgefallen" ansage={name} min={1} max={5} wert={p.ausgefallen} onChange={(ausgefallen) => setze({ ausgefallen })} />
+      <div className="enden"><span>Klassisch</span><span>Ausgefallen</span></div>
+      <h2 className="zwischen">Zum Beispiel</h2>
+      <ul className="kasten beispiele" aria-live="polite">{beispiele.map((r) => <li key={r.id}>{r.titel}</li>)}</ul>
+    </>
+  )
+}
+
 // ---------------------------------------------------------------- Budget
 export const budgetRahmen = (p: Profil) => {
   // Gemessen an echten Wochenplänen: ein Sockel pro Gericht (ganze Packungen) plus der Anteil je Portion
@@ -290,6 +312,7 @@ export const FRAGEN: Frage[] = [
       </div></>
     ),
   },
+  { id: 'ausgefallen', titel: () => 'Wie ausgefallen darf es sein?', unter: () => 'Von Nudeln mit Tomatensauce bis Linsennudeln mit Hüttenkäse.', Rumpf: Ausgefallen },
   { id: 'vorrat', titel: () => 'Was hast du schon zu Hause?', unter: () => 'Das landet nicht auf der Einkaufsliste.', leer: (p) => !p.vorrat.length, Rumpf: Vorrat },
   { id: 'budget', titel: (p) => { const w = p.zeitraum === 'monat' ? 4 : 1, n = proWoche(p) * w; return `Wie viel ${n === 1 ? 'darf' : 'dürfen'} ${mahlText(p.mittag.length * w, p.tage.length * w)} kosten?` }, gueltig: (p) => p.budget > 0, Rumpf: Budget },
 ]

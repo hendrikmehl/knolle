@@ -32,7 +32,7 @@ Ohne das Secret wird nur geprüft und nichts hochgeladen. Soll die Seite offen s
 
 ## Rezepte: Sammlung und Claude
 
-Beides zusammen. Der Wochenplan kommt aus einer festen Sammlung mit **378 Gerichten** (237 Grundgerichte, viele davon auch mit Fisch, Tofu oder Hülsenfrüchten statt Fleisch). Läuft Knolle als Artefakt in Claude, kommt „Gericht erfinden“ dazu.
+Beides zusammen. Der Wochenplan kommt aus einer festen Sammlung mit **10.000 Gerichten**: 378 sind einzeln geschrieben, 9.622 entstehen aus einem Baukasten mit 48 Grundrezepten. Läuft Knolle als Artefakt in Claude, kommt „Gericht erfinden“ dazu.
 
 | | Sammlung | Claude erfindet |
 |---|---|---|
@@ -41,7 +41,11 @@ Beides zusammen. Der Wochenplan kommt aus einer festen Sammlung mit **378 Gerich
 | Nährwerte, Allergene, Preis | aus den Zutaten berechnet | genauso: Claude darf nur Zutaten aus dem Katalog nehmen |
 | Regeln für den Teller | der Build bricht ab, wenn ein Gericht sie verfehlt | dieselben Regeln, sonst wird einmal nachgebessert oder abgelehnt |
 
-**Jeder Teller**, auch ein erfundener, hat je Portion mindestens 30 g Eiweiß, 200 g Gemüse oder Obst und 6 g Ballaststoffe bei 380 bis 800 kcal (`REGELN` in `src/logik/teller.mjs`).
+**Jeder Teller**, auch ein erfundener, hat je Portion mindestens 20 g Eiweiß, 150 g Gemüse oder Obst und 5 g Ballaststoffe bei 380 bis 850 kcal (`REGELN` in `src/logik/teller.mjs`). Strenger wird es erst, wenn jemand ein Ziel wählt.
+
+**Wie ausgefallen?** Jedes Gericht hat einen Wert von 1 (Nudeln mit Tomatensauce) bis 5 (Linsennudeln mit Hüttenkäse), siehe `src/logik/skala.mjs`. Der Schieberegler in der Einrichtung steht in der Mitte. Der Planer nimmt nur Gerichte in der Nähe des Reglers, solange davon genug da sind.
+
+**Salat ist keine Hauptmahlzeit.** Salate und Bowls kommen nur in den Plan, wenn jemand „Bowls & Salate“ ausgewählt hat. Unter „Rezepte“ stehen sie immer.
 
 **Ziele sind Grenzen.** „Viel Eiweiß“ heißt: nur Gerichte ab 40 g. Lässt das zusammen mit den übrigen Angaben zu wenig Auswahl, geht der Planer auf 35 g und sagt es (`ZIELWERTE` in `src/logik/planer.ts`).
 
@@ -54,6 +58,14 @@ Beides zusammen. Der Wochenplan kommt aus einer festen Sammlung mit **378 Gerich
 | Hausmannskost | `hausmannskost` | von Hand vergeben |
 | Bowls & Salate | `bowl` | von Hand vergeben |
 | Zum Vorkochen | `vorkochen` | hält laut `reste` mindestens 3 Tage, kein Fisch |
+
+### Der Baukasten
+
+In `src/logik/baukasten/` stehen 48 Grundrezepte (Gulasch, Lasagne, Risotto, Ofengemüse mit Fisch …). Jedes legt selbst fest, welches Gemüse, welches Eiweiß, welche Sauce und welche Beilage zusammenpassen. `teile.mjs` kennt für jede Zutat Menge, Schnitt, Garzeit und eigene Sätze für Schritte, Tipps und Erklärungen.
+
+- Die id beschreibt das Gericht vollständig: `rahmpfanne_haehnchen_spitzkohl_rahm_pueree`. Daraus baut `baue()` Zutaten und Schritte. Gespeicherte Pläne überstehen deshalb auch, wenn sich die Auswahl ändert.
+- `npm run daten` prüft jedes Gericht mit denselben Regeln wie ein geschriebenes und wählt genau so viele aus, dass es insgesamt 10.000 sind (`ZIEL` in `skripte/daten-bauen.mjs`, `max` je Grundrezept als Gewicht).
+- In der App liegt nur ein Index mit Titel, Nährwerten und Filtern (`src/daten/baukasten.json`, gut 200 KB gepackt). Den Rest setzt `src/logik/sammlung.ts` beim Öffnen zusammen.
 
 ### Ein Rezept schreiben
 
@@ -97,7 +109,7 @@ node skripte/deckung.mjs    # wie viele Gerichte gibt es für welche Kombination
 npm run daten               # prüfen und nach src/daten/ schreiben
 ```
 
-**Stand der Rezepte:** von einer KI geschrieben und automatisch geprüft, aber noch nicht nachgekocht. Vor einer Veröffentlichung im Store sollte jemand sie testen.
+**Stand der Rezepte:** von einer KI geschrieben oder aus deren Grundrezepten zusammengesetzt und automatisch geprüft, aber noch nicht nachgekocht. Vor einer Veröffentlichung im Store sollte jemand sie testen.
 
 ## Preise
 
@@ -109,11 +121,11 @@ Preise sind **Schätzungen** auf Eigenmarken-Niveau, keine Live-Preise. Basis is
 |---|---|
 | `daten/` | Katalog, Nährwerte, Saison, Ersatz, Eigenmarken, Rezepte (von Hand pflegbar) |
 | `skripte/` | Prüfung und Bau der Daten, Browser-Durchlauf |
-| `src/logik/` | Warenkorb, Planer, Teller-Regeln, Claude, Ketten, Karte, Speicher, Tests |
+| `src/logik/` | Warenkorb, Planer, Baukasten, Teller-Regeln, Skala, Claude, Ketten, Karte, Speicher, Tests |
 | `src/seiten/` | Einrichtung, Plan, Einkauf, Rezepte, Kochen, Profil |
 | `src/daten/` | erzeugte Daten, Märkte, Postleitzahlen |
 
-Der Planer filtert erst hart (Allergene, Ernährung, Abneigungen, Geräte, Zeit, Ziele, Saison). Dann sucht er die Woche mit dem besten Mix aus Geschmack, Ausgewogenheit und echtem Packungspreis: Fisch ein- bis zweimal, rotes Fleisch höchstens zweimal, Hülsenfrüchte dabei, Beilagen und Küchen im Wechsel. Reste haltbarer Packungen zählen in die nächste Woche.
+Der Planer filtert erst hart (Allergene, Ernährung, Abneigungen, Geräte, Zeit, Ziele, Saison). Dann sucht er die Woche mit dem besten Mix aus Geschmack, Ausgewogenheit und echtem Packungspreis: Fisch ein- bis zweimal, rotes Fleisch höchstens zweimal, Hülsenfrüchte einmal, aber nicht ständig, Beilagen und Küchen im Wechsel. Reste haltbarer Packungen zählen in die nächste Woche.
 
 ## In den App Store
 

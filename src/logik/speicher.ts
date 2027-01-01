@@ -1,11 +1,13 @@
 import { create } from 'zustand'
 import { createJSONStorage, persist, type StateStorage } from 'zustand/middleware'
 import { useMemo } from 'react'
-import { KATALOG, REZEPT, setzeErfundene } from './daten'
+import { holeZurueck, KATALOG, REZEPT, setzeErfundene } from './daten'
 import { heute, plusTage, tageZwischen } from './datum'
 import { OHNE_MARKT } from './ketten'
 import { essenFolge, kochplaetze, mahlVon, nochOffen, platzFolge, platzVon, tagVon } from './mahl'
 import { hindernisse, planeWoche } from './planer'
+import { ausgefallen } from './skala.mjs'
+import { HUELSEN } from './teller.mjs'
 import type { Essen, Plan, Platz, Profil, Rezept, Warenkorb } from './typen'
 import { portionen, warenkorb } from './warenkorb'
 
@@ -21,7 +23,7 @@ export const GRUNDVORRAT = Object.values(KATALOG).filter((p) => p.vorrat === 'ba
 
 export const LEERES_PROFIL: Profil = {
   plz: '', ort: '', lat: 0, lon: 0, ketten: [], erwachsene: 2, kinder: 0, kindgerecht: true, tage: [0, 1, 2, 3, 4], mittag: [], diaet: 'alles', ziele: [], allergene: [],
-  abneigungen: [], zeit: 45, geraete: ['herd', 'ofen'], kuechen: [], vorrat: GRUNDVORRAT, budget: 0, zeitraum: 'woche', guenstig: false,
+  abneigungen: [], zeit: 45, geraete: ['herd', 'ofen'], kuechen: [], ausgefallen: 3, vorrat: GRUNDVORRAT, budget: 0, zeitraum: 'woche', guenstig: false,
 }
 
 /** Postleitzahl übersprungen oder nur halb getippt */
@@ -67,12 +69,12 @@ const hole = useSpeicher.getState
 
 /** Gespeichertes an die aktuelle Sammlung anpassen: gestrichene Rezepte und Produkte verschwinden, statt die App abstürzen zu lassen. */
 function bereinige(z: Zustand): Zustand {
-  const erfunden = z.erfunden.filter((r) => r.zutaten?.every((x) => KATALOG[x.id])).map((r) => ({ ...r, arten: r.arten ?? [] }))
+  const erfunden = z.erfunden.filter((r) => r.zutaten?.every((x) => KATALOG[x.id])).map((r) => ({ ...r, arten: r.arten ?? [], ausgefallen: r.ausgefallen ?? ausgefallen({ ...r, arten: r.arten ?? [] }, KATALOG), huelsen: r.huelsen ?? r.zutaten.some((x) => HUELSEN.includes(x.id)), preis: r.preis ?? 2 }))
   setzeErfundene(erfunden)
   // ältere Pläne kannten nur Abendessen
-  const essen = (z.plan?.essen ?? []).filter((e) => REZEPT[e.rezept]).map((e): Essen => ({ ...e, mahl: e.mahl ?? 'abend' }))
+  const essen = (z.plan?.essen ?? []).filter((e) => holeZurueck(e.rezept)).map((e): Essen => ({ ...e, mahl: e.mahl ?? 'abend' }))
   return {
-    ...z, erfunden, favoriten: z.favoriten.filter((id) => REZEPT[id]), profil: { ...z.profil, vorrat: z.profil.vorrat.filter((id) => KATALOG[id]) },
+    ...z, erfunden, favoriten: z.favoriten.filter(holeZurueck), profil: { ...z.profil, vorrat: z.profil.vorrat.filter((id) => KATALOG[id]) },
     plan: z.plan && (essen.length || !z.plan.essen.length) ? { ...z.plan, essen } : null,
   }
 }

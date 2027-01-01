@@ -5,6 +5,8 @@ import { TAGE_KURZ } from '../logik/datum'
 import { KETTE } from '../logik/ketten'
 import { mehrzahl } from '../logik/format'
 import { passende } from '../logik/planer'
+import { stufenName } from '../logik/skala.mjs'
+import { REGELN } from '../logik/teller.mjs'
 import { MAHLNAME, mahle, tageFuer } from '../logik/mahl'
 import { OHNE_ORT, allesLoeschen, useSpeicher } from '../logik/speicher'
 import type { Profil } from '../logik/typen'
@@ -30,6 +32,7 @@ export function ProfilSeite() {
       ['allergien', 'peanut', 'Allergien', namen(ALLERGENE, p.allergene) || 'Keine'],
       ['abneigungen', 'mushroom', 'Mag ich nicht', namen(ABNEIGUNGEN, p.abneigungen) || 'Nichts'],
       ['kuechen', 'pizza', 'Am liebsten', [...ARTEN.map((a) => [a[0], a[1]]), ...KUECHEN.map((k) => [k.id, k.name])].filter(([id]) => p.kuechen.includes(id)).map((x) => x[1]).join(', ') || 'Alles'],
+      ['ausgefallen', 'sparkles', 'Wie ausgefallen', stufenName(p.ausgefallen)],
       ['ziele', 'salad', 'Darauf achten', namen(ZIELE, p.ziele) || 'Nichts Besonderes'],
       ['zeit', 'hourglass', 'Kochzeit', p.zeit ? `Bis ${p.zeit} Minuten` : 'Egal'],
       ['geraete', 'pan', 'Geräte', namen(GERAETE, p.geraete)],
@@ -54,7 +57,7 @@ export function ProfilSeite() {
           <button type="button" className="zeile rot" onClick={loeschen}><Icon name="fire" groesse={30} /><span>Alles löschen</span></button>
         </div>
       </section>
-      <p className="fussnote">{REZEPTE.length} Rezepte, davon {passende(p).length} passend für dich. Deine Angaben bleiben auf diesem Gerät.</p>
+      <p className="fussnote">{REZEPTE.length.toLocaleString('de-DE')} Gerichte, davon {passende(p).length.toLocaleString('de-DE')} passend für dich. Deine Angaben bleiben auf diesem Gerät.</p>
     </Rollseite>
   )
 }
@@ -67,7 +70,7 @@ export function FrageSeite({ id }: { id: string }) {
   const sichern = () => {
     const neu = { ...entwurf, ...(!entwurf.ort && OHNE_ORT) }
     if (id === 'plz' && neu.ort && neu.plz !== profil.plz) melde('Gespeichert. Schau, ob deine Märkte noch stimmen.')
-    else if (plan && ['ziele', 'diaet', 'zeit', 'kuechen', 'geraete', 'tage', 'abneigungen', 'allergien', 'personen'].includes(id)) melde('Gespeichert', () => window.dispatchEvent(new Event('knolle-bauen')), 'Neu planen')
+    else if (plan && ['ziele', 'diaet', 'zeit', 'kuechen', 'ausgefallen', 'geraete', 'tage', 'abneigungen', 'allergien', 'personen'].includes(id)) melde('Gespeichert', () => window.dispatchEvent(new Event('knolle-bauen')), 'Neu planen')
     else melde('Gespeichert')
     setzeProfil(neu)
     if (id === 'budget' && plan) useSpeicher.setState({ plan: { ...plan, budgetProWoche: neu.zeitraum === 'monat' ? neu.budget / 4 : neu.budget } })
@@ -85,13 +88,14 @@ export function FrageSeite({ id }: { id: string }) {
   )
 }
 
+const GEBAUT = { einzeln: REZEPTE.filter((r) => !r.grund && !r.erfunden).length, gebaut: REZEPTE.filter((r) => r.grund).length, grund: new Set(REZEPTE.map((r) => r.grund)).size - 1 }
 const Verweis = ({ href, children }: { href: string; children: string }) => <a href={href} target="_blank" rel="noopener noreferrer">{children}</a>
 export function QuellenSeite() {
   return (
     <Rollseite darueber titel="Daten & Quellen" links={<RundTaste name="zurueck" text="Zurück" onClick={() => zurueck()} />}>
       <div className="quellen">
         <h2 style={{ marginTop: 4 }}>Preise</h2><p>Alle Preise sind Schätzungen für Eigenmarken, abgeglichen mit Kassenbons aus <Verweis href="https://prices.openfoodfacts.org">Open Prices</Verweis> (Open Database License, Stand Januar 2027). Sie werden nicht live aus den Märkten abgerufen. Knolle steht in keiner Verbindung zu den genannten Supermärkten; Namen und Marken gehören ihren Inhabern.</p>
-        <h2>Rezepte</h2><p>Die Rezepte hat Claude eigens für Knolle geschrieben. Jedes muss je Portion mindestens 30 g Eiweiß, 200 g Gemüse und 6 g Ballaststoffe bei höchstens 800 kcal erreichen. Nährwerte, Allergene und Packungsgrößen rechnet die App aus den Zutaten aus. Nachgekocht wurden die Gerichte noch nicht, Nährwerte sind Richtwerte.</p>
+        <h2>Rezepte</h2><p>{GEBAUT.einzeln} Gerichte hat Claude einzeln geschrieben. Die übrigen {GEBAUT.gebaut.toLocaleString('de-DE')} entstehen aus {GEBAUT.grund} Grundrezepten: Für jedes ist festgelegt, welches Gemüse, welches Eiweiß, welche Sauce und welche Beilage zusammenpassen, mit eigenen Garzeiten und Schritten. Jedes Gericht muss je Portion mindestens {REGELN.eiweiss} g Eiweiß, {REGELN.gemuese} g Gemüse und {REGELN.ballaststoffe} g Ballaststoffe bei höchstens {REGELN.kcalBis} kcal erreichen. Nährwerte, Allergene und Packungsgrößen rechnet die App aus den Zutaten aus. Nachgekocht wurden die Gerichte noch nicht, Nährwerte sind Richtwerte.</p>
         <h2>Märkte & Orte</h2><p>Standorte: <Verweis href="https://overturemaps.org">Overture Maps Foundation</Verweis> (CDLA Permissive 2.0). Postleitzahlen: <Verweis href="https://www.geonames.org">GeoNames</Verweis> (CC BY 4.0). Umrisse: Natural Earth (gemeinfrei).</p>
         <h2>Produkte</h2><p>Zuordnung der Eigenmarken: <Verweis href="https://de.openfoodfacts.org">Open Food Facts</Verweis> (Open Database License).</p>
         <h2>Symbole</h2><p>Zum Teil aus <Verweis href="https://github.com/microsoft/fluentui-emoji">Fluent Emoji</Verweis> von Microsoft (MIT-Lizenz).</p>

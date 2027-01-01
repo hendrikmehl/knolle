@@ -100,6 +100,8 @@ h1, h2, h3, strong { letter-spacing: -0.02em; text-wrap: balance; }
 .schalter { width: 52px; height: 32px; border-radius: 16px; background: #d9d5cc; padding: 3px; transition: background .2s; flex: none; } .schalter i { display: block; width: 26px; height: 26px; border-radius: 50%; background: #fff; box-shadow: 0 1px 4px #0003; transition: transform .22s cubic-bezier(.3,1.3,.5,1); }
 .schalter.an { background: var(--gruen); } .schalter.an i { transform: translateX(20px); }
 .riesig { font-size: 92px; line-height: 1.05; font-weight: 750; letter-spacing: -.05em; }
+.stufe { min-height: 104px; } .stufe h2 { font-size: 34px; letter-spacing: -.03em; margin: 6px 0 6px; } .stufe p { margin: 0 0 18px; text-wrap: balance; }
+.kasten.beispiele { list-style: none; margin: 0; padding: 4px 18px; } .beispiele li { padding: 13px 0; font-size: 16px; line-height: 1.3; } .beispiele li + li { border-top: 1px solid #0000000f; }
 .zwischen { font-size: 19px; letter-spacing: -.02em; margin: 26px 2px 12px; }
 .mahlzeiten .kasten { padding: 14px; } .mahlzeiten .kasten > div:first-child { display: flex; align-items: center; gap: 12px; } .mahlzeiten .kasten > div:first-child > span:not(.icon) { flex: 1; font-size: 17px; font-weight: 650; } .mahlzeiten small { display: block; color: var(--leise); font-weight: 400; font-size: 13.5px; } .mahlzeiten .tage { margin-top: 14px; gap: 4px; } .mahlzeiten .tage button { background: var(--grund); } .mahlzeiten .tage button.an { background: var(--gruen-zart); }
 .tage { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; margin-top: 30px; }

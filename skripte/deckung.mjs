@@ -1,6 +1,7 @@
 // node skripte/deckung.mjs  ->  wie viele Gerichte (je Familie eins) bleiben bei welcher Kombination aus Ernährung, Ziel, Zeit und Allergen?
-import { leseKatalog, leseRezepte } from './lesen.mjs'
-const { rezepte } = leseRezepte(leseKatalog())
+import { WURZEL } from './lesen.mjs'
+import { leseSammlung } from './sammlung.mjs'
+const rezepte = leseSammlung(WURZEL)
 const RANG = { alles: 0, pescetarisch: 1, vegetarisch: 2, vegan: 3 }
 const KUECHEN = { deutsch: 'deutsch', italienisch: 'italienisch', asiatisch: 'asiatisch', mexikanisch: 'mexikanisch', mediterran: 'mediterran', griechisch: 'mediterran', spanisch: 'mediterran', balkan: 'mediterran', indisch: 'indisch', orientalisch: 'orientalisch', franzoesisch: 'franzoesisch', amerikanisch: 'amerikanisch', britisch: 'amerikanisch' }
 const familien = (rs) => new Set(rs.map((r) => r.familie)).size

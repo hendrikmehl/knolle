@@ -1,5 +1,6 @@
 import { ALLERGEN_NAME, ART_NAME, KATALOG, KUECHEN, REZEPT, REZEPTE } from './daten'
 import { KETTE } from './ketten'
+import { istSalat } from './skala.mjs'
 import { portionen, summenRechner, warenkorb, type KorbOptionen } from './warenkorb'
 import { mahlVon, proWoche, tagVon } from './mahl'
 import type { Essen, Platz, Profil, Rezept, Ziel } from './typen'
@@ -40,14 +41,23 @@ const familien = (rs: Rezept[]) => new Set(rs.map((r) => r.familie)).size
 const GENUG = 12
 
 export interface Auswahl { rezepte: Rezept[]; stufe: number; /** schafft auch die lockerste Stufe nicht genug */ knapp: boolean }
+/** So weit darf ein Gericht vom Schieberegler entfernt sein. Reicht die Auswahl nicht, wird es schrittweise mehr. */
+const WEITE = [1.25, 2.25, 9]
+/** Ein Salat ist für die meisten keine richtige Mahlzeit. In den Plan kommt er nur, wenn „Bowls & Salate“ ausgewählt ist. */
+const willSalat = (p: Profil) => p.kuechen.includes('bowl')
+
 /** Alle Gerichte, die zu Angaben und Zielen passen, in der strengsten Stufe mit genug Auswahl. */
 export function auswahl(p: Profil, monat?: number, genug = Math.max(GENUG, proWoche(p) + 3)): Auswahl {
-  const gut = passende(p).filter((r) => !monat || !r.saison || r.saison.includes(monat))
-  if (!p.ziele.length) return { rezepte: gut, stufe: 0, knapp: familien(gut) < 5 }
+  const alle = passende(p).filter((r) => !monat || !r.saison || r.saison.includes(monat)), warm = willSalat(p) ? alle : alle.filter((r) => !istSalat(r))
+  const gut = familien(warm) >= 5 ? warm : alle, { arten } = vorlieben(p)
+  // Auch von den Lieblingskategorien muss genug übrig bleiben, sonst nützt die Auswahl nichts
+  const reicht = (rs: Rezept[]) => familien(rs) >= genug && (!arten.length || familien(rs.filter((r) => r.arten.some((a) => arten.includes(a)))) >= genug)
+  const nah = (rs: Rezept[]) => { for (const w of WEITE) { const x = rs.filter((r) => Math.abs(r.ausgefallen - p.ausgefallen) <= w); if (reicht(x)) return x } return rs }
+  if (!p.ziele.length) return { rezepte: nah(gut), stufe: 0, knapp: familien(gut) < 5 }
   let letzte: Rezept[] = []
   for (let stufe = 0; stufe < 3; stufe++) {
     letzte = gut.filter((r) => erfuelltZiele(r, p, stufe))
-    if (familien(letzte) >= genug) return { rezepte: letzte, stufe, knapp: false }
+    if (familien(letzte) >= genug) return { rezepte: nah(letzte), stufe, knapp: false }
   }
   return letzte.length ? { rezepte: letzte, stufe: 2, knapp: familien(letzte) < 5 } : { rezepte: gut, stufe: 3, knapp: true }
 }
@@ -70,6 +80,8 @@ export function artHinweis(p: Profil, rs: Rezept[]): string | null {
 const DISCOUNTER = ['lidl', 'aldi-sued', 'aldi-nord', 'penny', 'netto', 'norma']
 /** Zutaten, die es in den gewählten Märkten vermutlich nicht gibt */
 export const schwerZuFinden = (r: Rezept, p: Profil) =>
+  // der Baukasten nimmt nur, was es überall gibt
+  r.grund ? 0 :
   // ohne gewählten Markt gehen wir lieber davon aus, dass es einer mit kleinem Sortiment ist
   p.ketten.filter((k) => KETTE[k]).every((k) => DISCOUNTER.includes(k)) ? r.zutaten.filter((z) => KATALOG[z.id].selten).length : 0
 
@@ -86,10 +98,15 @@ export function geschmack(r: Rezept, p: Profil, favoriten: ReadonlySet<string>):
   if (p.ziele.includes('kohlenhydratarm')) s += kappe((40 - r.kohlenhydrate) / 12, -1.5, 1.5)
   if (p.ziele.includes('kalorienarm')) s += kappe((540 - r.kcal) / 80, -1.5, 1.5)
   if (p.ziele.includes('ballaststoffe')) s += kappe((r.ballaststoffe - 16) / 4, -1.5, 1.5)
+  // Der Schieberegler: eine halbe Stufe daneben ist egal, jede weitere kostet
+  s -= 2.4 * Math.max(0, Math.abs(r.ausgefallen - p.ausgefallen) - 0.5)
   s -= Math.min(2, schwerZuFinden(r, p)) * 1.1
   if (favoriten.has(r.id)) s += 1.5
   return s
 }
+
+/** feste Zahl zwischen 0 und 1 zu einem Text: mischt gleich gute Gerichte, ohne dass die Liste bei jedem Öffnen springt */
+export const los = (text: string) => { let z = 7; for (let i = 0; i < text.length; i++) z = (z * 31 + text.charCodeAt(i)) % 100_003; return z / 100_003 }
 
 /** kleiner, wiederholbarer Zufallsgenerator */
 function zufall(saat: number) {
@@ -105,8 +122,7 @@ function zufall(saat: number) {
 // ---------------------------------------------------------------- Ausgewogene Woche
 export const istRot = (r: Rezept) => r.eiweissart === 'rind' || r.eiweissart === 'schwein'
 export const istFisch = (r: Rezept) => r.eiweissart === 'fisch'
-const HUELSEN = ['kichererbse', 'kidneybohne', 'weisse-bohne', 'schwarze-bohne', 'rote-linsen', 'tellerlinsen', 'belugalinse', 'linsennudel']
-export const mitHuelsen = (r: Rezept) => r.zutaten.some((z) => HUELSEN.includes(z.id))
+export const mitHuelsen = (r: Rezept) => r.huelsen
 
 /** Was ernährt gut und wird nicht langweilig? Fisch ein- bis zweimal, rotes Fleisch selten, Gemüse, Beilage und Küche wechseln. */
 export function abwechslung(rs: Rezept[], p: Profil): number {
@@ -116,6 +132,8 @@ export function abwechslung(rs: Rezept[], p: Profil): number {
   for (let i = 0; i < rs.length; i++) for (let j = i + 1; j < rs.length; j++) {
     const a = rs[i], b = rs[j]
     if (a.familie === b.familie) s -= 500
+    // dreimal Auflauf in einer Woche ist auch mit anderem Gemüse langweilig
+    if (a.grund && a.grund === b.grund) s -= 3
     if (kuecheVon(a) === kuecheVon(b)) s -= kuecheEgal ? 0.35 : 0.7
     if (a.eiweissart === b.eiweissart) s -= 0.5
     // dreimal Brokkoli in einer Woche muss nicht sein
@@ -127,7 +145,9 @@ export function abwechslung(rs: Rezept[], p: Profil): number {
   const n = rs.length, rot = rs.filter(istRot).length, fisch = rs.filter(istFisch).length
   if (p.diaet === 'alles') s -= 1.6 * Math.max(0, rot - (n >= 10 ? 3 : n >= 6 ? 2 : 1)) ** 1.5
   if (p.diaet === 'alles' || p.diaet === 'pescetarisch') s -= 1.5 * Math.max(0, fisch - (n >= 10 ? 3 : 2)) + (n >= 4 && !fisch ? 1.5 : 0)
-  if (n >= 4 && !rs.some(mitHuelsen)) s -= 1.5
+  // Hülsenfrüchte einmal die Woche, aber nicht jeden zweiten Tag. Ohne Fleisch und Fisch dürfen es mehr sein.
+  const huelsen = rs.filter(mitHuelsen).length, genug = Math.ceil(n * { alles: 0.2, pescetarisch: 0.25, vegetarisch: 0.35, vegan: 0.6 }[p.diaet])
+  s -= n >= 4 && !huelsen ? 1 : 1.6 * Math.max(0, huelsen - genug) ** 1.3
   return s
 }
 
@@ -172,17 +192,18 @@ export function planeWoche(a: WochenAuftrag): WochenErgebnis | null {
   // je Gericht tritt nur eine Version an, diesmal die mit dem besseren Los
   const jeFamilie = new Map<string, Rezept>()
   for (const r of moeglich) { const b = jeFamilie.get(r.familie); if (!b || wert.get(r.id)! > wert.get(b.id)!) jeFamilie.set(r.familie, r) }
-  const alle = [...jeFamilie.values()]
-
+  // Was weit hinten liegt, kommt ohnehin nicht dran. Die besten paar Hundert reichen und halten die Suche schnell.
   const rechne = summenRechner(korb)
+  const beste = (rs: Rezept[], note: (r: Rezept) => number, n: number) => rs.map((r) => ({ r, n: note(r) })).sort((x, y) => y.n - x.n).slice(0, n).map((x) => x.r)
+  const alle = beste([...jeFamilie.values()], (r) => wert.get(r.id)!, 260)
   const suche = (proEuro: number, runden: number, schritte: number, gruendlich = false) => {
-    // Wenn es vor allem ums Geld geht, treten alle Versionen an, aber nur von den günstigsten Gerichten
-    const kandidaten = gruendlich ? [...moeglich].sort((x, y) => wert.get(y.id)! - rechne([y]) * proEuro * 0.5 - wert.get(x.id)! + rechne([x]) * proEuro * 0.5).slice(0, 100) : alle
+    // Wenn es vor allem ums Geld geht, treten alle Versionen an, aber nur von den günstigsten Gerichten: erst grob nach Warenwert, dann mit echten Packungen
+    const kandidaten = gruendlich ? beste(beste(moeglich, (r) => wert.get(r.id)! - r.preis * korb.portionen * proEuro * 0.5, 400), (r) => wert.get(r.id)! - rechne([r]) * proEuro * 0.5, 120) : alle
     const note = (rs: Rezept[]) => {
       const summe = rechne([...fest, ...rs])
       return rs.reduce((s, r) => s + wert.get(r.id)!, 0) + abwechslung([...fest, ...rs], profil) - (summe > budget ? 8 + (summe - budget) * 6 : 0) - summe * proEuro
     }
-    let beste: Rezept[] = [], besteNote = -Infinity
+    let sieger: Rezept[] = [], besteNote = -Infinity
     // Feinschliff: jeden Abend gegen alle Gerichte prüfen, bis kein einzelner Tausch mehr hilft
     const feinschliff = (rs: Rezept[], n: number): [Rezept[], number] => {
       for (let besser = true, durchgang = 0; besser && durchgang < 4; durchgang++) {
@@ -208,16 +229,16 @@ export function planeWoche(a: WochenAuftrag): WochenErgebnis | null {
         if (m > n) { jetzt = neu; n = m }
       }
       if (gruendlich) [jetzt, n] = feinschliff(jetzt, n)
-      if (n > besteNote) { beste = jetzt; besteNote = n }
+      if (n > besteNote) { sieger = jetzt; besteNote = n }
     }
-    return gruendlich ? beste : feinschliff(beste, besteNote)[0]
+    return gruendlich ? sieger : feinschliff(sieger, besteNote)[0]
   }
   let wahl = suche(profil.guenstig ? 0.9 : 0.05, 4, 450)
   let ergebnis = fertig(wahl.map((r) => r.id))
   // Budget zu knapp? Erst günstige Gerichte suchen, die noch zum Geschmack passen, und nur notfalls so günstig wie möglich.
-  for (const proEuro of [1.2, 12]) {
+  for (const proEuro of budget ? [1.2, 12] : [12]) {
     if (ergebnis.summe <= budget) break
-    const sparsam = proEuro < 5 ? suche(proEuro, 4, 150, true) : suche(proEuro, 10, 150, true), s = fertig(sparsam.map((r) => r.id))
+    const sparsam = proEuro < 5 ? suche(proEuro, 4, 150, true) : suche(proEuro, Math.max(3, Math.min(10, Math.round(50 / plaetze.length))), 150, true), s = fertig(sparsam.map((r) => r.id))
     if (s.summe < ergebnis.summe) { wahl = sparsam; ergebnis = s }
   }
   return { essen: verteile(wahl, plaetze).map((r, i) => ({ datum: tagVon(plaetze[i]), mahl: mahlVon(plaetze[i]), rezept: r.id })), summe: ergebnis.summe, reste: ergebnis.reste }
@@ -253,16 +274,33 @@ export function alternativen(o: { profil: Profil; kette: string; andere: string[
   const jetzt = warenkorb(o.bisher ? [...o.andere, o.bisher] : o.andere, korb).summe
   const rs = o.andere.map((id) => REZEPT[id]).filter(Boolean), vergeben = new Set(rs.map((r) => r.familie))
   const { stufe } = auswahl(o.profil, o.monat), gemieden = new Set([...o.meiden].map((id) => REZEPT[id]?.familie))
-  const basis = abwechslung(rs, o.profil), beste = new Map<string, { rezept: Rezept; mehr: number; note: number }>()
+  const basis = abwechslung(rs, o.profil), salat = willSalat(o.profil), beste = new Map<string, { rezept: Rezept; wert: number }>()
+  // Erst der Geschmack für alle, dann Abwechslung und echter Preis nur noch für die besten
   for (const rezept of passende(o.profil)) {
-    if (rezept.id === o.bisher || vergeben.has(rezept.familie)) continue
-    const mehr = Math.round((warenkorb([...o.andere, rezept.id], korb).summe - jetzt) * 100) / 100
-    const note = geschmack(rezept, o.profil, o.favoriten) + abwechslung([...rs, rezept], o.profil) - basis - mehr * (o.profil.guenstig ? 0.6 : 0.15)
-      - (gemieden.has(rezept.familie) ? 2 : 0) - (erfuelltZiele(rezept, o.profil, Math.min(2, stufe)) ? 0 : 6) - (o.monat && rezept.saison && !rezept.saison.includes(o.monat) ? 4 : 0)
+    if (rezept.id === o.bisher || vergeben.has(rezept.familie) || (!salat && istSalat(rezept))) continue
+    const wert = geschmack(rezept, o.profil, o.favoriten) + los(rezept.id) * 1.6 - (gemieden.has(rezept.familie) ? 2 : 0)
+      - (erfuelltZiele(rezept, o.profil, Math.min(2, stufe)) ? 0 : 6) - (o.monat && rezept.saison && !rezept.saison.includes(o.monat) ? 4 : 0)
     const b = beste.get(rezept.familie)
-    if (!b || note > b.note) beste.set(rezept.familie, { rezept, mehr, note })
+    if (!b || wert > b.wert) beste.set(rezept.familie, { rezept, wert })
   }
-  return [...beste.values()].sort((a, b) => b.note - a.note)
+  const liste = [...beste.values()].map(({ rezept, wert }) => ({ rezept, note: wert + abwechslung([...rs, rezept], o.profil) - basis }))
+    .sort((a, b) => b.note - a.note).slice(0, 180)
+    .map(({ rezept, note }) => {
+      const mehr = Math.round((warenkorb([...o.andere, rezept.id], korb).summe - jetzt) * 100) / 100
+      return { rezept, mehr, note: note - mehr * (o.profil.guenstig ? 0.6 : 0.15) }
+    })
+    .sort((a, b) => b.note - a.note)
+  return gemischt(liste, (x) => x.note, (x) => x.rezept)
+}
+
+/** Sortiert nach Wert, aber so, dass nicht fünfmal hintereinander dasselbe Grundrezept mit anderem Gemüse steht */
+export function gemischt<T>(liste: T[], wert: (x: T) => number, rezept: (x: T) => Rezept): T[] {
+  const oft = new Map<string, number>()
+  return [...liste].sort((a, b) => wert(b) - wert(a)).map((x) => {
+    const g = rezept(x).grund, n = g ? (oft.get(g) ?? 0) : 0
+    if (g) oft.set(g, n + 1)
+    return { x, w: wert(x) - n * 0.9 }
+  }).sort((a, b) => b.w - a.w).map(({ x }) => x)
 }
 
 /** Aus mehreren Versionen eines Gerichts die erste behalten (die Liste ist schon sortiert). */

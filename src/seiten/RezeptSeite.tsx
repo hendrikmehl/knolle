@@ -4,7 +4,7 @@ import { useClaude } from '../logik/claude'
 import { ALLERGEN_NAME, ART_NAME, KATALOG, KUECHEN, REZEPT, verwandte } from '../logik/daten'
 import { kurzDatum } from '../logik/datum'
 import { euro, menge, mehrzahl, schrittText } from '../logik/format'
-import { hindernisse, kuecheVon } from '../logik/planer'
+import { hindernisse, kuecheVon, los } from '../logik/planer'
 import { platzName, platzVon, tagVon } from '../logik/mahl'
 import { entferneEssen, hauptmarkt, loescheErfundenes, schalteFavorit, setzeEssen, setzeGekocht, speichereErfundenes, useSpeicher } from '../logik/speicher'
 import { ersetze, gehe, melde, zurueck } from '../logik/weg'
@@ -25,7 +25,7 @@ export function RezeptSeite({ id, platz }: { id: string; platz?: Platz }) {
   const vorrat = useMemo(() => new Set(profil.vorrat), [profil.vorrat]), f = n / r.portionen
   const proPortion = rezeptPreis(r, hauptmarkt(profil), vorrat), essen = plan?.essen.find((e) => platzVon(e) === platz && e.rezept === id)
   const probleme = hindernisse(r, profil), ernst = probleme.some((p) => p.startsWith('Enthält'))
-  const auch = useMemo(() => verwandte(r).filter((x) => !hindernisse(x, profil).length).slice(0, 4), [r, profil])
+  const auch = useMemo(() => verwandte(r).filter((x) => !hindernisse(x, profil).length).sort((a, b) => los(a.id + r.id) - los(b.id + r.id)).slice(0, 4), [r, profil])
   const abwandeln = claude ? [{ text: 'Von Claude abwandeln lassen', icon: 'sparkles', wechsel: true, tu: () => ersetze({ art: 'erfinden', vorlage: id, platz }) }] : []
   const loeschen = r.erfunden ? [{ text: 'Rezept löschen', icon: 'hourglass', rot: true, tief: 2, tu: () => { const alt = useSpeicher.getState().plan; loescheErfundenes(id); melde('Rezept gelöscht', () => { speichereErfundenes(r); useSpeicher.setState({ plan: alt }) }) } }] : []
   const menue = () => gehe({

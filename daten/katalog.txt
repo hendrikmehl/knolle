@@ -222,3 +222,16 @@ sumach|Sumach|gewuerze|sumach|g|290|40:2.29:40-g-Dose|tl=2.5,el=7|voll|
 koriandersaat|Koriander, gemahlen|gewuerze|braun|g|330|25:0.99:25-g-Dose|tl=2||
 ras-el-hanout|Ras el Hanout|gewuerze|garam|g|320|35:1.79:35-g-Dose|tl=2.5,el=7||
 edamame|Edamame, geschält, tiefgekühlt|tk|pea|g|125|300:3.69:300-g-Beutel||a=soja;d=huelsenfruechte;voll|
+# ganz normale Alltagsprodukte (Preise: Open Prices, Kassenbons 2025/2026; Linsen in der Dose geschätzt)
+bandnudel|Bandnudeln|trocken|pasta|g|355|500:0.99:500-g-Packung||a=gluten|
+gnocchi|Gnocchi, frisch|kuehl|dumpling|g|160|500:1.49:500-g-Packung||a=gluten|
+schupfnudel|Schupfnudeln, frisch|kuehl|dumpling|g|160|500:1.69:500-g-Packung||a=gluten,ei;tier|
+tortellini|Tortelloni mit Ricotta und Spinat|kuehl|dumpling|g|250|250:0.99:250-g-Packung;400:1.49:400-g-Packung||a=gluten,ei,milch;d=spinat;tier|
+maultasche|Gemüsemaultaschen|kuehl|dumpling|g|195|360:1.49:360-g-Packung||a=gluten,ei,sellerie;tier|
+kochschinken|Kochschinken|fleisch|bacon|g|105|200:1.39:200-g-Packung||d=schwein;fleisch|
+speck|Schinkenwürfel, mager|fleisch|bacon|g|150|150:1.79:150-g-Packung||d=schwein;fleisch|
+linsen-dose|Linsen, gekocht|konserven|dose_hell|g|92|265:0.69:Dose, 400 g||d=huelsenfruechte|
+fischstaebchen|Fischstäbchen|tk|fish|stk|60|15:2.49:15 Stück, 450 g||a=fisch,gluten;d=fisch;fisch|
+knoedel|Kartoffelklöße, halb und halb|kuehl|dumpling|g|115|500:1.29:500-g-Packung|||
+burgerbroetchen|Burgerbrötchen|brot|burgerbun|stk|135|6:0.99:6 Stück, 300 g||a=gluten,sesam|
+quicheteig|Quiche- und Tarteteig|kuehl|pie|g|420|300:1.29:300-g-Packung||a=gluten|

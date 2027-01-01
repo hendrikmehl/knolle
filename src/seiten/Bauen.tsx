@@ -64,7 +64,7 @@ export function Bauen({ fertig, budgetAendern, abbrechen }: { fertig: () => void
     })}</div>
   } else if (phase === 1) {
     const id = proben[schaut(proben.length)]
-    titel = 'Was schmeckt euch?'; unter = <><RollZahl schnell wert={String(Math.min(REZEPTE.length, Math.round(((takt + 1) / 9) * REZEPTE.length)))} /> Rezepte geprüft</>
+    titel = 'Was schmeckt euch?'; unter = <><RollZahl schnell wert={Math.min(REZEPTE.length, Math.round(((takt + 1) / 9) * REZEPTE.length)).toLocaleString('de-DE')} /> Gerichte geprüft</>
     innen = <div key={id} className="fotokreis"><RezeptTeller r={REZEPT[id]} /></div>
   } else if (phase === 2 && zahlen) {
     const p = zahlen.posten[schaut(Math.min(zahlen.posten.length, 5))]

@@ -8,14 +8,16 @@ import { auftrag, pruefeErfundenes } from './erfinden'
 import { KETTE, OHNE_MARKT, markeIn } from './ketten'
 import { kochplaetze, mahlText, mahlVon, nochOffen, platz, platzVon } from './mahl'
 import { alternativen, artHinweis, auswahl, erfuelltZiele, hindernisse, istRot, kuecheVon, mitHuelsen, passende, planeWoche } from './planer'
-import { EINFACH, istEinfach, pruefeArten, pruefeTeller, REGELN } from './teller.mjs'
+import { ausId } from './sammlung'
+import { istSalat } from './skala.mjs'
+import { berechne, EINFACH, istEinfach, pruefeArten, pruefeTeller, REGELN } from './teller.mjs'
 import type { Profil } from './typen'
 import { besterKauf, portionen, rezeptPreis, summenRechner, warenkorb } from './warenkorb'
 
 const BASIS = Object.values(KATALOG).filter((p) => p.vorrat === 'basis').map((p) => p.id)
 const profil = (x: Partial<Profil> = {}): Profil => ({
   plz: '10115', ort: 'Berlin', lat: 52.53, lon: 13.38, ketten: ['lidl'], erwachsene: 2, kinder: 0, kindgerecht: false, tage: [0, 1, 2, 3, 4], mittag: [],
-  diaet: 'alles', ziele: [], allergene: [], abneigungen: [], zeit: 0, geraete: ['herd', 'ofen', 'mixer'], kuechen: [], vorrat: BASIS,
+  diaet: 'alles', ziele: [], allergene: [], abneigungen: [], zeit: 0, geraete: ['herd', 'ofen', 'mixer'], kuechen: [], ausgefallen: 3, vorrat: BASIS,
   budget: 60, zeitraum: 'woche', guenstig: false, ...x,
 })
 const tage = kochtage('2027-01-04', [0, 1, 2, 3, 4])
@@ -66,10 +68,10 @@ describe('Einkauf', () => {
     expect(portionen({ erwachsene: 2, kinder: 4 })).toBe(5)
     expect(portionen({ erwachsene: 1, kinder: 0 })).toBe(1)
   })
-  it('jedes Rezept kostet beim Discounter zwischen 1 € und 6 € pro Portion', () => {
+  it('jedes Rezept kostet beim Discounter zwischen 70 Cent und 6 € pro Portion', () => {
     for (const r of REZEPTE) {
       const p = rezeptPreis(r, 'lidl', new Set(BASIS))
-      expect(p, r.id).toBeGreaterThan(1)
+      expect(p, r.id).toBeGreaterThan(0.7)
       expect(p, r.id).toBeLessThan(6)
     }
   })
@@ -229,9 +231,73 @@ describe('Rezepte', () => {
   })
 })
 
+describe('Zehntausend Gerichte', () => {
+  const gebaut = REZEPTE.filter((r) => r.grund)
+  it('sind genau 10.000, jedes mit eigener id und eigenem Titel', () => {
+    expect(REZEPTE).toHaveLength(10000)
+    expect(new Set(REZEPTE.map((r) => r.id)).size).toBe(10000)
+    expect(new Set(REZEPTE.map((r) => r.titel)).size).toBe(10000)
+  })
+  it('im Index steht dasselbe, was Zutaten und Schritte ergeben', () => {
+    for (const r of gebaut) {
+      const w = berechne({ portionen: 4, zutaten: r.zutaten }, KATALOG)
+      expect([r.kcal, r.eiweiss, r.diaet, r.allergene, r.abneigungen, r.teller, r.huelsen], r.id).toEqual([w.kcal, w.eiweiss, w.diaet, w.allergene, w.abneigungen, w.teller, w.huelsen])
+      expect(r.schritte.length, r.id).toBeGreaterThanOrEqual(3)
+      for (const t of [r.titel, r.info, ...r.schritte, r.anrichten, r.wissen, r.tipp, r.reste]) expect(t, r.id).not.toMatch(/undefined|null|NaN| {2}|^\s*$|\[object/)
+      expect(r.titel.length, r.id).toBeLessThanOrEqual(65)
+    }
+  })
+  it('lassen sich allein aus der id wiederherstellen, auch wenn sie nicht mehr zur Sammlung gehören', () => {
+    for (const r of gebaut.filter((_, i) => i % 97 === 0)) {
+      const x = ausId(r.id, KATALOG)!
+      expect([x.titel, x.kcal, x.allergene, x.arten, x.familie, x.ausgefallen], r.id).toEqual([r.titel, r.kcal, r.allergene, r.arten, r.familie, r.ausgefallen])
+    }
+    for (const id of ['', 'gibt-es-nicht', 'nudeltomate', 'nudeltomate_einhorn_moehre', '__proto__', 'constructor_x']) expect(ausId(id, KATALOG), id).toBeUndefined()
+  })
+  it('verteilen sich um die Mitte', () => {
+    const je = [1, 2, 3, 4, 5].map((s) => REZEPTE.filter((r) => Math.round(r.ausgefallen) === s).length)
+    expect(je[2]).toBe(Math.max(...je))
+    expect(je.reduce((s, n) => s + n, 0)).toBe(10000)
+    for (const r of REZEPTE) { expect(r.ausgefallen, r.id).toBeGreaterThanOrEqual(1); expect(r.ausgefallen, r.id).toBeLessThanOrEqual(5) }
+    const stufe = (t: RegExp) => { const x = REZEPTE.filter((r) => t.test(r.titel)); return x.reduce((s, r) => s + r.ausgefallen, 0) / x.length }
+    expect(stufe(/^(Nudeln|Spaghetti|Penne) mit Tomatensauce/)).toBeLessThan(2.2)
+    expect(stufe(/Linsennudel/)).toBeGreaterThan(4)
+    expect(stufe(/Hüttenkäse/)).toBeGreaterThan(3.8)
+  })
+})
+
+describe('Schieberegler', () => {
+  const plan = (p: Profil) => [1, 2, 3, 4, 5].flatMap((saat) => planeWoche({ profil: p, kette: 'lidl', plaetze: abends(0, 1, 2, 3, 4, 5, 6), budget: p.budget, saat })!.essen.map((e) => REZEPT[e.rezept]))
+  const mittel = (rs: { ausgefallen: number }[]) => rs.reduce((s, r) => s + r.ausgefallen, 0) / rs.length
+  it('verschiebt den Plan spürbar', () => {
+    for (const diaet of ['alles', 'pescetarisch', 'vegetarisch'] as const) {
+      const [a, b, c] = [1, 3, 5].map((ausgefallen) => mittel(plan(profil({ ausgefallen, diaet, budget: 120 }))))
+      expect(a, diaet).toBeLessThan(2.2)
+      expect(b, diaet).toBeGreaterThan(2.4)
+      expect(b, diaet).toBeLessThan(3.6)
+      expect(c, diaet).toBeGreaterThan(3.9)
+    }
+  })
+  it('in der Mitte gibt es normale Gerichte: kaum Linsennudeln oder Hüttenkäse, keine Salate, nicht ständig Bohnen', () => {
+    const wie = { diaet: 'pescetarisch', abneigungen: ['tofu'], zeit: 30, budget: 80, kuechen: ['einfach', 'hausmannskost', 'deutsch', 'italienisch', 'mediterran', 'indisch', 'orientalisch', 'franzoesisch'] } as Partial<Profil>
+    const rs = plan(profil(wie)), anteil = (id: string) => rs.filter((r) => r.zutaten.some((z) => z.id === id)).length / rs.length
+    expect(passende(profil(wie)).length).toBeGreaterThan(1500)
+    expect(anteil('linsennudel')).toBeLessThanOrEqual(0.06)
+    expect(anteil('huettenkaese')).toBeLessThanOrEqual(0.06)
+    expect(rs.filter(istSalat)).toEqual([])
+    expect(rs.filter((r) => r.huelsen).length / rs.length).toBeLessThan(0.4)
+  })
+  it('Salat kommt nur in den Plan, wenn man ihn ausdrücklich mag', () => {
+    for (const diaet of ['alles', 'vegetarisch', 'vegan'] as const) for (const ausgefallen of [1, 3, 5]) expect(plan(profil({ diaet, ausgefallen })).filter(istSalat).map((r) => r.id)).toEqual([])
+    expect(plan(profil({ kuechen: ['bowl'] })).filter(istSalat).length).toBeGreaterThan(25)
+    const e = woche(profil())!.essen.map((x) => x.rezept)
+    expect(alternativen({ profil: profil(), kette: 'lidl', andere: e.slice(1), bisher: e[0], favoriten: new Set(), meiden: new Set() }).some((a) => istSalat(a.rezept))).toBe(false)
+  })
+})
+
 describe('Gericht erfinden', () => {
   // So antwortet Claude: dieselbe Form wie das Beispiel im Auftrag
-  const antwort = (id: string) => { const r = structuredClone(REZEPT[id]); return { titel: r.titel, info: r.info, kueche: r.kueche, zeit: r.zeit, aktiv: r.aktiv, scharf: !!r.scharf, kinder: r.kinder, geraete: r.geraete, zutaten: r.zutaten as unknown[], schritte: r.schritte, anrichten: r.anrichten, wissen: r.wissen, tipp: r.tipp, reste: r.reste } }
+  const antwort = (id: string) => { const r = REZEPT[id]; return { titel: r.titel, info: r.info, kueche: r.kueche, zeit: r.zeit, aktiv: r.aktiv, scharf: !!r.scharf, kinder: r.kinder, geraete: r.geraete, zutaten: r.zutaten as unknown[], schritte: r.schritte, anrichten: r.anrichten, wissen: r.wissen, tipp: r.tipp, reste: r.reste } }
   it('rechnet Nährwerte und Allergene selbst und übernimmt ein gutes Rezept', () => {
     const { rezept, fehler } = pruefeErfundenes(antwort('miso-tofu-spitzkohl'), profil())
     expect(fehler).toEqual([])
@@ -252,8 +318,8 @@ describe('Gericht erfinden', () => {
   })
   it('jedes Rezept der Sammlung würde die Prüfung bestehen', () => {
     const schlecht = REZEPTE.map((r) => [r.id, pruefeErfundenes(antwort(r.id), profil()).fehler] as const).filter(([, f]) => f.length)
-    expect(schlecht).toEqual([])
-  })
+    expect(schlecht.slice(0, 5)).toEqual([])
+  }, 30_000)
   it('schickt nur erlaubte Zutaten und bleibt klein genug', () => {
     const text = auftrag('etwas Cremiges', profil({ diaet: 'vegan', allergene: ['gluten'] }), 1)
     expect(text).toContain('etwas Cremiges')

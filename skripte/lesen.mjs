@@ -2,7 +2,9 @@
 import { readFileSync, readdirSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { berechne, inBasis, istEinfach, pruefeArten, pruefeTeller } from '../src/logik/teller.mjs'
+import { AIRFRYER, berechne, inBasis, istEinfach, pruefeArten, pruefeTeller } from '../src/logik/teller.mjs'
+import { ausgefallen } from '../src/logik/skala.mjs'
+import { jeSchritt, worte, wuerze } from '../src/logik/worte.mjs'
 
 export const WURZEL = join(dirname(fileURLToPath(import.meta.url)), '..')
 const ALLERGENE = ['milch', 'ei', 'gluten', 'erdnuss', 'nuesse', 'soja', 'sesam', 'fisch', 'krebstiere', 'sellerie', 'senf']
@@ -149,59 +151,14 @@ export function leseRezepte(katalog, dateien) {
   for (const { titel, kopf, zutaten, schritte, grund } of roh) {
     const melde = (t) => fehler.push(`${kopf.id ?? titel}: ${t}`)
     for (const k of ['id', 'info', 'zeit', 'kueche', 'geraete', 'anrichten', 'wissen', 'tipp', 'reste']) if (!kopf[k]) melde(`Angabe "${k}" fehlt`)
-    const txt = schritte.join(' ').toLowerCase()
-    // Salz und Pfeffer gehören überall dazu und stehen deshalb nicht in jedem Rezept
-    for (const [id, menge] of [['salz', 2], ['pfeffer', 0.5]]) if (!zutaten.some((z) => z.id === id) && (txt.includes(id) || (id === 'salz' && /salz|würz/.test(txt)))) zutaten.push({ id, menge, einheit: 'tl', teil: 'Zum Würzen' })
+    wuerze(zutaten, schritte)
     const r = {
       id: kopf.id, titel, info: kopf.info, zeit: Number(kopf.zeit), aktiv: Number(kopf.aktiv ?? kopf.zeit), kueche: kopf.kueche,
       ...(kopf.scharf === 'ja' && { scharf: true }), kinder: kopf.kinder === 'ja', geraete: (kopf.geraete ?? '').split(',').map((s) => s.trim()).filter((s) => s && s !== 'keine'),
       anrichten: kopf.anrichten, wissen: kopf.wissen, tipp: kopf.tipp, reste: kopf.reste, ...(kopf.airfryer && { airfryer: kopf.airfryer }),
       portionen: 4, zutaten, schritte, familie: grund ?? kopf.id,
     }
-    if (!KUECHEN.includes(r.kueche)) melde(`unbekannte Küche ${r.kueche}`)
-    for (const g of r.geraete) if (!GERAETE.includes(g)) melde(`unbekanntes Gerät ${g}`)
-    if (r.schritte.length < 3) melde('weniger als 3 Schritte')
-    if (r.titel.length > 60) melde(`Titel zu lang (${r.titel.length})`)
-    const fremd = r.titel.match(FACHWORT)
-    if (fremd) melde(`Titel enthält „${fremd[0]}“. Im Titel stehen Alltagswörter, der Originalname kommt in die info.`)
-    if (r.scharf && !/scharf/i.test(`${r.titel} ${r.info}`)) melde('ist scharf, sagt es aber weder im Titel noch in der info')
-    if (r.scharf && r.kinder) melde('scharf und kindgerecht passt nicht zusammen')
-    for (const z of r.zutaten) if (KLARTEXT[z.teil]) z.teil = KLARTEXT[z.teil]
-    let gut = true
-    for (const z of r.zutaten) {
-      const k = katalog[z.id], b = k && inBasis(k, z.menge, z.einheit)
-      if (b == null) { melde(k ? `Einheit ${z.einheit} ist für ${z.id} nicht umrechenbar` : `Zutat ${z.id} fehlt im Katalog`); gut = false } else z.basis = Math.round(b * 1000) / 1000
-    }
-    if (!gut) continue
-    const doppelt = r.zutaten.map((z) => `${z.id}|${z.teil ?? ''}`)
-    if (new Set(doppelt).size !== doppelt.length) melde('Zutat in derselben Gruppe doppelt')
-    Object.assign(r, berechne(r, katalog))
-    const arten = (kopf.art ?? '').split(',').map((s) => s.trim()).filter((s) => s && s !== 'keine')
-    for (const a of arten) if (!ARTEN.includes(a)) melde(`unbekannte Art ${a}`)
-    r.arten = [...(istEinfach(r, katalog) ? ['einfach'] : []), ...arten]
-    for (const v of pruefeArten(r)) melde(v)
-    const monate = r.zutaten.map((z) => katalog[z.id].saison).filter(Boolean)
-    if (monate.length) r.saison = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].filter((m) => monate.every((x) => x.includes(m)))
-    for (const v of pruefeTeller(r)) melde(v)
-    // Kommt jede Zutat in den Schritten vor?
-    const gewuerzt = /gewürz|saucenzutaten/.test(txt)
-    for (const z of r.zutaten) if (!(gewuerzt && katalog[z.id].abteilung === 'gewuerze') && !(txt.includes('gemüse') && katalog[z.id].abteilung === 'obst') && !worte(z.id, katalog[z.id].name).some((w) => `${txt} ${r.anrichten}`.toLowerCase().includes(w))) hinweise.push(`${r.id}: "${z.id}" wird in keinem Schritt erwähnt`)
-    // Nutzen die Schritte den Ofen oder Pürierstab, muss das Gerät angegeben sein
-    if (/\bofen\b|backblech|überback/i.test(txt) && !r.geraete.includes('ofen')) melde('Ofen im Text, aber nicht bei den Geräten')
-    if (!/\bofen\b|backblech|blech/i.test(txt) && r.geraete.includes('ofen')) melde('Ofen angegeben, kommt aber nicht vor')
-    if (!r.geraete.includes('herd') && !r.geraete.includes('ofen') && /pfanne|\btopf\b|braten|köcheln|dünsten|\bgaren\b|herd/i.test(txt)) melde('braucht einen Herd, der bei den Geräten fehlt')
-    if (/pürier|mixen|mixer|pürierstab/.test(txt) !== r.geraete.includes('mixer')) melde('Mixer: Text und Geräte passen nicht zusammen')
-    // Mengen in Worten lassen sich nicht auf andere Portionen umrechnen
-    for (const s of r.schritte) { const m = s.match(/\b(zwei|drei|vier|sechs|acht|zehn|zwölf) (?!Hälften|Drittel|Minuten|Portionen|Runden|Seiten|Fingern|Pfannen|Gabeln|Stunden|Bleche|Schüsseln|Lagen|Scheiben)(flache |große |kleine |dünne )?[A-ZÄÖÜ]\w+/); if (m && !/pro Person|je /.test(s)) hinweise.push(`${r.id}: feste Anzahl „${m[0]}"`) }
-    // Was lose auf dem Blech gart, geht auch in der Heißluftfritteuse. Formen, Päckchen und Schmortöpfe nicht.
-    const garen = r.schritte.join(' ')
-    if (r.geraete.includes('ofen') && /blech/i.test(garen) && !/form|bräter|deckel|päckchen|folie|lasagne/i.test(garen))
-      r.airfryer = 'Was hier aufs Blech kommt, gelingt auch darin: 20 °C weniger einstellen, etwa ein Viertel kürzer garen und einmal schütteln. Lieber in zwei Runden als den Korb überfüllen.'
-    // welche Zutaten braucht man in welchem Schritt? (für den Kochmodus; Salz und Pfeffer nicht)
-    r.je = r.schritte.map((s) => { const t = s.toLowerCase(); return r.zutaten.flatMap((z, i) => (!['salz', 'pfeffer'].includes(z.id) && worte(z.id, katalog[z.id].name).some((w) => new RegExp(`(^|[^a-zäöüß])${w}`).test(t)) ? [i] : [])) })
-    const minuten = [...txt.matchAll(/(\d+) minuten/g)].map((m) => Number(m[1]))
-    if (Math.max(0, ...minuten) > r.zeit) melde(`ein Schritt dauert länger als die Gesamtzeit ${r.zeit}`)
-    rezepte.push(r)
+    if (pruefeRezept(r, (kopf.art ?? '').split(',').map((s) => s.trim()).filter((s) => s && s !== 'keine'), katalog, melde, hinweise)) rezepte.push(r)
   }
   const ids = rezepte.map((r) => r.id)
   ids.forEach((id, i) => ids.indexOf(id) !== i && fehler.push(`${id}: id doppelt`))
@@ -210,30 +167,51 @@ export function leseRezepte(katalog, dateien) {
   return { rezepte, fehler, hinweise }
 }
 
-// Wörter, mit denen eine Zutat in den Schritten gemeint sein kann
-const WOERTER = {
-  salz: ['salz'], olivenoel: ['öl'], rapsoel: ['öl', 'bratfett'], bruehe: ['brühe'], hartkaese: ['hartkäse', 'käse'], reibekaese: ['käse'],
-  feta: ['feta'], halloumi: ['halloumi'], 'tomaten-dose': ['tomaten'], passata: ['passierte', 'passata'], vollkorntoast: ['brot', 'toast'], kartoffel: ['kartoffel'], 'kartoffel-mehlig': ['kartoffel'],
-  'hack-gemischt': ['hack'], 'hack-rind': ['hack'], haehnchenbrust: ['hähnchen', 'fleisch', 'schnitzel', 'filet'], haehnchenschenkel: ['hähnchen', 'schenkel'], pute: ['pute', 'fleisch', 'schnitzel'],
-  gulasch: ['fleisch'], nuernberger: ['würstchen'], wiener: ['wiener', 'würstchen'], bratwurst: ['würste'], gyros: ['gyros'], speck: ['schinken'], kochschinken: ['schinken'],
-  seelachs: ['fisch', 'seelachs'], lachs: ['lachs'], garnele: ['garnelen'], paprikapulver: ['paprikapulver'], paprika: ['paprika'], wrap: ['tortilla', 'wrap', 'fladen'], toastbrot: ['toast', 'brot', 'scheiben'],
-  mischbrot: ['brot'], burgerbroetchen: ['brötchen'], tortillachips: ['chips'], mienudel: ['mie-nudeln', 'nudeln'], reisnudel: ['reisnudeln'], bandnudel: ['nudeln'],
-  basmati: ['reis', 'basmati'], risottoreis: ['reis'], lasagneplatte: ['lasagneplatten'], 'rote-linsen': ['linsen'], tellerlinsen: ['linsen'], kidneybohne: ['bohnen'], 'schwarze-bohne': ['bohnen'],
-  'weisse-bohne': ['bohnen'], 'baked-beans': ['bohnen'], 'bohnen-tk': ['bohnen'], 'spinat-tk': ['spinat'], 'erbsen-tk': ['erbsen'], champignon: ['champignon', 'pilze'],
-  zwiebel: ['zwiebel'], 'zwiebel-rot': ['zwiebel'], fruehlingszwiebel: ['frühlingszwiebel'], moehre: ['möhre', 'gemüse'], kirschtomate: ['tomaten'], petersilie: ['petersilie', 'kräuter'], minze: ['minz', 'kräuter'], dill: ['dill', 'kräuter'], schnittlauch: ['schnittlauch', 'kräuter'], koriander: ['koriander', 'kräuter'], tomate: ['tomate'],
-  eisbergsalat: ['salat'], romana: ['salat'], salatmix: ['salat'], staudensellerie: ['sellerie'], kuerbis: ['kürbis'], wirsing: ['wirsing'], blaubeere: ['heidelbeeren'], ei: ['eier', 'ei ', 'ei,', 'eigelb', 'ei.'],
-  haehnchen: ['hähnchen'], sojasauce: ['sojasauce'], chilisauce: ['chilisauce'], mayo: ['mayonnaise'], essig: ['essig'], balsamico: ['balsamico'], staerke: ['stärke'], frischkaese: ['frischkäse'],
-  'creme-fraiche': ['crème'], gouda: ['gouda'], cheddar: ['cheddar'], olive: ['oliven'], kaper: ['kapern'], sprossen: ['sprossen'], erdnuss: ['erdnüsse'], roestzwiebel: ['röstzwiebel'], milch: ['milch'],
-  quicheteig: ['teig'], pizzateig: ['teig'], pesto: ['pesto'], muskat: ['muskat'], chili: ['chili'], kreuzkuemmel: ['kreuzkümmel'], limette: ['limette'], zitrone: ['zitrone'],
-  huettenkaese: ['hüttenkäse', 'körnig', 'frischkäse'], quark: ['quark'], haferflocken: ['haferflocken', 'flocken'], gefluegelhack: ['hack', 'putenhack', 'bällchen'], rinderhueft: ['steak', 'rind', 'fleisch'], schweinefilet: ['filet', 'fleisch', 'medaillon'], serrano: ['schinken'],
-  kabeljau: ['kabeljau', 'fisch'], raeucherlachs: ['lachs'], raeucherforelle: ['forelle'], skyr: ['skyr'], ziegenkaese: ['ziegenkäse'], raeuchertofu: ['tofu'], sojajoghurt: ['joghurt'], hafersahne: ['hafer'],
-  belugalinse: ['linsen'], linsennudel: ['nudeln'], vollkornspaghetti: ['spaghetti', 'nudeln'], vollkornpenne: ['penne', 'nudeln'], naturreis: ['reis'], graupen: ['graupen'], soba: ['soba', 'nudeln'], sojagranulat: ['granulat'],
-  mandel: ['mandel'], walnuss: ['walnüsse', 'walnuss'], haselnuss: ['haselnüsse', 'haselnuss'], kuerbiskern: ['kürbiskern'], sonnenblumenkern: ['sonnenblumenkern'], artischocke: ['artischocken'], roestpaprika: ['paprika'], dijon: ['senf'],
-  reisessig: ['essig'], raeucherpaprika: ['räucherpaprika', 'paprikapulver'], koriandersaat: ['koriander', 'gewürz'], 'ras-el-hanout': ['ras el hanout'], 'rote-bete': ['bete'], 'pak-choi': ['pak choi', 'pak-choi'], babyspinat: ['spinat'],
-  knollensellerie: ['sellerie'], 'spargel-gruen': ['spargel'], kraeuterseitling: ['pilze', 'seitling'], schalotte: ['schalotte'], orange: ['orange'], granatapfel: ['granatapfel'], trauben: ['trauben'], joghurt: ['joghurt'], sahne: ['sahne'],
-  suesskartoffel: ['süßkartoffel'], getr: ['tomaten'], 'getr-tomaten': ['tomaten'], tomatenmark: ['tomatenmark'], chiliflocken: ['chiliflocken', 'chili'], 'zwiebel-rot': ['zwiebel'], ingwer: ['ingwer'], hackrind: ['hack'], fenchel: ['fenchel'],
-  lorbeer: ['lorbeer'], schnitzel: ['schnitzel'], maultasche: ['maultaschen'], thunfisch: ['thunfisch'], spaghetti: ['spaghetti', 'nudeln'], penne: ['penne', 'nudeln'], fusilli: ['fusilli', 'nudeln'],
-  farfalle: ['nudeln', 'farfalle'], rigatoni: ['rigatoni'], gewuerzgurke: ['gurke'], jalapeno: ['jalapeño'], basilikum: ['basilikum', 'kräuter'], gurke: ['gurke'], cashew: ['cashew'], 'garam-masala': ['garam masala'],
-  honig: ['honig'], kokosmilch: ['kokosmilch'], sesamoel: ['sesamöl'], tofu: ['tofu'], curry: ['curry'], saure: ['saure'], 'saure-sahne': ['saure sahne', 'saurer sahne'], pfeffer: ['pfeffer'],
+/** Prüft ein Gericht und ergänzt alles, was sich ausrechnen lässt. Gilt für geschriebene Rezepte und für den Baukasten. */
+export function pruefeRezept(r, arten, katalog, melde, hinweise) {
+  const txt = r.schritte.join(' ').toLowerCase()
+  if (!KUECHEN.includes(r.kueche)) melde(`unbekannte Küche ${r.kueche}`)
+  for (const g of r.geraete) if (!GERAETE.includes(g)) melde(`unbekanntes Gerät ${g}`)
+  if (r.schritte.length < 3) melde('weniger als 3 Schritte')
+  if (r.titel.length > 60) melde(`Titel zu lang (${r.titel.length})`)
+  const fremd = r.titel.match(FACHWORT)
+  if (fremd) melde(`Titel enthält „${fremd[0]}“. Im Titel stehen Alltagswörter, der Originalname kommt in die info.`)
+  if (r.scharf && !/scharf/i.test(`${r.titel} ${r.info}`)) melde('ist scharf, sagt es aber weder im Titel noch in der info')
+  if (r.scharf && r.kinder) melde('scharf und kindgerecht passt nicht zusammen')
+  for (const z of r.zutaten) if (KLARTEXT[z.teil]) z.teil = KLARTEXT[z.teil]
+  let gut = true
+  for (const z of r.zutaten) {
+    const k = katalog[z.id], b = k && inBasis(k, z.menge, z.einheit)
+    if (b == null) { melde(k ? `Einheit ${z.einheit} ist für ${z.id} nicht umrechenbar` : `Zutat ${z.id} fehlt im Katalog`); gut = false } else z.basis = Math.round(b * 1000) / 1000
+  }
+  if (!gut) return false
+  const doppelt = r.zutaten.map((z) => `${z.id}|${z.teil ?? ''}`)
+  if (new Set(doppelt).size !== doppelt.length) melde('Zutat in derselben Gruppe doppelt')
+  Object.assign(r, berechne(r, katalog))
+  for (const a of arten) if (!ARTEN.includes(a)) melde(`unbekannte Art ${a}`)
+  r.arten = [...(istEinfach(r, katalog) ? ['einfach'] : []), ...arten]
+  r.ausgefallen ??= ausgefallen(r, katalog)
+  for (const v of pruefeArten(r)) melde(v)
+  const monate = r.zutaten.map((z) => katalog[z.id].saison).filter(Boolean)
+  if (monate.length) r.saison = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].filter((m) => monate.every((x) => x.includes(m)))
+  for (const v of pruefeTeller(r)) melde(v)
+  // Kommt jede Zutat in den Schritten vor?
+  const gewuerzt = /gewürz|saucenzutaten/.test(txt)
+  for (const z of r.zutaten) if (!(gewuerzt && katalog[z.id].abteilung === 'gewuerze') && !(txt.includes('gemüse') && katalog[z.id].abteilung === 'obst') && !worte(z.id, katalog[z.id].name).some((w) => `${txt} ${r.anrichten}`.toLowerCase().includes(w))) hinweise.push(`${r.id}: "${z.id}" wird in keinem Schritt erwähnt`)
+  // Nutzen die Schritte den Ofen oder Pürierstab, muss das Gerät angegeben sein
+  if (/\bofen\b|backblech|überback/i.test(txt) && !r.geraete.includes('ofen')) melde('Ofen im Text, aber nicht bei den Geräten')
+  if (!/\bofen\b|backblech|blech/i.test(txt) && r.geraete.includes('ofen')) melde('Ofen angegeben, kommt aber nicht vor')
+  if (!r.geraete.includes('herd') && !r.geraete.includes('ofen') && /pfanne|\btopf\b|braten|köcheln|dünsten|\bgaren\b|herd/i.test(txt)) melde('braucht einen Herd, der bei den Geräten fehlt')
+  if (/pürier|mixen|mixer|pürierstab/.test(txt) !== r.geraete.includes('mixer')) melde('Mixer: Text und Geräte passen nicht zusammen')
+  // Mengen in Worten lassen sich nicht auf andere Portionen umrechnen
+  for (const s of r.schritte) { const m = s.match(/\b(zwei|drei|vier|sechs|acht|zehn|zwölf) (?!Hälften|Drittel|Minuten|Portionen|Runden|Seiten|Fingern|Pfannen|Gabeln|Stunden|Bleche|Schüsseln|Lagen|Scheiben)(flache |große |kleine |dünne )?[A-ZÄÖÜ]\w+/); if (m && !/pro Person|je /.test(s)) hinweise.push(`${r.id}: feste Anzahl „${m[0]}"`) }
+  // Was lose auf dem Blech gart, geht auch in der Heißluftfritteuse. Formen, Päckchen und Schmortöpfe nicht.
+  const garen = r.schritte.join(' ')
+  if (r.geraete.includes('ofen') && /blech/i.test(garen) && !/form|bräter|deckel|päckchen|folie|lasagne/i.test(garen))
+    r.airfryer = AIRFRYER
+  // welche Zutaten braucht man in welchem Schritt? (für den Kochmodus; Salz und Pfeffer nicht)
+  r.je = jeSchritt(r, katalog)
+  const minuten = [...txt.matchAll(/(\d+) minuten/g)].map((m) => Number(m[1]))
+  if (Math.max(0, ...minuten) > r.zeit) melde(`ein Schritt dauert länger als die Gesamtzeit ${r.zeit}`)
+  return true
 }
-const worte = (id, name) => WOERTER[id] ?? [id.split('-')[0], name.toLowerCase().split(/[ ,]/)[0].replace(/(n|en|s)$/, '')]

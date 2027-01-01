@@ -6,6 +6,6 @@ export default defineConfig({
   base: './',
   plugins: [react()],
   // Lizenztexte der mitgelieferten Bibliotheken gehören zur ausgelieferten Seite
-  build: { target: 'es2022', license: { fileName: 'lizenzen.txt' }, chunkSizeWarningLimit: 900 },
-  test: { include: ['src/**/*.test.ts'] },
+  build: { target: 'es2022', license: { fileName: 'lizenzen.txt' }, chunkSizeWarningLimit: 4000 },
+  test: { include: ['src/**/*.test.ts'], testTimeout: 30_000 },
 })

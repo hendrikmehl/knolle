@@ -1,16 +1,23 @@
 import katalogJson from '../daten/katalog.json'
 import rezepteJson from '../daten/rezepte.json'
+import { ausId, ladeBaukasten } from './sammlung'
 import type { Abteilung, Produkt, Profil, Rezept } from './typen'
 
 export const KATALOG = katalogJson as unknown as Record<string, Produkt>
-/** feste Sammlung */
-const SAMMLUNG = rezepteJson as unknown as Rezept[]
+/** feste Sammlung: einzeln geschriebene Gerichte und die aus dem Baukasten, zusammen 10.000 */
+const SAMMLUNG = [...(rezepteJson as unknown as Rezept[]), ...ladeBaukasten(KATALOG)]
 /** Sammlung und selbst erfundene Gerichte. Beides wird nur über setzeErfundene geändert. */
 export const REZEPTE: Rezept[] = [...SAMMLUNG]
 export const REZEPT: Record<string, Rezept> = Object.fromEntries(SAMMLUNG.map((r) => [r.id, r]))
 export function setzeErfundene(rs: Rezept[]) {
   for (const r of REZEPTE.splice(SAMMLUNG.length)) delete REZEPT[r.id]
   for (const r of rs) { REZEPTE.push(r); REZEPT[r.id] = r }
+}
+/** Holt ein Gericht aus dem Baukasten zurück, das in einem gespeicherten Plan steht, aber nicht mehr zur Sammlung gehört */
+export function holeZurueck(id: string): boolean {
+  const r = REZEPT[id] ?? ausId(id, KATALOG)
+  if (r) REZEPT[id] = r
+  return !!r
 }
 /** Dasselbe Gericht in anderen Versionen, z. B. mit Tofu statt Hähnchen */
 export const verwandte = (r: Rezept) => REZEPTE.filter((x) => x.familie === r.familie && x.id !== r.id)
@@ -45,7 +52,7 @@ export const ARTEN: [string, string, string, string][] = [
   ['einfach', 'Einfach & simpel', 'sparkles', 'Höchstens 8 Zutaten, wenig Arbeit'],
   ['topf', 'Alles aus einem Topf', 'pan', 'Ein Topf, eine Pfanne oder ein Blech'],
   ['hausmannskost', 'Hausmannskost', 'potato', 'Klassiker, leichter und mit mehr Gemüse'],
-  ['bowl', 'Bowls & Salate', 'salad', 'Alles in einer Schüssel, macht trotzdem satt'],
+  ['bowl', 'Bowls & Salate', 'salad', 'Plant Knolle nur ein, wenn du das hier auswählst'],
   ['vorkochen', 'Zum Vorkochen', 'calendar', 'Hält mindestens 3 Tage'],
 ]
 export const ART_NAME = Object.fromEntries(ARTEN.map((a) => [a[0], a[1]]))
