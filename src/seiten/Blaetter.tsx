@@ -1,12 +1,13 @@
 import { useMemo, useState } from 'react'
-import { Blatt, Foto, Icon, Taste, Zeichen } from '../bausteine/Bausteine'
+import { Blatt, Icon, RezeptTeller, Taste, Zeichen } from '../bausteine/Bausteine'
 import { KATALOG, REZEPT } from '../logik/daten'
 import { TAGE, heute, kurzDatum, plusTage, tagName, wochentag } from '../logik/datum'
+import { useClaude } from '../logik/claude'
 import { euro, menge } from '../logik/format'
 import { KETTE, markeIn } from '../logik/ketten'
 import { alternativen } from '../logik/planer'
 import { hauptmarkt, setzeEssen, setzeHabIch, useSpeicher, useWochen, verschiebe, wochenStart } from '../logik/speicher'
-import { gehe, melde, useWeg, zurueck, type Seite } from '../logik/weg'
+import { ersetze, gehe, melde, useWeg, zurueck, type Seite } from '../logik/weg'
 import { packungText } from './Einkauf'
 
 type Von<A extends Seite['art']> = Extract<Seite, { art: A }>
@@ -23,11 +24,11 @@ export function MenueBlatt({ titel, punkte, hinweis }: Von<'menue'>) {
 /** Gericht für einen Tag wählen: Vorschläge nach Geschmack, mit Preisunterschied für die ganze Woche */
 export function TauschBlatt({ datum }: Von<'tauschen'>) {
   const { plan, profil, favoriten } = useSpeicher()
-  const wochen = useWochen(), [suche, setSuche] = useState(''), [zahl, setZahl] = useState(12)
+  const claude = useClaude(), wochen = useWochen(), [suche, setSuche] = useState(''), [zahl, setZahl] = useState(12)
   const woche = wochen.find((w) => w.start === wochenStart(plan!, datum)), bisher = woche?.essen.find((e) => e.datum === datum)?.rezept
   const liste = useMemo(() => alternativen({
     profil, kette: hauptmarkt(profil), andere: woche?.essen.filter((e) => e.datum !== datum).map((e) => e.rezept) ?? [], bisher,
-    favoriten: new Set(favoriten), meiden: new Set(plan!.essen.map((e) => e.rezept)), reste: woche?.resteVorher,
+    favoriten: new Set(favoriten), meiden: new Set(plan!.essen.map((e) => e.rezept)), reste: woche?.resteVorher, monat: Number(datum.slice(5, 7)),
   }), [])
   const s = suche.trim().toLowerCase(), treffer = s ? liste.filter((a) => `${a.rezept.titel} ${a.rezept.kueche} ${a.rezept.zutaten.map((z) => KATALOG[z.id].name).join(' ')}`.toLowerCase().includes(s)) : liste
   const nimm = (id: string) => {
@@ -40,9 +41,10 @@ export function TauschBlatt({ datum }: Von<'tauschen'>) {
   return (
     <Blatt titel={bisher ? 'Tauschen gegen …' : `Was gibt es ${datum === heute() ? 'heute' : `am ${TAGE[wochentag(datum)]}`}?`} hoch>
       <label className="suchfeld" style={{ marginBottom: 12 }}><Zeichen name="suche" groesse={20} /><input type="search" placeholder="Gericht oder Zutat" aria-label="Gericht suchen" value={suche} onChange={(e) => setSuche(e.target.value)} /></label>
+      {claude && !s && <button type="button" className="kasten zeile erfinden" onClick={() => ersetze({ art: 'erfinden', datum })}><Icon name="sparkles" groesse={34} /><span>Gericht erfinden lassen<small>Claude schreibt ein neues Rezept für dich</small></span><Zeichen name="weiter" groesse={18} /></button>}
       {treffer.length ? (
         <div className="kasten liste">{treffer.slice(0, zahl).map(({ rezept: r, mehr }) => (
-          <button key={r.id} type="button" className="zeile mitfoto" onClick={() => nimm(r.id)}><Foto id={r.id} /><span>{r.titel}<small>{r.zeit} Min.{favoriten.includes(r.id) && ' · Favorit'}</small></span>
+          <button key={r.id} type="button" className="zeile mitteller" onClick={() => nimm(r.id)}><RezeptTeller r={r} /><span>{r.titel}<small>{r.zeit} Min. · {r.eiweiss} g Eiweiß{favoriten.includes(r.id) && ' · Favorit'}</small></span>
             <em className={mehr < 0 ? 'guenstiger' : mehr > 0 ? 'teurer' : ''}>{mehr > 0 ? '+' : mehr < 0 ? '−' : '±'}{euro(Math.abs(mehr))}</em></button>
         ))}</div>
       ) : <p className="mitte leise" style={{ padding: 30 }}>Kein passendes Gericht gefunden.</p>}
@@ -90,9 +92,10 @@ export function PostenBlatt({ id, start }: Von<'posten'>) {
       <div className="kasten liste">
         <div className="zeile"><Icon name={k.icon} groesse={38} /><span>{packungText(x)}<small>{marke ? `z. B. ${marke} bei ${KETTE[markt].name}` : KETTE[markt].name}</small></span><em>{euro(x.preis)}</em></div>
         <div className="zeile"><Icon name="topf" groesse={38} /><span>{menge(x.bedarf, k.basis)} gebraucht<small>{x.rest > 0 && `${menge(x.rest, k.basis)} noch aus der Vorwoche · `}{rest > x.bedarf * 0.04 ? `${menge(rest, k.basis)} bleiben übrig` : 'Passt genau'}</small></span></div>
+        {k.ersatz && <div className="zeile"><Icon name="store" groesse={38} /><span>{k.selten ? 'Gibt es oft nur in größeren Märkten' : 'Nicht gefunden?'}<small>Ersatz: {k.ersatz}</small></span></div>}
       </div>
       <h3 style={{ margin: '20px 2px 9px' }}>Dafür brauchst du es</h3>
-      <div className="kasten liste">{x.rezepte.map((r) => <button key={r} type="button" className="zeile mitfoto" onClick={() => gehe({ art: 'rezept', id: r, datum: woche?.essen.find((e) => e.rezept === r)?.datum })}><Foto id={r} /><span>{REZEPT[r].titel}</span><Zeichen name="weiter" groesse={18} /></button>)}</div>
+      <div className="kasten liste">{x.rezepte.map((r) => <button key={r} type="button" className="zeile mitteller" onClick={() => gehe({ art: 'rezept', id: r, datum: woche?.essen.find((e) => e.rezept === r)?.datum })}><RezeptTeller r={REZEPT[r]} /><span>{REZEPT[r].titel}</span><Zeichen name="weiter" groesse={18} /></button>)}</div>
       <div style={{ display: 'grid', gap: 10, marginTop: 18 }}>
         <Taste onClick={() => { zurueck(); setzeHabIch(`${start}:${id}`, true); melde('Von der Liste genommen', () => setzeHabIch(`${start}:${id}`, false)) }}>Habe ich noch zu Hause</Taste>
         <Taste art="leise" onClick={() => { zurueck(); setzeProfil({ vorrat: [...profil.vorrat, id] }); melde('Zum Vorrat gelegt', () => setzeProfil({ vorrat: useSpeicher.getState().profil.vorrat.filter((v) => v !== id) })) }}>Habe ich immer im Vorrat</Taste>

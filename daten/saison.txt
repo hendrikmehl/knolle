@@ -1,0 +1,6 @@
+# Monate, in denen eine Zutat in Deutschland gut und bezahlbar im Regal liegt. Was hier fehlt, gibt es das ganze Jahr.
+# id Monate
+spargel-gruen 3-6
+kuerbis 8-2
+rosenkohl 9-3
+granatapfel 9-3

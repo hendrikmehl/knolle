@@ -1,5 +1,5 @@
 // Seite: erst Netz, dann Speicher. Alles andere: sofort aus dem Speicher; was keine Prüfsumme im Namen hat, wird im Hintergrund erneuert.
-const SPEICHER = 'knolle-1'
+const SPEICHER = 'knolle-2'
 self.addEventListener('install', (e) => e.waitUntil(caches.open(SPEICHER).then((c) => c.addAll(['./', './icons.webp', './manifest.webmanifest'])).then(() => self.skipWaiting())))
 self.addEventListener('activate', (e) => e.waitUntil(caches.keys().then((k) => Promise.all(k.filter((x) => x !== SPEICHER).map((x) => caches.delete(x)))).then(() => self.clients.claim())))
 self.addEventListener('fetch', (e) => {

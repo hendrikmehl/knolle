@@ -1,0 +1,112 @@
+import { KATALOG, KUECHEN, REZEPT, SCHAERFEN } from './daten'
+import { hindernisse, ZIELWERTE } from './planer'
+import { berechne, inBasis, pruefeTeller, REGELN } from './teller.mjs'
+import type { Produkt, Profil, Rezept, RezeptZutat } from './typen'
+
+// Claude schlägt vor, die App prüft: Jede Zutat muss im Katalog stehen, Nährwerte und Allergene rechnet die App selbst.
+// So passen auch erfundene Gerichte in Einkaufsliste, Preise und Plan.
+
+const MONATE = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember']
+const DIAETTEXT = { alles: '', pescetarisch: 'Kein Fleisch, Fisch ist erlaubt.', vegetarisch: 'Kein Fleisch und kein Fisch.', vegan: 'Rein pflanzlich.' }
+const RANG = { fleisch: 0, fisch: 1, tier: 2, pflanze: 3 }, ERLAUBT = { alles: 0, pescetarisch: 1, vegetarisch: 2, vegan: 3 }
+const darf = (k: Produkt, p: Profil) => RANG[k.art] >= ERLAUBT[p.diaet] && !k.allergene.some((a) => p.allergene.includes(a)) && !k.abneigungen.some((a) => p.abneigungen.includes(a))
+const inSaison = (k: Produkt, monat: number) => !k.saison || k.saison.includes(monat)
+const wert = (x: number) => Math.round(x * 10) / 10
+
+function zeile(k: Produkt) {
+  const je = k.basis === 'g' || k.basis === 'ml' ? 100 : 1
+  return `${k.id} | ${k.name} | ${[k.basis, ...Object.keys(k.einheiten)].join(', ')} | ${Math.round(k.kcal * je)} kcal, ${wert(k.naehr[0] * je)} g Eiweiß je ${je} ${k.basis}`
+}
+/** ein Gericht so, wie Claude es schreiben soll */
+const alsVorlage = (r: Rezept) => JSON.stringify({
+  titel: r.titel, info: r.info, kueche: r.kueche, zeit: r.zeit, aktiv: r.aktiv, schaerfe: r.schaerfe, kinder: r.kinder, geraete: r.geraete,
+  zutaten: r.zutaten.map((z) => ({ teil: z.teil, id: z.id, menge: z.menge, einheit: z.einheit, hinweis: z.hinweis })),
+  schritte: r.schritte, anrichten: r.anrichten, wissen: r.wissen, tipp: r.tipp, reste: r.reste,
+})
+
+export function auftrag(wunsch: string, p: Profil, monat: number, vorlage?: string): string {
+  const hatOfen = p.geraete.includes('ofen'), muster = REZEPT[p.diaet === 'vegan' ? 'miso-tofu-spitzkohl' : 'miso-lachs-spitzkohl'] ?? Object.values(REZEPT)[0]
+  const geraete = [p.geraete.includes('herd') && 'herd', hatOfen && 'ofen', p.geraete.includes('mixer') && 'mixer'].filter(Boolean)
+  return [
+    'Du bist Küchenchef einer modernen, gesunden Alltagsküche und schreibst ein Rezept für Menschen, die in Deutschland zu Hause kochen.',
+    vorlage && REZEPT[vorlage]
+      ? `Wandle dieses Gericht ab: ${alsVorlage(REZEPT[vorlage])}\nWas anders werden soll: „${wunsch || 'Überrasch mich mit einer eigenständigen Variante.'}“`
+      : `Erfinde genau ein Abendessen. Wunsch: „${wunsch || 'Überrasch mich.'}“`,
+    `So soll es werden:
+- Ein eigenständiges Gericht mit einer klaren Idee. Arbeite mit Gegensätzen (cremig, knusprig, frisch), mit Säure, Röstaromen und Kräutern. Nichts Beliebiges, kein Fast Food, keine Pizza.
+- Ausgewogen, je Portion: mindestens ${p.ziele.includes('eiweiss') ? 42 : 34} g Eiweiß, mindestens 250 g Gemüse oder Obst, mindestens 9 g Ballaststoffe, 420 bis 700 kcal.${p.ziele.length ? ` Außerdem: ${p.ziele.map((z) => ZIELWERTE[z].text(ZIELWERTE[z].stufen[0])).join(', ')}.` : ''} Rechne es mit den Angaben in der Zutatenliste nach.
+- Mengen für genau 4 Portionen.
+- Höchstens ${p.zeit || 75} Minuten insgesamt. Geräte: nur ${geraete.join(', ')}. Schärfe höchstens ${p.schaerfe} (${SCHAERFEN.join(', ')} = 0 bis 3).${p.kinder && p.kindgerecht ? ' Kinder essen mit.' : ''} ${DIAETTEXT[p.diaet]}
+- Es ist ${MONATE[monat - 1]}.
+- Nur Zutaten aus der Liste unten, mit genau diesen ids und Einheiten. Nenne in den Texten keine Zutat, die nicht in „zutaten“ steht. Wasser ist frei.
+- 4 bis 7 Schritte, per Du und im Imperativ, mit Hitze, Zeiten („8 Minuten“), Temperaturen in °C und woran man erkennt, dass etwas gar ist. Geflügel, Hackfleisch und Schwein ganz durchgaren.
+- Teile das Gericht in 2 bis 4 Komponenten („teil“), Salz und Pfeffer unter „Zum Würzen“.
+- Klare, kurze Sätze ohne Werbesprache. Der Titel nennt, was auf dem Teller liegt.`,
+    `Antworte nur mit einem JSON-Objekt in genau dieser Form. „kueche“ ist eine von: ${KUECHEN.flatMap((k) => k.enthaelt).join(', ')}. „hinweis“ darf fehlen. Ein Beispiel für Form und Niveau, nicht für den Inhalt:\n${alsVorlage(muster)}`,
+    `Zutatenliste (id | Name | erlaubte Einheiten | Nährwerte):\n${Object.values(KATALOG).filter((k) => darf(k, p) && inSaison(k, monat)).map(zeile).join('\n')}`,
+  ].join('\n\n')
+}
+
+const text = (x: unknown, max: number) => (typeof x === 'string' ? x.replace(/\s+/g, ' ').trim().slice(0, max) : '')
+const zahl = (x: unknown, von: number, bis: number, sonst: number) => (Number.isFinite(Number(x)) && x !== null && x !== '' ? Math.min(bis, Math.max(von, Math.round(Number(x)))) : sonst)
+
+/** Das Wort, das eine Zutat im Text verrät. Allgemeine Wörter wie „Nudeln“ oder „Gehackte“ sagen nichts aus. */
+const ALLGEMEIN = ['nudeln', 'zucker', 'pesto', 'brühe', 'gewürz', 'gemüse', 'kräuter', 'salat', 'stärke']
+const hauptworte = (k: Produkt) => {
+  const w = k.name.split(/[ ,(]/)[0].toLowerCase(), nebenbei = k.name.match(/\(([A-ZÄÖÜ][a-zäöüß]+)\)/)?.[1].toLowerCase()
+  return [ALLGEMEIN.includes(w) || (/(e|er|es)$/.test(w) && / [A-ZÄÖÜ]/.test(k.name.split(',')[0])) ? '' : w, nebenbei ?? ''].filter((x) => x.length > 3)
+}
+const ALLERGENWORTE: Record<string, string[]> = {
+  milch: ['milch', 'butter', 'sahne', 'käse', 'parmesan', 'joghurt', 'quark', 'schmand', 'feta'], ei: ['ei', 'eier', 'eigelb', 'mayonnaise'], gluten: ['mehl', 'brot', 'toast', 'paniermehl', 'couscous', 'bulgur'],
+  nuesse: ['nüsse', 'nüssen', 'mandeln', 'walnüsse', 'haselnüsse', 'cashews'], erdnuss: ['erdnüsse', 'erdnüssen', 'erdnussmus'], soja: ['sojasauce', 'tofu', 'miso'], sesam: ['sesam', 'tahini'],
+  fisch: ['fisch', 'lachs', 'thunfisch', 'fischsauce'], krebstiere: ['garnelen'], sellerie: ['sellerie'], senf: ['senf'],
+}
+const enthaelt = (t: string, w: string) => new RegExp(`(^|[^a-zäöüß])${w.replace(/[^a-zäöüß-]/g, '')}([^a-zäöüß]|$)`).test(t)
+
+/** Prüft Claudes Antwort. Nur was hier ohne Fehler durchkommt, wird ein Rezept. */
+export function pruefeErfundenes(roh: unknown, p: Profil): { rezept?: Rezept; fehler: string[] } {
+  const o = (typeof roh === 'object' && roh ? roh : {}) as Record<string, unknown>, fehler: string[] = []
+  const titel = text(o.titel, 90), schritte = (Array.isArray(o.schritte) ? o.schritte : []).map((s) => text(s, 900)).filter(Boolean).slice(0, 10)
+  if (!titel) fehler.push('Der Titel fehlt.')
+  if (schritte.length < 3) fehler.push('Es braucht mindestens 3 Schritte.')
+  const zutaten: RezeptZutat[] = []
+  for (const x of (Array.isArray(o.zutaten) ? o.zutaten : []).slice(0, 30) as Record<string, unknown>[]) {
+    const id = text(x?.id, 40), k = Object.hasOwn(KATALOG, id) ? KATALOG[id] : undefined, menge = Number(x?.menge), einheit = text(x?.einheit, 12).toLowerCase()
+    if (!k) { fehler.push(`Die Zutat „${id}“ steht nicht in der Liste.`); continue }
+    const basis = menge > 0 && Number.isFinite(menge) ? inBasis(k, menge, einheit) : null
+    if (!basis) { fehler.push(`Bei „${id}“ stimmen Menge oder Einheit nicht (erlaubt: ${[k.basis, ...Object.keys(k.einheiten)].join(', ')}).`); continue }
+    if (!darf(k, p)) fehler.push(`„${k.name}“ passt nicht zu den Angaben der Person.`)
+    if (zutaten.some((z) => z.id === id && z.teil === text(x.teil, 40))) continue
+    zutaten.push({ id, menge, einheit, basis, hinweis: text(x.hinweis, 120) || undefined, teil: text(x.teil, 40) || undefined })
+  }
+  if (zutaten.length < 4) fehler.push('Es braucht mindestens 4 Zutaten aus der Liste.')
+  if (fehler.length) return { fehler }
+
+  const werte = berechne({ portionen: 4, zutaten }, KATALOG)
+  const kueche = text(o.kueche, 20).toLowerCase(), geraete = (Array.isArray(o.geraete) ? o.geraete : []).map((g) => text(g, 10).toLowerCase()).filter((g) => ['herd', 'ofen', 'mixer'].includes(g))
+  const id = `eigen-${Date.now().toString(36)}`, zeit = zahl(o.zeit, 5, 240, 40)
+  const rezept: Rezept = {
+    id, familie: id, erfunden: true, titel, info: text(o.info, 220), zeit, aktiv: zahl(o.aktiv, 5, zeit, Math.min(zeit, 25)),
+    kueche: KUECHEN.some((k) => k.enthaelt.includes(kueche)) ? kueche : 'mediterran', schaerfe: zahl(o.schaerfe, 0, 3, 0), kinder: o.kinder === true,
+    geraete: geraete.length ? geraete : ['herd'], portionen: 4, zutaten, schritte,
+    anrichten: text(o.anrichten, 400), wissen: text(o.wissen, 400), tipp: text(o.tipp, 400), reste: text(o.reste, 400), ...werte,
+  }
+  // Ausgewogen genug? Dieselben Regeln wie für die Sammlung.
+  for (const v of pruefeTeller(werte, REGELN)) fehler.push(`Je Portion ${v}.`)
+  for (const z of p.ziele) { const grenze = ZIELWERTE[z].stufen[1]; if (!ZIELWERTE[z].erfuellt(rezept, grenze)) fehler.push(`Je Portion sollen es ${ZIELWERTE[z].text(grenze)} sein, es sind ${{ eiweiss: `${rezept.eiweiss} g`, kohlenhydratarm: `${rezept.kohlenhydrate} g`, kalorienarm: `${rezept.kcal} kcal`, ballaststoffe: `${rezept.ballaststoffe} g` }[z]}.`) }
+  fehler.push(...hindernisse(rezept, p).map((h) => `${h}.`))
+  // Steht im Text etwas, das nicht auf der Zutatenliste ist? Bei Allergien zählt jede Erwähnung.
+  const kochtext = schritte.join(' ').toLowerCase(), alles = [titel, rezept.info, kochtext, rezept.anrichten, rezept.tipp, rezept.reste].join(' ').toLowerCase()
+  const drin = zutaten.map((z) => `${KATALOG[z.id].name} ${z.id}`.toLowerCase()).join(' ')
+  const gemeldet = new Set<string>()
+  for (const k of Object.values(KATALOG)) for (const w of hauptworte(k)) {
+    if (drin.includes(w) || gemeldet.has(w)) continue
+    const verboten = k.allergene.some((a) => p.allergene.includes(a)) || RANG[k.art] < ERLAUBT[p.diaet]
+    if (enthaelt(verboten ? alles : kochtext, w)) { gemeldet.add(w); fehler.push(`Im Text kommt „${w[0].toUpperCase() + w.slice(1)}“ vor, steht aber nicht bei den Zutaten.`) }
+  }
+  for (const a of p.allergene) for (const w of ALLERGENWORTE[a] ?? []) if (!gemeldet.has(w) && enthaelt(alles, w)) { gemeldet.add(w); fehler.push(`Im Text kommt „${w}“ vor. Das verträgt die Person nicht.`) }
+  return fehler.length ? { fehler } : { rezept, fehler }
+}
+
+export const nachbessern = (erster: string, antwort: unknown, fehler: string[]) =>
+  `${erster}\n\nDein erster Entwurf war:\n${JSON.stringify(antwort).slice(0, 12_000)}\n\nDaran stimmt noch nicht:\n${fehler.slice(0, 12).map((f) => `- ${f}`).join('\n')}\n\nBessere genau das aus und antworte wieder nur mit dem vollständigen JSON-Objekt.`

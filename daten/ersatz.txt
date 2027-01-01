@@ -1,0 +1,20 @@
+# Womit man eine Zutat ersetzen kann, die es nicht überall gibt.
+# id | Ersatz
+miso | Sojasauce und 1 TL Tahini
+gochujang | Tomatenmark, Sriracha und etwas Honig
+tempeh | Räuchertofu
+sumach | Zitronenabrieb und etwas Zitronensaft
+kraeuterseitling | braune Champignons, dick geschnitten
+soba | Vollkornspaghetti
+sojagranulat | fein zerkrümelter Räuchertofu (doppelte Menge)
+harissa | Tomatenmark mit Kreuzkümmel und Chiliflocken
+tahini | Mandel- oder Cashewmus
+belugalinse | Tellerlinsen (10 Minuten länger garen)
+reisessig | Weißweinessig mit einer Prise Zucker
+ras-el-hanout | Kreuzkümmel, Koriander und Zimt zu gleichen Teilen
+raeucherpaprika | edelsüßes Paprikapulver
+kabeljau | Seelachs
+babyspinat | Blattspinat, grob geschnitten
+pak-choi | Spitzkohl in Streifen
+ziegenkaese | Feta
+edamame | grüne Erbsen

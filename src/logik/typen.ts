@@ -20,11 +20,18 @@ export interface Produkt {
   abneigungen: string[]
   art: 'fleisch' | 'fisch' | 'tier' | 'pflanze'
   vorrat: 'basis' | 'oft' | null
+  /** je Basiseinheit: Eiweiß, Kohlenhydrate, Ballaststoffe */
+  naehr: [number, number, number]
+  /** gibt es oft nur in größeren Supermärkten */
+  selten?: boolean
+  ersatz?: string
+  /** Monate, in denen es das gibt; fehlt = immer */
+  saison?: number[]
   /** Eigenmarke je Handelsgruppe, z. B. lidl → Milbona */
   marken?: Record<string, string>
 }
 
-export interface RezeptZutat { id: string; menge: number; einheit: string; hinweis?: string; basis: number }
+export interface RezeptZutat { id: string; menge: number; einheit: string; hinweis?: string; basis: number; /** Komponente des Gerichts, z. B. „Salsa“ */ teil?: string }
 
 export interface Rezept {
   id: string
@@ -36,6 +43,8 @@ export interface Rezept {
   schaerfe: number
   kinder: boolean
   geraete: string[]
+  anrichten: string
+  wissen: string
   tipp: string
   reste: string
   airfryer?: string
@@ -46,12 +55,25 @@ export interface Rezept {
   eiweiss: number
   kohlenhydrate: number
   ballaststoffe: number
+  fett: number
+  /** Gramm Gemüse und Obst je Portion */
+  gemuese: number
   saettigung: string
   eiweissart: string
   frische: number
   diaet: Diaet
   allergene: string[]
   abneigungen: string[]
+  /** Bildchen auf dem Teller */
+  teller: string[]
+  /** id des Grundgerichts; Varianten desselben Gerichts teilen sie */
+  familie: string
+  /** Monate, in denen alle Zutaten Saison haben; fehlt = immer */
+  saison?: number[]
+  /** Zutaten (Index) je Schritt */
+  je?: number[][]
+  /** von Claude für dich erfunden */
+  erfunden?: boolean
 }
 
 export interface Profil {

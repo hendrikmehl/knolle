@@ -4,11 +4,11 @@ import { TAGE, TAGE_KURZ, heute, kochtage } from '../../logik/datum'
 import { euro } from '../../logik/format'
 import { findePlz, laedenBei, vorladen, type Laden } from '../../logik/geo'
 import { KETTE, KETTEN } from '../../logik/ketten'
-import { planeWoche } from '../../logik/planer'
+import { ZIELWERTE, planeWoche } from '../../logik/planer'
 import { GRUNDVORRAT, hauptmarkt } from '../../logik/speicher'
 import type { Profil } from '../../logik/typen'
 import { portionen } from '../../logik/warenkorb'
-import { Foto, Icon, Kaestchen, KettenKachel, RollZahl, Schalter, Schieber, Zeichen } from '../../bausteine/Bausteine'
+import { Icon, Kaestchen, KettenKachel, RollZahl, Schalter, Schieber, Teller, Zeichen } from '../../bausteine/Bausteine'
 
 type Setze = (x: Partial<Profil>) => void
 export interface Frage {
@@ -119,11 +119,11 @@ function Zaehler({ text, wert, min, max, onChange }: { text: string; wert: numbe
   )
 }
 
-const Liste = <T extends string | number>({ punkte, an, mehrere, onWahl }: { punkte: [T, string, string][]; an: (x: T) => boolean; mehrere?: boolean; onWahl: (x: T) => void }) => (
+const Liste = <T extends string | number>({ punkte, an, mehrere, onWahl }: { punkte: [T, string, string, string?][]; an: (x: T) => boolean; mehrere?: boolean; onWahl: (x: T) => void }) => (
   <div className="wahl" role={mehrere ? 'group' : 'radiogroup'}>
-    {punkte.map(([id, name, icon]) => (
+    {punkte.map(([id, name, icon, dazu]) => (
       <button key={id} type="button" role={mehrere ? 'checkbox' : 'radio'} aria-checked={an(id)} className={an(id) ? 'an' : ''} onClick={() => onWahl(id)}>
-        <Icon name={icon} groesse={36} /><span>{name}</span><Kaestchen an={an(id)} rund={!mehrere} />
+        <Icon name={icon} groesse={36} /><span>{name}{dazu && <small>{dazu}</small>}</span><Kaestchen an={an(id)} rund={!mehrere} />
       </button>
     ))}
   </div>
@@ -159,8 +159,9 @@ function Vorrat({ p, setze }: { p: Profil; setze: Setze }) {
 
 // ---------------------------------------------------------------- Budget
 export const budgetRahmen = (p: Profil) => {
-  const x = p.tage.length * portionen(p) * (p.zeitraum === 'monat' ? 4 : 1)
-  return { min: Math.max(5, Math.round(x * 1)), max: Math.max(30, Math.round((x * 6) / 5) * 5), vorschlag: Math.round(x * 2.3 + 6) }
+  // Gemessen an echten Wochenplänen: ein Sockel pro Abend (ganze Packungen) plus der Anteil je Portion
+  const n = portionen(p), f = p.tage.length * (p.zeitraum === 'monat' ? 3.6 : 1) * ((KETTE[hauptmarkt(p)]?.faktor[0] ?? 1) + (KETTE[hauptmarkt(p)]?.faktor[1] ?? 1)) / 2
+  return { min: Math.max(5, Math.round(f * (3 + 1.3 * n))), max: Math.max(30, Math.round((f * (13 + 3.5 * n)) / 5) * 5), vorschlag: Math.round(f * (7.5 + 1.8 * n)) }
 }
 function Budget({ p, setze }: { p: Profil; setze: Setze }) {
   const { min, max, vorschlag } = budgetRahmen(p), n = p.tage.length * (p.zeitraum === 'monat' ? 4 : 1)
@@ -208,7 +209,11 @@ function Budget({ p, setze }: { p: Profil; setze: Setze }) {
 }
 
 const abende = (p: Profil) => p.tage.length * (p.zeitraum === 'monat' ? 4 : 1)
-const KUECHENFOTO: Record<string, string> = { deutsch: 'schnitzel', italienisch: 'lasagne', asiatisch: 'bibimbap', mexikanisch: 'tacos', mediterran: 'shakshuka', indisch: 'tikka-masala', orientalisch: 'falafel', franzoesisch: 'ratatouille', amerikanisch: 'burger' }
+const KUECHENTELLER: Record<string, [string, string[]]> = {
+  deutsch: ['#e9d9b8', ['meat', 'potato', 'rotkohl']], italienisch: ['#f1d3c5', ['pasta', 'tomato', 'herb']], asiatisch: ['#d5e6d3', ['noodles', 'shrimp', 'pakchoi']],
+  mexikanisch: ['#f4dfa8', ['avocado', 'corn', 'chili']], mediterran: ['#cfe3ea', ['fish', 'lemon', 'olive']], indisch: ['#f6d9a6', ['rice', 'kurkuma', 'greenchili']],
+  orientalisch: ['#ecd0d4', ['granatapfel', 'flatbread', 'eggplant']], franzoesisch: ['#dfe3d0', ['egg', 'mushroom', 'bell']], amerikanisch: ['#efd2b4', ['poultry', 'suesskartoffel', 'salad']],
+}
 
 export const FRAGEN: Frage[] = [
   { id: 'plz', titel: () => 'Wie lautet deine Postleitzahl?', gueltig: (p) => p.plz.length === 5 && !!p.ort, Rumpf: Plz },
@@ -231,7 +236,7 @@ export const FRAGEN: Frage[] = [
     ),
   },
   { id: 'diaet', titel: () => 'Wie isst du?', Rumpf: ({ p, setze }) => <Liste punkte={DIAETEN} an={(x) => p.diaet === x} onWahl={(diaet) => setze({ diaet })} /> },
-  { id: 'ziele', titel: () => 'Worauf sollen wir achten?', leer: (p) => !p.ziele.length, Rumpf: ({ p, setze }) => <Liste mehrere punkte={ZIELE} an={(x) => p.ziele.includes(x)} onWahl={(x) => setze({ ziele: um(p.ziele, x) })} /> },
+  { id: 'ziele', titel: () => 'Worauf sollen wir achten?', leer: (p) => !p.ziele.length, Rumpf: ({ p, setze }) => <Liste mehrere punkte={ZIELE.map(([id, name, icon]) => [id, name, icon, `${ZIELWERTE[id].text(ZIELWERTE[id].stufen[0])} pro Portion`])} an={(x) => p.ziele.includes(x)} onWahl={(x) => setze({ ziele: um(p.ziele, x) })} /> },
   {
     id: 'allergien', titel: () => 'Hast du Allergien?', unter: () => 'Gerichte mit diesen Zutaten schlagen wir nie vor.', leer: (p) => !p.allergene.length, Rumpf: ({ p, setze }) => (
       <>
@@ -274,7 +279,7 @@ export const FRAGEN: Frage[] = [
   {
     id: 'kuechen', titel: () => 'Welche Küchen magst du am liebsten?', leer: (p) => !p.kuechen.length, Rumpf: ({ p, setze }) => (
       <div className="kacheln">
-        {KUECHEN.map((k) => <button key={k.id} type="button" className={`kachel bild ${p.kuechen.includes(k.id) ? 'an' : ''}`} aria-pressed={p.kuechen.includes(k.id)} onClick={() => setze({ kuechen: um(p.kuechen, k.id) })}>{p.kuechen.includes(k.id) && <Ecke />}<Foto id={KUECHENFOTO[k.id]} sofort /><b>{k.name}</b></button>)}
+        {KUECHEN.map((k) => <button key={k.id} type="button" className={`kachel bild ${p.kuechen.includes(k.id) ? 'an' : ''}`} aria-pressed={p.kuechen.includes(k.id)} onClick={() => setze({ kuechen: um(p.kuechen, k.id) })}>{p.kuechen.includes(k.id) && <Ecke />}<Teller icons={KUECHENTELLER[k.id][1]} ton={KUECHENTELLER[k.id][0]} /><b>{k.name}</b></button>)}
       </div>
     ),
   },

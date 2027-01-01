@@ -1,0 +1,1200 @@
+# Hähnchen-Fajitas vom Blech mit Limetten-Bohnencreme
+id: fajitas-blech
+info: Dunkel geröstete Paprika, saftiges Hähnchen, warme Creme aus schwarzen Bohnen.
+zeit: 30
+aktiv: 15
+kueche: mexikanisch
+kinder: ja
+schaerfe: 1
+geraete: herd, ofen, mixer
+= Blech
+- 600 g haehnchenbrust | in fingerdicken Streifen
+- 4 stk paprika | in Streifen
+- 2 stk zwiebel-rot | in Spalten
+- 2 el rapsoel
+- 2 tl kreuzkuemmel
+- 2 tl raeucherpaprika
+- 1 tl oregano
+- 0.5 tl chiliflocken
+= Bohnencreme
+- 480 g schwarze-bohne | abgespült
+- 1 zehe knoblauch
+- 1 stk limette
+= Dazu
+- 2 stk romana | in feinen Streifen
+- 200 g skyr
+- 0.5 bund koriander
+- 4 stk wrap
+1. Ofen auf 240 °C Ober-/Unterhitze vorheizen, ein Blech mit hineinstellen. Paprika und Zwiebeln mit der Hälfte von Öl und Gewürzen mischen und salzen.
+2. Gemüse auf das heiße Blech geben und 12 Minuten rösten. Hähnchen mit restlichem Öl, Gewürzen und Salz mischen, darauf verteilen und 9 bis 10 Minuten mitrösten.
+3. Bohnen mit Knoblauch und 100 ml Wasser 4 Minuten erwärmen, mit Limettensaft und Salz fein pürieren.
+4. Wraps in einer trockenen Pfanne je Seite 30 Sekunden erwärmen und in ein Tuch wickeln.
+5. Skyr mit Salz glatt rühren und alles auf den Tisch stellen.
+anrichten: Bohnencreme auf den Wrap streichen, Salat, Hähnchen und Paprika darauf, Skyr und Koriander obenauf.
+wissen: Ein vorgeheiztes Blech arbeitet wie eine riesige Pfanne. Das Gemüse röstet sofort, statt erst Wasser zu ziehen.
+tipp: Hähnchen quer zur Faser schneiden. So bleibt jeder Bissen zart.
+reste: Kalt als Salat mit Limette. Hält 2 Tage.
+~ Pilz-Fajitas vom Blech mit Limetten-Bohnencreme
+id: pilz-fajitas-blech
+info: Dunkel geröstete Seitlinge und Paprika, warme Creme aus schwarzen Bohnen.
+tausch: haehnchenbrust > 700 g kraeuterseitling | längs in Streifen
+tausch: skyr > 400 g huettenkaese
+wort: Hähnchen > Seitlinge
+wort: Skyr mit Salz glatt rühren > Körnigen Frischkäse salzen und pfeffern
+wort: Skyr > Frischkäse
+tipp: Pilze nicht klein schneiden, sie verlieren im Ofen gut die Hälfte ihres Volumens.
+
+# Mexikanische Tortilla-Suppe mit Hähnchen und schwarzen Bohnen
+id: tortilla-suppe
+info: Rauchige Tomatenbrühe, zarte Hähnchenfasern, knusprige Streifen obenauf.
+zeit: 35
+aktiv: 20
+kueche: mexikanisch
+kinder: ja
+schaerfe: 1
+geraete: herd, mixer
+= Suppe
+- 1 el rapsoel
+- 2 stk zwiebel | grob gewürfelt
+- 4 zehe knoblauch
+- 2 stk paprika | grob gewürfelt
+- 2 tl kreuzkuemmel
+- 2 tl raeucherpaprika
+- 800 g tomaten-dose
+- 1 el bruehe
+- 500 g haehnchenbrust
+- 480 g schwarze-bohne | abgespült
+- 150 g mais | abgetropft
+- 1 stk limette
+= Obenauf
+- 2 stk wrap | in dünnen Streifen
+- 1 el rapsoel
+- 1 stk avocado | gewürfelt
+- 0.5 bund koriander
+- 200 g skyr
+1. Zwiebeln, Knoblauch und Paprika im Öl bei starker Hitze 7 Minuten braten, bis sie dunkle Stellen haben. Kreuzkümmel und Räucherpaprika 30 Sekunden mitrösten.
+2. Tomaten, Brühe und 900 ml Wasser zugeben, 5 Minuten köcheln und fein pürieren.
+3. Hähnchen hineinlegen und bei kleiner Hitze 14 Minuten ziehen lassen, nicht kochen. Herausnehmen und mit Gabeln zerzupfen.
+4. Wraps mit Öl und Salz in einer Pfanne 5 Minuten goldbraun und knusprig braten.
+5. Bohnen, Mais und Hähnchen in der Suppe erwärmen, mit Limettensaft und Salz abschmecken.
+anrichten: Suppe in tiefe Schalen, Avocado und Skyr in die Mitte, Tortillastreifen und Koriander darüber.
+wissen: Angeröstetes Gemüse gibt einer pürierten Suppe Rauch und Tiefe. Nur gekocht schmeckt sie nach Kantine.
+tipp: Tortillastreifen extra reichen, dann bleiben sie knusprig.
+reste: Suppe hält 3 Tage und lässt sich einfrieren.
+~ Mexikanische Tortilla-Suppe mit Linsen und schwarzen Bohnen
+id: tortilla-suppe-linsen
+info: Rauchige Tomatenbrühe mit roten Linsen, knusprige Streifen obenauf.
+tausch: haehnchenbrust > 200 g rote-linsen | abgespült
+tausch: skyr > 500 g huettenkaese
+wort: Skyr > körnigen Frischkäse
+schritt 3: Linsen mit 300 ml Wasser in die Suppe geben und 12 Minuten sanft köcheln, bis sie weich sind. Dabei öfter umrühren.
+schritt 5: Bohnen und Mais in der Suppe erwärmen, mit Limettensaft und Salz abschmecken.
+
+# Garnelen mit Mais-Avocado-Salsa auf schwarzen Bohnen
+id: garnelen-mais-salsa
+info: Kurz und heiß gebratene Garnelen, kalte Salsa, warme Bohnen. Sommer in 20 Minuten.
+zeit: 20
+kueche: mexikanisch
+schaerfe: 1
+geraete: herd
+= Garnelen
+- 700 g garnele | aufgetaut, sehr trocken getupft
+- 2 el rapsoel
+- 1 tl raeucherpaprika
+- 2 zehe knoblauch | fein gehackt
+= Salsa
+- 150 g mais | abgetropft
+- 400 g tomate | fein gewürfelt
+- 1 stk gurke | fein gewürfelt
+- 1 stk avocado | gewürfelt
+- 1 stk zwiebel-rot | fein gewürfelt
+- 1 stk chili | fein gehackt
+- 2 stk limette
+- 0.5 bund koriander | gehackt
+= Bohnen
+- 720 g schwarze-bohne | mit etwas Flüssigkeit
+- 1 tl kreuzkuemmel
+1. Mais in einer trockenen, sehr heißen Pfanne 4 Minuten rösten, bis er dunkle Flecken hat.
+2. Mais mit Tomaten, Gurke, Zwiebel, Chili, Limettensaft, Koriander und Salz mischen. Avocado vorsichtig unterheben.
+3. Bohnen samt etwas Flüssigkeit mit Kreuzkümmel und Salz 5 Minuten erwärmen, grob zerdrücken.
+4. Garnelen mit Räucherpaprika und Salz würzen. Im heißen Öl auf der ersten Seite 2 Minuten, auf der zweiten 1 Minute braten.
+5. Knoblauch für die letzten 30 Sekunden zugeben, sofort vom Herd nehmen.
+anrichten: Bohnen ausstreichen, Salsa daraufgeben, Garnelen obenauf, Limettenspalt dazu.
+wissen: Garnelen sind fertig, wenn sie ein C bilden. Rollen sie sich zum O, sind sie übergart.
+tipp: Auftauwasser gründlich abtupfen, sonst kochen die Garnelen, statt zu braten.
+reste: Salsa und Bohnen halten 2 Tage, Garnelen frisch essen.
+~ Halloumi mit Mais-Avocado-Salsa auf schwarzen Bohnen
+id: halloumi-mais-salsa
+info: Goldbrauner Halloumi, kalte Salsa, warme Bohnen. Sommer in 20 Minuten.
+tausch: garnele > 250 g halloumi | in Scheiben, trocken getupft
+tausch: rapsoel > 1 tl rapsoel
+dazu: Bohnen > 200 g skyr
+wort: Garnelen > Halloumi
+schritt 3: Bohnen samt etwas Flüssigkeit mit Kreuzkümmel und Salz 5 Minuten erwärmen, grob zerdrücken. Vom Herd nehmen und Skyr unterziehen.
+schritt 4: Halloumi mit Räucherpaprika würzen, nicht salzen. Im heißen Öl je Seite 2 Minuten goldbraun braten.
+wissen: Halloumi schmilzt nicht, weil er schon bei der Herstellung gekocht wird. Darum kann er in die Pfanne.
+tipp: Trocken getupfter Halloumi bräunt schneller und spritzt weniger.
+reste: Salsa und Bohnen halten 2 Tage, Halloumi frisch braten.
+
+# Albóndigas in rauchiger Tomatensauce mit Zucchini
+id: albondigas-rauchig
+info: Saftige Hackbällchen, in der Sauce gar gezogen, dazu Reis und viel Gemüse.
+zeit: 45
+aktiv: 25
+kueche: mexikanisch
+kinder: ja
+schaerfe: 1
+geraete: herd, mixer
+= Bällchen
+- 600 g gefluegelhack
+- 1 stk ei
+- 50 g haferflocken
+- 1 stk zwiebel | fein gerieben
+- 1 tl kreuzkuemmel
+- 1 tl oregano
+- 0.5 bund minze | fein gehackt
+= Sauce
+- 1 el rapsoel
+- 1 stk zwiebel | grob gewürfelt
+- 3 zehe knoblauch
+- 800 g tomaten-dose
+- 150 g roestpaprika | abgetropft
+- 2 tl raeucherpaprika
+- 0.5 tl chiliflocken
+- 700 g zucchini | in 2 cm großen Würfeln
+- 265 g kidneybohne | abgespült
+= Dazu
+- 160 g naturreis
+- 0.5 bund koriander
+- 1 stk limette
+1. Reis in reichlich Salzwasser 30 Minuten kochen und abgießen. Hack mit Ei, Haferflocken, geriebener Zwiebel, Kreuzkümmel, Oregano, Minze und Salz verkneten, kleine Bällchen formen.
+2. Zwiebel und Knoblauch im Öl 5 Minuten bräunen. Tomaten, geröstete Paprika, Räucherpaprika, Chiliflocken und 150 ml Wasser zugeben, 5 Minuten kochen und fein pürieren.
+3. Bällchen in die leise köchelnde Sauce setzen und 8 Minuten zugedeckt ziehen lassen, nicht rühren.
+4. Zucchini und Kidneybohnen zugeben und 7 Minuten mitgaren, bis die Zucchini gerade weich sind.
+5. Mit Limettensaft und Salz abschmecken.
+anrichten: Reis als kleiner Hügel, Bällchen daneben, viel Sauce, Koriander und Limette.
+wissen: Minze im Hackbällchen ist der klassische mexikanische Kniff. Sie macht das Fleisch leicht.
+tipp: Ohne Anbraten bleiben die Bällchen besonders zart. Die Farbe holt hier die Sauce.
+reste: Hält 3 Tage und lässt sich einfrieren.
+
+# Carne-Asada-Salat mit Bohnen, Mais und Limette
+id: carne-asada-salat
+info: Rosa gebratenes Steak auf einem Salat, der mehr ist als Beilage.
+zeit: 30
+kueche: mexikanisch
+schaerfe: 1
+geraete: herd
+= Steak
+- 600 g rinderhueft | zimmerwarm
+- 1 el rapsoel
+- 1 tl kreuzkuemmel
+- 1 tl raeucherpaprika
+= Salat
+- 3 stk romana | in breiten Streifen
+- 400 g kirschtomate | halbiert
+- 1 stk gurke | in Halbmonden
+- 480 g schwarze-bohne | abgespült
+- 150 g mais | abgetropft
+- 1 stk avocado | gewürfelt
+- 1 bund fruehlingszwiebel | in Ringen
+= Dressing
+- 3 stk limette
+- 2 el olivenoel
+- 1 tl honig
+- 0.5 bund koriander | fein gehackt
+- 1 zehe knoblauch | gerieben
+1. Steaks mit Kreuzkümmel, Räucherpaprika und Salz einreiben. Im sehr heißen Öl je Seite 2 bis 3 Minuten braten und 6 Minuten ruhen lassen.
+2. Mais in derselben Pfanne 3 Minuten rösten.
+3. Limettensaft, Öl, Honig, Koriander, Knoblauch und Salz kräftig verrühren.
+4. Salat, Tomaten, Gurke, Bohnen, Mais und Frühlingszwiebeln mit zwei Dritteln vom Dressing mischen.
+5. Fleisch quer zur Faser dünn aufschneiden, Fleischsaft ins restliche Dressing rühren.
+anrichten: Salat hoch anrichten, Avocado und Fleisch darauf, das Dressing mit dem Fleischsaft darüber.
+wissen: Beim Ruhen verteilt sich der Saft wieder im Fleisch. Schneidest du sofort, landet er auf dem Brett.
+tipp: 54 °C Kerntemperatur sind rosa, 60 °C fast durch.
+reste: Kaltes Steak am nächsten Tag aufs Brot.
+
+# Enchiladas mit Pilzen, Spinat und Bohnen
+id: enchiladas-pilz-spinat
+info: Gefüllt, gerollt, überbacken. Mit einer Sauce, die nach Rauch und Limette schmeckt.
+zeit: 50
+aktiv: 30
+kueche: mexikanisch
+kinder: ja
+schaerfe: 1
+geraete: herd, ofen
+= Füllung
+- 500 g champignon | in Scheiben
+- 1 el rapsoel
+- 400 g babyspinat
+- 480 g schwarze-bohne | abgespült
+- 400 g huettenkaese
+- 1 tl kreuzkuemmel
+- 4 stk wrap
+= Sauce
+- 800 g tomaten-dose
+- 2 zehe knoblauch | gerieben
+- 2 tl raeucherpaprika
+- 1 tl oregano
+- 1 stk limette
+- 100 g cheddar | gerieben
+= Salat
+- 1 stk romana | in Streifen
+- 1 bund radieschen | in Scheiben
+- 0.5 bund koriander
+1. Ofen auf 210 °C Ober-/Unterhitze vorheizen. Tomaten mit Knoblauch, Räucherpaprika, Oregano und Salz 10 Minuten einkochen, zerdrücken und mit Limettensaft abschmecken.
+2. Pilze im Öl bei starker Hitze 7 Minuten dunkel braten. Kreuzkümmel und Spinat zugeben, bis er zusammenfällt und trocken ist.
+3. Bohnen und körnigen Frischkäse unterheben und kräftig salzen.
+4. Etwas Sauce in eine Form geben. Wraps füllen, rollen, mit der Naht nach unten hineinlegen, mit restlicher Sauce und Cheddar bedecken.
+5. 18 bis 20 Minuten überbacken, bis der Käse Blasen wirft. Salat und Radieschen mit etwas Salz und Limette mischen.
+anrichten: Enchilada auf den Teller, knackigen Salat und Koriander direkt obenauf.
+wissen: Pilze zuerst trocken braten. Jede Flüssigkeit, die in der Füllung bleibt, macht den Wrap matschig.
+tipp: Lass alles 5 Minuten ruhen, dann lassen sich die Rollen sauber herausheben.
+reste: Hält 2 Tage, im Ofen wieder aufbacken.
+
+# Linsen-Walnuss-Tacos im Salatblatt mit Rotkohl
+id: linsen-walnuss-tacos
+info: Krümelig wie Hack, rauchig und nussig. Ohne Soja und ohne Weizen.
+zeit: 35
+aktiv: 25
+kueche: mexikanisch
+kinder: ja
+schaerfe: 1
+geraete: herd
+= Linsen-Hack
+- 300 g tellerlinsen
+- 70 g walnuss | fein gehackt
+- 2 stk zwiebel | fein gewürfelt
+- 2 el rapsoel
+- 3 zehe knoblauch | gehackt
+- 3 el tomatenmark
+- 2 tl kreuzkuemmel
+- 2 tl raeucherpaprika
+- 0.5 tl chiliflocken
+- 265 g kidneybohne | abgespült
+= Krautsalat
+- 400 g rotkohl | fein gehobelt
+- 2 stk limette
+= Zum Füllen
+- 3 stk romana | Blätter gelöst
+- 300 g tomate | fein gewürfelt
+- 1 stk avocado | gewürfelt
+- 0.5 bund koriander
+1. Linsen in 1,2 Liter ungesalzenem Wasser 22 bis 25 Minuten garen und abgießen.
+2. Rotkohl mit Limettensaft und Salz 2 Minuten kneten und ziehen lassen.
+3. Zwiebeln im Öl 7 Minuten goldbraun braten. Walnüsse, Knoblauch, Tomatenmark, Kreuzkümmel, Räucherpaprika und Chiliflocken 2 Minuten mitrösten.
+4. Linsen und Kidneybohnen zugeben, grob zerdrücken und 5 Minuten braten, bis die Masse krümelig ist. Mit Salz und einem Spritzer Limette abschmecken.
+5. Tomaten und Avocado mit Koriander und Salz mischen.
+anrichten: Salatblätter als Schalen, Linsen hinein, Rotkohl und Avocado-Tomaten obenauf.
+wissen: Walnüsse bringen Fett und Biss, die Linsen sonst fehlen. Darum schmeckt es nach Hack und nicht nach Eintopf.
+tipp: Je dunkler das Tomatenmark röstet, desto herzhafter wird die Füllung.
+reste: Füllung hält 4 Tage und lässt sich einfrieren.
+
+# Schwarze-Bohnen-Suppe mit Limette und Kürbiskern-Crunch
+id: schwarze-bohnen-suppe
+info: Tiefschwarz, samtig, mit frischer Salsa obenauf.
+zeit: 35
+aktiv: 15
+kueche: mexikanisch
+schaerfe: 1
+geraete: herd, mixer
+= Suppe
+- 2 el rapsoel
+- 2 stk zwiebel | gewürfelt
+- 2 stk paprika | gewürfelt
+- 4 zehe knoblauch | gehackt
+- 1 el kreuzkuemmel
+- 1 tl oregano
+- 0.5 tl chiliflocken
+- 1200 g schwarze-bohne | samt Flüssigkeit
+- 150 g rote-linsen | abgespült
+- 1 el bruehe
+- 2 stk limette
+= Obenauf
+- 60 g kuerbiskern
+- 400 g tomate | fein gewürfelt
+- 1 bund fruehlingszwiebel | in feinen Ringen
+- 0.5 bund koriander | gehackt
+1. Zwiebeln und Paprika im Öl 7 Minuten braten. Knoblauch, Kreuzkümmel, Oregano und Chiliflocken 1 Minute mitrösten.
+2. Bohnen samt Flüssigkeit, Linsen, Brühe und 800 ml Wasser zugeben und 16 Minuten köcheln.
+3. Kürbiskerne in einer trockenen Pfanne rösten, bis sie springen, und salzen.
+4. Tomaten, Frühlingszwiebeln, Koriander, etwas Limettensaft und Salz mischen.
+5. Die Hälfte der Suppe fein pürieren und zurückgeben. Mit Limettensaft und Salz kräftig abschmecken.
+anrichten: In tiefe Teller, Salsa in die Mitte häufen, Kürbiskerne darüber.
+wissen: Das Bohnenwasser aus der Dose gibt Farbe und Bindung. Nicht wegschütten.
+tipp: Ohne genug Limette schmeckt die Suppe dumpf. Taste dich mutig heran.
+reste: Hält 4 Tage und lässt sich einfrieren.
+
+# Butter Chicken mit Cashewsauce und Blumenkohlreis
+id: butter-chicken-leicht
+info: Samtige Tomatensauce, mariniertes Hähnchen, statt Sahne Cashews und Skyr.
+zeit: 45
+aktiv: 30
+kueche: indisch
+kinder: ja
+schaerfe: 1
+geraete: herd, mixer
+= Hähnchen
+- 600 g haehnchenbrust | in 3 cm großen Würfeln
+- 150 g skyr
+- 1 el garam-masala
+- 1 tl kurkuma
+- 1 el rapsoel
+= Sauce
+- 20 g butter
+- 1 stk zwiebel | gewürfelt
+- 25 g ingwer | gehackt
+- 4 zehe knoblauch | gehackt
+- 2 tl paprikapulver
+- 2 tl kreuzkuemmel
+- 800 g tomaten-dose
+- 50 g cashew
+- 1 tl honig
+= Blumenkohlreis
+- 1000 g blumenkohl | grob geraspelt
+- 200 g erbsen-tk
+- 1 el rapsoel
+- 0.5 bund koriander
+1. Hähnchen mit Skyr, Garam Masala, Kurkuma und Salz mischen und 15 Minuten ziehen lassen.
+2. Zwiebel in der Butter 6 Minuten goldgelb dünsten. Ingwer, Knoblauch, Paprikapulver und Kreuzkümmel 1 Minute mitrösten. Tomaten, Cashews und 150 ml Wasser zugeben, 15 Minuten köcheln und sehr fein pürieren.
+3. Hähnchen im Öl bei starker Hitze in zwei Portionen je 4 Minuten braten, bis es dunkle Stellen hat.
+4. Hähnchen in der Sauce 4 Minuten gar ziehen lassen, mit Honig und Salz abschmecken.
+5. Blumenkohl im Öl bei starker Hitze 5 Minuten braten, Erbsen 2 Minuten mitbraten und salzen.
+anrichten: Blumenkohlreis als Ring, Curry in die Mitte, ein Faden Skyr und Koriander darüber.
+wissen: Die Säure im Skyr macht das Fleisch mürbe. Mehr als ein paar Stunden sollte sie aber nicht wirken.
+tipp: Blumenkohl nur braten, nie kochen. Sonst wird er zu Brei.
+reste: Curry hält 3 Tage und lässt sich einfrieren.
+
+# Keema Matar: Hack-Curry mit Erbsen und Minz-Raita
+id: keema-matar
+info: Trockenes, intensiv gewürztes Hack-Curry, in 25 Minuten fertig.
+zeit: 25
+kueche: indisch
+schaerfe: 2
+geraete: herd
+= Curry
+- 500 g hack-rind
+- 1 el rapsoel
+- 2 stk zwiebel | fein gewürfelt
+- 25 g ingwer | gerieben
+- 4 zehe knoblauch | gehackt
+- 1 stk chili | gehackt
+- 1 el garam-masala
+- 1 tl kurkuma
+- 1 tl koriandersaat
+- 400 g tomaten-dose
+- 600 g erbsen-tk
+- 1 stk limette
+= Raita
+- 400 g skyr
+- 1 stk gurke | geraspelt, ausgedrückt
+- 0.5 bund minze | gehackt
+= Dazu
+- 2 stk pita
+- 300 g tomate | in Scheiben
+1. Zwiebeln im Öl 6 Minuten braun braten. Hack zugeben und 5 Minuten krümelig und dunkel braten.
+2. Ingwer, Knoblauch, Chili, Garam Masala, Kurkuma und Koriander 1 Minute mitrösten.
+3. Tomaten zugeben und 6 Minuten einkochen, bis sich am Rand Fett absetzt. Erbsen und 100 ml Wasser zugeben, 4 Minuten garen.
+4. Skyr, Gurke, Minze und Salz verrühren. Pita toasten.
+5. Curry mit Limettensaft und Salz abschmecken.
+anrichten: Curry in flache Schalen, Raita daneben, Tomatenscheiben mit Salz, halbe Pita zum Schaufeln.
+wissen: Setzt sich am Rand Fett ab, ist das Wasser verdampft und die Gewürze sind geröstet. Das ist in Indien das Zeichen für fertig.
+tipp: Hack in Ruhe bräunen lassen, erst dann zerteilen.
+reste: Hält 3 Tage, schmeckt im Wrap.
+~ Keema Matar mit Linsen und Minz-Raita
+id: keema-matar-linsen
+info: Trockenes, intensiv gewürztes Linsen-Curry mit Erbsen und kühler Raita.
+zeit: 35
+tausch: hack-rind > 260 g tellerlinsen
+schritt 1: Linsen in 1 Liter ungesalzenem Wasser 22 Minuten garen und abgießen. Zwiebeln im Öl 6 Minuten braun braten, Linsen 3 Minuten mitbraten.
+tipp: Ein Teil der Linsen darf zerdrückt werden, dann bindet das Curry von selbst.
+
+# Südindisches Fischcurry mit Kokos, Tomate und grünen Bohnen
+id: fischcurry-kerala
+info: Säuerlich, kokosmild und leuchtend gelb. Der Fisch gart in der Sauce.
+zeit: 30
+kueche: indisch
+kinder: ja
+schaerfe: 1
+geraete: herd
+= Curry
+- 1 el rapsoel
+- 2 stk schalotte | in feinen Ringen
+- 25 g ingwer | in feinen Streifen
+- 3 zehe knoblauch | in Scheiben
+- 1 tl kurkuma
+- 1 tl koriandersaat
+- 1 tl kreuzkuemmel
+- 500 g bohnen-tk
+- 500 g tomate | in Spalten
+- 250 ml kokosmilch
+- 700 g seelachs | aufgetaut, in großen Stücken
+- 2 stk limette
+= Dazu
+- 200 g basmati
+- 200 g rote-linsen | abgespült
+- 0.5 bund koriander
+1. Basmati und Linsen mit 850 ml Salzwasser aufkochen und zugedeckt 15 Minuten garen, 5 Minuten ruhen lassen.
+2. Schalotten, Ingwer und Knoblauch im Öl 3 Minuten braten. Kurkuma, Koriander und Kreuzkümmel 30 Sekunden mitrösten.
+3. Kokosmilch, 200 ml Wasser und Bohnen zugeben, salzen und 8 Minuten köcheln.
+4. Tomaten und Seelachs hineinlegen. Deckel auflegen und bei kleinster Hitze 6 Minuten ziehen lassen, nicht umrühren.
+5. Limettensaft vorsichtig unterschwenken, abschmecken.
+anrichten: Linsenreis in Schalen, Fisch im Ganzen daraufheben, Sauce und Koriander darüber.
+wissen: Fisch ist schon unter 60 °C gar. Sobald die Sauce sprudelt, zerfällt er und wird trocken.
+tipp: Säure erst zum Schluss. Kokosmilch kann sonst gerinnen.
+reste: Hält 1 Tag, nur sanft erwärmen.
+~ Südindisches Gemüsecurry mit Kichererbsen und grünen Bohnen
+id: gemuesecurry-kerala
+info: Säuerlich, kokosmild und leuchtend gelb. Mit Kichererbsen und Cashews.
+tausch: seelachs > 530 g kichererbse | abgespült
+tausch: basmati > 100 g basmati
+tausch: rote-linsen > 280 g rote-linsen | abgespült
+tausch: kokosmilch > 200 ml kokosmilch
+dazu: Dazu > 40 g cashew | geröstet
+schritt 1: Basmati und Linsen mit 900 ml Salzwasser aufkochen und zugedeckt 15 Minuten garen, 5 Minuten ruhen lassen.
+schritt 4: Tomaten und Kichererbsen zugeben und 6 Minuten sanft ziehen lassen.
+anrichten: Linsenreis in Schalen, Curry darübergeben, Cashews und Koriander obenauf.
+wissen: Linsen und Reis zusammen liefern alle wichtigen Aminosäuren. Darum ist Kitchari in Indien ein Grundnahrungsmittel.
+reste: Hält 3 Tage und lässt sich einfrieren.
+
+# Eier-Curry mit Linsen und Spinat
+id: eier-curry-linsen
+info: Anda Curry: gebratene Eier in dicker Tomaten-Zwiebel-Sauce.
+zeit: 30
+kueche: indisch
+schaerfe: 1
+geraete: herd
+= Curry
+- 8 stk ei
+- 2 el rapsoel
+- 1 tl kurkuma
+- 2 stk zwiebel | fein gewürfelt
+- 25 g ingwer | gerieben
+- 4 zehe knoblauch | gehackt
+- 1 el garam-masala
+- 2 tl kreuzkuemmel
+- 800 g tomaten-dose
+- 180 g rote-linsen | abgespült
+- 500 g babyspinat
+- 200 g skyr
+- 1 stk limette
+= Dazu
+- 2 stk pita
+- 0.5 bund koriander
+1. Eier 7 Minuten kochen, abschrecken und pellen. Rundum mit Kurkuma und Salz einreiben und im Öl 2 Minuten goldgelb anbraten, herausnehmen.
+2. Zwiebeln in derselben Pfanne 7 Minuten braun braten. Ingwer, Knoblauch, Garam Masala und Kreuzkümmel 1 Minute mitrösten.
+3. Tomaten, Linsen und 400 ml Wasser zugeben und 12 Minuten köcheln, bis die Linsen weich sind.
+4. Spinat unterheben, vom Herd nehmen, Skyr einrühren. Mit Limettensaft und Salz abschmecken.
+5. Eier halbieren und in die Sauce setzen, Pita toasten.
+anrichten: Sauce in flache Schalen, Eier mit dem Gelb nach oben, Koriander und Pita dazu.
+wissen: Das Anbraten gibt den Eiern eine feste Haut, an der die Sauce haftet.
+tipp: Skyr erst neben dem Herd einrühren, sonst flockt er aus.
+reste: Sauce hält 3 Tage, Eier frisch kochen.
+
+# Chana Masala mit geröstetem Blumenkohl und Kürbiskernen
+id: chana-masala-blumenkohl
+info: Kichererbsen in dunkler Gewürzsauce. Vegan, ohne Soja und ohne Gluten.
+zeit: 40
+aktiv: 20
+kueche: indisch
+schaerfe: 1
+geraete: herd, ofen
+= Blech
+- 1000 g blumenkohl | in Röschen
+- 1 el rapsoel
+- 1 tl kurkuma
+- 50 g kuerbiskern
+= Curry
+- 1 el rapsoel
+- 2 stk zwiebel | fein gewürfelt
+- 30 g ingwer | gerieben
+- 4 zehe knoblauch | gehackt
+- 1 el garam-masala
+- 2 tl kreuzkuemmel
+- 2 tl koriandersaat
+- 0.5 tl chiliflocken
+- 800 g tomaten-dose
+- 160 g rote-linsen | abgespült
+- 530 g kichererbse | abgespült
+- 1 stk limette
+= Dazu
+- 0.5 bund koriander
+- 1 stk zwiebel-rot | in feinen Ringen
+1. Ofen auf 230 °C Ober-/Unterhitze vorheizen. Blumenkohl mit Öl, Kurkuma und Salz auf einem Blech 22 Minuten rösten, Kürbiskerne die letzten 4 Minuten mitrösten.
+2. Zwiebeln im Öl 8 Minuten tief braun braten. Ingwer, Knoblauch, Garam Masala, Kreuzkümmel, Koriander und Chiliflocken 1 Minute mitrösten.
+3. Tomaten, Linsen und 600 ml Wasser zugeben und 14 Minuten köcheln.
+4. Kichererbsen 5 Minuten mitgaren, ein paar davon zerdrücken. Mit Limettensaft und Salz abschmecken.
+5. Rote Zwiebel mit etwas Limettensaft und Salz kneten, bis sie weich und pink ist.
+anrichten: Curry in Schalen, Blumenkohl obenauf, Kerne, pinke Zwiebeln und Koriander darüber.
+wissen: Die Farbe der Zwiebel bestimmt die Farbe und Tiefe des Currys. Blass geschmort schmeckt es flach.
+tipp: Immer wieder einen Löffel Wasser an die Zwiebeln geben, dann bräunen sie, ohne zu verbrennen.
+reste: Hält 4 Tage und wird jeden Tag besser.
+
+# Sambar: Linsen-Gemüse-Topf mit Gewürzöl
+id: sambar
+info: Südindiens Alltagsessen: sauer, würzig, voller Gemüse.
+zeit: 40
+aktiv: 15
+kueche: indisch
+kinder: ja
+schaerfe: 1
+geraete: herd
+= Topf
+- 360 g rote-linsen | abgespült
+- 1 tl kurkuma
+- 400 g moehre | in Scheiben
+- 1 stk aubergine | in Würfeln
+- 400 g bohnen-tk
+- 400 g tomaten-dose
+- 20 g ingwer | gerieben
+- 2 stk limette
+= Gewürzöl
+- 2 el rapsoel
+- 1 stk zwiebel | in feinen Streifen
+- 4 zehe knoblauch | in Scheiben
+- 2 tl kreuzkuemmel
+- 2 tl koriandersaat
+- 0.5 tl chiliflocken
+= Obenauf
+- 60 g cashew
+- 0.5 bund koriander
+- 200 g erbsen-tk
+1. Linsen mit Kurkuma und 1,3 Liter Wasser aufkochen und 10 Minuten köcheln, Schaum abschöpfen.
+2. Möhren, Aubergine, Bohnen, Tomaten und Ingwer zugeben und 15 Minuten weitergaren. Erbsen die letzten 3 Minuten mitkochen.
+3. Cashews in einer trockenen Pfanne goldbraun rösten und herausnehmen.
+4. Zwiebel im Öl 8 Minuten dunkel braten. Knoblauch 1 Minute, dann Kreuzkümmel, Koriander und Chiliflocken 20 Sekunden mitrösten.
+5. Gewürzöl in den Topf gießen, mit Limettensaft und Salz kräftig säuerlich abschmecken.
+anrichten: In großen Schalen, Cashews, Koriander und ein paar Röstzwiebeln obenauf.
+wissen: Gewürze sind fettlöslich. Im heißen Öl geben sie ein Vielfaches an Aroma ab, im Wasser fast nichts.
+tipp: Original kommt Tamarinde hinein. Limette macht denselben Job.
+reste: Hält 4 Tage, lässt sich einfrieren.
+
+# Chicken Saag: Hähnchen in Spinatsauce
+id: chicken-saag
+info: Viel Spinat, wenig Kohlenhydrate, in 30 Minuten auf dem Tisch.
+zeit: 30
+kueche: indisch
+kinder: ja
+schaerfe: 1
+geraete: herd, mixer
+= Curry
+- 650 g haehnchenbrust | in 3 cm großen Würfeln
+- 2 el rapsoel
+- 2 stk zwiebel | gewürfelt
+- 25 g ingwer | gehackt
+- 4 zehe knoblauch | gehackt
+- 1 el garam-masala
+- 2 tl kreuzkuemmel
+- 1 tl kurkuma
+- 300 g tomate | gewürfelt
+- 750 g spinat-tk
+- 200 g skyr
+- 1 stk limette
+= Dazu
+- 265 g kichererbse | abgespült
+- 30 g cashew
+1. Hähnchen salzen und in der Hälfte vom Öl bei starker Hitze 4 Minuten bräunen, herausnehmen.
+2. Zwiebeln im restlichen Öl 6 Minuten braten. Ingwer, Knoblauch, Garam Masala, Kreuzkümmel und Kurkuma 1 Minute mitrösten.
+3. Tomaten, Spinat und 200 ml Wasser zugeben, 8 Minuten köcheln und grob pürieren.
+4. Hähnchen und Kichererbsen zugeben und 5 Minuten gar ziehen lassen. Cashews ohne Fett rösten.
+5. Vom Herd nehmen, Skyr einrühren, mit Limettensaft und Salz abschmecken.
+anrichten: In flachen Schalen, ein paar Hähnchenstücke obenauf, Skyr-Faden und Cashews.
+wissen: Ein Spritzer Limette zum Schluss hält das Grün frisch und hebt den Spinat.
+tipp: Wer es ganz fein mag, püriert die Sauce glatt, bevor das Fleisch zurückkommt.
+reste: Hält 3 Tage.
+
+# Rote-Linsen-Pfannkuchen mit Masala-Kartoffeln und Erbsen
+id: linsen-dosa-masala
+info: Herzhafte Pfannkuchen nur aus Linsen und Wasser. Vegan, glutenfrei, sojafrei.
+zeit: 45
+aktiv: 35
+kueche: indisch
+kinder: ja
+schaerfe: 1
+geraete: herd, mixer
+= Pfannkuchen
+- 360 g rote-linsen | 15 Minuten heiß eingeweicht
+- 1 tl kurkuma
+- 1 tl kreuzkuemmel
+- 3 el rapsoel
+= Füllung
+- 400 g kartoffel | klein gewürfelt
+- 400 g erbsen-tk
+- 1 stk zwiebel | fein gewürfelt
+- 20 g ingwer | gerieben
+- 1 el garam-masala
+- 300 g babyspinat
+- 1 el rapsoel
+= Salsa
+- 300 g tomate | fein gewürfelt
+- 1 stk gurke | fein gewürfelt
+- 0.5 bund minze | gehackt
+- 1 stk limette
+- 40 g erdnuss | gehackt
+1. Eingeweichte Linsen abgießen und mit 450 ml frischem Wasser, Kurkuma, Kreuzkümmel und Salz sehr fein mixen. Der Teig soll wie Sahne fließen.
+2. Kartoffeln in Salzwasser 8 Minuten kochen, Erbsen die letzte Minute dazu, abgießen.
+3. Zwiebel im Öl 6 Minuten bräunen. Ingwer und Garam Masala 1 Minute mitrösten, Kartoffeln, Erbsen und Spinat zugeben, grob zerdrücken und salzen.
+4. Für die Pfannkuchen wenig Öl in einer beschichteten Pfanne erhitzen, eine Kelle Teig dünn verteilen und 3 Minuten backen, bis der Rand sich löst. Wenden, 1 Minute weiterbacken.
+5. Tomaten, Gurke, Minze, Limettensaft und Salz mischen.
+anrichten: Pfannkuchen füllen und überklappen, Salsa und Erdnüsse darüber.
+wissen: Gemixte Linsen binden durch ihre Stärke. Es braucht weder Ei noch Mehl.
+tipp: Der erste Pfannkuchen ist immer der Testlauf. Bleibt er kleben, war die Pfanne zu kalt.
+reste: Teig hält 2 Tage im Kühlschrank, vor dem Backen umrühren.
+
+# Cobb Salad mit Hähnchen, Ei und Avocado
+id: cobb-salad
+info: Der amerikanische Klassiker als Hauptgericht: alles in Streifen, nichts versteckt.
+zeit: 30
+kueche: amerikanisch
+kinder: ja
+geraete: herd
+= Salat
+- 500 g haehnchenbrust
+- 1 el rapsoel
+- 1 tl raeucherpaprika
+- 4 stk ei
+- 3 stk romana | in Streifen
+- 400 g kirschtomate | halbiert
+- 1 stk gurke | gewürfelt
+- 1 stk avocado | in Würfeln
+- 150 g mais | abgetropft
+- 265 g kidneybohne | abgespült
+= Dressing
+- 250 g skyr
+- 60 g ziegenkaese
+- 1 el essig
+- 1 tl dijon
+- 0.5 bund schnittlauch | in Röllchen
+1. Hähnchen mit Räucherpaprika und Salz würzen. Im Öl bei mittlerer Hitze je Seite 5 bis 6 Minuten braten, 5 Minuten ruhen lassen.
+2. Eier 8 Minuten kochen, abschrecken, pellen und vierteln.
+3. Skyr, Ziegenkäse, Essig, Senf, Schnittlauch und 3 EL Wasser glatt rühren, salzen und pfeffern.
+4. Hähnchen in Scheiben schneiden.
+5. Salat auf Teller geben. Hähnchen, Eier, Tomaten, Gurke, Avocado, Mais und Kidneybohnen in Streifen darauf anordnen.
+anrichten: In sauberen Reihen nebeneinander legen, Dressing extra. Gemischt wird erst am Tisch.
+wissen: Im Original steckt Blauschimmelkäse im Dressing. Ziegenkäse bringt dieselbe Würze, nur milder.
+tipp: Hähnchen vor dem Braten flach klopfen, dann gart es gleichmäßig.
+reste: Ohne Avocado und Dressing 2 Tage haltbar.
+~ Cobb Salad mit Räuchertofu, Ei und Avocado
+id: cobb-salad-tofu
+info: Der amerikanische Klassiker mit krossem Räuchertofu. Alles in Streifen, nichts versteckt.
+tausch: haehnchenbrust > 300 g raeuchertofu | in Würfeln
+wort: Hähnchen > Tofu
+schritt 1: Tofu im Öl 7 Minuten rundum kross braten, zum Schluss Räucherpaprika und Salz darüber.
+schritt 4: Tofu auf Küchenpapier abtropfen lassen.
+tipp: Räuchertofu bringt das Raucharoma mit, das im Original vom Speck kommt.
+
+# Cajun-Lachs mit Mais-Bohnen-Gemüse
+id: cajun-lachs
+info: Schwarz gewürzter Lachs auf Succotash, dem Gemüse der amerikanischen Südstaaten.
+zeit: 25
+kueche: amerikanisch
+kinder: ja
+schaerfe: 1
+geraete: herd
+= Lachs
+- 500 g lachs | aufgetaut, in Portionsstücken
+- 2 tl raeucherpaprika
+- 1 tl oregano
+- 1 tl thymian
+- 0.5 tl chiliflocken
+- 1 el rapsoel
+= Gemüse
+- 1 stk zwiebel-rot | gewürfelt
+- 2 stk paprika | gewürfelt
+- 300 g mais | abgetropft
+- 500 g weisse-bohne | abgespült
+- 400 g bohnen-tk
+- 1 el rapsoel
+- 1 stk limette
+- 0.5 bund petersilie | gehackt
+= Sauce
+- 200 g skyr
+- 1 tl senf
+1. Räucherpaprika, Oregano, Thymian, Chiliflocken und Salz mischen. Lachs trocken tupfen und darin wenden.
+2. Mais im Öl bei starker Hitze 3 Minuten rösten. Zwiebel und Paprika 4 Minuten mitbraten.
+3. Grüne Bohnen und 60 ml Wasser zugeben und 5 Minuten zugedeckt garen. Weiße Bohnen 2 Minuten mitwärmen, mit Limettensaft, Petersilie und Salz abschmecken.
+4. Lachs im Öl bei mittlerer Hitze 4 Minuten braten, wenden, 2 Minuten weiterbraten.
+5. Skyr, Senf, etwas Limettensaft und Salz verrühren.
+anrichten: Gemüse in die Tellermitte, Lachs mit der dunklen Seite nach oben, Sauce daneben.
+wissen: Die Gewürzkruste soll fast schwarz aussehen. Das ist Röstaroma, kein Fehler. Dafür darf die Hitze nicht zu stark sein.
+tipp: Getrocknete Kräuter zwischen den Fingern zerreiben, dann duften sie stärker.
+reste: Kalter Lachs zerzupft unter das Gemüse: ein guter Salat.
+
+# BBQ-Hähnchen mit Ofenbohnen und Buttermilch-Coleslaw
+id: bbq-haehnchen-coleslaw
+info: Klebrig glasiert, rauchig, mit knackigem Salat ohne Mayo-Schwere.
+zeit: 45
+aktiv: 20
+kueche: amerikanisch
+kinder: ja
+schaerfe: 1
+geraete: herd, ofen
+= Hähnchen und Bohnen
+- 650 g haehnchenbrust
+- 750 g weisse-bohne | abgespült
+- 1 stk zwiebel | fein gewürfelt
+- 1 el rapsoel
+= BBQ-Sauce
+- 4 el tomatenmark
+- 200 g passata
+- 2 el essig
+- 2 el honig
+- 1 el sojasauce
+- 1 el raeucherpaprika
+- 1 tl senf
+= Coleslaw
+- 700 g weisskohl | sehr fein gehobelt
+- 300 g moehre | geraspelt
+- 1 stk apfel | in feinen Stiften
+- 100 ml buttermilch
+- 100 g skyr
+- 1 el essig
+1. Ofen auf 200 °C Ober-/Unterhitze vorheizen. Tomatenmark, Passata, Essig, Honig, Sojasauce, Räucherpaprika und Senf 4 Minuten einkochen.
+2. Zwiebel im Öl 5 Minuten braten, Bohnen, 100 ml Wasser und die Hälfte der Sauce zugeben und in eine Form füllen.
+3. Hähnchen salzen, auf die Bohnen legen, mit restlicher Sauce bestreichen und 24 bis 26 Minuten backen, bis die Glasur klebt.
+4. Weißkohl mit Salz 2 Minuten kneten. Mit Möhren, Apfel, Buttermilch, Skyr, Essig und Pfeffer mischen.
+5. Hähnchen 5 Minuten ruhen lassen und aufschneiden.
+anrichten: Bohnen unten, Hähnchen gefächert darauf, Coleslaw als Berg daneben.
+wissen: Hähnchenbrust ist bei 72 °C Kerntemperatur saftig und sicher. Jedes Grad darüber kostet Saft.
+tipp: Fünf Minuten vor Ende noch einmal mit Sauce bepinseln.
+reste: Zerzupft im Brötchen mit Coleslaw am nächsten Tag.
+~ BBQ-Tofu mit Ofenbohnen und Coleslaw
+id: bbq-tofu-coleslaw
+info: Klebrig glasierter Räuchertofu, rauchige Bohnen, knackiger Krautsalat.
+tausch: haehnchenbrust > 450 g raeuchertofu | in dicken Scheiben
+tausch: buttermilch > 200 g sojajoghurt
+ohne: skyr
+tausch: honig > 2 el ahornsirup
+wort: Hähnchen > Tofu
+wort: Buttermilch, Skyr > Joghurt
+wort: Honig > Ahornsirup
+schritt 5: Tofu in Streifen schneiden und die Sauce aus der Form darüberlöffeln.
+wissen: Räuchertofu ist schon fest und würzig. Er braucht im Ofen nur Farbe und Glasur.
+
+# Puten-Hackbraten-Muffins mit Blumenkohlpüree und grünen Bohnen
+id: hackbraten-muffins
+info: Kleine Hackbraten mit Gemüse im Teig, ohne Form gebacken. Kinder zählen mit.
+zeit: 45
+aktiv: 25
+kueche: amerikanisch
+kinder: ja
+geraete: herd, ofen, mixer
+= Hackbraten
+- 600 g gefluegelhack
+- 200 g zucchini | fein geraspelt, ausgedrückt
+- 1 stk zwiebel | fein gerieben
+- 1 stk ei
+- 50 g haferflocken
+- 1 el senf
+- 1 tl thymian
+- 3 el ketchup
+= Püree
+- 1000 g blumenkohl | in Röschen
+- 250 g weisse-bohne | abgespült
+- 100 ml milch
+- 1 prise muskat
+= Bohnen
+- 500 g bohnen-tk
+- 1 el olivenoel
+- 20 g mandel | gehackt
+1. Ofen auf 200 °C Ober-/Unterhitze vorheizen. Hack mit Zucchini, Zwiebel, Ei, Haferflocken, Senf, Thymian und Salz verkneten.
+2. Hohe Häufchen auf ein Blech setzen oder in eine Muffinform füllen, mit Ketchup bestreichen und 22 Minuten backen.
+3. Blumenkohl in Salzwasser 12 Minuten sehr weich kochen, weiße Bohnen die letzte Minute mitwärmen. Abgießen und gut ausdampfen lassen.
+4. Mit heißer Milch, Muskat und Salz sehr fein pürieren.
+5. Grüne Bohnen in Salzwasser 5 Minuten garen. Mandeln im Öl goldbraun rösten und darin schwenken.
+anrichten: Püree mit dem Löffelrücken ausstreichen, Hackbraten hineinsetzen, Bohnen gerade daneben.
+wissen: Geraspeltes Gemüse hält mageres Geflügelhack saftig. Ohne würde es beim Backen trocken.
+tipp: Doppelte Menge backen. Die Muffins lassen sich gut einfrieren.
+reste: Kalt in Scheiben aufs Brot.
+
+# Jambalaya mit Garnelen, Hähnchen und Paprika
+id: jambalaya
+info: One-Pot aus New Orleans. Alles in einem Topf, mit Rauch und Schärfe.
+zeit: 45
+aktiv: 20
+kueche: amerikanisch
+schaerfe: 2
+geraete: herd
+= Topf
+- 400 g haehnchenbrust | in Würfeln
+- 300 g garnele | aufgetaut
+- 2 el rapsoel
+- 1 stk zwiebel | gewürfelt
+- 250 g staudensellerie | in Scheiben
+- 3 stk paprika | gewürfelt
+- 4 zehe knoblauch | gehackt
+- 2 tl raeucherpaprika
+- 1 tl thymian
+- 1 tl oregano
+- 1 tl chiliflocken
+- 220 g reis
+- 800 g tomaten-dose
+- 1 el bruehe
+- 265 g kidneybohne | abgespült
+= Obenauf
+- 1 bund fruehlingszwiebel | in Ringen
+- 1 stk zitrone
+1. Hähnchen salzen und im Öl bei starker Hitze 4 Minuten bräunen, herausnehmen.
+2. Zwiebel, Sellerie und Paprika in den Topf geben und 6 Minuten braten. Knoblauch, Räucherpaprika, Thymian, Oregano und Chiliflocken 1 Minute mitrösten.
+3. Reis unterrühren, Tomaten, Brühe und 450 ml Wasser zugeben, aufkochen und zugedeckt bei kleiner Hitze 15 Minuten garen.
+4. Hähnchen und Kidneybohnen unterheben, 4 Minuten weitergaren. Garnelen auflegen, Deckel schließen und 4 Minuten ziehen lassen.
+5. Mit Zitronensaft und Salz abschmecken und 3 Minuten ruhen lassen.
+anrichten: Im Topf auf den Tisch, Frühlingszwiebeln darüber, Zitronenspalten dazu.
+wissen: Zwiebel, Sellerie und Paprika heißen in Louisiana „die heilige Dreifaltigkeit". Sie stecken in fast jedem Gericht dort.
+tipp: Während der Reis gart, Deckel zulassen. Der Dampf macht die Arbeit.
+reste: Hält 2 Tage.
+
+# Caesar Salad mit knusprigen Kichererbsen und Ei
+id: caesar-kichererbsen
+info: Ohne Mayo, mit Skyr, Kapern und Parmesan. Die Croûtons sind Kichererbsen.
+zeit: 25
+kueche: amerikanisch
+kinder: ja
+geraete: herd
+= Salat
+- 4 stk romana | in breiten Streifen
+- 530 g kichererbse | abgespült, sehr trocken
+- 2 el olivenoel
+- 1 tl raeucherpaprika
+- 6 stk ei
+- 400 g kirschtomate | halbiert
+- 40 g hartkaese | gehobelt
+= Dressing
+- 300 g skyr
+- 30 g hartkaese | fein gerieben
+- 1 el kaper | fein gehackt
+- 1 el dijon
+- 1 stk zitrone
+- 1 zehe knoblauch | fein gerieben
+1. Kichererbsen im Öl bei starker Hitze 10 Minuten braten und dabei schwenken, bis sie knacken. Mit Räucherpaprika und Salz würzen.
+2. Eier 7 Minuten kochen, abschrecken, pellen.
+3. Skyr, geriebenen Käse, Kapern, Senf, Zitronensaft und Knoblauch mit 3 EL Wasser cremig rühren, kräftig pfeffern.
+4. Salat und Tomaten mit zwei Dritteln vom Dressing mischen, mit den Händen, damit jedes Blatt etwas abbekommt.
+5. Eier halbieren, Kichererbsen und Käsespäne darüber.
+anrichten: Hoch auftürmen, restliches Dressing in Fäden, Eier obenauf, viel Pfeffer.
+wissen: Kapern ersetzen hier die Sardellen. Sie bringen dieselbe salzige Tiefe ins Dressing.
+tipp: Kichererbsen in einem Tuch trocken rubbeln. Nur trocken werden sie knusprig.
+reste: Dressing hält 4 Tage, Kichererbsen am selben Tag essen.
+~ Caesar Salad mit Hähnchen und knusprigen Kichererbsen
+id: caesar-haehnchen
+info: Ohne Mayo, mit Skyr, Kapern und Parmesan. Dazu saftiges Hähnchen.
+zeit: 30
+tausch: ei > 500 g haehnchenbrust
+tausch: kichererbse > 265 g kichererbse | abgespült, sehr trocken
+tausch: olivenoel > 3 el olivenoel
+wort: Eier > Hähnchen
+schritt 2: Hähnchen salzen und in etwas Öl bei mittlerer Hitze je Seite 5 bis 6 Minuten braten. 5 Minuten ruhen lassen.
+schritt 5: Hähnchen aufschneiden und darauflegen, Kichererbsen und Käsespäne darüber.
+
+# Fisch-Chowder mit Mais, Lauch und weißen Bohnen
+id: fisch-chowder
+info: Cremige Suppe aus Neuengland, hier ohne Sahne und mit doppelt Gemüse.
+zeit: 35
+aktiv: 20
+kueche: amerikanisch
+kinder: ja
+geraete: herd, mixer
+= Suppe
+- 1 el butter
+- 2 stk lauch | in Ringen
+- 200 g staudensellerie | in feinen Scheiben
+- 400 g kartoffel | in 1,5 cm großen Würfeln
+- 1 el bruehe
+- 500 g weisse-bohne | abgespült
+- 300 ml milch
+- 300 g mais | abgetropft
+- 600 g kabeljau | aufgetaut, in großen Stücken
+- 1 tl thymian
+- 1 stk zitrone
+= Obenauf
+- 0.5 bund schnittlauch | in Röllchen
+- 0.5 tl raeucherpaprika
+1. Lauch und Sellerie in der Butter mit einer Prise Salz 6 Minuten weich dünsten, nicht bräunen.
+2. Kartoffeln, Brühe, Thymian und 700 ml Wasser zugeben und 10 Minuten köcheln, bis die Kartoffeln fast weich sind.
+3. Die Hälfte der Bohnen mit der Milch sehr fein pürieren und in den Topf rühren. Restliche Bohnen und Mais zugeben, 3 Minuten erwärmen.
+4. Kabeljau salzen, in die heiße Suppe legen, Herd auf kleinste Stufe stellen und 6 Minuten zugedeckt ziehen lassen.
+5. Mit Zitronensaft, Salz und Pfeffer abschmecken.
+anrichten: In tiefe Teller, Fisch in großen Stücken lassen, Schnittlauch und Räucherpaprika darüber.
+wissen: Pürierte weiße Bohnen machen cremig und liefern Eiweiß. Sahne kann nur das Erste.
+tipp: Fisch nicht rühren, sonst zerfällt er. Topf nur leicht schwenken.
+reste: Hält 1 Tag, sanft erwärmen.
+
+# Salade niçoise mit Thunfisch und grünen Bohnen
+id: salade-nicoise
+info: Lauwarm angerichtet, jede Zutat einzeln gewürzt. So wird aus Salat ein Essen.
+zeit: 30
+kueche: franzoesisch
+geraete: herd
+= Salat
+- 450 g thunfisch | abgetropft
+- 4 stk ei
+- 400 g bohnen-tk
+- 400 g kartoffel | in Scheiben
+- 400 g kirschtomate | halbiert
+- 2 stk romana | in Stücken
+- 80 g olive
+- 1 stk zwiebel-rot | in feinen Ringen
+= Dressing
+- 2 el dijon
+- 3 el essig
+- 3 el olivenoel
+- 1 zehe knoblauch | gerieben
+- 1 el kaper | gehackt
+- 0.5 bund basilikum
+1. Kartoffeln in Salzwasser 10 Minuten garen, Bohnen die letzten 5 Minuten mitkochen. Abgießen, Bohnen kurz kalt abschrecken.
+2. Eier 7 Minuten kochen, abschrecken und pellen.
+3. Senf, Essig, Öl, Knoblauch, Kapern, Salz und Pfeffer kräftig verrühren.
+4. Kartoffeln noch warm mit einem Drittel vom Dressing mischen. Bohnen und Tomaten getrennt mit etwas Dressing und Salz würzen.
+5. Salat auslegen, alles darauf verteilen, Thunfisch in groben Stücken, Zwiebelringe und Oliven darüber.
+anrichten: In Gruppen anrichten statt mischen, Eier halbiert, Basilikum zerzupft, letztes Dressing darüber.
+wissen: Warme Kartoffeln saugen Dressing auf, kalte nicht. Darum sofort nach dem Abgießen mischen.
+tipp: Thunfisch im eigenen Saft nehmen. Das gute Öl kommt ins Dressing.
+reste: Hält 1 Tag, Eier frisch dazugeben.
+~ Lauwarmer Salat niçoise mit weißen Bohnen und Ei
+id: nicoise-vegetarisch
+info: Ohne Fisch, mit cremigen Bohnen und doppelt Ei. Jede Zutat einzeln gewürzt.
+tausch: thunfisch > 500 g weisse-bohne | abgespült
+tausch: ei > 8 stk ei
+tausch: kartoffel > 250 g kartoffel | in Scheiben
+tausch: olivenoel > 2 el olivenoel
+dazu: Salat > 100 g huettenkaese
+wort: Thunfisch in groben Stücken > weiße Bohnen und körnigen Frischkäse
+tipp: Die weißen Bohnen kurz in warmem Wasser abspülen, dann nehmen sie das Dressing besser auf.
+
+# Poulet basquaise: Hähnchen mit Paprika und weißen Bohnen
+id: poulet-basquaise
+info: Baskischer Schmortopf, süß von der Paprika, rauchig vom Pimentón.
+zeit: 45
+aktiv: 20
+kueche: franzoesisch
+kinder: ja
+geraete: herd
+= Schmortopf
+- 650 g haehnchenbrust | in großen Stücken
+- 2 el olivenoel
+- 2 stk zwiebel-rot | in Streifen
+- 4 stk paprika | in Streifen
+- 4 zehe knoblauch | in Scheiben
+- 2 tl raeucherpaprika
+- 1 tl thymian
+- 1 stk lorbeer
+- 800 g tomaten-dose
+- 750 g weisse-bohne | abgespült
+- 60 g olive
+- 1 el essig
+= Obenauf
+- 0.5 bund petersilie | gehackt
+1. Hähnchen salzen und im Öl bei starker Hitze rundum 5 Minuten bräunen, herausnehmen.
+2. Zwiebeln und Paprika im Bratfett bei mittlerer Hitze 12 Minuten weich und süß schmoren.
+3. Knoblauch, Räucherpaprika, Thymian und Lorbeer 1 Minute mitrösten. Tomaten zugeben und 8 Minuten einkochen.
+4. Bohnen, Oliven und Hähnchen hineinlegen und bei kleiner Hitze 10 Minuten zugedeckt gar ziehen lassen.
+5. Mit Essig, Salz und Pfeffer abschmecken, Lorbeer entfernen.
+anrichten: In tiefe Teller, Paprika nach oben holen, Petersilie darüber.
+wissen: Paprika braucht Geduld. Erst nach zehn Minuten wird aus dem scharfen Gemüse ein süßes.
+tipp: Ein Teil der Bohnen zerdrückt macht die Sauce sämig.
+reste: Hält 3 Tage und schmeckt aufgewärmt noch besser.
+~ Baskischer Schmortopf mit Eiern und weißen Bohnen
+id: piperade-eier-bohnen
+info: Piperade: süße Paprika, rauchige Tomaten, darin gegarte Eier.
+zeit: 40
+tausch: haehnchenbrust > 8 stk ei
+dazu: Obenauf > 100 g feta
+schritt 1: Öl in einem breiten Topf erhitzen.
+schritt 2: Zwiebeln und Paprika im Öl bei mittlerer Hitze 12 Minuten weich und süß schmoren.
+schritt 4: Bohnen und Oliven zugeben. Mulden in die Sauce drücken, Eier hineinschlagen und zugedeckt 6 bis 7 Minuten garen, bis das Eiweiß fest ist.
+anrichten: Im Topf auf den Tisch, Feta und Petersilie darüber.
+tipp: Deckel geschlossen halten. Der Dampf gart die Eier von oben.
+reste: Gemüse hält 3 Tage, Eier frisch hineinschlagen.
+
+# Quiche ohne Boden mit Lachs, Lauch und Erbsen
+id: quiche-ohne-boden-lachs
+info: Alles Gute einer Quiche, ohne Teig. Viel Eiweiß, wenig Kohlenhydrate.
+zeit: 45
+aktiv: 15
+kueche: franzoesisch
+kinder: ja
+geraete: herd, ofen
+= Quiche
+- 2 stk lauch | in feinen Ringen
+- 1 el butter
+- 400 g lachs | aufgetaut, in Würfeln
+- 300 g erbsen-tk
+- 6 stk ei
+- 500 g huettenkaese
+- 60 g hartkaese
+- 1 prise muskat
+- 0.5 bund dill | gehackt
+= Salat
+- 250 g feldsalat
+- 1 bund radieschen | in Scheiben
+- 300 g kirschtomate | halbiert
+- 1 el dijon
+- 2 el essig
+- 1 el olivenoel
+1. Ofen auf 190 °C Ober-/Unterhitze vorheizen. Lauch in der Butter mit Salz 7 Minuten weich dünsten, bis keine Flüssigkeit mehr da ist.
+2. Eier, körnigen Frischkäse, Hartkäse, Muskat, Dill, Salz und Pfeffer verquirlen.
+3. Lauch, Erbsen und Lachs in eine gefettete Form geben und die Eimasse darübergießen.
+4. 28 bis 30 Minuten backen, bis die Mitte gerade gestockt ist. 5 Minuten ruhen lassen.
+5. Senf, Essig, Öl und Salz verrühren, Feldsalat, Radieschen und Tomaten darin wenden.
+anrichten: In Stücke schneiden, leicht warm servieren, Salat locker danebensetzen.
+wissen: Die Ruhezeit ist kein Luxus. Ei und Käse festigen sich erst beim Abkühlen zu sauberen Stücken.
+tipp: Lauch gründlich trocken dünsten. Zu viel Wasser lässt die Quiche auslaufen.
+reste: Kalt fast noch besser. Hält 2 Tage.
+~ Quiche ohne Boden mit Lauch, Ziegenkäse und Erbsen
+id: quiche-ohne-boden-ziegenkaese
+info: Alles Gute einer Quiche, ohne Teig. Mit cremigem Ziegenkäse und Thymian.
+tausch: lachs > 150 g ziegenkaese | in Scheiben
+tausch: ei > 8 stk ei
+tausch: dill > 2 tl thymian
+wort: Lachs > Ziegenkäse
+wort: Dill > Thymian
+
+# Soupe au Pistou mit weißen Bohnen und Linsennudeln
+id: soupe-au-pistou
+info: Provenzalische Gemüsesuppe mit einem Löffel Basilikumpaste, der alles verändert.
+zeit: 35
+aktiv: 20
+kueche: franzoesisch
+kinder: ja
+geraete: herd, mixer
+= Suppe
+- 1 el olivenoel
+- 1 stk lauch | in Ringen
+- 300 g moehre | gewürfelt
+- 200 g staudensellerie | gewürfelt
+- 400 g zucchini | gewürfelt
+- 400 g bohnen-tk
+- 300 g tomate | gewürfelt
+- 1 el bruehe
+- 1000 g weisse-bohne | abgespült
+- 200 g linsennudel
+= Pistou
+- 2 bund basilikum
+- 2 zehe knoblauch
+- 50 g kuerbiskern
+- 3 el olivenoel
+- 0.5 stk zitrone
+1. Lauch, Möhren und Sellerie im Öl 6 Minuten dünsten. Brühe und 1,5 Liter Wasser zugeben und 8 Minuten köcheln.
+2. Zucchini, grüne Bohnen und Tomaten zugeben und 6 Minuten weitergaren.
+3. Nudeln und weiße Bohnen zugeben und garen, bis die Nudeln bissfest sind.
+4. Kürbiskerne rösten und abkühlen lassen. Mit Basilikum, Knoblauch, Öl, Zitronensaft und Salz zu einer Paste mixen.
+5. Suppe mit Salz und Pfeffer abschmecken.
+anrichten: In tiefe Teller, einen großen Löffel Pistou in die Mitte, erst am Tisch einrühren.
+wissen: Basilikum verliert sein Aroma beim Kochen. Deshalb kommt das Pistou erst im Teller dazu.
+tipp: Gemüse in der Reihenfolge seiner Garzeit zugeben. So ist am Ende alles gleichzeitig fertig.
+reste: Ohne Nudeln 4 Tage haltbar.
+~ Soupe au Pistou mit weißen Bohnen und Parmesan
+id: soupe-au-pistou-parmesan
+info: Provenzalische Gemüsesuppe mit klassischem Pistou aus Basilikum und Parmesan.
+tausch: kuerbiskern > 80 g hartkaese
+tausch: olivenoel@Pistou > 2 el olivenoel
+schritt 4: Basilikum, Hartkäse, Knoblauch, Öl, Zitronensaft und Salz mit 3 EL Suppe zu einer Paste mixen.
+
+# Soufflé-Omelett mit Pilzen, Kräutern und Salat
+id: souffle-omelett-pilze
+info: Außen goldbraun, innen Wolke. In 20 Minuten, mit fast keinen Kohlenhydraten.
+zeit: 20
+kueche: franzoesisch
+geraete: herd
+= Omelett
+- 10 stk ei
+- 250 g huettenkaese
+- 50 g hartkaese
+- 0.5 bund schnittlauch | in Röllchen
+- 20 g butter
+= Pilze
+- 600 g champignon | in Scheiben
+- 1 el olivenoel
+- 1 stk schalotte | fein gewürfelt
+- 1 tl thymian
+= Salat
+- 200 g salatmix
+- 1 bund radieschen | in Scheiben
+- 300 g erbsen-tk | heiß überbrüht
+- 1 el dijon
+- 2 el essig
+- 1 el olivenoel
+1. Champignons im Öl bei größter Hitze 7 Minuten dunkel braten. Schalotte und Thymian 1 Minute mitbraten, salzen.
+2. Eier trennen. Eiweiß mit einer Prise Salz steif schlagen. Eigelb mit Schnittlauch, Hartkäse und Pfeffer verrühren und den Schnee locker unterheben.
+3. Butter in einer großen Pfanne aufschäumen lassen. Masse hineingeben und bei kleiner Hitze zugedeckt 5 bis 6 Minuten stocken lassen.
+4. Körnigen Frischkäse und Pilze auf eine Hälfte geben, zuklappen und 1 Minute ziehen lassen.
+5. Senf, Essig, Öl und Salz verrühren, Salat, Radieschen und Erbsen darin wenden.
+anrichten: Sofort servieren, mit Pilzen und Schnittlauch obenauf, Salat daneben.
+wissen: Die Luft im Eischnee dehnt sich in der Wärme aus. Zu große Hitze lässt die Blasen platzen, also geduldig bleiben.
+tipp: In zwei Portionen arbeiten, wenn deine Pfanne klein ist.
+reste: Frisch essen. Pilze halten 2 Tage.
+
+# Bœuf bourguignon ohne Wein, mit Pilzen und Selleriepüree
+id: boeuf-bourguignon-ohne-wein
+info: Langsam geschmort, tiefdunkel. Traubensüße und Balsamico ersetzen den Burgunder.
+zeit: 150
+aktiv: 35
+kueche: franzoesisch
+kinder: ja
+geraete: herd, mixer
+= Schmorfleisch
+- 700 g gulasch | trocken getupft
+- 2 el rapsoel
+- 400 g moehre | in dicken Scheiben
+- 8 stk schalotte | geschält, halbiert
+- 2 el tomatenmark
+- 1 el mehl
+- 4 el balsamico
+- 150 g trauben
+- 1 el bruehe
+- 1 tl thymian
+- 2 stk lorbeer
+- 500 g champignon | halbiert
+= Püree
+- 800 g knollensellerie | gewürfelt
+- 300 g kartoffel-mehlig | gewürfelt
+- 100 ml milch
+- 1 prise muskat
+= Obenauf
+- 0.5 bund petersilie | gehackt
+1. Fleisch in zwei Portionen im Öl bei größter Hitze je 5 Minuten tiefbraun anbraten, salzen und herausnehmen.
+2. Schalotten und Möhren im Bratfett 5 Minuten bräunen. Tomatenmark und Mehl 2 Minuten mitrösten, mit Balsamico ablöschen und einkochen.
+3. Trauben, Brühe, Thymian, Lorbeer, 700 ml Wasser und das Fleisch zugeben. Zugedeckt bei kleinster Hitze 1 Stunde 45 Minuten schmoren, bis das Fleisch zerfällt.
+4. Champignons in einer trockenen Pfanne 7 Minuten dunkel braten und die letzten 15 Minuten mitschmoren.
+5. Sellerie und Kartoffeln in Salzwasser 18 Minuten weich kochen, abgießen, mit heißer Milch, Muskat und Salz fein pürieren.
+anrichten: Püree mit einer Mulde, Fleisch und glänzende Sauce hinein, Petersilie darüber.
+wissen: Bindegewebe braucht Zeit, keine Hitze. Ab 80 °C verwandelt es sich langsam in Gelatine und macht die Sauce glänzend.
+tipp: Am Vortag kochen. Über Nacht wird der Geschmack runder.
+reste: Hält 4 Tage und lässt sich gut einfrieren.
+
+# Lauwarmer Linsensalat mit pochiertem Ei und Senfdressing
+id: linsensalat-pochiertes-ei
+info: Bistroküche: kräftige Linsen, knackiges Gemüse, ein Ei, das zur Sauce wird.
+zeit: 30
+kueche: franzoesisch
+geraete: herd
+= Linsen
+- 320 g belugalinse
+- 300 g moehre | sehr fein gewürfelt
+- 200 g staudensellerie | sehr fein gewürfelt
+- 2 stk schalotte | fein gewürfelt
+- 250 g feldsalat
+= Dressing
+- 2 el dijon
+- 3 el essig
+- 3 el olivenoel
+= Eier
+- 8 stk ei
+- 2 el essig
+1. Linsen in 1,2 Liter ungesalzenem Wasser 20 Minuten garen. Möhren und Sellerie die letzten 4 Minuten mitkochen, sie sollen Biss behalten.
+2. Senf, Essig, Öl, Salz und Pfeffer kräftig verrühren.
+3. Linsen abgießen und heiß mit Schalotten und zwei Dritteln vom Dressing mischen.
+4. Wasser mit Essig leise sieden lassen, Eier einzeln hineingleiten lassen und 3 bis 4 Minuten pochieren.
+5. Feldsalat mit restlichem Dressing mischen.
+anrichten: Linsen als Sockel, Feldsalat darauf, Eier obenauf und erst am Tisch anstechen. Pfeffer.
+wissen: Säure hält Linsen hart. Darum kommt der Essig erst nach dem Kochen dazu, dann aber sofort.
+tipp: Eier in einer Tasse aufschlagen und von dort ins Wasser gleiten lassen.
+reste: Linsen halten 4 Tage und sind kalt ein perfektes Mittagessen.
+~ Lauwarmer Linsensalat mit Räucherlachs und Senfdressing
+id: linsensalat-raeucherlachs
+info: Bistroküche: kräftige Linsen, knackiges Gemüse, feiner Räucherlachs.
+tausch: ei > 300 g raeucherlachs
+ohne: essig@Eier
+wort: Eier > Lachs
+schritt 4: Räucherlachs 10 Minuten vor dem Essen aus dem Kühlschrank nehmen und in breite Streifen zupfen.
+anrichten: Linsen als Sockel, Feldsalat darauf, Lachs locker in Falten legen, Pfeffer.
+tipp: Räucherlachs nicht erhitzen. Auf warmen Linsen entfaltet er von allein sein Aroma.

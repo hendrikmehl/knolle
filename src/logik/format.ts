@@ -31,11 +31,14 @@ export function menge(x: number, einheit: string): string {
   return `${mitBruch(wert)} ${wert > 1 ? mehrzahl : einzahl}`
 }
 
-/** Wassermengen in den Kochschritten gelten für 4 Portionen und werden mitgerechnet. */
+/** Mengen in den Kochschritten gelten für 4 Portionen und werden mitgerechnet („Salz pro Liter" nicht). */
 export function schrittText(text: string, faktor: number): string {
   if (faktor === 1) return text
-  return text.replace(/(\d+(?:,\d+)?) (ml|Liter)\b/g, (_, zahlText: string, einheit: string) => {
-    const ml = Number(zahlText.replace(',', '.')) * (einheit === 'Liter' ? 1000 : 1) * faktor
+  return text.replace(/(\d+(?:,\d+)?|½) (ml|Liter|EL|TL|g)\b(?! Salz pro)/g, (_, zahlText: string, einheit: string) => {
+    const x = (zahlText === '½' ? 0.5 : Number(zahlText.replace(',', '.'))) * faktor
+    if (einheit === 'EL' || einheit === 'TL') return menge(x, einheit.toLowerCase())
+    if (einheit === 'g') return menge(x, 'g')
+    const ml = x * (einheit === 'Liter' ? 1000 : 1)
     return ml >= 1000 ? `${ZAHL.format(Math.round(ml / 100) / 10)} Liter` : `${Math.max(50, Math.round(ml / 50) * 50)} ml`
   })
 }

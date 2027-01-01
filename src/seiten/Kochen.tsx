@@ -27,7 +27,7 @@ const stamm = (name: string) => name.toLowerCase().replace(/,.*$/, '').split(/[\
 export function Kochen({ id, datum, portionen }: { id: string; datum?: string; portionen: number }) {
   const r = REZEPT[id], f = portionen / r.portionen, [i, setI] = useState(0), [wecker, setWecker] = useState<Wecker[]>([]), [jetzt, setJetzt] = useState(Date.now())
   const favorit = useSpeicher((s) => s.favoriten.includes(id))
-  const schritte = useMemo(() => r.schritte.map((s) => schrittText(s, f)), [r, f])
+  const schritte = useMemo(() => [...r.schritte, ...(r.anrichten ? [r.anrichten] : [])].map((s) => schrittText(s, f)), [r, f]), anrichten = !!r.anrichten && i === r.schritte.length
   const fertig = i >= schritte.length, rolle = useRef<HTMLDivElement>(null)
   useEffect(() => { rolle.current?.scrollTo(0, 0) }, [i])
 
@@ -68,17 +68,17 @@ export function Kochen({ id, datum, portionen }: { id: string; datum?: string; p
     </div>
   )
   const text = schritte[i].toLowerCase()
-  const hier = r.zutaten.filter((z) => stamm(KATALOG[z.id].name).some((w) => text.includes(w)))
+  const hier = anrichten ? [] : r.je ? r.je[i].map((k) => r.zutaten[k]) : r.zutaten.filter((z) => !['salz', 'pfeffer'].includes(z.id) && stamm(KATALOG[z.id].name).some((w) => text.includes(w)))
   return (
     <div className="huelle darueber kochen">
       <div className="kochen-kopf"><RundTaste name="zu" text="Kochen beenden" onClick={() => zurueck()} /><div className="striche" role="progressbar" aria-label="Schritt" aria-valuemin={1} aria-valuemax={schritte.length} aria-valuenow={i + 1}>{schritte.map((_, k) => <i key={k} className={k <= i ? 'an' : ''} />)}</div></div>
       {wecker.some((w) => !w.schluessel.startsWith(`${i}:`)) && <div className="wecker laufend" style={{ marginTop: 14 }}>{wecker.filter((w) => !w.schluessel.startsWith(`${i}:`)).map(zeige)}</div>}
       <div className="kochen-mitte" ref={rolle}>
         <div className="kochen-schritt" key={i} aria-live="polite">
-          <h1>Schritt {i + 1} von {schritte.length}</h1>
+          <h1>{anrichten ? 'Anrichten' : `Schritt ${i + 1} von ${r.schritte.length}`}</h1>
           <p>{schritte[i]}</p>
           <div className="wecker">{zeitenIn(schritte[i]).map((z) => { const k = `${i}:${z.sekunden}`, w = wecker.find((x) => x.schluessel === k); return w ? zeige(w) : <button key={k} type="button" onClick={() => stelle(k, `Schritt ${i + 1}`, z.sekunden)}><Zeichen name="uhr" groesse={20} />{z.text} starten</button> })}</div>
-          {hier.length > 0 && <div className="kochen-zutaten">{hier.map((z) => <span key={z.id}><Icon name={KATALOG[z.id].icon} groesse={26} /><b>{menge(z.menge * f, z.einheit)}</b>{KATALOG[z.id].name.replace(/,.*$/, '')}</span>)}</div>}
+          {hier.length > 0 && <div className="kochen-zutaten">{hier.map((z, k) => <span key={k}><Icon name={KATALOG[z.id].icon} groesse={26} /><b>{menge(z.menge * f, z.einheit)}</b>{KATALOG[z.id].name.replace(/,.*$/, '')}</span>)}</div>}
         </div>
       </div>
       <div className="kochen-fuss">{i > 0 && <Taste art="leise" onClick={() => setI(i - 1)}>Zurück</Taste>}<Taste onClick={() => setI(i + 1)}>{i === schritte.length - 1 ? 'Fertig gekocht' : 'Weiter'}</Taste></div>

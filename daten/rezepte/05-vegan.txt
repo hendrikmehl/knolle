@@ -1,0 +1,1038 @@
+# Mapo Tofu mit gehackten Pilzen und Pak Choi
+id: mapo-tofu
+info: Seidiger Tofu in feuriger Sauce mit fein gehackten, dunkel gebratenen Pilzen.
+zeit: 30
+kueche: asiatisch
+schaerfe: 3
+geraete: herd
+= Reis
+- 200 g basmati
+= Mapo
+- 800 g tofu | in 2 cm großen Würfeln
+- 500 g champignon | sehr fein gehackt
+- 2 el rapsoel
+- 4 zehe knoblauch | fein gehackt
+- 25 g ingwer | fein gehackt
+- 2 el gochujang
+- 1 tl chiliflocken
+- 1 tl bruehe
+- 2 el sojasauce
+- 1 el staerke
+- 1 bund fruehlingszwiebel | in Ringen
+= Dazu
+- 600 g pak-choi | geviertelt
+- 1 tl sesamoel
+1. Reis mit 320 ml Salzwasser aufkochen und zugedeckt 12 Minuten garen. Tofu in leicht siedendem Salzwasser 5 Minuten ziehen lassen.
+2. Champignons im Öl bei größter Hitze 8 Minuten braten, bis alles Wasser verdampft ist und sie wie Hack aussehen.
+3. Ingwer und Knoblauch 1 Minute mitbraten. Gochujang und Chiliflocken einrühren und 1 Minute rösten, bis sich das Öl rot färbt.
+4. Brühe, Sojasauce und 350 ml Wasser zugeben. Tofu abtropfen lassen, hineingleiten lassen und 5 Minuten köcheln. Stärke mit etwas kaltem Wasser verrühren und in zwei Runden unterziehen, bis die Sauce glänzt.
+5. Pak Choi in Salzwasser 2 Minuten blanchieren, mit Sesamöl und Salz würzen. Frühlingszwiebeln über den Tofu streuen.
+anrichten: Reis in Schalen, Mapo daneben hineingleiten lassen, Pak Choi an den Rand, Frühlingszwiebeln obenauf.
+wissen: Salzwasser festigt den Tofu außen und wärmt ihn innen. Er zerfällt nicht und bleibt zart wie Pudding.
+tipp: Nicht rühren, nur schieben. Ein flacher Löffel ist besser als ein Pfannenwender.
+reste: Hält 3 Tage und wird schärfer.
+
+# Tofu-Satay mit Erdnusssauce und scharfem Gurkensalat
+id: tofu-satay
+info: Mit Kurkuma marinierter Tofu, cremige Erdnusssauce, kühler Salat.
+zeit: 35
+kueche: asiatisch
+schaerfe: 1
+kinder: ja
+geraete: herd
+= Tofu
+- 700 g tofu | in 1 cm dicken Streifen, trocken getupft
+- 1 tl kurkuma
+- 1 tl koriandersaat
+- 2 el sojasauce
+- 1 tl zucker
+- 2 el rapsoel
+= Erdnusssauce
+- 70 g erdnussmus
+- 150 ml kokosmilch
+- 1 el sojasauce
+- 1 stk limette
+- 0.5 tl chiliflocken
+= Gurkensalat
+- 2 stk gurke | in Scheiben
+- 300 g moehre | in feinen Streifen
+- 400 g spitzkohl | fein gehobelt
+- 2 stk schalotte | in Ringen
+- 3 el reisessig
+- 1 el zucker
+= Reis
+- 200 g basmati
+1. Kurkuma, Koriander, Sojasauce und Zucker verrühren, Tofu darin wenden und 10 Minuten ziehen lassen.
+2. Essig, Zucker und Salz verrühren, bis sich alles löst. Gurken, Möhren, Spitzkohl und Schalotten darin marinieren.
+3. Reis mit 320 ml Salzwasser aufkochen und zugedeckt 12 Minuten garen.
+4. Erdnussmus, Kokosmilch, Sojasauce, Limettensaft und Chiliflocken bei kleiner Hitze 3 Minuten glatt rühren. Mit Wasser verdünnen, bis die Sauce fließt.
+5. Tofu im heißen Öl je Seite 3 Minuten braten, bis die Kanten dunkel sind.
+anrichten: Tofu auf Spieße stecken oder stapeln, Sauce in ein Schälchen, Salat mit etwas Marinade daneben.
+wissen: Erdnusssauce nie kochen. Das Fett trennt sich dann ab und die Sauce wird grieselig.
+tipp: Ein Spritzer Limette rettet jede Erdnusssauce, die zu schwer schmeckt.
+reste: Sauce hält 5 Tage und passt zu rohem Gemüse.
+~ Hähnchen-Satay mit Erdnusssauce und scharfem Gurkensalat
+id: haehnchen-satay
+info: Mit Kurkuma mariniertes Hähnchen, cremige Erdnusssauce, kühler Salat.
+tausch: tofu > 600 g haehnchenbrust | in langen, dünnen Streifen
+wort: Tofu > Hähnchen
+schritt 5: Hähnchen im heißen Öl je Seite 2 bis 3 Minuten braten, bis die Kanten dunkel sind und das Fleisch durch ist.
+
+# Westafrikanischer Erdnuss-Eintopf mit Süßkartoffel und Spinat
+id: erdnuss-eintopf
+info: Maafe: cremig, nussig, ein bisschen scharf und unglaublich sättigend.
+zeit: 45
+aktiv: 20
+kueche: orientalisch
+schaerfe: 1
+geraete: herd
+= Eintopf
+- 1 el rapsoel
+- 2 stk zwiebel | gewürfelt
+- 25 g ingwer | gerieben
+- 4 zehe knoblauch | gehackt
+- 2 el tomatenmark
+- 2 tl kreuzkuemmel
+- 1 tl koriandersaat
+- 1 tl chiliflocken
+- 500 g suesskartoffel | in 3 cm großen Würfeln
+- 180 g rote-linsen | abgespült
+- 400 g tomaten-dose
+- 1 el bruehe
+- 90 g erdnussmus
+- 265 g kichererbse | abgespült
+- 500 g babyspinat
+- 1 stk limette
+= Obenauf
+- 30 g erdnuss | gehackt
+- 0.5 bund koriander
+1. Zwiebeln im Öl 6 Minuten goldgelb braten. Ingwer, Knoblauch, Tomatenmark, Kreuzkümmel, Koriander und Chiliflocken 2 Minuten mitrösten.
+2. Süßkartoffeln, Linsen, Tomaten, Brühe und 1 Liter Wasser zugeben und 20 Minuten köcheln, bis die Süßkartoffeln weich sind.
+3. Erdnussmus mit einer Kelle heißer Brühe glatt rühren und in den Topf geben. Kichererbsen zugeben und 5 Minuten sanft ziehen lassen.
+4. Spinat unterheben, bis er zusammenfällt.
+5. Mit Limettensaft und Salz abschmecken. Der Eintopf soll cremig sein, sonst etwas Wasser zugeben.
+anrichten: In tiefen Schalen, Erdnüsse und Koriander obenauf, dazu ein Limettenspalt.
+wissen: Erdnussmus kommt spät in den Topf. Kocht es lange mit, setzt es am Boden an und wird bitter.
+tipp: Erdnussmus ohne Zucker nehmen, nicht die Creme fürs Frühstück.
+reste: Hält 4 Tage und lässt sich gut einfrieren.
+
+# Linsen-Köfte mit Salatblättern und Granatapfel
+id: linsen-koefte
+info: Mercimek Köftesi: lauwarm, würzig, mit der Hand gegessen.
+zeit: 40
+aktiv: 25
+kueche: orientalisch
+schaerfe: 1
+geraete: herd
+= Köfte
+- 300 g rote-linsen | abgespült
+- 120 g bulgur
+- 2 stk zwiebel | fein gewürfelt
+- 2 el olivenoel
+- 3 el tomatenmark
+- 1 el harissa
+- 2 tl kreuzkuemmel
+- 1 bund fruehlingszwiebel | in feinen Ringen
+- 1 bund petersilie | fein gehackt
+- 1 stk zitrone
+= Dazu
+- 2 stk romana | Blätter gelöst
+- 1 stk gurke | in Stiften
+- 300 g kirschtomate | halbiert
+- 1 stk granatapfel | Kerne
+= Joghurt
+- 400 g sojajoghurt
+- 2 el tahini
+- 0.5 bund minze | gehackt
+1. Linsen mit 700 ml Wasser 12 Minuten köcheln, bis sie zerfallen und das Wasser fast weg ist. Bulgur einrühren, vom Herd nehmen und zugedeckt 15 Minuten quellen lassen.
+2. Zwiebeln im Öl 8 Minuten goldbraun braten. Tomatenmark, Harissa und Kreuzkümmel 2 Minuten mitrösten.
+3. Zwiebelmischung, Zitronensaft und Salz unter die Linsen kneten, bis die Masse formbar ist. Frühlingszwiebeln und Petersilie unterheben.
+4. Mit nassen Händen längliche Köfte formen, in der Faust leicht eindrücken.
+5. Joghurt, Tahini, Minze und Salz verrühren.
+anrichten: Köfte auf Salatblättern auslegen, Gurke, Tomaten und Granatapfel dazwischen, Joghurt in die Mitte.
+wissen: Bulgur gart nur in der Restwärme. Er saugt das übrige Wasser auf und macht die Masse formbar.
+tipp: Ist die Masse zu weich, 10 Minuten offen stehen lassen. Sie wird beim Abkühlen fester.
+reste: Halten 3 Tage und sind perfektes Fingerfood.
+~ Linsen-Köfte mit Salatblättern und Minz-Joghurt
+id: linsen-koefte-sommer
+info: Mercimek Köftesi: lauwarm, würzig, mit der Hand gegessen. Das ganze Jahr.
+tausch: granatapfel > 1 bund radieschen | in Scheiben
+wort: Granatapfel > Radieschen
+~ Linsen-Köfte mit Salatblättern und Tahini
+id: linsen-koefte-tahini
+info: Mercimek Köftesi: lauwarm, würzig, mit der Hand gegessen. Ohne Soja.
+tausch: granatapfel > 1 bund radieschen | in Scheiben
+tausch: sojajoghurt > 265 g kichererbse | samt etwas Flüssigkeit
+dazu: Joghurt > 1 stk limette
+geraete: herd, mixer
+wort: Granatapfel > Radieschen
+wort: Joghurt > Tahini-Creme
+schritt 5: Kichererbsen mit etwas Flüssigkeit, Tahini, Limettensaft, Minze und Salz fein mixen.
+
+# Ofenwurzeln mit Belugalinsen, Räuchertofu-Crunch und Senfdressing
+id: ofenwurzeln-belugalinsen
+info: Möhre, Sellerie und Bete aus dem Ofen auf warmen Linsen. Winter auf dem Teller.
+zeit: 45
+aktiv: 20
+kueche: deutsch
+geraete: herd, ofen
+= Wurzeln
+- 600 g moehre | längs geviertelt
+- 500 g knollensellerie | in Stiften
+- 2 stk zwiebel-rot | in Spalten
+- 2 el olivenoel
+- 1 tl thymian
+- 250 g rote-bete | in Spalten
+= Linsen
+- 260 g belugalinse
+- 150 g feldsalat
+= Crunch
+- 350 g raeuchertofu | fein zerkrümelt
+- 1 el rapsoel
+- 30 g kuerbiskern
+= Dressing
+- 2 el dijon
+- 3 el essig
+- 1 tl ahornsirup
+- 2 el olivenoel
+1. Ofen auf 220 °C Ober-/Unterhitze vorheizen. Möhren, Sellerie und Zwiebeln mit Öl, Thymian und Salz auf einem Blech 25 Minuten rösten. Rote Bete zugeben und 8 Minuten weiterrösten.
+2. Linsen in 1 Liter ungesalzenem Wasser 22 bis 25 Minuten garen.
+3. Räuchertofu im Öl bei starker Hitze 8 Minuten braten, bis er kross ist. Kürbiskerne 1 Minute mitrösten.
+4. Senf, Essig, Ahornsirup, Öl, Salz und 1 EL Wasser kräftig schütteln.
+5. Linsen abgießen und heiß mit der Hälfte vom Dressing mischen. Feldsalat erst kurz vor dem Servieren unterheben.
+anrichten: Linsen als Bett, Wurzeln kreuz und quer stapeln, Crunch darüber, restliches Dressing in Fäden.
+wissen: Wurzelgemüse besteht zu einem guten Teil aus Zucker. Bei 220 °C wird er zu Karamell.
+tipp: Schneide alles gleich dick, nicht gleich lang. Die Dicke entscheidet über die Garzeit.
+reste: Kalt ein sehr guter Salat. Hält 3 Tage, Crunch getrennt aufbewahren.
+
+# Vietnamesische Nudelschale mit Tofu, Kräutern und Limettendressing
+id: bun-tofu-schale
+info: Warm und kalt zugleich: krosser Tofu, kühle Nudeln, rohes Gemüse, viel Minze.
+zeit: 30
+kueche: asiatisch
+schaerfe: 1
+geraete: herd
+= Tofu
+- 600 g raeuchertofu | in 2 cm großen Würfeln
+- 2 el rapsoel
+- 1 el sojasauce
+= Dressing
+- 3 stk limette
+- 3 el sojasauce
+- 1 el zucker
+- 1 zehe knoblauch | fein gerieben
+- 1 stk chili | in feinen Ringen
+= Schale
+- 180 g reisnudel
+- 300 g moehre | in feinen Streifen
+- 1 stk gurke | in Stiften
+- 2 stk romana | in Streifen
+- 180 g sprossen | abgetropft
+- 1 bund minze
+- 0.5 bund koriander
+- 40 g erdnuss | gehackt
+1. Limettensaft, Sojasauce, Zucker, Knoblauch, Chili und 80 ml warmes Wasser rühren, bis der Zucker gelöst ist.
+2. Möhren mit 2 EL vom Dressing mischen und ziehen lassen.
+3. Reisnudeln nach Packung garen, kalt abspülen und gut abtropfen lassen.
+4. Tofu im heißen Öl 8 Minuten rundum kross braten, mit Sojasauce ablöschen und schwenken, bis sie verdampft ist.
+5. Salat, Nudeln, Gurke, Möhren und Sprossen in Schalen schichten, Tofu und gezupfte Kräuter darauf, Dressing erst am Tisch.
+anrichten: Salat unten, Nudeln als Nest, Gemüse drum herum, Tofu, Minze und Erdnüsse obenauf.
+wissen: Das Dressing wird erst beim Essen verteilt. So bleibt der Tofu knusprig und der Salat frisch.
+tipp: Nudeln mit der Schere kürzen, dann lassen sie sich viel besser mischen.
+reste: Getrennt verpackt 2 Tage haltbar, ideal zum Mitnehmen.
+~ Vietnamesische Nudelschale mit Garnelen und Limettendressing
+id: bun-garnelen-schale
+info: Warm und kalt zugleich: gebratene Garnelen, kühle Nudeln, rohes Gemüse, viel Minze.
+zeit: 25
+tausch: raeuchertofu > 600 g garnele | aufgetaut, trocken getupft
+tausch: sojasauce@Dressing > 2 el fischsauce
+wort: Tofu > Garnelen
+wort: Limettensaft, Sojasauce > Limettensaft, Fischsauce
+schritt 4: Garnelen im heißen Öl je Seite 1 bis 2 Minuten braten, bis sie gerade rosa sind, mit Sojasauce ablöschen.
+wissen: Das Dressing wird erst beim Essen verteilt. So bleibt der Salat frisch und knackig.
+
+# Sojabolognese mit Pilzen und Vollkornspaghetti
+id: soja-bolognese
+info: Tief geröstet und lange genug geschmort, damit niemand nach dem Hack fragt.
+zeit: 45
+aktiv: 25
+kueche: italienisch
+kinder: ja
+geraete: herd
+= Ragù
+- 120 g sojagranulat
+- 1 el bruehe
+- 2 el sojasauce
+- 3 el olivenoel
+- 400 g champignon | sehr fein gehackt
+- 2 stk zwiebel | fein gewürfelt
+- 300 g moehre | fein gewürfelt
+- 200 g staudensellerie | fein gewürfelt
+- 4 zehe knoblauch | gehackt
+- 4 el tomatenmark
+- 800 g tomaten-dose
+- 1 tl oregano
+- 1 el balsamico
+= Dazu
+- 280 g vollkornspaghetti
+- 0.5 bund basilikum
+1. Brühe und Sojasauce in 400 ml kochendem Wasser auflösen, Sojagranulat darin 10 Minuten quellen lassen. Abgießen, Flüssigkeit aufheben, Granulat kräftig ausdrücken.
+2. Granulat in der Hälfte vom Öl bei starker Hitze 6 Minuten braun rösten und herausnehmen. Champignons im restlichen Öl 6 Minuten bräunen.
+3. Zwiebeln, Möhren und Sellerie 8 Minuten mitbraten. Knoblauch und Tomatenmark 2 Minuten rösten, bis es dunkel wird.
+4. Tomaten, Einweichflüssigkeit, Oregano und Granulat zugeben und 20 Minuten offen schmoren. Mit Balsamico, Salz und Pfeffer abschmecken.
+5. Spaghetti in Salzwasser bissfest kochen und mit etwas Kochwasser in der Sauce schwenken.
+anrichten: Zum Nest drehen, Ragù in die Mitte, Basilikum zerzupfen und darüberstreuen.
+wissen: Granulat schmeckt nach nichts, bis man es würzt und röstet. Ausdrücken ist Pflicht, sonst brät es nicht.
+tipp: Geröstete, fein gehackte Nüsse oder Hefeflocken ersetzen den Parmesan.
+reste: Ragù hält 4 Tage und lässt sich 3 Monate einfrieren.
+
+# Cassoulet mit weißen Bohnen, Wirsing und Räuchertofu
+id: veganes-cassoulet
+info: Südfranzösischer Bohnentopf mit Rauch, Thymian und knuspriger Bröselkruste.
+zeit: 50
+aktiv: 20
+kueche: franzoesisch
+geraete: herd, ofen
+= Topf
+- 400 g raeuchertofu | in dicken Scheiben
+- 2 el olivenoel
+- 2 stk zwiebel | in Spalten
+- 400 g moehre | in dicken Scheiben
+- 4 zehe knoblauch | gehackt
+- 2 el tomatenmark
+- 2 tl thymian
+- 400 g tomaten-dose
+- 750 g weisse-bohne | samt Flüssigkeit
+- 500 g wirsing | in Streifen
+- 1 tl bruehe
+- 1 stk lorbeer
+= Kruste
+- 50 g paniermehl
+- 0.5 bund petersilie | gehackt
+- 1 el olivenoel
+1. Ofen auf 210 °C Ober-/Unterhitze vorheizen. Räuchertofu in der Hälfte vom Öl je Seite 3 Minuten kross braten, herausnehmen.
+2. Zwiebeln und Möhren im restlichen Öl 8 Minuten braten. Knoblauch, Tomatenmark und Thymian 1 Minute mitrösten.
+3. Tomaten, Bohnen samt Flüssigkeit, Brühe, Lorbeer und 200 ml Wasser zugeben, Wirsing unterheben und 12 Minuten schmoren. Mit Salz und Pfeffer abschmecken.
+4. Alles mit dem Tofu in eine Form oder auf ein tiefes Blech geben. Paniermehl, Petersilie und Öl mischen und darüberstreuen.
+5. 15 Minuten backen, bis die Kruste goldbraun ist und der Saft am Rand blubbert. Lorbeer entfernen.
+anrichten: In tiefe Teller schöpfen, Kruste nach oben, Petersilie darüber.
+wissen: Das Bohnenwasser aus der Dose enthält Stärke und bindet den Topf ganz von allein.
+tipp: Drück die Kruste nach der Hälfte der Backzeit einmal in den Saft. So machen es die Großmütter in Toulouse.
+reste: Hält 4 Tage und wird jeden Tag besser.
+
+# Kung Pao Tofu mit Brokkoli, Paprika und Erdnüssen
+id: kung-pao-tofu
+info: Süß, sauer, scharf und knackig. Schneller als jeder Lieferdienst.
+zeit: 30
+kueche: asiatisch
+schaerfe: 2
+geraete: herd
+= Reis
+- 200 g naturreis
+= Wok
+- 700 g tofu | in 2 cm großen Würfeln, gepresst
+- 2 el staerke
+- 2 el rapsoel
+- 600 g brokkoli | in kleinen Röschen
+- 2 stk paprika | in Stücken
+- 1 bund fruehlingszwiebel | in Stücken
+- 20 g ingwer | in Scheiben
+- 3 zehe knoblauch | in Scheiben
+- 1 tl chiliflocken
+- 50 g erdnuss
+= Sauce
+- 4 el sojasauce
+- 2 el reisessig
+- 1 el balsamico
+- 1 el zucker
+- 1 tl staerke
+1. Reis in reichlich Salzwasser 28 Minuten kochen, abgießen und ausdampfen lassen. Sojasauce, Essig, Balsamico, Zucker und Stärke mit 100 ml Wasser verrühren.
+2. Tofu salzen und in der Stärke wenden. Im heißen Öl 8 Minuten rundum knusprig braten, herausnehmen.
+3. Brokkoli 3 Minuten braten, 50 ml Wasser angießen und verdampfen lassen. Paprika 2 Minuten mitbraten.
+4. Ingwer, Knoblauch, Chiliflocken und Frühlingszwiebeln 30 Sekunden mitbraten, bis es duftet.
+5. Sauce angießen, 1 Minute einkochen, Tofu und Erdnüsse unterschwenken und sofort servieren.
+anrichten: In einer flachen Schale, Reis extra, Erdnüsse und Frühlingszwiebelgrün obenauf.
+wissen: Chili und Knoblauch nur kurz ins heiße Öl. Nach 30 Sekunden geben sie Aroma, nach 2 Minuten Bitterkeit.
+tipp: Tofu einfrieren und auftauen: Er wird poröser und saugt viel mehr Sauce auf.
+reste: Hält 2 Tage, der Tofu wird weicher, schmeckt aber noch gut.
+~ Kung Pao Hähnchen mit Brokkoli, Paprika und Erdnüssen
+id: kung-pao-haehnchen
+info: Süß, sauer, scharf und knackig. Schneller als jeder Lieferdienst.
+tausch: tofu > 550 g haehnchenbrust | in 2 cm großen Würfeln
+wort: Tofu > Hähnchen
+schritt 2: Hähnchen salzen und in der Stärke wenden. Im heißen Öl 4 Minuten rundum goldbraun braten, herausnehmen.
+tipp: Ungesalzene Erdnüsse kurz ohne Fett anrösten, das verdoppelt ihr Aroma.
+reste: Hält 2 Tage, in der heißen Pfanne erwärmen.
+
+# Miso-Aubergine mit Edamame-Reis und Tofu
+id: miso-aubergine
+info: Nasu Dengaku: Aubergine, so cremig wie Mark, unter karamellisierter Miso-Glasur.
+zeit: 45
+aktiv: 20
+kueche: asiatisch
+geraete: herd, ofen
+= Auberginen
+- 3 stk aubergine | längs halbiert, kreuzweise eingeschnitten
+- 2 el rapsoel
+- 3 el miso
+- 1 el ahornsirup
+- 1 el reisessig
+- 1 el sesam
+= Reis
+- 180 g naturreis
+- 300 g edamame
+= Salat und Tofu
+- 400 g tofu | in Würfeln
+- 1 el sojasauce
+- 1 stk gurke | angedrückt, in Stücken
+- 1 bund radieschen | in Scheiben
+- 1 el reisessig
+- 1 tl sesamoel
+1. Ofen auf 220 °C Ober-/Unterhitze vorheizen. Auberginen mit der Hälfte vom Öl bepinseln und mit der Schnittfläche nach unten auf einem Blech 25 Minuten rösten.
+2. Reis in reichlich Salzwasser 30 Minuten kochen, Edamame die letzten 4 Minuten mitkochen. Abgießen.
+3. Miso, Ahornsirup und Essig glatt rühren. Auberginen wenden, dick bestreichen und 6 bis 8 Minuten unter dem Grill bräunen, bis die Glasur Blasen wirft.
+4. Tofu im restlichen Öl 7 Minuten goldbraun braten, mit Sojasauce ablöschen.
+5. Gurke und Radieschen mit Essig, Sesamöl und Salz mischen.
+anrichten: Auberginenhälfte ganz auf den Teller, Sesam darüber, Edamame-Reis und Tofu daneben, Salat in kleiner Schale.
+wissen: Glasur kommt erst auf die fertige Aubergine. Sie braucht nur Farbe, keine Garzeit.
+tipp: Mit dem Löffel essen. Das Fleisch löst sich von selbst aus der Schale.
+reste: Auberginenfleisch kalt über Reis, mit etwas Limette.
+
+# Linsennudeln Carbonara-Art mit Räuchertofu und Erbsen
+id: vegane-carbonara
+info: Cremig, rauchig, pfeffrig. Die Sauce ist in der Zeit fertig, in der die Nudeln kochen.
+zeit: 20
+kueche: italienisch
+kinder: ja
+geraete: herd, mixer
+= Sauce
+- 250 g weisse-bohne | abgespült
+- 200 ml hafersahne
+- 1 el miso
+- 1 zehe knoblauch
+- 1 stk zitrone
+- 0.5 tl kurkuma
+= Nudeln
+- 300 g linsennudel
+- 300 g raeuchertofu | in kleinen Würfeln
+- 1 el olivenoel
+- 500 g zucchini | in kleinen Würfeln
+- 400 g erbsen-tk
+- 1 tl pfeffer | grob zerstoßen
+- 0.5 bund petersilie | gehackt
+1. Bohnen mit Hafercreme, Miso, Knoblauch, Kurkuma, einem Spritzer Zitronensaft und 50 ml Wasser sehr fein pürieren.
+2. Räuchertofu im Öl 5 Minuten kross braten und herausnehmen. Zucchini in derselben Pfanne 4 Minuten bräunen.
+3. Nudeln in Salzwasser garen, Erbsen die letzten 2 Minuten mitkochen. 150 ml Kochwasser aufheben.
+4. Sauce zu den Zucchini geben und nur erwärmen. Nudeln und Erbsen mit etwas Kochwasser unterschwenken, bis alles glänzt.
+5. Mit Zitronenabrieb, Pfeffer und Salz abschmecken, Tofu und Petersilie darüber.
+anrichten: In tiefen Tellern, Tofu obenauf, damit er kross bleibt, dann eine kräftige Drehung Pfeffer.
+wissen: Miso liefert das Umami, das sonst Parmesan und Speck bringen. Man schmeckt es nicht, man vermisst es nur.
+tipp: Pfeffer in der trockenen Pfanne kurz anrösten, dann duftet er doppelt.
+reste: Mit etwas Hafermilch oder Wasser erwärmen. Hält 2 Tage.
+
+# Bohnen-Patties mit Süßkartoffel, Krautsalat und Avocadocreme
+id: bohnen-patties
+info: Außen kross, innen saftig, mit Räucherpaprika und gerösteten Kernen.
+zeit: 45
+aktiv: 30
+kueche: amerikanisch
+kinder: ja
+geraete: herd, ofen
+= Patties
+- 480 g schwarze-bohne | abgespült, sehr trocken
+- 200 g raeuchertofu | fein zerkrümelt
+- 80 g haferflocken
+- 1 stk zwiebel-rot | sehr fein gewürfelt
+- 1 el tomatenmark
+- 1 tl raeucherpaprika
+- 1 tl kreuzkuemmel
+- 40 g sonnenblumenkern
+- 2 el rapsoel
+= Süßkartoffeln
+- 500 g suesskartoffel | in Spalten
+- 1 el rapsoel
+= Krautsalat
+- 700 g rotkohl | fein gehobelt
+- 2 stk moehre | geraspelt
+- 200 g sojajoghurt
+- 1 el essig
+- 1 tl senf
+= Creme
+- 1 stk avocado
+- 1 stk limette
+1. Ofen auf 220 °C Ober-/Unterhitze vorheizen. Süßkartoffeln mit Öl auf einem Blech 25 Minuten backen, dann salzen.
+2. Rotkohl mit Essig und Salz 2 Minuten kneten. Möhren, Joghurt und Senf untermischen.
+3. Bohnen mit der Gabel grob zerdrücken. Tofu, Haferflocken, Zwiebel, Tomatenmark, Gewürze, Sonnenblumenkerne und Salz unterkneten und 10 Minuten quellen lassen.
+4. Flache Patties formen und im Öl bei mittlerer Hitze je Seite 4 Minuten knusprig braten.
+5. Avocado mit Limettensaft und Salz zerdrücken.
+anrichten: Krautsalat als Berg, zwei Patties anlehnen, Avocadocreme obenauf, Süßkartoffeln daneben.
+wissen: Bohnen sind innen feucht. Je trockener sie in die Schüssel kommen, desto weniger bröseln die Patties.
+tipp: Bohnen 10 Minuten mit in den Ofen geben, das trocknet sie perfekt.
+reste: Patties halten 3 Tage, lassen sich einfrieren und passen ins Burgerbrötchen.
+
+# Kürbis-Linsen-Suppe mit Kokos und Tofu-Croûtons
+id: kuerbis-linsen-suppe
+info: Samtig, leicht scharf, mit krossen Würfeln obendrauf. Richtig sättigend.
+zeit: 35
+aktiv: 15
+kueche: asiatisch
+schaerfe: 1
+geraete: herd, mixer
+= Suppe
+- 1 el rapsoel
+- 1 stk zwiebel | gewürfelt
+- 30 g ingwer | gehackt
+- 3 zehe knoblauch | gehackt
+- 1 el curry
+- 1000 g kuerbis | mit Schale, in Würfeln
+- 240 g rote-linsen | abgespült
+- 1 el bruehe
+- 200 ml kokosmilch
+- 1 stk limette
+= Croûtons
+- 500 g tofu | in 1 cm großen Würfeln, trocken getupft
+- 1 el staerke
+- 1 el rapsoel
+- 1 el sojasauce
+= Obenauf
+- 30 g kuerbiskern
+- 0.5 bund koriander
+- 0.5 tl chiliflocken
+1. Zwiebel, Ingwer und Knoblauch im Öl 4 Minuten braten. Currypulver 30 Sekunden mitrösten.
+2. Kürbis, Linsen, Brühe und 1,2 Liter Wasser zugeben und 18 Minuten köcheln, bis alles weich ist.
+3. Tofu in Stärke wenden und im heißen Öl 8 Minuten rundum knusprig braten. Mit Sojasauce ablöschen. Kürbiskerne kurz mitrösten.
+4. Kokosmilch zur Suppe geben und sehr fein pürieren. Mit Limettensaft und Salz abschmecken.
+5. Ist die Suppe zu dick, mit heißem Wasser verdünnen.
+anrichten: Suppe in tiefe Teller, Croûtons in die Mitte, Kerne, Koriander und Chiliflocken darüber.
+wissen: Currypulver wird erst im heißen Fett wach. 30 Sekunden reichen, danach verbrennt es.
+tipp: Croûtons erst am Tisch in die Suppe geben, dann bleiben sie kross.
+reste: Suppe hält 4 Tage und lässt sich einfrieren.
+
+# Katsu-Curry mit Tofu und Apfel-Möhren-Sauce
+id: katsu-curry-tofu
+info: Japans Lieblingsessen: knusprig panierter Tofu mit milder, samtiger Currysauce.
+zeit: 45
+aktiv: 30
+kueche: asiatisch
+kinder: ja
+geraete: herd, ofen, mixer
+= Tofu
+- 700 g tofu | in 1,5 cm dicken Scheiben, gepresst
+- 3 el mehl
+- 80 g paniermehl
+- 2 el rapsoel
+= Currysauce
+- 1 stk zwiebel | gewürfelt
+- 500 g moehre | in Scheiben
+- 1 stk apfel | gewürfelt
+- 15 g ingwer | gehackt
+- 2 zehe knoblauch | gehackt
+- 1 el curry
+- 1 tl garam-masala
+- 1 el bruehe
+- 1 el sojasauce
+- 1 el rapsoel
+= Dazu
+- 160 g basmati
+- 500 g spitzkohl | hauchdünn gehobelt
+- 1 stk zitrone
+1. Ofen auf 220 °C Ober-/Unterhitze vorheizen. Mehl mit 100 ml Wasser und Salz zu einem dicken Teig rühren. Tofu darin wenden, dann in Paniermehl, mit Öl beträufeln und auf einem Blech 25 Minuten backen, einmal wenden.
+2. Zwiebel und Möhren im Öl 6 Minuten braten. Ingwer, Knoblauch, Currypulver und Garam Masala 1 Minute mitrösten.
+3. Apfel, Brühe und 700 ml Wasser zugeben und 15 Minuten köcheln, bis die Möhren sehr weich sind. Mit Sojasauce fein pürieren.
+4. Reis mit 260 ml Salzwasser aufkochen und zugedeckt 12 Minuten garen.
+5. Spitzkohl mit Zitronensaft und Salz mischen. Tofu in breite Streifen schneiden.
+anrichten: Reis und Kohl nebeneinander, Tofu darauf, Sauce nur zur Hälfte darüber, damit die Kruste kross bleibt.
+wissen: Möhren und Apfel binden die Sauce mit ihrem Pektin. Die klassische Mehlschwitze braucht es nicht.
+tipp: Paniermehl vorher ohne Fett goldbraun rösten, dann sieht der Tofu aus wie frittiert.
+reste: Sauce lässt sich sehr gut einfrieren.
+~ Katsu-Curry mit Hähnchen und Apfel-Möhren-Sauce
+id: katsu-curry-haehnchen
+info: Japans Lieblingsessen: knusprig paniertes Hähnchen mit milder, samtiger Currysauce.
+tausch: tofu > 600 g haehnchenbrust | waagerecht halbiert
+wort: sieht der Tofu aus > sieht das Hähnchen aus
+wort: Tofu > Hähnchen
+
+# Tikka Masala mit Blumenkohl, Kichererbsen und Tofu
+id: tikka-masala-vegan
+info: Würzig geröstetes Gemüse in cremiger Tomatensauce mit Cashew.
+zeit: 45
+aktiv: 25
+kueche: indisch
+schaerfe: 1
+geraete: herd, ofen, mixer
+= Blech
+- 800 g blumenkohl | in Röschen
+- 500 g tofu | in Würfeln
+- 265 g kichererbse | abgespült
+- 150 g sojajoghurt
+- 1 el garam-masala
+- 1 tl kurkuma
+- 1 el rapsoel
+= Sauce
+- 1 stk zwiebel | gewürfelt
+- 1 el rapsoel
+- 25 g ingwer | gehackt
+- 4 zehe knoblauch | gehackt
+- 2 tl kreuzkuemmel
+- 2 tl paprikapulver
+- 0.5 tl chiliflocken
+- 2 el tomatenmark
+- 800 g tomaten-dose
+- 50 g cashew
+= Dazu
+- 160 g basmati
+- 0.5 bund koriander
+- 1 stk limette
+1. Ofen auf 230 °C Ober-/Unterhitze vorheizen. Joghurt, Garam Masala, Kurkuma, Öl und Salz verrühren, Blumenkohl, Tofu und Kichererbsen darin wenden. Auf einem Blech 22 Minuten rösten, bis die Kanten dunkel sind.
+2. Zwiebel im Öl 7 Minuten goldbraun braten. Ingwer, Knoblauch, Gewürze und Tomatenmark 2 Minuten mitrösten.
+3. Tomaten, Cashews und 200 ml Wasser zugeben, 15 Minuten köcheln, dann sehr fein pürieren.
+4. Reis mit 260 ml Salzwasser aufkochen und zugedeckt 12 Minuten garen.
+5. Geröstetes vom Blech in die Sauce geben, 2 Minuten ziehen lassen. Mit Limettensaft und Salz abschmecken.
+anrichten: In Schalen, ein paar geröstete Röschen obenauf lassen, Koriander und Limette dazu.
+wissen: Mitgekochte und pürierte Cashews ersetzen die Sahne. Sie machen die Sauce dick, mild und rund.
+tipp: Gib das Gemüse erst zum Schluss in die Sauce, sonst verlieren die Röststellen ihren Geschmack.
+reste: Hält 3 Tage, schmeckt am zweiten Tag am besten.
+
+# Pilzgraupen mit Räuchertofu und Petersilienöl
+id: pilzgraupen-petersilienoel
+info: Waldaroma, cremige Graupen, leuchtend grünes Öl.
+zeit: 45
+aktiv: 30
+kueche: deutsch
+geraete: herd, mixer
+= Graupen
+- 220 g graupen
+- 1 stk zwiebel | fein gewürfelt
+- 200 g knollensellerie | fein gewürfelt
+- 1 el olivenoel
+- 1 el bruehe
+- 1 el miso
+- 1 el essig
+= Pilze
+- 500 g champignon | geviertelt
+- 250 g kraeuterseitling | längs in Scheiben
+- 450 g raeuchertofu | in Würfeln
+- 2 el rapsoel
+- 1 tl thymian
+= Petersilienöl
+- 1 bund petersilie
+- 3 el olivenoel
+- 0.5 stk zitrone
+= Dazu
+- 300 g erbsen-tk
+1. Brühe in 1,1 Liter heißem Wasser auflösen. Zwiebel und Sellerie im Öl 4 Minuten dünsten, Graupen 1 Minute mitrösten. Nach und nach Brühe zugeben und 28 bis 30 Minuten cremig rühren.
+2. Petersilie 20 Sekunden in kochendes Wasser tauchen, sofort eiskalt abschrecken, fest ausdrücken. Mit Öl, Zitronensaft und Salz fein mixen.
+3. Räuchertofu in der Hälfte vom Öl 5 Minuten kross braten und herausnehmen.
+4. Pilze im restlichen Öl bei größter Hitze 8 Minuten dunkelbraun braten, mit Thymian und Salz würzen.
+5. Erbsen, Miso und Essig in die Graupen rühren, 2 Minuten erwärmen und abschmecken.
+anrichten: Graupen flach ausklopfen, Pilze und Tofu darauf, Petersilienöl in Tropfen rundherum.
+wissen: 20 Sekunden kochendes Wasser stoppt die Enzyme, die Kräuter braun machen. Das Öl bleibt tagelang grün.
+tipp: Seitlinge mit der Gabel einritzen und mit einem Topf beschweren. Sie bekommen eine Kruste wie Fleisch.
+reste: Graupen mit Wasser lockern. Öl hält 5 Tage im Kühlschrank.
+
+# Linsennudeln mit Brokkoli-Kürbiskern-Pesto und weißen Bohnen
+id: linsennudeln-kuerbiskern-pesto
+info: Ohne Soja, ohne Gluten, ohne Milch, mit sehr viel Eiweiß und noch mehr Geschmack.
+zeit: 25
+kueche: italienisch
+kinder: ja
+geraete: herd, mixer
+= Nudeln
+- 360 g linsennudel
+- 1000 g brokkoli | in Röschen, Stiel in Scheiben
+- 250 g weisse-bohne | abgespült
+= Pesto
+- 70 g kuerbiskern
+- 1 bund basilikum
+- 1 zehe knoblauch
+- 1 stk zitrone
+- 2 el olivenoel
+= Dazu
+- 300 g kirschtomate | halbiert
+- 1 el olivenoel
+1. Brokkoli in viel Salzwasser 4 Minuten kochen, herausheben. Nudeln im selben Wasser garen, 200 ml Kochwasser aufheben.
+2. Kürbiskerne in einer trockenen Pfanne rösten, bis sie springen.
+3. Ein Drittel vom Brokkoli mit Kürbiskernen, Basilikum, Knoblauch, Öl, Zitronensaft und 150 ml Kochwasser cremig mixen, salzen.
+4. Tomaten im Öl bei starker Hitze 3 Minuten braten, Bohnen und restlichen Brokkoli 2 Minuten mitbraten.
+5. Nudeln und Pesto unterheben und mit Kochwasser lockern.
+anrichten: In tiefen Tellern, ein paar ganze Kerne und Zitronenabrieb darüber.
+wissen: Kürbiskerne haben mit 30 Prozent mehr Eiweiß als die meisten Fleischsorten und schmecken geröstet wie Nussbutter.
+tipp: Kerne abkühlen lassen, bevor sie in den Mixer kommen. Warm machen sie das Pesto bitter.
+reste: Pesto hält 4 Tage. Nudeln am nächsten Tag kalt als Salat.
+
+# Harira mit Linsen, Kichererbsen und Selleriegrün
+id: harira
+info: Marokkos Suppe zum Fastenbrechen: nahrhaft, duftend, zitronig.
+zeit: 45
+aktiv: 20
+kueche: orientalisch
+schaerfe: 1
+geraete: herd
+= Suppe
+- 2 el olivenoel
+- 2 stk zwiebel | fein gewürfelt
+- 300 g staudensellerie | in feinen Scheiben, mit Grün
+- 300 g moehre | fein gewürfelt
+- 20 g ingwer | gerieben
+- 1 el ras-el-hanout
+- 1 tl kurkuma
+- 1 prise zimt
+- 3 el tomatenmark
+- 800 g tomaten-dose
+- 280 g tellerlinsen
+- 1 el bruehe
+- 530 g kichererbse | abgespült
+- 1 el harissa
+- 1 stk zitrone
+- 1 bund koriander | gehackt
+- 1 bund petersilie | gehackt
+= Joghurt
+- 300 g sojajoghurt
+1. Zwiebeln, Sellerie und Möhren im Öl 8 Minuten braten. Ingwer, Ras el Hanout, Kurkuma, Zimt und Tomatenmark 2 Minuten mitrösten.
+2. Tomaten, Linsen und 1,4 Liter Wasser zugeben und 25 Minuten köcheln.
+3. Kichererbsen, Brühe und Harissa zugeben und 8 Minuten weiterkochen, bis die Linsen weich sind.
+4. Eine Kelle Suppe zerdrücken und zurückgeben, damit sie sämig wird.
+5. Kräuter und Zitronensaft einrühren, mit Salz abschmecken. Joghurt glatt rühren.
+anrichten: In große Schalen, Joghurt als Klecks, Selleriegrün, Koriander und Zitronenspalten.
+wissen: Zitrone hilft dem Körper, das Eisen aus den Linsen aufzunehmen. Sie gehört hier nicht nur wegen des Geschmacks hinein.
+tipp: Die Suppe darf am Ende sehr zitronig sein. Sie verträgt mehr, als man denkt.
+reste: Hält 4 Tage, lässt sich einfrieren.
+~ Harira mit Linsen, Kichererbsen und Zitronen-Tahini
+id: harira-tahini
+info: Marokkos Suppe zum Fastenbrechen, hier ohne Soja, mit nussiger Creme.
+tausch: sojajoghurt > 3 el tahini
+dazu: Joghurt > 1 stk limette
+wort: Joghurt als Klecks > Tahini-Creme als Klecks
+wort: Joghurt glatt rühren > Tahini mit Limettensaft und 4 EL Wasser glatt rühren
+wort: Joghurt > Tahini-Creme
+
+# Döner-Teller mit krossem Tofu, Rotkohl und Knoblauchsauce
+id: doener-teller-vegan
+info: Nachts um drei, aber gesund: gewürzter Tofu, drei Salate, zwei Saucen.
+zeit: 40
+aktiv: 30
+kueche: orientalisch
+schaerfe: 1
+kinder: ja
+geraete: herd, ofen
+= Tofu
+- 600 g raeuchertofu | mit dem Sparschäler in dünnen Streifen
+- 2 el rapsoel
+- 2 tl kreuzkuemmel
+- 2 tl paprikapulver
+- 1 tl oregano
+- 1 tl koriandersaat
+- 1 el sojasauce
+= Salate
+- 400 g rotkohl | fein gehobelt
+- 400 g weisskohl | fein gehobelt
+- 300 g tomate | in Scheiben
+- 1 stk gurke | in Scheiben
+- 1 stk zwiebel-rot | in Ringen
+- 3 el essig
+- 1 tl zucker
+= Saucen
+- 400 g sojajoghurt
+- 2 zehe knoblauch | fein gerieben
+- 0.5 bund dill | gehackt
+- 1 el harissa
+= Dazu
+- 2 stk pita | in Spalten
+1. Rotkohl und Weißkohl getrennt mit Essig, Zucker und Salz 2 Minuten kneten und ziehen lassen.
+2. Joghurt mit Knoblauch, Dill und Salz verrühren. Ein Drittel davon mit Harissa mischen.
+3. Ofen auf 200 °C Ober-/Unterhitze vorheizen und die Pita auf einem Blech 6 Minuten knusprig backen.
+4. Tofu im heißen Öl in zwei Portionen je 5 Minuten braten, bis die Ränder kross sind. Gewürze zum Schluss 1 Minute mitrösten, mit Sojasauce ablöschen.
+5. Tomaten, Gurken und Zwiebelringe mit dem Kraut auf Tellern anrichten, Tofu dazugeben und die Saucen darüberziehen.
+anrichten: Salate nebeneinander, Tofu in die Mitte türmen, beide Saucen in Streifen, Pita am Rand.
+wissen: Dünne Streifen haben viel Kante. Kante heißt Kruste, und Kruste ist das, was am Döner schmeckt.
+tipp: Gewürze erst am Ende in die Pfanne, sonst verbrennen sie vor dem Tofu.
+reste: Im Fladenbrot oder Wrap am nächsten Tag. Salate halten 3 Tage.
+~ Hähnchen-Döner-Teller mit Rotkohl und Knoblauchsauce
+id: doener-teller-haehnchen
+info: Wie vom guten Laden an der Ecke, nur mit doppelt Salat und echtem Filet.
+tausch: raeuchertofu > 600 g haehnchenbrust | in hauchdünnen Streifen
+tausch: sojajoghurt > 400 g skyr
+wort: Tofu > Hähnchen
+wort: Joghurt > Skyr
+
+# Kartoffel-Lauch-Suppe mit Räuchertofu und weißen Bohnen
+id: kartoffel-lauch-suppe
+info: Cremig ohne Sahne, rauchig ohne Speck.
+zeit: 35
+aktiv: 15
+kueche: deutsch
+kinder: ja
+geraete: herd, mixer
+= Suppe
+- 1 el olivenoel
+- 3 stk lauch | in Ringen
+- 200 g knollensellerie | gewürfelt
+- 500 g kartoffel-mehlig | gewürfelt
+- 1 el bruehe
+- 750 g weisse-bohne | abgespült
+- 1 el senf
+- 1 prise muskat
+- 1 el essig
+= Einlage
+- 450 g raeuchertofu | in feinen Würfeln
+- 1 el rapsoel
+- 1 tl majoran
+- 0.5 bund schnittlauch | in Röllchen
+1. Lauch und Sellerie im Öl mit einer Prise Salz 6 Minuten weich dünsten. Eine Handvoll Lauch für später herausnehmen.
+2. Kartoffeln, zwei Drittel der Bohnen, Brühe und 1,1 Liter Wasser zugeben und 15 Minuten köcheln.
+3. Räuchertofu im Rapsöl 6 Minuten kross braten, Majoran 30 Sekunden mitrösten.
+4. Suppe nur grob pürieren. Restliche Bohnen und den Lauch hineingeben und 2 Minuten erwärmen.
+5. Mit Senf, Essig, Muskat, Salz und Pfeffer kräftig abschmecken.
+anrichten: In tiefe Teller, Tofu in die Mitte, Schnittlauch und ein paar Tropfen Öl.
+wissen: Pürierte Bohnen machen cremig wie Sahne, haben aber Eiweiß und Ballaststoffe statt Fett.
+tipp: Kartoffelsuppe nie zu lange mixen. Die Stärke wird sonst klebrig.
+reste: Hält 3 Tage, beim Erwärmen etwas Wasser zugeben.
+
+# Ratatouille mit Bohnencreme und krossem Räuchertofu
+id: ratatouille-bohnencreme
+info: Geschmortes Sommergemüse auf einer warmen Creme mit Rosmarin.
+zeit: 45
+aktiv: 25
+kueche: franzoesisch
+geraete: herd, mixer
+= Ratatouille
+- 1 stk aubergine | in 1 cm großen Würfeln
+- 400 g zucchini | in 1 cm großen Würfeln
+- 2 stk paprika | in 1 cm großen Würfeln
+- 1 stk zwiebel | gewürfelt
+- 3 zehe knoblauch | gehackt
+- 3 el olivenoel
+- 400 g tomaten-dose
+- 1 el tomatenmark
+- 1 tl thymian
+- 1 el balsamico
+= Bohnencreme
+- 750 g weisse-bohne | abgespült
+- 1 tl rosmarin
+- 1 zehe knoblauch
+- 1 el olivenoel
+- 0.5 stk zitrone
+= Dazu
+- 400 g raeuchertofu | in Würfeln
+- 1 tl rapsoel
+- 0.5 bund basilikum
+1. Aubergine in einem Drittel vom Öl bei starker Hitze 6 Minuten bräunen und herausnehmen. Mit Zucchini und Paprika genauso verfahren, je 4 Minuten.
+2. Zwiebel im restlichen Öl 4 Minuten braten, Knoblauch, Tomatenmark und Thymian 1 Minute mitrösten. Tomaten zugeben und 8 Minuten einkochen.
+3. Gemüse zurückgeben und 5 Minuten sanft ziehen lassen. Mit Balsamico, Salz und Pfeffer abschmecken.
+4. Bohnen mit Rosmarin, Knoblauch und 150 ml Wasser 5 Minuten köcheln, mit Öl und Zitronensaft sehr fein pürieren, salzen.
+5. Tofu in wenig Öl 6 Minuten kross braten.
+anrichten: Creme mit dem Löffel zur Mulde ziehen, Ratatouille hinein, Tofu und Basilikum darüber.
+wissen: Jedes Gemüse einzeln zu bräunen ist die Regel der Profis. Zusammen in der Pfanne dämpft es nur.
+tipp: Lauwarm schmeckt Ratatouille am intensivsten.
+reste: Hält 4 Tage und passt kalt auf Brot.
+
+# Paella mit Artischocken, Erbsen und Räuchertofu
+id: paella-artischocken
+info: Mit echter Kruste am Pfannenboden, viel Gemüse und Räucherpaprika.
+zeit: 45
+aktiv: 20
+kueche: spanisch
+kinder: ja
+geraete: herd
+= Paella
+- 400 g raeuchertofu | in Streifen
+- 3 el olivenoel
+- 1 stk zwiebel | fein gewürfelt
+- 2 stk paprika | in Streifen
+- 400 g bohnen-tk
+- 4 zehe knoblauch | gehackt
+- 400 g tomate | gerieben oder fein gehackt
+- 2 tl raeucherpaprika
+- 1 tl kurkuma
+- 200 g risottoreis
+- 1 el bruehe
+- 250 g weisse-bohne | abgespült
+- 165 g artischocke | abgetropft
+- 300 g erbsen-tk
+- 1 stk zitrone
+- 0.5 bund petersilie | gehackt
+1. Räuchertofu in etwas Öl 4 Minuten kross braten und herausnehmen. Brühe in 900 ml heißem Wasser auflösen.
+2. Zwiebel und Paprika im restlichen Öl in einer breiten Pfanne 6 Minuten braten. Knoblauch, Räucherpaprika und Kurkuma 30 Sekunden mitrösten, Tomaten zugeben und 4 Minuten dick einkochen.
+3. Reis einstreuen, grüne Bohnen zugeben, Brühe angießen und alles gleichmäßig verteilen. Ab jetzt nicht mehr rühren. 12 Minuten bei mittlerer Hitze köcheln.
+4. Weiße Bohnen, Erbsen, Artischocken und Tofu darauf verteilen und 6 bis 8 Minuten weitergaren, bis die Brühe verschwunden ist.
+5. Hitze 1 Minute hochdrehen, bis es leise knistert und röstet. Mit einem Tuch abgedeckt 5 Minuten ruhen lassen.
+anrichten: In der Pfanne auf den Tisch, Petersilie und Zitronenspalten darüber.
+wissen: Die geröstete Schicht am Boden heißt Socarrat. Wer rührt, bekommt Risotto statt Paella.
+tipp: Nimm die breiteste Pfanne. Der Reis soll höchstens 2 cm hoch liegen.
+reste: Hält 2 Tage, in der Pfanne ohne Rühren erwärmen.
+~ Paella mit Garnelen, Artischocken und Erbsen
+id: paella-garnelen
+info: Mit echter Kruste am Pfannenboden, Garnelen und viel Gemüse.
+tausch: raeuchertofu > 500 g garnele | aufgetaut, trocken getupft
+wort: Tofu > Garnelen
+schritt 1: Garnelen in etwas Öl je Seite 1 Minute braten und herausnehmen. Brühe in 900 ml heißem Wasser auflösen.
+schritt 4: Weiße Bohnen, Erbsen und Artischocken darauf verteilen und 6 bis 8 Minuten weitergaren, bis die Brühe verschwunden ist. Garnelen für die letzten 2 Minuten auflegen.
+
+# Kichererbsen-Curry mit Spinat, Linsen und Mango
+id: chana-saag
+info: Kokos, Ingwer, Limette. Ein Topf, 30 Minuten, fertig.
+zeit: 30
+kueche: indisch
+schaerfe: 1
+kinder: ja
+geraete: herd
+= Curry
+- 1 el rapsoel
+- 2 stk zwiebel | gewürfelt
+- 25 g ingwer | gerieben
+- 4 zehe knoblauch | gehackt
+- 1 el curry
+- 1 tl kreuzkuemmel
+- 1 tl kurkuma
+- 200 g rote-linsen | abgespült
+- 400 g tomaten-dose
+- 200 ml kokosmilch
+- 1 tl bruehe
+- 530 g kichererbse | abgespült
+- 400 g babyspinat
+- 300 g erbsen-tk
+- 1 stk limette
+= Obenauf
+- 1 stk mango | gewürfelt
+- 300 g sojajoghurt
+- 0.5 bund koriander
+1. Zwiebeln im Öl 6 Minuten goldgelb braten. Ingwer, Knoblauch, Currypulver, Kreuzkümmel und Kurkuma 1 Minute mitrösten.
+2. Linsen, Tomaten, Kokosmilch, Brühe und 500 ml Wasser zugeben und 12 Minuten köcheln, öfter rühren.
+3. Kichererbsen und Erbsen zugeben und 5 Minuten mitgaren.
+4. Spinat unterheben. Mit Limettensaft und Salz abschmecken.
+5. Joghurt salzen und glatt rühren.
+anrichten: Curry in Schalen, Joghurt und Mango in die Mitte, Koriander und Limette dazu.
+wissen: Linsen zerkochen und binden, Kichererbsen bleiben ganz. So entsteht Sauce und Biss aus einem Topf.
+tipp: Statt Reis reichen hier die Linsen. Wer mag, röstet ein Fladenbrot dazu.
+reste: Hält 4 Tage und lässt sich einfrieren.
+~ Kichererbsen-Curry mit Spinat, Linsen und Cashews
+id: chana-saag-cashew
+info: Kokos, Ingwer, Limette. Ein Topf, 30 Minuten, ohne Soja und ohne Gluten.
+ohne: mango
+tausch: sojajoghurt > 40 g cashew
+wort: Joghurt und Mango in die Mitte > Cashews in die Mitte
+schritt 5: Cashews in einer trockenen Pfanne goldbraun rösten.
+
+# Quinoa-Bowl mit Edamame, Avocado und Zitrus-Tahini
+id: quinoa-edamame-bowl
+info: Frisch, knackig, bunt. Die Bowl, die wirklich satt macht.
+zeit: 30
+kueche: amerikanisch
+kinder: ja
+geraete: herd
+= Bowl
+- 200 g quinoa
+- 300 g edamame
+- 400 g rotkohl | fein gehobelt
+- 300 g moehre | geraspelt
+- 1 stk gurke | in Halbmonden
+- 1 stk avocado | in Scheiben
+- 350 g raeuchertofu | in Würfeln
+- 1 el rapsoel
+= Dressing
+- 2 el tahini
+- 1 stk orange
+- 1 stk limette
+- 1 el sojasauce
+= Topping
+- 1 el sesam
+- 1 bund radieschen | in Scheiben
+1. Quinoa heiß abspülen, in 400 ml Salzwasser 15 Minuten köcheln und 5 Minuten zugedeckt quellen lassen.
+2. Rotkohl mit Salz und Limettensaft 2 Minuten kneten.
+3. Räuchertofu im Öl 6 Minuten kross braten. Edamame 4 Minuten in Salzwasser kochen, abgießen.
+4. Tahini mit Orangensaft und Sojasauce cremig rühren, mit Wasser verdünnen, bis es vom Löffel läuft.
+5. Quinoa auflockern und mit Rotkohl, Möhren, Gurken und Edamame in Schalen verteilen.
+anrichten: In Farbsektoren legen, Avocado fächern, Dressing in Kreisen, Sesam und Radieschen zum Schluss.
+wissen: Quinoa enthält alle neun essenziellen Aminosäuren. Zusammen mit Edamame ist das eine der besten pflanzlichen Eiweißquellen.
+tipp: Quinoa vor dem Kochen trocken anrösten, dann schmeckt sie nussig.
+reste: Ohne Avocado und Dressing 3 Tage haltbar.
+~ Quinoa-Bowl mit Lachs, Edamame und Zitrus-Tahini
+id: quinoa-lachs-bowl
+info: Gebratener Lachs, knackiges Gemüse und ein Dressing mit Orange.
+tausch: raeuchertofu > 375 g lachs | aufgetaut, trocken getupft
+tausch: avocado > 0.5 stk avocado | in Scheiben
+wort: Räuchertofu im Öl 6 Minuten kross braten > Lachs salzen und im Öl je Seite 3 Minuten braten, in Stücke zupfen
+tipp: Lachs erst wenden, wenn er sich leicht vom Pfannenboden löst.
+
+# Knusper-Tempeh mit Sesam-Brokkoli und Chili-Glasur
+id: tempeh-sesam-brokkoli
+info: Nussiger Tempeh, glänzend glasiert, mit viel Brokkoli und Reis.
+zeit: 40
+aktiv: 25
+kueche: asiatisch
+schaerfe: 1
+geraete: herd
+= Reis
+- 200 g naturreis
+= Tempeh
+- 400 g tempeh | in dünnen Scheiben
+- 2 el rapsoel
+- 1000 g brokkoli | in Röschen
+- 200 g edamame
+= Glasur
+- 3 el sojasauce
+- 1 el ahornsirup
+- 1 el reisessig
+- 1 el chilisauce
+- 2 zehe knoblauch | gerieben
+- 15 g ingwer | gerieben
+- 1 el sesam
+1. Reis in reichlich Salzwasser 30 Minuten kochen, abgießen und ausdampfen lassen.
+2. Tempeh in einer Pfanne mit 100 ml Wasser 5 Minuten dämpfen, bis das Wasser weg ist. Öl zugeben und je Seite 3 Minuten goldbraun braten, herausnehmen.
+3. Brokkoli in derselben Pfanne 4 Minuten anbraten, Edamame und 60 ml Wasser zugeben und zugedeckt 3 Minuten dämpfen. Salzen.
+4. Sojasauce, Ahornsirup, Essig, Chilisauce, Knoblauch und Ingwer in der Pfanne 1 Minute sirupartig einkochen.
+5. Tempeh in der Glasur wenden und mit Sesam bestreuen.
+anrichten: Reis, Brokkoli und Tempeh nebeneinander, Glasur vom Pfannenboden darüberkratzen.
+wissen: Tempeh ist fermentiert und leicht bitter. Fünf Minuten Dampf nehmen die Bitterkeit und machen ihn saftig.
+tipp: Tempeh gibt es im Kühlregal beim Tofu, oft nur in größeren Märkten.
+reste: Hält 3 Tage und schmeckt kalt im Wrap.
+~ Lachs mit Chili-Glasur und Sesam-Brokkoli
+id: chili-lachs-sesam-brokkoli
+info: Glänzend glasierter Lachs, mit viel Brokkoli und Reis.
+tausch: tempeh > 500 g lachs | aufgetaut, in Portionsstücken
+wort: Tempeh > Lachs
+schritt 2: Lachs trocken tupfen und salzen. Im heißen Öl auf einer Seite 4 Minuten braten, wenden und 2 Minuten fertig garen, herausnehmen.
+wissen: Die Glasur kommt erst zum Schluss an den Fisch. Ihr Zucker würde beim Braten verbrennen, bevor der Lachs gar ist.
+tipp: Lachs mit der glatten Seite nach oben servieren, sie glänzt am schönsten.
+reste: Hält 1 Tag und schmeckt kalt im Wrap.
+
+# Geschmorter Spitzkohl mit Linsen, Tahini und Haselnüssen
+id: geschmorter-spitzkohl-linsen
+info: Ein ganzer Kohl, in Spalten gebräunt, als Hauptdarsteller.
+zeit: 45
+aktiv: 20
+kueche: orientalisch
+geraete: herd, ofen
+= Kohl
+- 1000 g spitzkohl | längs in dicken Spalten, mit Strunk
+- 2 el olivenoel
+- 1 tl bruehe
+- 1 el harissa
+- 1 el ahornsirup
+= Linsen
+- 280 g belugalinse
+- 265 g kichererbse | abgespült
+- 1 stk zwiebel-rot | fein gewürfelt
+- 1 stk zitrone
+- 1 bund petersilie | gehackt
+= Tahini-Creme
+- 300 g sojajoghurt
+- 2 el tahini
+- 1 zehe knoblauch | fein gerieben
+= Topping
+- 30 g haselnuss | grob gehackt
+1. Ofen auf 200 °C Ober-/Unterhitze vorheizen. Linsen in 1 Liter ungesalzenem Wasser 22 bis 25 Minuten garen.
+2. Spitzkohl im Öl in einer heißen Pfanne je Schnittseite 3 bis 4 Minuten sehr dunkel anbraten, salzen.
+3. Harissa, Ahornsirup, Brühe und 150 ml heißes Wasser verrühren. Kohl auf ein tiefes Blech oder in eine Form legen, übergießen und 20 Minuten schmoren, bis ein Messer leicht hineingeht.
+4. Linsen abgießen, heiß mit Kichererbsen, Zwiebel, Zitronensaft, Petersilie und Salz mischen.
+5. Joghurt, Tahini, Knoblauch und Salz cremig rühren. Haselnüsse ohne Fett rösten.
+anrichten: Creme ausstreichen, Linsen darauf, Kohlspalte obenauf wie ein Steak, Schmorsaft und Nüsse darüber.
+wissen: Dunkel heißt hier wirklich dunkel. Kohl wird dabei süß und nussig und verliert seinen Kantinengeruch.
+tipp: Den Strunk dranlassen, er hält die Blätter zusammen.
+reste: Klein geschnitten ergibt alles zusammen einen guten Salat.
+~ Geschmorter Spitzkohl mit Linsen und Bohnen-Tahini-Creme
+id: geschmorter-spitzkohl-sojafrei
+info: Ein ganzer Kohl, in Spalten gebräunt, als Hauptdarsteller. Ohne Soja.
+geraete: herd, ofen, mixer
+tausch: sojajoghurt > 250 g weisse-bohne | abgespült
+wort: Joghurt, Tahini, Knoblauch und Salz cremig rühren > Bohnen, Tahini, Knoblauch, Salz und 80 ml Wasser fein mixen

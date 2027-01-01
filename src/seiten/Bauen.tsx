@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
-import { Foto, Icon, Marke, RollZahl, Taste, Zeichen, vorladenFoto } from '../bausteine/Bausteine'
-import { ABNEIGUNGEN, ALLERGENE, KATALOG, REZEPTE } from '../logik/daten'
+import { Icon, Marke, RezeptTeller, RollZahl, Taste, Zeichen } from '../bausteine/Bausteine'
+import { ABNEIGUNGEN, ALLERGENE, KATALOG, REZEPT, REZEPTE } from '../logik/daten'
 import { euro, euro0, mehrzahl } from '../logik/format'
 import { KETTE } from '../logik/ketten'
 import { passende } from '../logik/planer'
@@ -8,7 +8,7 @@ import { entwerfePlan, hauptmarkt, rechneWochen, useSpeicher } from '../logik/sp
 import type { Plan } from '../logik/typen'
 
 const UMFANG = 2 * Math.PI * 46
-const PHASEN = [1700, 2600, 2400, 1900, 2100, 1700]
+const PHASEN = [1100, 1700, 1300, 1000, 1200, 900]
 
 /** Animation, während der Plan entsteht. Alle Zahlen darin sind die echten Ergebnisse. */
 export function Bauen({ fertig, budgetAendern, abbrechen }: { fertig: () => void; budgetAendern: () => void; abbrechen: () => void }) {
@@ -20,11 +20,7 @@ export function Bauen({ fertig, budgetAendern, abbrechen }: { fertig: () => void
   const ruhig = typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches
 
   useEffect(() => { // erst das erste Bild zeigen, dann rechnen
-    const uhr = setTimeout(() => {
-      const p = entwerfePlan(profil, favoriten, zuletzt.current)
-      p?.essen.slice(0, 7).forEach((e) => vorladenFoto(e.rezept))
-      setPlan(p)
-    }, 300)
+    const uhr = setTimeout(() => setPlan(entwerfePlan(profil, favoriten, zuletzt.current)), 300)
     return () => clearTimeout(uhr)
   }, [])
   useEffect(() => {
@@ -65,11 +61,11 @@ export function Bauen({ fertig, budgetAendern, abbrechen }: { fertig: () => void
       return <span key={d.icon} className="schwebe" style={{ left: `calc(${50 + 32 * Math.cos(w)}% - 21px)`, top: `calc(${50 + 32 * Math.sin(w)}% - 21px)`, animationDelay: `${i * 0.14}s` }}><span className={d.nein ? 'verboten' : ''}><Icon name={d.icon} groesse={d.nein ? 34 : 42} /></span></span>
     })}</div>
   } else if (phase === 1) {
-    const id = proben[schaut(proben.length, 2)]
+    const id = proben[schaut(proben.length)]
     titel = 'Was schmeckt euch?'; unter = <><RollZahl schnell wert={String(Math.min(REZEPTE.length, Math.round(((takt + 1) / 9) * REZEPTE.length)))} /> Rezepte geprüft</>
-    innen = <div key={id} className="fotokreis"><Foto id={id} sofort /></div>
+    innen = <div key={id} className="fotokreis"><RezeptTeller r={REZEPT[id]} /></div>
   } else if (phase === 2 && zahlen) {
-    const p = zahlen.posten[schaut(Math.min(zahlen.posten.length, 5), 2)]
+    const p = zahlen.posten[schaut(Math.min(zahlen.posten.length, 5))]
     titel = 'Preise werden geschätzt'; unter = `Preisniveau ${KETTE[hauptmarkt(profil)].name}`
     innen = p && <div key={p.id}><Icon name={KATALOG[p.id].icon} groesse={64} /><div style={{ fontSize: 34, fontWeight: 750, letterSpacing: '-.03em' }}><RollZahl wert={euro(p.preis)} /></div><small className="leise">{KATALOG[p.id].name.split(',')[0]}</small></div>
   } else if (phase === 3 && zahlen) {
@@ -89,7 +85,7 @@ export function Bauen({ fertig, budgetAendern, abbrechen }: { fertig: () => void
   const ring = ende ? 1 : Math.min(0.96, (phase + 0.55) / PHASEN.length)
   const uebernehmen = () => { if (plan) setze({ plan, fertig: true, haken: {}, habIch: {} }); fertig() }
   return (
-    <div className="bauen">
+    <div className="bauen" onClick={() => plan && phase < PHASEN.length && setPhase(PHASEN.length)}>
       <Marke />
       <div className="bauen-text" key={Math.min(phase, PHASEN.length)} aria-live="polite"><h1 style={{ color: ende ? (diff >= 0 ? 'var(--gruen)' : 'var(--gelb)') : undefined }}>{titel}</h1><p>{unter}</p></div>
       <div className="ring">
@@ -98,7 +94,7 @@ export function Bauen({ fertig, budgetAendern, abbrechen }: { fertig: () => void
         {ende && diff >= 0 && <span className="ring-haken"><Zeichen name="haken" groesse={19} dicke={3.4} /></span>}
       </div>
       <div style={{ flex: 1 }} />
-      {ende && <div style={{ width: '100%', display: 'grid', gap: 8, animation: 'blende .4s' }}><Taste onClick={uebernehmen}>Meinen Plan ansehen</Taste>{diff < 0 && <Taste art="leise" onClick={budgetAendern}>Budget ändern</Taste>}</div>}
+      {ende && <div style={{ width: '100%', display: 'grid', gap: 8, animation: 'blende .4s' }}><Taste onClick={uebernehmen}>Zum Wochenplan</Taste>{diff < 0 && <Taste art="leise" onClick={budgetAendern}>Budget ändern</Taste>}</div>}
     </div>
   )
 }

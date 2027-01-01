@@ -87,7 +87,7 @@ export function EinkaufSeite() {
               return (
                 <div key={k} className={`posten ${haken[k] ? 'fertig' : ''}`}>
                   <button type="button" className="posten-haupt" onClick={() => gehe({ art: 'posten', id: p.id, start: w.start })}>
-                    <Icon name={KATALOG[p.id].icon} groesse={34} /><span><b>{KATALOG[p.id].name}</b><small>{packungText(p)}{marke && ` · ${marke}`}{spaet(w, p)}{wahl === 'alle' && wochen.length > 1 && ` · ${wochenName(w.start, aktuell)}`}</small></span><span className="preis">{euro(p.preis)}</span>
+                    <Icon name={KATALOG[p.id].icon} groesse={34} /><span><b>{KATALOG[p.id].name}</b><small>{packungText(p)}{marke && ` · ${marke}`}{spaet(w, p)}{wahl === 'alle' && wochen.length > 1 && ` · ${wochenName(w.start, aktuell)}`}</small>{KATALOG[p.id].selten && <small className="ersatz">Nicht da? {KATALOG[p.id].ersatz}</small>}</span><span className="preis">{euro(p.preis)}</span>
                   </button>
                   <button type="button" className="posten-haken" role="checkbox" aria-checked={!!haken[k]} aria-label={`${KATALOG[p.id].name} abhaken`} onClick={() => schalteHaken(k)}><Kaestchen an={!!haken[k]} rund /></button>
                 </div>

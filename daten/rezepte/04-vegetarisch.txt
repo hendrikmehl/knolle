@@ -1,0 +1,1256 @@
+# Ofenfeta auf Linsennudeln mit Brokkoli und Kirschtomaten
+id: ofenfeta-linsennudeln
+info: Feta und Tomaten schmelzen im Ofen zu einer cremigen Sauce.
+zeit: 35
+aktiv: 10
+kueche: italienisch
+kinder: ja
+geraete: herd, ofen
+= Ofensauce
+- 300 g feta
+- 800 g kirschtomate
+- 1 stk zwiebel-rot | in Spalten
+- 5 zehe knoblauch | ganz, geschält
+- 2 el olivenoel
+- 1 tl oregano
+= Nudeln
+- 320 g linsennudel
+- 600 g brokkoli | in kleinen Röschen
+- 1 stk zitrone
+- 0.5 bund basilikum
+1. Ofen auf 200 °C Ober-/Unterhitze vorheizen. Tomaten, Zwiebel, Knoblauch, Olivenöl und Oregano in einer Form oder auf einem tiefen Blech mischen, Feta in die Mitte setzen. Pfeffern, aber nicht salzen.
+2. 25 Minuten backen, bis die Tomaten platzen und der Feta an den Kanten goldbraun ist.
+3. Nudeln in Salzwasser 1 Minute kürzer als angegeben garen, den Brokkoli für die letzten 3 Minuten mit in den Topf geben. 150 ml Kochwasser aufheben.
+4. Feta und Knoblauch mit einer Gabel zerdrücken und mit dem Tomatensaft cremig rühren.
+5. Nudeln, Brokkoli und etwas Kochwasser unterheben. Mit Zitronenabrieb, Zitronensaft und Basilikum abschließen.
+anrichten: Direkt aus der Form servieren, ein paar ganze Tomaten und Fetastücke obenauf lassen.
+wissen: Im Ofen geschmorter Knoblauch wird mild und süß. Er verschwindet in der Sauce und gibt ihr Tiefe.
+tipp: Nimm echten Feta aus Schaf- und Ziegenmilch. Er wird cremiger als Hirtenkäse aus Kuhmilch.
+reste: Mit einem Schuss Wasser in der Pfanne erwärmen. Hält 2 Tage.
+~ Ofenfeta auf Linsennudeln mit Spinat und Kichererbsen
+id: ofenfeta-spinat-kichererbsen
+info: Feta und Tomaten schmelzen im Ofen zur Sauce, dazu Spinat und Kichererbsen.
+tausch: brokkoli > 400 g babyspinat
+tausch: linsennudel > 260 g linsennudel
+dazu: Ofensauce > 265 g kichererbse | abgespült
+schritt 1: Ofen auf 200 °C Ober-/Unterhitze vorheizen. Tomaten, Zwiebel, Knoblauch, Kichererbsen, Olivenöl und Oregano in einer Form oder auf einem tiefen Blech mischen, Feta in die Mitte setzen. Pfeffern, aber nicht salzen.
+schritt 3: Nudeln in Salzwasser 1 Minute kürzer als angegeben garen. 150 ml Kochwasser aufheben.
+schritt 5: Spinat unter die heiße Sauce heben, bis er zusammenfällt. Nudeln und etwas Kochwasser unterheben. Mit Zitronenabrieb, Zitronensaft und Basilikum abschließen.
+
+# Geröstete Aubergine auf Tahini-Skyr mit Linsen und Granatapfel
+id: aubergine-tahini-granatapfel
+info: Weich geschmorte Aubergine, kühle Creme, warme Linsen, knackige Kerne.
+zeit: 45
+aktiv: 20
+kueche: orientalisch
+geraete: herd, ofen
+= Auberginen
+- 3 stk aubergine | längs halbiert, kreuzweise eingeschnitten
+- 3 el olivenoel
+- 1 tl kreuzkuemmel
+= Linsen
+- 260 g belugalinse
+- 1 stk zwiebel-rot | fein gewürfelt
+- 300 g kirschtomate | geviertelt
+- 1 bund petersilie | gehackt
+- 1 el essig
+= Tahini-Skyr
+- 500 g skyr
+- 2 el tahini
+- 1 stk zitrone
+- 1 zehe knoblauch | gerieben
+= Topping
+- 1 stk granatapfel | Kerne
+- 0.5 bund minze
+- 1 tl sumach
+1. Ofen auf 220 °C Ober-/Unterhitze vorheizen. Auberginen salzen, mit Öl und Kreuzkümmel einreiben und mit der Schnittfläche nach unten auf ein Blech legen. 30 bis 35 Minuten rösten, bis sie ganz weich sind.
+2. Linsen in 1 Liter ungesalzenem Wasser 22 bis 25 Minuten garen.
+3. Skyr, Tahini, Zitronensaft, Knoblauch und Salz zu einer glatten Creme rühren.
+4. Linsen abgießen und heiß mit Zwiebel, Essig und Salz mischen. Tomaten und Petersilie unterheben.
+5. Auberginen wenden, das Fleisch mit einer Gabel leicht auflockern und salzen.
+anrichten: Creme dick ausstreichen, Aubergine mit der Schnittfläche nach oben hineinsetzen, Linsen darüber, dann Granatapfel, Minze und Sumach.
+wissen: Liegt die Schnittfläche auf dem heißen Blech, röstet sie und der Dampf gart das Innere. Umgekehrt würde sie ledrig.
+tipp: Eine Aubergine ist fertig, wenn sie in sich zusammenfällt. Im Zweifel 5 Minuten länger.
+reste: Alles kalt zerdrücken und als Brotaufstrich essen.
+~ Geröstete Aubergine auf Tahini-Skyr mit Linsen und Gurke
+id: aubergine-tahini-gurke
+info: Weich geschmorte Aubergine, kühle Creme, warme Linsen. Die Sommerversion.
+tausch: granatapfel > 1 stk gurke | in kleinen Würfeln
+dazu: Topping > 30 g mandel | gehackt, geröstet
+wort: Granatapfel > Gurke, Mandeln
+
+# Çılbır mit knusprigen Kichererbsen und Spinat
+id: cilbir-kichererbsen
+info: Türkische Eier auf Knoblauch-Skyr mit Paprikabutter. In 20 Minuten großes Kino.
+zeit: 20
+kueche: orientalisch
+schaerfe: 1
+geraete: herd
+= Knoblauch-Skyr
+- 600 g skyr
+- 1 zehe knoblauch | fein gerieben
+- 0.5 bund dill | gehackt
+= Gemüse
+- 530 g kichererbse | abgespült, trocken getupft
+- 500 g babyspinat
+- 300 g kirschtomate | halbiert
+- 1 el olivenoel
+- 1 tl kreuzkuemmel
+= Eier und Paprikabutter
+- 8 stk ei
+- 2 el essig
+- 40 g butter
+- 2 tl raeucherpaprika
+- 0.5 tl chiliflocken
+= Dazu
+- 4 scheibe mischbrot | geröstet
+1. Skyr mit Knoblauch, der Hälfte vom Dill und Salz verrühren und auf Zimmertemperatur kommen lassen.
+2. Kichererbsen im Olivenöl bei starker Hitze 6 Minuten braten, bis sie knacken. Kreuzkümmel, Tomaten und Salz 1 Minute mitschwenken, herausnehmen. Spinat in derselben Pfanne zusammenfallen lassen und salzen.
+3. 2 Liter Wasser mit dem Essig zum leichten Sieden bringen. Eier einzeln hineingleiten lassen und 3 bis 4 Minuten pochieren. Auf Küchenpapier abtropfen lassen.
+4. Butter aufschäumen lassen, vom Herd nehmen, Räucherpaprika und Chiliflocken einrühren.
+5. Brot rösten und sofort servieren.
+anrichten: Skyr als Spiegel, Spinat als Nest, Eier hinein, rote Butter darüberziehen, Kichererbsen und Dill obenauf.
+wissen: Die Creme darf nicht kalt sein. Warmes Ei auf kühlschrankkaltem Skyr ist nach einer Minute lauwarm.
+tipp: Frische Eier pochieren am besten, weil das Eiweiß kompakt bleibt.
+reste: Kichererbsen und Spinat halten 2 Tage. Eier immer frisch machen.
+
+# Sellerieschnitzel mit Haferkruste, Linsensalat und Skyr-Remoulade
+id: sellerieschnitzel-linsen
+info: Dicke Selleriescheiben, innen cremig, außen knusprig. Mehr braucht es nicht.
+zeit: 50
+aktiv: 30
+kueche: deutsch
+kinder: ja
+geraete: herd
+= Schnitzel
+- 900 g knollensellerie | in 1,5 cm dicken Scheiben
+- 2 stk ei
+- 3 el mehl
+- 80 g haferflocken | fein zerdrückt
+- 40 g hartkaese
+- 3 el rapsoel
+- 1 stk zitrone
+= Linsensalat
+- 220 g tellerlinsen
+- 2 stk apfel | fein gewürfelt
+- 1 stk zwiebel-rot | fein gewürfelt
+- 2 el essig
+- 1 el dijon
+- 0.5 bund petersilie | gehackt
+= Remoulade
+- 400 g skyr
+- 3 stk gewuerzgurke | fein gewürfelt
+- 1 el kaper | gehackt
+- 1 tl senf
+- 0.5 bund schnittlauch | in Röllchen
+1. Linsen in 1 Liter ungesalzenem Wasser 22 bis 25 Minuten garen. Sellerie in kräftig gesalzenem Wasser mit einem Spritzer Zitronensaft 10 Minuten vorkochen, herausheben und gut trocken tupfen.
+2. Skyr mit Gurken, Kapern, Senf, Schnittlauch, Salz und Pfeffer verrühren.
+3. Haferflocken und Hartkäse mischen. Sellerie in Mehl, verquirltem Ei und der Flockenmischung wenden.
+4. Im heißen Rapsöl bei mittlerer Hitze je Seite 4 Minuten goldbraun braten, auf Küchenpapier abtropfen lassen.
+5. Linsen abgießen, heiß mit Essig, Senf, Zwiebel und Salz mischen. Apfel und Petersilie unterheben.
+anrichten: Linsensalat flach auf den Teller, Schnitzel halb darauflegen, Remoulade daneben, Zitronenspalt.
+wissen: Vorgekochter Sellerie wird in der Pfanne cremig wie Kartoffelpüree. Roh gebraten bleibt er holzig.
+tipp: Panierstraße mit einer trockenen und einer nassen Hand, dann klebt nichts an den Fingern.
+reste: Schnitzel kalt im Brötchen mit Remoulade.
+~ Kohlrabischnitzel mit Haferkruste, Linsensalat und Skyr-Remoulade
+id: kohlrabischnitzel-linsen
+info: Mild und saftig, außen knusprig. Die Sommerversion vom Gemüseschnitzel.
+tausch: knollensellerie > 4 stk kohlrabi | in 1 cm dicken Scheiben
+wort: Sellerie > Kohlrabi
+wort: cremig wie Kartoffelpüree > butterzart
+
+# Spinat-Ricotta-Nocken auf geschmorten Tomaten
+id: spinat-ricotta-nocken
+info: Gnudi heißen sie in der Toskana: die Füllung der Ravioli, ganz ohne Teig.
+zeit: 45
+aktiv: 35
+kueche: italienisch
+kinder: ja
+geraete: herd
+= Nocken
+- 600 g spinat-tk | aufgetaut, sehr gut ausgedrückt, gehackt
+- 500 g ricotta
+- 3 stk ei
+- 100 g hartkaese
+- 130 g mehl
+- 1 prise muskat
+= Tomaten
+- 800 g kirschtomate
+- 2 stk schalotte | fein gewürfelt
+- 3 zehe knoblauch | in Scheiben
+- 2 el olivenoel
+- 1 tl balsamico
+- 0.5 bund basilikum
+= Dazu
+- 125 g rucola
+- 265 g kichererbse | abgespült
+1. Spinat in einem Tuch so fest wie möglich auspressen. Mit Ricotta, Ei, Hartkäse, Mehl, Muskat, Salz und Pfeffer zügig vermengen und 15 Minuten kalt stellen.
+2. Schalotten und Knoblauch im Olivenöl 2 Minuten dünsten. Tomaten und Salz zugeben und zugedeckt 12 Minuten schmoren, bis sie platzen. Kichererbsen 3 Minuten mitwärmen, mit Balsamico abschmecken.
+3. Mit zwei Löffeln Nocken formen. Erst eine Probenocke garen: Zerfällt sie, noch etwas Mehl unterkneten.
+4. Nocken in leicht siedendem Salzwasser portionsweise 4 bis 5 Minuten ziehen lassen, bis sie oben schwimmen. Mit der Schaumkelle herausheben.
+5. Nocken vorsichtig in die Tomaten setzen, Basilikum und Rucola darübergeben.
+anrichten: Tomaten in tiefe Teller, Nocken daraufsetzen, Hartkäse und Rucola obenauf.
+wissen: Wasser ist der Feind. Je trockener Spinat und Ricotta, desto weniger Mehl braucht es und desto zarter werden die Nocken.
+tipp: Lass den Ricotta 30 Minuten in einem Sieb abtropfen, wenn er sehr weich ist.
+reste: Am nächsten Tag in Butter braten, bis sie eine Kruste haben.
+
+# Rote-Bete-Falafel mit Gurken-Kräuter-Salat und Tahini
+id: rote-bete-falafel
+info: Leuchtend rot, außen kross, innen saftig. Aus Pfanne und Ofen statt aus der Fritteuse.
+zeit: 45
+aktiv: 25
+kueche: orientalisch
+kinder: ja
+geraete: herd, ofen, mixer
+= Falafel
+- 530 g kichererbse | abgespült, sehr trocken
+- 300 g rote-bete | grob geraspelt, ausgedrückt
+- 1 stk ei
+- 60 g haferflocken
+- 1 stk zwiebel-rot | grob gehackt
+- 2 zehe knoblauch
+- 2 tl kreuzkuemmel
+- 1 tl koriandersaat
+- 2 el olivenoel
+= Salat
+- 2 stk gurke | gewürfelt
+- 400 g tomate | gewürfelt
+- 1 bund petersilie | gehackt
+- 0.5 bund minze | gehackt
+- 200 g feta | in Würfeln
+- 1 stk zitrone
+= Sauce
+- 400 g skyr
+- 2 el tahini
+- 1 stk zitrone
+1. Ofen auf 210 °C Ober-/Unterhitze vorheizen. Kichererbsen mit Zwiebel, Knoblauch, Kreuzkümmel, Koriander und Salz grob mixen, es sollen Stücke bleiben.
+2. Rote Bete, Ei und Haferflocken unterkneten und 10 Minuten quellen lassen.
+3. Kleine flache Falafel formen, rundum mit Öl bepinseln und auf einem Blech 22 bis 25 Minuten backen, nach der Hälfte wenden.
+4. Gurken, Tomaten, Kräuter und Feta mit Zitronensaft und Salz mischen.
+5. Skyr, Tahini, Zitronensaft und Salz mit etwas Wasser cremig rühren.
+anrichten: Sauce auf den Teller, Salat daneben, Falafel obenauf und eine aufgebrochen, damit man das Rot sieht.
+wissen: Die Haferflocken saugen den Saft der Bete auf. Darum muss die Masse ruhen, bevor du sie formst.
+tipp: Trag beim Raspeln Handschuhe oder reib die Hände danach mit Zitrone ab.
+reste: Falafel halten 3 Tage und lassen sich einfrieren.
+
+# Brokkoli-Taler mit Hüttenkäse, Kartoffelspalten und Gurkensalat
+id: brokkoli-taler
+info: Knusprig, grün und bei Kindern erstaunlich beliebt.
+zeit: 45
+aktiv: 25
+kueche: deutsch
+kinder: ja
+geraete: herd, ofen
+= Kartoffeln
+- 600 g kartoffel | in Spalten
+- 1 el olivenoel
+= Taler
+- 800 g brokkoli | fein gehackt, mit Stiel
+- 3 stk ei
+- 400 g huettenkaese | abgetropft
+- 80 g haferflocken
+- 60 g reibekaese
+- 1 prise muskat
+- 2 el rapsoel
+= Gurkensalat
+- 2 stk gurke | in dünnen Scheiben
+- 300 g skyr
+- 1 el essig
+- 0.5 bund dill | gehackt
+1. Ofen auf 220 °C Ober-/Unterhitze vorheizen. Kartoffeln mit Öl und Salz auf einem Blech 30 Minuten backen.
+2. Brokkoli mit 50 ml Wasser in einer Pfanne zugedeckt 3 Minuten dämpfen, offen ausdampfen lassen, bis alles Wasser weg ist.
+3. Brokkoli mit Eiern, Frischkäse, Haferflocken, Käse, Muskat, Salz und Pfeffer mischen und 10 Minuten quellen lassen.
+4. Flache Taler formen und im Rapsöl bei mittlerer Hitze je Seite 4 Minuten goldbraun braten. Erst wenden, wenn sie sich leicht lösen.
+5. Gurken salzen, 5 Minuten ziehen lassen, ausdrücken. Mit Skyr, Essig und Dill mischen.
+anrichten: Taler leicht überlappend, Gurkensalat in einer Schale, Kartoffeln dazu.
+wissen: Gedämpfter Brokkoli verliert Wasser und bindet besser. Roh würden die Taler in der Pfanne zerfallen.
+tipp: Doppelte Menge machen und einfrieren. Im Toaster werden sie wieder knusprig.
+reste: Halten 3 Tage und schmecken kalt im Brötchen.
+~ Blumenkohl-Taler mit Hüttenkäse, Kartoffelspalten und Gurkensalat
+id: blumenkohl-taler
+info: Goldbraun und mild, mit cremigem Gurkensalat.
+tausch: brokkoli > 800 g blumenkohl | fein gehackt
+wort: Brokkoli > Blumenkohl
+
+# Ofenhalloumi mit Harissa-Gemüse und Kichererbsen
+id: halloumi-harissa-blech
+info: Ein Blech, wenig Arbeit, viel Röstaroma.
+zeit: 40
+aktiv: 15
+kueche: orientalisch
+schaerfe: 1
+geraete: ofen
+= Blech
+- 2 stk paprika | in Stücken
+- 500 g zucchini | in dicken Halbmonden
+- 1 stk aubergine | in 2 cm großen Würfeln
+- 2 stk zwiebel-rot | in Spalten
+- 530 g kichererbse | abgespült, trocken
+- 1 el harissa
+- 1 el olivenoel
+- 1 tl kreuzkuemmel
+- 250 g halloumi | in Scheiben
+= Skyr
+- 400 g skyr
+- 1 stk zitrone
+- 0.5 bund minze | gehackt
+= Zum Schluss
+- 125 g rucola
+1. Ofen auf 220 °C Ober-/Unterhitze vorheizen. Harissa mit Öl, Kreuzkümmel und Salz verrühren und mit Gemüse und Kichererbsen mischen.
+2. Auf einem großen Blech in einer Lage verteilen und 22 Minuten rösten.
+3. Halloumi zwischen das Gemüse legen und weitere 10 Minuten backen, bis er goldbraun ist.
+4. Skyr mit Zitronenabrieb, Zitronensaft, Minze und Salz verrühren.
+5. Rucola unter das heiße Gemüse heben, er fällt dabei leicht zusammen.
+anrichten: Auf dem Blech servieren, Skyr in Klecksen darüber, Minze und Zitronenspalten.
+wissen: In einer Lage rösten heißt wirklich eine Lage. Übereinander gestapeltes Gemüse gart im eigenen Dampf.
+tipp: Halloumi sofort essen. Kalt quietscht er.
+reste: Das Gemüse ergibt am nächsten Tag mit Brühe püriert eine gute Suppe.
+~ Ofentofu mit Harissa-Gemüse und Kichererbsen
+id: tofu-harissa-blech
+info: Ein Blech, wenig Arbeit, viel Röstaroma. Mit knusprigem Räuchertofu.
+tausch: halloumi > 400 g raeuchertofu | in Scheiben
+tausch: skyr > 400 g sojajoghurt
+wort: Halloumi > Tofu
+wort: Skyr > Joghurt
+tipp: Gemüse und Tofu groß schneiden. Kleine Stücke verbrennen, bevor sie gar sind.
+
+# Mac and Cheese aus Linsennudeln mit Blumenkohl-Käse-Sauce
+id: blumenkohl-mac-cheese
+info: Die Sauce ist zur Hälfte Blumenkohl. Merkt niemand, schmeckt allen.
+zeit: 40
+aktiv: 20
+kueche: amerikanisch
+kinder: ja
+geraete: herd, ofen, mixer
+= Sauce
+- 1000 g blumenkohl | in Röschen
+- 300 ml milch
+- 1 tl bruehe
+- 120 g cheddar | gerieben
+- 150 g huettenkaese
+- 1 tl dijon
+- 1 prise muskat
+= Nudeln
+- 300 g linsennudel
+- 300 g erbsen-tk
+= Kruste
+- 3 el paniermehl
+- 1 tl raeucherpaprika
+- 1 el olivenoel
+= Dazu
+- 300 g tomate | in Spalten
+1. Ofengrill auf 230 °C vorheizen. Zwei Drittel vom Blumenkohl mit Milch, 100 ml Wasser und Brühe zugedeckt 12 Minuten sehr weich kochen.
+2. Nudeln in Salzwasser 2 Minuten kürzer als angegeben garen, restlichen Blumenkohl und Erbsen die letzten 4 Minuten mitkochen. Abgießen.
+3. Weichen Blumenkohl samt Flüssigkeit mit körnigem Frischkäse, Senf und Muskat sehr fein pürieren. Cheddar einrühren, bis er geschmolzen ist, salzen.
+4. Nudeln und Gemüse mit der Sauce in eine Form geben. Paniermehl mit Räucherpaprika und Öl mischen und darüberstreuen.
+5. Im oberen Drittel vom Ofen 6 bis 8 Minuten überbacken, bis die Kruste goldbraun ist.
+anrichten: Mit einem großen Löffel ausstechen, damit Kruste und Creme zusammenbleiben, Tomaten dazu.
+wissen: Gekochter Blumenkohl enthält Pektin, das beim Pürieren bindet. Darum braucht die Sauce weder Mehl noch Sahne.
+tipp: Cheddar erst neben dem Herd einrühren, sonst wird er fettig und körnig.
+reste: Hält 2 Tage. Im Ofen mit etwas Milch erwärmen.
+
+# Ribollita mit weißen Bohnen, Wirsing und Parmesan
+id: ribollita
+info: Toskanischer Eintopf, so dick, dass der Löffel steht. Mit Ei obenauf.
+zeit: 50
+aktiv: 20
+kueche: italienisch
+geraete: herd
+= Eintopf
+- 2 el olivenoel
+- 2 stk zwiebel | gewürfelt
+- 300 g moehre | gewürfelt
+- 200 g staudensellerie | in Scheiben
+- 4 zehe knoblauch | in Scheiben
+- 1 tl rosmarin
+- 2 el tomatenmark
+- 400 g tomaten-dose
+- 1 el bruehe
+- 500 g wirsing | in Streifen
+- 750 g weisse-bohne | samt Flüssigkeit
+- 3 scheibe mischbrot | altbacken, in Stücken
+= Obenauf
+- 4 stk ei
+- 80 g hartkaese
+- 0.5 stk zitrone
+1. Zwiebeln, Möhren und Sellerie mit einer Prise Salz im Olivenöl bei kleiner Hitze 12 Minuten weich und süß dünsten.
+2. Knoblauch, Rosmarin und Tomatenmark 2 Minuten mitrösten. Tomaten, Brühe und 900 ml Wasser angießen.
+3. Ein Drittel der Bohnen mit der Gabel zerdrücken. Alle Bohnen samt Flüssigkeit und Wirsing in den Topf geben und 20 Minuten sanft köcheln.
+4. Brot einrühren und 5 Minuten ziehen lassen, bis es zerfällt und den Eintopf bindet. Mit Zitronensaft, Salz und viel Pfeffer abschmecken.
+5. Eier 6½ Minuten kochen, abschrecken und pellen.
+anrichten: In tiefe Teller, ein halbiertes Ei in die Mitte, Hartkäse, Pfeffer und ein Faden Olivenöl.
+wissen: Ribollita heißt „wieder aufgekocht". Die Stärke aus Bohnen und Brot verbindet sich erst beim zweiten Erwärmen richtig.
+tipp: Koch die Rinde vom Parmesan mit, falls du eine hast. Sie gibt enormen Geschmack ab.
+reste: Genau dafür gemacht: Am nächsten Tag ist sie am besten. Hält 4 Tage.
+~ Ribollita mit Kichererbsen, Wirsing und Räuchertofu
+id: ribollita-vegan
+info: Toskanischer Eintopf, so dick, dass der Löffel steht. Ohne Ei und Käse.
+tausch: weisse-bohne > 795 g kichererbse | samt Flüssigkeit
+tausch: ei > 300 g raeuchertofu | in Würfeln
+ohne: hartkaese
+wort: Bohnen > Kichererbsen
+schritt 5: Räuchertofu in einer trockenen Pfanne 6 Minuten kross braten.
+anrichten: In tiefe Teller, Tofu in die Mitte, Pfeffer und ein Faden Olivenöl.
+tipp: Hebe etwas Brot auf und röste es als Croûtons, dann hast du Crunch obenauf.
+
+# Okonomiyaki mit Spitzkohl, Edamame und Skyr-Sauce
+id: okonomiyaki
+info: Herzhafter japanischer Kohlpfannkuchen. Mehr Gemüse als Teig.
+zeit: 35
+kueche: asiatisch
+kinder: ja
+geraete: herd
+= Teig
+- 900 g spitzkohl | in feinen Streifen
+- 250 g moehre | grob geraspelt
+- 200 g edamame | aufgetaut
+- 1 bund fruehlingszwiebel | in Ringen
+- 6 stk ei
+- 120 g mehl
+- 1 tl bruehe
+- 3 el rapsoel
+= Saucen
+- 300 g skyr
+- 1 stk limette
+- 3 el sojasauce
+- 1 el tomatenmark
+- 1 el honig
+- 1 el reisessig
+- 1 el sesam
+1. Eier mit Mehl, Brühe, 100 ml Wasser und Salz glatt rühren. Spitzkohl, Möhren, Edamame und die Hälfte der Frühlingszwiebeln unterheben. Es sieht nach zu wenig Teig aus, das ist richtig.
+2. Sojasauce, Tomatenmark, Honig und Essig in einem kleinen Topf 1 Minute aufkochen, bis die Sauce glänzt.
+3. Skyr mit Limettensaft und etwas Wasser fließend rühren.
+4. Öl in einer Pfanne erhitzen, Masse 2 cm hoch einfüllen und zu dicken Fladen formen. Bei mittlerer Hitze zugedeckt 5 Minuten braten, mit einem Teller wenden und offen 4 Minuten fertig braten.
+5. Warm halten, bis alle Fladen fertig sind.
+anrichten: Dunkle Sauce aufpinseln, Skyr in dünnen Linien darüberziehen, Sesam und Frühlingszwiebeln darauf.
+wissen: Der Kohl gart im eigenen Dampf und wird süß. Darum bleibt der Deckel in der ersten Hälfte zu.
+tipp: Kleinere Fladen lassen sich viel leichter wenden als ein großer.
+reste: Kalt oder im Toaster aufgewärmt ein gutes Mittagessen.
+
+# Bibimbap mit Ei, Räuchertofu und fünf Gemüsen
+id: bibimbap
+info: Reis, Gemüse in Reih und Glied, ein Spiegelei und eine Sauce, die alles verbindet.
+zeit: 40
+kueche: asiatisch
+schaerfe: 1
+geraete: herd
+= Reis
+- 220 g basmati
+= Gemüse
+- 300 g moehre | in feinen Streifen
+- 500 g babyspinat
+- 250 g champignon | in Scheiben
+- 1 stk gurke | in dünnen Stiften
+- 180 g sprossen | abgetropft
+- 2 el rapsoel
+- 1 el sesamoel
+= Tofu und Ei
+- 350 g raeuchertofu | in Streifen
+- 4 stk ei
+= Sauce
+- 2 el gochujang
+- 1 el sojasauce
+- 1 el reisessig
+- 1 tl honig
+- 1 el sesam
+1. Reis mit 350 ml Salzwasser aufkochen und zugedeckt 12 Minuten garen.
+2. Gochujang, Sojasauce, Essig und Honig mit 2 EL Wasser verrühren.
+3. Gemüse nacheinander in einer heißen Pfanne mit wenig Öl braten: Möhren 2 Minuten, Champignons 5 Minuten, Spinat 1 Minute. Jedes einzeln salzen und mit ein paar Tropfen Sesamöl würzen.
+4. Tofu in derselben Pfanne 4 Minuten kross braten. Eier als Spiegeleier braten, die Ränder sollen knusprig sein.
+5. Reis in Schalen geben, Gemüse, Sprossen, Gurke und Tofu sternförmig darauf, Ei in die Mitte.
+anrichten: Farben trennen, nicht mischen. Das Mischen ist Sache derer, die essen, mit viel Sauce.
+wissen: Jedes Gemüse hat seine eigene Garzeit. Einzeln gebraten schmeckt jedes nach sich selbst, zusammen ergibt es mehr.
+tipp: Drück den Reis zum Schluss in die heiße Pfanne und lass ihn 3 Minuten rösten. Die Kruste ist das Beste.
+reste: Getrennt verpackt hält alles 2 Tage.
+
+# Schwäbische Linsen mit Spätzle und Räuchertofu
+id: schwaebische-linsen
+info: Das Nationalgericht mit viel Wurzelgemüse und rauchigem Tofu statt Saitenwürstle.
+zeit: 45
+aktiv: 20
+kueche: deutsch
+kinder: ja
+geraete: herd
+= Linsen
+- 240 g tellerlinsen
+- 300 g moehre | fein gewürfelt
+- 300 g knollensellerie | fein gewürfelt
+- 1 stk lauch | in feinen Ringen
+- 1 stk zwiebel | fein gewürfelt
+- 1 el rapsoel
+- 1 el mehl
+- 1 el tomatenmark
+- 1 el bruehe
+- 1 stk lorbeer
+- 3 el essig
+- 1 tl senf
+= Dazu
+- 300 g spaetzle
+- 350 g raeuchertofu | in Scheiben
+- 1 el rapsoel
+- 0.5 bund schnittlauch | in Röllchen
+1. Zwiebel, Möhren, Sellerie und Lauch im Öl 6 Minuten anbraten. Tomatenmark und Mehl 1 Minute mitrösten.
+2. Linsen, Lorbeer und 1,2 Liter Wasser zugeben und 25 Minuten köcheln, bis die Linsen weich sind. Brühe erst für die letzten 5 Minuten einrühren.
+3. Räuchertofu im Öl je Seite 3 Minuten kross braten.
+4. Spätzle in Salzwasser nach Packung erwärmen und abgießen.
+5. Linsen mit Essig, Senf, Salz und Pfeffer kräftig abschmecken. Sie sollen deutlich säuerlich sein. Lorbeer entfernen.
+anrichten: Spätzle und Linsen nebeneinander, Tofu fächerförmig darüber, viel Schnittlauch.
+wissen: Der Essig ist kein Extra, er ist das Gericht. Er hebt die erdigen Linsen und macht sie leicht.
+tipp: Stell die Essigflasche mit auf den Tisch. Im Schwabenland würzt jeder nach.
+reste: Linsen dicken nach und schmecken am nächsten Tag noch besser. Hält 4 Tage.
+~ Schwäbische Linsen mit Räuchertofu und Kartoffeln
+id: schwaebische-linsen-vegan
+info: Das Nationalgericht rein pflanzlich, mit Salzkartoffeln statt Eierspätzle.
+tausch: spaetzle > 600 g kartoffel | geschält, geviertelt
+wort: Spätzle und Linsen > Kartoffeln und Linsen
+schritt 4: Kartoffeln in Salzwasser 18 Minuten kochen und abgießen.
+
+# Gebackener Ziegenkäse mit Birne, Radicchio und Linsen
+id: ziegenkaese-birne-radicchio
+info: Warm, süß, bitter, cremig. Ein Teller mit vier Gegensätzen.
+zeit: 35
+kueche: franzoesisch
+geraete: herd, ofen
+= Linsen
+- 260 g belugalinse
+- 1 stk schalotte | fein gewürfelt
+- 1 el dijon
+- 2 el essig
+- 1 el olivenoel
+= Blech
+- 2 stk birne | in Spalten
+- 250 g ziegenkaese | in dicken Scheiben
+- 1 el honig
+- 1 tl thymian
+- 40 g walnuss
+= Salat
+- 250 g radicchio | in Stücken
+- 150 g feldsalat
+- 250 g rote-bete | in dünnen Spalten
+- 1 el balsamico
+- 200 g skyr
+1. Ofen auf 200 °C Oberhitze vorheizen. Linsen in 1 Liter ungesalzenem Wasser 22 bis 25 Minuten garen.
+2. Birnen auf ein Blech legen und 8 Minuten backen. Ziegenkäse und Walnüsse dazugeben, mit Honig und Thymian beträufeln und 6 bis 8 Minuten weiterbacken, bis der Käse weich ist und Farbe hat.
+3. Linsen abgießen, mit Schalotte, Senf, Essig, Öl und Salz warm anmachen.
+4. Skyr salzen, pfeffern und glatt rühren. Radicchio, Feldsalat und Rote Bete mit Balsamico und Salz mischen.
+5. Alles sofort anrichten, solange der Käse noch läuft.
+anrichten: Skyr dünn ausstreichen, Linsen und Salat darauf, Birne und Ziegenkäse in die Mitte, Honig vom Blech darüber.
+wissen: Bitteres braucht Süßes und Fettes als Gegenspieler. Radicchio, Honig und Ziegenkäse sind genau dieses Trio.
+tipp: Nimm feste Birnen wie Conference. Sehr reife zerfallen im Ofen.
+reste: Linsen und Bete halten 3 Tage.
+
+# Kürbis mit Kichererbsen, Feta und Kürbiskern-Salsa
+id: kuerbis-feta-kichererbsen
+info: Karamellisierter Hokkaido, knusprige Kichererbsen, grüne Salsa aus gerösteten Kernen.
+zeit: 45
+aktiv: 20
+kueche: mediterran
+kinder: ja
+geraete: herd, ofen
+= Blech
+- 1000 g kuerbis | mit Schale, in Spalten
+- 530 g kichererbse | abgespült, trocken
+- 2 stk zwiebel-rot | in Spalten
+- 2 el olivenoel
+- 1 tl raeucherpaprika
+- 200 g feta
+= Salsa
+- 50 g kuerbiskern
+- 1 bund petersilie | fein gehackt
+- 1 zehe knoblauch | fein gerieben
+- 1 stk orange
+- 1 el olivenoel
+= Dazu
+- 300 g skyr
+- 125 g rucola
+1. Ofen auf 220 °C Ober-/Unterhitze vorheizen. Kürbis, Kichererbsen und Zwiebeln mit Öl, Räucherpaprika und Salz auf einem Blech verteilen und 30 Minuten rösten, einmal wenden.
+2. Feta darüberbröseln und 5 Minuten weiterbacken.
+3. Kürbiskerne in einer trockenen Pfanne rösten, bis sie knacken, und grob hacken. Mit Petersilie, Knoblauch, Orangenabrieb, Orangensaft, Öl und Salz mischen.
+4. Skyr mit etwas Salz glatt rühren.
+5. Rucola unter das Gemüse heben und mit Salsa und Skyr servieren.
+anrichten: Skyr unten, Kürbisspalten stapeln, Kichererbsen hineinrollen lassen, Salsa quer darüber.
+wissen: Kürbis röstet erst, wenn sein Wasser verdampft ist. Große Hitze und Platz machen ihn süß statt matschig.
+tipp: Hokkaido wird mit Schale gegessen. Butternut musst du schälen.
+reste: Mit Brühe püriert wird daraus eine Suppe. Salsa hält 3 Tage.
+~ Ofengemüse mit Kichererbsen, Feta und Kürbiskern-Salsa
+id: ofenmoehren-feta-kichererbsen
+info: Karamellisierte Möhren, knusprige Kichererbsen, grüne Salsa. Das ganze Jahr.
+tausch: kuerbis > 1000 g moehre | längs geviertelt
+wort: Kürbisspalten > Möhren
+wort: Kürbis, Kichererbsen > Möhren, Kichererbsen
+wissen: Möhren bestehen zu fünf Prozent aus Zucker. Bei großer Hitze karamellisiert er an den Kanten.
+tipp: Dünne Möhren ganz lassen, dicke vierteln. Dann ist alles gleichzeitig fertig.
+
+# Gefüllte Süßkartoffel mit schwarzen Bohnen und körnigem Frischkäse
+id: gefuellte-suesskartoffel
+info: Weich gebackene Süßkartoffel, rauchige Bohnen, kühler Frischkäse, frische Salsa.
+zeit: 55
+aktiv: 15
+kueche: mexikanisch
+kinder: ja
+schaerfe: 1
+geraete: herd, ofen
+= Süßkartoffeln
+- 1000 g suesskartoffel | 4 gleich große
+= Bohnen
+- 480 g schwarze-bohne | mit etwas Flüssigkeit
+- 1 stk zwiebel | gewürfelt
+- 2 stk paprika | gewürfelt
+- 1 el rapsoel
+- 2 tl kreuzkuemmel
+- 1 tl raeucherpaprika
+- 1 el tomatenmark
+= Salsa und Topping
+- 400 g tomate | fein gewürfelt
+- 1 stk zwiebel-rot | fein gewürfelt
+- 1 stk limette
+- 0.5 bund koriander | gehackt
+- 600 g huettenkaese
+- 50 g cheddar | gerieben
+1. Ofen auf 210 °C Ober-/Unterhitze vorheizen. Süßkartoffeln einstechen und auf dem Blech 45 bis 50 Minuten backen, bis sie auf Druck nachgeben und Zucker austritt.
+2. Zwiebel und Paprika im Öl 6 Minuten braten. Kreuzkümmel, Räucherpaprika und Tomatenmark 1 Minute mitrösten.
+3. Bohnen samt etwas Flüssigkeit zugeben und 8 Minuten dick einkochen, salzen.
+4. Tomaten, rote Zwiebel, Limettensaft, Koriander und Salz mischen.
+5. Süßkartoffeln längs aufschneiden, auflockern und salzen. Mit Bohnen und Cheddar füllen, körnigen Frischkäse und Salsa darauf.
+anrichten: Weit aufklappen, Füllung überquellen lassen, Salsa und Koriander obenauf.
+wissen: Langsam gebacken wandeln Enzyme die Stärke in Malzzucker um. In der Mikrowelle passiert das nicht.
+tipp: Back gleich zwei mehr. Kalt in Scheiben gebraten sind sie am nächsten Tag die Beilage.
+reste: Bohnen halten 4 Tage.
+~ Gefüllte Süßkartoffel mit schwarzen Bohnen, Linsen und Avocado
+id: gefuellte-suesskartoffel-vegan
+info: Weich gebackene Süßkartoffel, rauchige Füllung, kühle Salsa. Vegan und sojafrei.
+tausch: suesskartoffel > 800 g suesskartoffel | 4 gleich große
+tausch: huettenkaese > 150 g rote-linsen | abgespült
+tausch: schwarze-bohne > 720 g schwarze-bohne | mit etwas Flüssigkeit
+tausch: cheddar > 60 g kuerbiskern | geröstet
+dazu: Salsa und Topping > 0.5 stk avocado | gewürfelt
+schritt 3: Linsen und 400 ml Wasser zugeben und 10 Minuten köcheln. Bohnen samt etwas Flüssigkeit zugeben und 8 Minuten dick einkochen, salzen.
+schritt 4: Tomaten, rote Zwiebel, Avocado, Limettensaft, Koriander und Salz mischen.
+schritt 5: Süßkartoffeln längs aufschneiden, auflockern und salzen. Mit den Bohnen füllen, Salsa und Kürbiskerne darauf.
+
+# Huevos Rancheros mit schwarzen Bohnen und Ofenpaprika
+id: huevos-rancheros
+info: Spiegelei auf knuspriger Tortilla, darunter Bohnen, darüber feurige Salsa.
+zeit: 25
+kueche: mexikanisch
+schaerfe: 2
+geraete: herd
+= Salsa ranchera
+- 800 g tomaten-dose
+- 2 stk paprika | in Streifen
+- 1 stk zwiebel | in Streifen
+- 2 zehe knoblauch | gehackt
+- 1 stk chili | gehackt
+- 1 tl kreuzkuemmel
+- 1 el rapsoel
+= Bohnen
+- 480 g schwarze-bohne | mit etwas Flüssigkeit
+- 1 tl raeucherpaprika
+= Zum Fertigstellen
+- 4 stk wrap
+- 8 stk ei
+- 1 el rapsoel
+- 100 g feta
+- 0.5 bund koriander
+- 1 stk limette
+1. Zwiebel und Paprika im Öl bei starker Hitze 6 Minuten braten, bis sie dunkle Ränder haben. Knoblauch, Chili und Kreuzkümmel 1 Minute mitbraten.
+2. Tomaten zugeben, salzen und 10 Minuten einkochen.
+3. Bohnen mit Räucherpaprika in einem Topf erwärmen und grob zerdrücken, mit Salz und Limettensaft abschmecken.
+4. Wraps in einer trockenen heißen Pfanne je Seite 1 Minute rösten, bis sie knusprig sind.
+5. Eier im Öl braten, die Ränder sollen knusprig und das Eigelb flüssig sein.
+anrichten: Wrap, Bohnen, Salsa, zwei Eier, dann Feta, Koriander und Limette.
+wissen: Ein Spritzer Wasser und ein Deckel für 30 Sekunden: Der Dampf gart das Eiweiß oben, ohne dass das Eigelb stockt.
+tipp: Die Salsa hält eine Woche und macht aus jedem Rest ein Gericht.
+reste: Salsa und Bohnen getrennt aufbewahren, Eier frisch braten.
+
+# Vollkornpenne mit Brokkoli-Mandel-Pesto und Erbsen
+id: penne-brokkoli-pesto
+info: Der Brokkoli ist das Pesto. Frisch, grün, in 20 Minuten fertig.
+zeit: 20
+kueche: italienisch
+kinder: ja
+geraete: herd, mixer
+= Nudeln
+- 280 g vollkornpenne
+- 800 g brokkoli | in Röschen, Stiel in Scheiben
+- 300 g erbsen-tk
+= Pesto
+- 1 bund basilikum
+- 40 g mandel
+- 60 g hartkaese
+- 1 zehe knoblauch
+- 1 stk zitrone
+- 2 el olivenoel
+= Dazu
+- 400 g huettenkaese
+1. Brokkoli in viel Salzwasser 4 Minuten kochen und mit der Schaumkelle herausheben. Penne im selben Wasser bissfest garen, Erbsen die letzten 2 Minuten dazugeben.
+2. Mandeln in einer trockenen Pfanne 4 Minuten rösten.
+3. Die Hälfte vom Brokkoli mit Basilikum, Mandeln, Hartkäse, Knoblauch, Olivenöl, Zitronensaft und 150 ml Kochwasser zu einem cremigen Pesto mixen, abschmecken.
+4. Penne und Erbsen abgießen, mit Pesto und restlichem Brokkoli mischen.
+5. Körnigen Frischkäse salzen und pfeffern und kühl daraufsetzen.
+anrichten: In tiefe Teller, Frischkäse in die Mitte, Zitronenabrieb und ein paar Mandelstücke darüber.
+wissen: Brokkoli und Nudeln teilen sich das Wasser. Es nimmt Geschmack und Stärke auf und macht das Pesto seidig.
+tipp: Den Stiel schälen und mitkochen, er wird süß und zart.
+reste: Pesto hält 3 Tage im Glas mit etwas Öl obenauf.
+
+# Zitronen-Ricotta-Nudeln mit Spinat und weißen Bohnen
+id: zitronen-ricotta-nudeln
+info: Ein Topf, keine Sahne, trotzdem cremig.
+zeit: 20
+kueche: italienisch
+kinder: ja
+geraete: herd
+= Nudeln
+- 260 g vollkornspaghetti
+- 250 g weisse-bohne | abgespült
+- 500 g babyspinat
+- 400 g kirschtomate | halbiert
+= Sauce
+- 250 g ricotta
+- 250 g huettenkaese
+- 60 g hartkaese
+- 1 stk zitrone
+- 2 zehe knoblauch | fein gerieben
+- 1 el olivenoel
+- 30 g walnuss | gehackt
+1. Spaghetti in Salzwasser bissfest kochen, Bohnen die letzte Minute mitwärmen. 200 ml Kochwasser aufheben.
+2. Ricotta, Frischkäse, Hartkäse, Zitronenabrieb, die Hälfte vom Saft und Knoblauch mit 100 ml heißem Kochwasser glatt rühren.
+3. Tomaten im Olivenöl in einer breiten Pfanne 3 Minuten anbraten und salzen. Spinat zugeben und zusammenfallen lassen.
+4. Nudeln und Bohnen in die Pfanne geben, vom Herd nehmen und die Ricottasauce unterheben. So viel Kochwasser zugeben, bis alles glänzt.
+5. Mit Zitronensaft, Salz und viel Pfeffer abschmecken, Walnüsse darüber.
+anrichten: Nudeln zum Nest drehen, Tomaten und Spinat nach oben holen, Zitronenabrieb frisch darüber.
+wissen: Ricotta gerinnt, wenn er kocht. Neben dem Herd mit heißem Nudelwasser verrührt, bleibt er samtig.
+tipp: Hartkäse und Zitrone zuletzt nachschmecken. Beides braucht mehr Mut, als man denkt.
+reste: Am selben Tag essen, die Sauce zieht stark an.
+
+# Dal mit Spinat, Ei und Gurken-Raita
+id: dal-spinat-ei
+info: Gelbes Linsen-Curry mit Gewürzbutter, wachsweiches Ei, kühle Raita.
+zeit: 35
+kueche: indisch
+schaerfe: 1
+geraete: herd
+= Dal
+- 280 g rote-linsen | abgespült
+- 1 tl kurkuma
+- 20 g ingwer | gerieben
+- 400 g tomaten-dose
+- 400 g babyspinat
+- 1 stk limette
+= Gewürzbutter
+- 20 g butter
+- 1 el rapsoel
+- 1 stk zwiebel | in feinen Streifen
+- 4 zehe knoblauch | in Scheiben
+- 2 tl kreuzkuemmel
+- 1 tl garam-masala
+- 0.5 tl chiliflocken
+= Dazu
+- 4 stk ei
+- 400 g skyr
+- 1 stk gurke | grob geraspelt
+- 0.5 bund minze | gehackt
+- 120 g basmati
+1. Linsen mit Kurkuma, Ingwer, Tomaten und 900 ml Wasser 18 Minuten köcheln, bis sie zerfallen. Öfter umrühren.
+2. Basmati mit 200 ml Salzwasser aufkochen und zugedeckt 12 Minuten garen. Eier 7 Minuten kochen und pellen.
+3. Gurke salzen, ausdrücken und mit Skyr, Minze und Salz verrühren.
+4. Zwiebel in Öl und Butter 8 Minuten tief goldbraun braten. Knoblauch 1 Minute, dann Kreuzkümmel, Garam Masala und Chiliflocken 20 Sekunden mitrösten.
+5. Spinat unter das Dal heben, mit Salz und Limettensaft abschmecken und die heiße Gewürzbutter darübergießen. Es soll zischen.
+anrichten: Dal in Schalen, halbierte Eier hinein, Gewürzbutter sichtbar lassen, Raita und wenig Reis dazu.
+wissen: Die Gewürzbutter kommt erst zum Schluss. So schmeckt man jede Schicht: erdige Linsen, dann Röstzwiebel, dann Gewürz.
+tipp: Dal dickt stark nach. Halte immer heißes Wasser zum Verdünnen bereit.
+reste: Hält 4 Tage, lässt sich gut einfrieren.
+~ Dal mit Spinat, Röstkichererbsen und Gurken-Raita
+id: dal-spinat-vegan
+info: Gelbes Linsen-Curry mit gerösteten Gewürzen, knackigen Kichererbsen, kühler Raita.
+tausch: ei > 265 g kichererbse | abgespült, trocken
+tausch: skyr > 400 g sojajoghurt
+tausch: rote-linsen > 320 g rote-linsen | abgespült
+ohne: butter
+tausch: rapsoel > 2 el rapsoel
+wort: Gewürzbutter > Gewürzöl
+wort: Skyr > Joghurt
+schritt 2: Basmati mit 200 ml Salzwasser aufkochen und zugedeckt 12 Minuten garen. Kichererbsen in einer heißen Pfanne mit etwas Öl 6 Minuten knusprig braten, salzen.
+schritt 4: Zwiebel im Öl 8 Minuten tief goldbraun braten. Knoblauch 1 Minute, dann Kreuzkümmel, Garam Masala und Chiliflocken 20 Sekunden mitrösten.
+anrichten: Dal in Schalen, Kichererbsen obenauf, Gewürzöl sichtbar lassen, Raita und wenig Reis dazu.
+
+# Kartoffel-Zucchini-Frittata mit Hüttenkäse und Tomatensalat
+id: frittata-zucchini
+info: Spanisch gedacht, italienisch gebacken. Außen goldbraun, innen noch saftig.
+zeit: 40
+aktiv: 20
+kueche: spanisch
+kinder: ja
+geraete: herd, ofen
+= Frittata
+- 500 g kartoffel | in 1 cm großen Würfeln
+- 500 g zucchini | in dünnen Scheiben
+- 1 stk zwiebel | in Streifen
+- 2 el olivenoel
+- 10 stk ei
+- 400 g huettenkaese
+- 200 g erbsen-tk
+- 50 g hartkaese
+= Tomatensalat
+- 700 g tomate | in Spalten
+- 1 stk zwiebel-rot | in Ringen
+- 80 g olive
+- 1 el essig
+- 0.5 bund basilikum
+1. Ofen auf 180 °C Ober-/Unterhitze vorheizen. Kartoffeln im Öl in einer ofenfesten Pfanne bei mittlerer Hitze 10 Minuten braten. Zwiebel und Zucchini 6 Minuten mitbraten, bis keine Flüssigkeit mehr da ist. Salzen.
+2. Eier mit Frischkäse, Hartkäse, Salz und Pfeffer verquirlen, Erbsen unterheben.
+3. Eimasse über das Gemüse gießen und 3 Minuten auf dem Herd stocken lassen, bis der Rand fest ist.
+4. Im Ofen 12 bis 15 Minuten fertig garen. Die Mitte soll beim Rütteln noch leicht zittern.
+5. Tomaten, Zwiebelringe und Oliven mit Essig, Salz und Basilikum mischen.
+anrichten: Auf ein Brett stürzen, in Tortenstücke schneiden, Salat mit viel Saft daneben.
+wissen: Ei gart nach. Wer die Frittata aus dem Ofen nimmt, solange sie zittert, bekommt sie cremig statt gummiartig.
+tipp: 5 Minuten ruhen lassen, dann löst sie sich sauber aus der Pfanne.
+reste: Kalt noch besser. Hält 3 Tage und passt in jede Brotdose.
+
+# Ofenkartoffel mit Kräuterquark, Ei und Radieschen-Gurken-Salat
+id: ofenkartoffel-kraeuterquark
+info: Einfacher geht es nicht, und doch stimmt alles: knusprige Schale, kühler Quark.
+zeit: 60
+aktiv: 15
+kueche: deutsch
+kinder: ja
+geraete: herd, ofen
+= Kartoffeln
+- 1000 g kartoffel | große, gewaschen
+- 1 el olivenoel
+= Kräuterquark
+- 750 g quark
+- 0.5 bund schnittlauch | in Röllchen
+- 0.5 bund dill | gehackt
+- 1 zehe knoblauch | fein gerieben
+- 0.5 stk zitrone
+- 1 el olivenoel
+= Dazu
+- 4 stk ei
+- 2 stk gurke | in Scheiben
+- 1 bund radieschen | in Scheiben
+- 2 stk kohlrabi | in feinen Stiften
+- 1 el essig
+- 40 g sonnenblumenkern
+1. Ofen auf 210 °C Ober-/Unterhitze vorheizen. Kartoffeln mehrfach einstechen, mit Öl und Salz einreiben und auf einem Blech 45 bis 50 Minuten backen, bis die Schale knistert.
+2. Quark mit Kräutern, Knoblauch, Zitronensaft, Öl, Salz und 3 EL Wasser cremig schlagen.
+3. Gurken, Radieschen und Kohlrabi mit Essig und Salz mischen und ziehen lassen.
+4. Sonnenblumenkerne ohne Fett rösten. Eier 7 Minuten kochen, abschrecken, pellen.
+5. Kartoffeln kreuzweise einschneiden und zusammendrücken, bis sie aufspringen. Salzen.
+anrichten: Quark in und neben die Kartoffel, Ei halbiert dazu, Kerne und Schnittlauch darüber, Salat daneben.
+wissen: In Alufolie gegart dämpft die Kartoffel nur. Nackt und mit Öl und Salz eingerieben bekommt sie eine Schale zum Mitessen.
+tipp: Quark mit einem Schneebesen und etwas Wasser aufschlagen, dann wird er luftig wie Sahnequark.
+reste: Kalte Kartoffeln am nächsten Tag in Scheiben braten.
+
+# Zucchini-Feta-Puffer mit Bohnensalat und Minz-Skyr
+id: zucchini-feta-puffer
+info: Kretische Puffer mit viel Kräutern, außen knusprig, innen weich.
+zeit: 40
+kueche: griechisch
+kinder: ja
+geraete: herd
+= Puffer
+- 1000 g zucchini | grob geraspelt
+- 200 g feta | zerbröselt
+- 3 stk ei
+- 100 g haferflocken
+- 1 bund fruehlingszwiebel | in feinen Ringen
+- 0.5 bund dill | gehackt
+- 3 el olivenoel
+= Bohnensalat
+- 500 g weisse-bohne | abgespült
+- 400 g kirschtomate | halbiert
+- 1 stk zwiebel-rot | fein gewürfelt
+- 1 el essig
+- 0.5 bund petersilie | gehackt
+= Minz-Skyr
+- 400 g skyr
+- 0.5 bund minze | gehackt
+- 1 stk zitrone
+1. Zucchini mit reichlich Salz mischen, 10 Minuten stehen lassen und in einem Tuch sehr kräftig ausdrücken.
+2. Mit Feta, Eiern, Haferflocken, Frühlingszwiebeln, Dill und Pfeffer mischen und 10 Minuten quellen lassen.
+3. Bohnen, Tomaten, Zwiebel, Essig, Petersilie und Salz mischen. Skyr mit Minze, Zitronenabrieb und Salz verrühren.
+4. Öl in einer großen Pfanne erhitzen. Kleine Häufchen hineinsetzen, flach drücken und bei mittlerer Hitze je Seite 3 bis 4 Minuten goldbraun braten.
+5. Auf Küchenpapier abtropfen lassen und heiß servieren.
+anrichten: Puffer stapeln, Skyr darüber laufen lassen, Bohnensalat mit Zitronenspalt daneben.
+wissen: Aus einem Kilo Zucchini kommt ein großes Glas Wasser. Alles, was drin bleibt, weicht die Puffer auf.
+tipp: Erst einen Puffer probebraten und abschmecken. Feta ist unterschiedlich salzig.
+reste: Halten 2 Tage und werden im Ofen wieder knusprig.
+
+# Sizilianische Caponata mit Polenta und Ricotta
+id: caponata-polenta-ricotta
+info: Süß-saure Auberginen mit Kapern und Oliven auf weicher Polenta.
+zeit: 50
+aktiv: 30
+kueche: italienisch
+geraete: herd, ofen
+= Caponata
+- 2 stk aubergine | in 2 cm großen Würfeln
+- 2 el olivenoel
+- 1 stk zwiebel | gewürfelt
+- 250 g staudensellerie | in Scheiben
+- 2 stk paprika | gewürfelt
+- 400 g tomaten-dose
+- 60 g olive
+- 2 el kaper
+- 3 el essig
+- 1 el zucker
+- 250 g weisse-bohne | abgespült
+= Polenta
+- 180 g polenta
+- 500 ml milch
+- 60 g hartkaese
+= Topping
+- 400 g ricotta
+- 30 g mandel | gehackt
+- 0.5 bund basilikum
+1. Ofen auf 220 °C Ober-/Unterhitze vorheizen. Auberginen mit der Hälfte vom Öl und Salz auf einem Blech 20 Minuten rösten, bis sie goldbraun sind.
+2. Zwiebel, Sellerie und Paprika im restlichen Öl 10 Minuten braten. Tomaten, Oliven und Kapern zugeben und 10 Minuten einkochen.
+3. Essig und Zucker einrühren, Auberginen und Bohnen unterheben und 5 Minuten ziehen lassen. Süße und Säure sollen sich die Waage halten.
+4. Milch mit 400 ml Wasser und Salz aufkochen, Polenta einrieseln lassen und bei kleinster Hitze 15 Minuten quellen lassen, öfter rühren. Hartkäse unterrühren.
+5. Mandeln ohne Fett rösten. Ricotta salzen und mit einer Gabel cremig schlagen.
+anrichten: Polenta als Spiegel, Caponata in die Mitte, Ricotta als Nocke, Mandeln und Basilikum darüber.
+wissen: Die Mischung aus Essig und Zucker heißt Agrodolce. Sie macht aus einem Gemüsetopf etwas, das man nicht vergisst.
+tipp: Lauwarm schmeckt Caponata am besten. Mach sie ruhig einen Tag vorher.
+reste: Hält 5 Tage und ist kalt auf Brot ein Gedicht.
+
+# Ratatouille vom Blech mit Ziegenkäse und Belugalinsen
+id: ratatouille-ziegenkaese
+info: Geröstet statt gekocht. Jedes Gemüse behält seinen eigenen Geschmack.
+zeit: 50
+aktiv: 20
+kueche: franzoesisch
+geraete: herd, ofen
+= Ratatouille
+- 1 stk aubergine | in 2 cm großen Würfeln
+- 500 g zucchini | in 2 cm großen Würfeln
+- 2 stk paprika | in Stücken
+- 1 stk zwiebel-rot | in Spalten
+- 500 g kirschtomate
+- 4 zehe knoblauch | angedrückt
+- 2 el olivenoel
+- 1 tl thymian
+- 1 tl rosmarin
+- 200 g ziegenkaese | in Scheiben
+= Linsen
+- 280 g belugalinse
+- 1 el balsamico
+- 1 el dijon
+= Dazu
+- 400 g skyr
+- 0.5 bund basilikum
+1. Ofen auf 220 °C Ober-/Unterhitze vorheizen. Aubergine, Zucchini, Paprika und Zwiebel mit Öl, Thymian, Rosmarin und Salz auf zwei Blechen verteilen und 20 Minuten rösten.
+2. Tomaten und Knoblauch zugeben und 12 Minuten weiterrösten, bis die Tomaten platzen.
+3. Ziegenkäse darauflegen und 5 Minuten bräunen lassen.
+4. Linsen in 1 Liter ungesalzenem Wasser 22 bis 25 Minuten garen, abgießen und mit Balsamico, Senf und Salz mischen.
+5. Skyr mit gehacktem Basilikum, Salz und Pfeffer verrühren.
+anrichten: Linsen als Ring, Ratatouille in die Mitte, Ziegenkäse obenauf, Basilikum-Skyr in Tupfen.
+wissen: Im Topf kocht Ratatouille im Wasser der Zucchini. Auf dem Blech verdampft es und das Gemüse karamellisiert.
+tipp: Zwei Bleche nehmen, Umluft 200 °C. Ein volles Blech wird matschig.
+reste: Hält 4 Tage und schmeckt kalt als Salat.
+
+# Erbsen-Minz-Suppe mit Feta und Röstkichererbsen
+id: erbsen-minz-suppe
+info: Leuchtend grün, in 20 Minuten fertig, sättigt richtig.
+zeit: 20
+kueche: britisch
+kinder: ja
+geraete: herd, mixer
+= Suppe
+- 1 el olivenoel
+- 1 stk lauch | in Ringen
+- 2 zehe knoblauch | gehackt
+- 300 g kartoffel | klein gewürfelt
+- 1 el bruehe
+- 750 g erbsen-tk
+- 1 bund minze
+- 300 g skyr
+- 1 stk zitrone
+= Topping
+- 265 g kichererbse | abgespült, trocken
+- 1 el olivenoel
+- 1 tl raeucherpaprika
+- 200 g feta
+1. Lauch im Öl 3 Minuten dünsten. Knoblauch und Kartoffeln zugeben, mit Brühe und 1 Liter Wasser auffüllen und 10 Minuten kochen, bis die Kartoffeln weich sind.
+2. Kichererbsen im Öl bei starker Hitze 7 Minuten braten, bis sie knacken. Mit Räucherpaprika und Salz würzen.
+3. Erbsen in die Suppe geben und nur 2 Minuten mitkochen, damit sie grün bleiben.
+4. Minzblätter und zwei Drittel vom Skyr zugeben und sehr fein pürieren. Mit Zitronensaft, Salz und Pfeffer abschmecken.
+5. Nicht mehr kochen, sofort servieren.
+anrichten: Skyr als Spirale, Feta und Kichererbsen in die Mitte häufen, ein paar Minzblätter und Pfeffer.
+wissen: Erbsen verlieren ihr Grün nach wenigen Minuten Hitze. Kurz kochen und gleich pürieren hält die Farbe.
+tipp: Durch ein Sieb gestrichen wird die Suppe seidig wie im Restaurant.
+reste: Schmeckt im Sommer kalt. Hält 2 Tage.
+~ Brokkoli-Suppe mit Feta und Röstkichererbsen
+id: brokkoli-suppe-feta
+info: Leuchtend grün, in 20 Minuten fertig, sättigt richtig.
+tausch: erbsen-tk > 800 g brokkoli | in kleinen Röschen
+tausch: minze > 1 bund basilikum
+tausch: skyr > 400 g skyr
+schritt 1: Lauch im Öl 3 Minuten dünsten. Knoblauch und Kartoffeln zugeben, mit Brühe und 1 Liter Wasser auffüllen und 5 Minuten kochen.
+schritt 3: Brokkoli in die Suppe geben und 5 Minuten mitkochen, bis er gerade weich und noch leuchtend grün ist.
+schritt 4: Basilikum und zwei Drittel vom Skyr zugeben und sehr fein pürieren. Mit Zitronensaft, Salz und Pfeffer abschmecken.
+wort: Minzblätter > Basilikumblätter
+wissen: Brokkoli verliert sein Grün nach wenigen Minuten Hitze. Kurz kochen und gleich pürieren hält die Farbe.
+
+# Mujaddara mit Röstzwiebeln, Gurken-Skyr und Tomatensalat
+id: mujaddara
+info: Libanesisches Linsen-Reis-Gericht mit tief gebräunten Zwiebeln. Arme-Leute-Essen zum Verlieben.
+zeit: 50
+aktiv: 25
+kueche: orientalisch
+geraete: herd
+= Linsen und Reis
+- 240 g tellerlinsen
+- 120 g naturreis
+- 2 tl kreuzkuemmel
+- 1 tl koriandersaat
+- 1 prise zimt
+- 1 tl bruehe
+= Röstzwiebeln
+- 600 g zwiebel | in feinen Streifen
+- 3 el olivenoel
+= Gurken-Skyr
+- 600 g skyr
+- 1 stk gurke | fein gewürfelt
+- 0.5 bund minze | gehackt
+- 1 zehe knoblauch | fein gerieben
+= Salat
+- 500 g tomate | gewürfelt
+- 0.5 bund petersilie | gehackt
+- 1 stk zitrone
+1. Reis und Linsen mit Kreuzkümmel, Koriander, Zimt und 1,1 Liter Wasser zugedeckt 30 bis 35 Minuten garen, bis alles weich und das Wasser aufgesogen ist. Brühe erst in den letzten 5 Minuten zugeben.
+2. Zwiebeln im Öl bei mittlerer Hitze 20 bis 25 Minuten braten, bis sie dunkelbraun sind. Die letzten Minuten die Hitze erhöhen, damit sie knusprig werden. Salzen.
+3. Skyr mit Gurke, Minze, Knoblauch und Salz verrühren.
+4. Tomaten, Petersilie, Zitronensaft und Salz mischen.
+5. Die Hälfte der Zwiebeln unter die Linsen heben, 5 Minuten zugedeckt ruhen lassen.
+anrichten: Mujaddara zum Hügel formen, restliche Zwiebeln obenauf, Gurken-Skyr und Salat daneben.
+wissen: Die Zwiebeln sind hier kein Topping, sondern das Gewürz. Je dunkler, desto besser, nur schwarz dürfen sie nicht werden.
+tipp: Ein Spritzer Wasser löst angesetzte Zwiebeln vom Boden und macht sie noch süßer.
+reste: Hält 4 Tage und schmeckt kalt genauso gut.
+~ Mujaddara mit Röstzwiebeln, Tahinisauce und Tomatensalat
+id: mujaddara-vegan
+info: Libanesisches Linsen-Reis-Gericht mit Röstzwiebeln und Tahini. Vegan und sojafrei.
+tausch: tellerlinsen > 360 g tellerlinsen
+tausch: naturreis > 80 g naturreis
+tausch: skyr > 3 el tahini
+dazu: Gurken-Skyr > 1 stk limette
+wort: Gurken-Skyr > Tahinisauce
+schritt 1: Reis und Linsen mit Kreuzkümmel, Koriander, Zimt und 1,3 Liter Wasser zugedeckt 30 bis 35 Minuten garen, bis alles weich und das Wasser aufgesogen ist. Brühe erst in den letzten 5 Minuten zugeben.
+schritt 3: Tahini mit Limettensaft, Knoblauch, Salz und 5 EL kaltem Wasser hell und cremig rühren. Gurke und Minze unterheben.
+
+# Gado-Gado mit Ei, Tofu und Erdnusssauce
+id: gado-gado
+info: Indonesiens Gemüseplatte: knackig, warm und kalt, mit einer Sauce zum Auslöffeln.
+zeit: 35
+kueche: asiatisch
+schaerfe: 1
+geraete: herd
+= Platte
+- 400 g kartoffel | in Scheiben
+- 400 g bohnen-tk
+- 400 g weisskohl | in Streifen
+- 300 g moehre | in schrägen Scheiben
+- 1 stk gurke | in Scheiben
+- 180 g sprossen | abgetropft
+- 4 stk ei
+- 400 g tofu | in Dreiecken, trocken getupft
+- 1 el rapsoel
+= Erdnusssauce
+- 90 g erdnussmus
+- 2 el sojasauce
+- 1 stk limette
+- 1 tl zucker
+- 1 zehe knoblauch | gerieben
+- 1 tl chiliflocken
+1. Kartoffeln in Salzwasser 10 Minuten kochen. Möhren und Bohnen 4 Minuten, Weißkohl die letzte Minute mitkochen. Abgießen, kurz kalt abschrecken.
+2. Eier 7 Minuten kochen, pellen und halbieren.
+3. Tofu im Rapsöl je Seite 3 Minuten goldbraun braten, salzen.
+4. Erdnussmus mit Sojasauce, Limettensaft, Zucker, Knoblauch, Chiliflocken und 120 ml heißem Wasser glatt rühren. Die Sauce soll vom Löffel fließen.
+5. Alles mit Gurke und Sprossen auf einer Platte anrichten.
+anrichten: Jede Zutat bekommt ihren eigenen Platz auf der Platte, die Sauce in einer Schale in die Mitte.
+wissen: Erdnussmus wird mit Wasser erst fest und dann cremig. Einfach weiterrühren.
+tipp: Gado-Gado heißt „Mischmasch". Jedes Gemüse aus dem Kühlschrank passt hinein.
+reste: Hält 2 Tage. Sauce getrennt aufbewahren.
+~ Gado-Gado mit doppelt Tofu und Erdnusssauce
+id: gado-gado-vegan
+info: Indonesiens Gemüseplatte, rein pflanzlich, mit knusprigem Tofu und Edamame.
+tausch: tofu > 600 g tofu | in Dreiecken, trocken getupft
+tausch: ei > 150 g edamame
+schritt 2: Edamame 4 Minuten in Salzwasser kochen und abgießen.
+
+# Soba-Salat mit Edamame, Ei und Erdnuss-Limetten-Dressing
+id: soba-salat-edamame
+info: Kühle Nudeln, viel Rohkost und ein Dressing, das an allem haften bleibt.
+zeit: 25
+kueche: asiatisch
+geraete: herd
+= Salat
+- 220 g soba
+- 300 g edamame
+- 400 g rotkohl | fein gehobelt
+- 300 g moehre | in feinen Streifen
+- 2 stk paprika | in feinen Streifen
+- 1 bund fruehlingszwiebel | in Ringen
+- 6 stk ei
+- 0.5 bund koriander | gehackt
+= Dressing
+- 60 g erdnussmus
+- 3 el sojasauce
+- 2 stk limette
+- 1 el honig
+- 15 g ingwer | gerieben
+1. Eier 7 Minuten kochen, abschrecken und pellen. Edamame die letzten 4 Minuten mit ins Wasser geben.
+2. Soba nach Packung garen, dabei einmal umrühren. Unter eiskaltem Wasser mit den Händen gründlich waschen, abtropfen lassen.
+3. Erdnussmus, Sojasauce, Limettensaft, Honig, Ingwer und 3 EL warmes Wasser cremig rühren.
+4. Rotkohl mit etwas Salz kurz kneten. Mit Möhren, Paprika, Soba, Edamame und dem Dressing mischen.
+5. Frühlingszwiebeln und Koriander unterheben, Eier halbieren und daraufsetzen.
+anrichten: In breiten Schalen, Eier obenauf, mit ein paar Tropfen Dressing und Koriander abschließen.
+wissen: Soba werden in Japan nach dem Kochen regelrecht gewaschen. Das entfernt die Stärke und macht sie elastisch.
+tipp: Ideal für die Brotdose, er wird beim Durchziehen nur besser.
+reste: Hält 2 Tage im Kühlschrank.
+
+# Quesadillas mit Bohnen, Paprika und Spinat, dazu Krautsalat
+id: quesadillas-bohnen-spinat
+info: Knusprig gebraten, innen cremig, daneben ein frischer Salat mit Limette.
+zeit: 30
+kueche: mexikanisch
+kinder: ja
+geraete: herd
+= Füllung
+- 510 g kidneybohne | abgespült
+- 2 stk paprika | fein gewürfelt
+- 300 g babyspinat
+- 1 tl kreuzkuemmel
+- 1 tl raeucherpaprika
+- 1 el rapsoel
+- 300 g huettenkaese
+- 100 g cheddar | gerieben
+- 4 stk wrap
+= Krautsalat
+- 500 g spitzkohl | fein gehobelt
+- 2 stk moehre | geraspelt
+- 1 stk limette
+- 1 tl honig
+= Dip
+- 300 g skyr
+- 0.5 bund koriander | gehackt
+1. Spitzkohl und Möhren mit Limettensaft, Honig und Salz 2 Minuten kneten und ziehen lassen.
+2. Paprika im Öl 4 Minuten braten. Kreuzkümmel, Räucherpaprika und Bohnen 2 Minuten mitbraten und grob zerdrücken. Spinat zugeben, bis er zusammenfällt und trocken ist. Salzen.
+3. Vom Herd nehmen, körnigen Frischkäse und Cheddar unterheben. Wraps zur Hälfte belegen und zuklappen.
+4. In einer trockenen Pfanne bei mittlerer Hitze je Seite 3 Minuten braten, bis sie knusprig sind und der Käse schmilzt.
+5. Skyr mit Koriander und Salz verrühren.
+anrichten: In Dreiecke schneiden, aufrecht an den Krautsalat lehnen, Dip daneben.
+wissen: Die Pfanne bleibt trocken. Fett macht Tortillas weich, trockene Hitze macht sie knusprig.
+tipp: Die Füllung muss trocken sein. Spinat notfalls in der Pfanne ausdampfen lassen.
+reste: Füllung hält 3 Tage, Quesadillas immer frisch braten.
+
+# Spinat-Linsen-Curry mit gebratenem Halloumi
+id: palak-halloumi
+info: Palak Paneer für deutsche Supermärkte: Halloumi übernimmt die Rolle vom Paneer.
+zeit: 35
+kueche: indisch
+schaerfe: 1
+geraete: herd, mixer
+= Curry
+- 1 el rapsoel
+- 2 stk zwiebel | gewürfelt
+- 4 zehe knoblauch | gehackt
+- 25 g ingwer | gehackt
+- 1 el garam-masala
+- 1 tl kreuzkuemmel
+- 1 tl kurkuma
+- 180 g rote-linsen | abgespült
+- 600 g spinat-tk
+- 300 g tomate | gewürfelt
+- 200 g skyr
+= Halloumi
+- 250 g halloumi | in Würfeln
+- 1 tl rapsoel
+= Dazu
+- 160 g basmati
+- 1 stk limette
+1. Zwiebeln im Öl 8 Minuten goldbraun braten. Knoblauch, Ingwer, Garam Masala, Kreuzkümmel und Kurkuma 1 Minute mitrösten.
+2. Linsen und 600 ml Wasser zugeben und 10 Minuten köcheln. Spinat zugeben und 6 Minuten weitergaren.
+3. Basmati mit 260 ml Salzwasser aufkochen und zugedeckt 12 Minuten garen.
+4. Zwei Drittel vom Curry grob pürieren und zurückgeben. Tomaten unterheben und 2 Minuten erwärmen. Vom Herd nehmen, Skyr einrühren, mit Limettensaft und Salz abschmecken.
+5. Halloumi in wenig Öl rundum 4 Minuten goldbraun braten und auf das Curry geben.
+anrichten: Curry in flache Schalen, Halloumi obenauf, ein Löffel Skyr und Limette.
+wissen: Nur teilweise pürieren ist der Trick: cremig und trotzdem mit Struktur.
+tipp: Halloumi ist salzig. Das Curry deshalb erst ganz am Ende salzen.
+reste: Curry hält 3 Tage und lässt sich ohne Halloumi einfrieren.
+~ Spinat-Linsen-Curry mit krossem Tofu
+id: palak-tofu
+info: Cremiges Spinat-Curry mit Linsen, obenauf goldbraun gebratener Tofu.
+tausch: halloumi > 400 g tofu | in Würfeln, trocken getupft
+tausch: skyr > 200 g sojajoghurt
+wort: Halloumi > Tofu
+wort: Skyr > Joghurt
+tipp: Tofu in Ruhe lassen. Er löst sich von selbst vom Pfannenboden, sobald die Kruste fest ist.
+
+# Pilz-Graupotto mit Spinat, Parmesan und Ei
+id: pilz-graupen-ei
+info: Cremige Graupen mit dunkel gebratenen Pilzen und einem Ei, das zur Sauce wird.
+zeit: 45
+aktiv: 30
+kueche: italienisch
+geraete: herd
+= Graupen
+- 220 g graupen
+- 2 stk schalotte | fein gewürfelt
+- 1 el olivenoel
+- 1 el bruehe
+- 300 g babyspinat
+- 80 g hartkaese
+- 250 g huettenkaese
+= Pilze
+- 800 g champignon | in dicken Scheiben
+- 1 el olivenoel
+- 2 zehe knoblauch | gehackt
+- 1 tl thymian
+- 1 el balsamico
+= Dazu
+- 4 stk ei
+- 0.5 bund petersilie | gehackt
+1. Brühe in 1,1 Liter heißem Wasser auflösen. Schalotten im Öl glasig dünsten, Graupen 1 Minute mitrösten. Nach und nach Brühe angießen und 28 bis 30 Minuten cremig rühren.
+2. Pilze im Öl bei größter Hitze 8 Minuten braten, ohne sie zu salzen, bis sie dunkelbraun sind. Knoblauch und Thymian 1 Minute mitbraten, mit Balsamico ablöschen, jetzt salzen.
+3. Eier 6½ Minuten kochen, abschrecken und vorsichtig pellen.
+4. Spinat und die Hälfte der Pilze unter die Graupen heben.
+5. Vom Herd nehmen, Hartkäse und körnigen Frischkäse einrühren, abschmecken und 1 Minute ruhen lassen.
+anrichten: Graupen flach ausklopfen, restliche Pilze und Petersilie darauf, Ei in die Mitte und erst am Tisch aufbrechen.
+wissen: Ein Ei mit flüssigem Kern ist eine fertige Sauce. Es verbindet sich mit Graupen und Pilzsaft.
+tipp: Pilze nicht waschen, sondern mit Küchenpapier abreiben. Nasse Pilze bräunen nicht.
+reste: Graupen mit Ei und Käse vermengen und als Puffer braten.
+
+# Tomatensuppe mit Ofenpaprika, Linsen und Halloumi-Croûtons
+id: tomatensuppe-halloumi
+info: Samtige Suppe mit Rauch und Tiefe, dazu salzig-krosse Halloumiwürfel.
+zeit: 30
+aktiv: 15
+kueche: mediterran
+kinder: ja
+geraete: herd, mixer
+= Suppe
+- 2 el olivenoel
+- 2 stk zwiebel | gewürfelt
+- 300 g moehre | in Scheiben
+- 3 zehe knoblauch | gehackt
+- 2 el tomatenmark
+- 200 g rote-linsen | abgespült
+- 800 g tomaten-dose
+- 200 g roestpaprika | abgetropft
+- 1 el bruehe
+- 1 tl raeucherpaprika
+- 1 el balsamico
+= Dazu
+- 250 g halloumi | in kleinen Würfeln
+- 300 g skyr
+- 0.5 bund basilikum
+1. Zwiebeln und Möhren im Öl 5 Minuten braten. Knoblauch, Tomatenmark und Räucherpaprika 1 Minute mitrösten.
+2. Linsen, Tomaten, geröstete Paprika, Brühe und 900 ml Wasser zugeben und 15 Minuten köcheln, bis die Möhren weich sind.
+3. Halloumi in einer trockenen beschichteten Pfanne 5 Minuten rundum goldbraun braten.
+4. Suppe sehr fein pürieren, mit Balsamico, Salz und Pfeffer abschmecken.
+5. Skyr glatt rühren, in die Suppe ziehen und sofort servieren.
+anrichten: Skyr als Spirale, Halloumi in die Mitte, Basilikum und ein Tropfen Olivenöl.
+wissen: Rote Linsen verschwinden komplett und geben der Suppe Körper und Eiweiß, ganz ohne Sahne.
+tipp: Eine Prise Zucker hilft, wenn die Dosentomaten sehr sauer sind.
+reste: Suppe hält 4 Tage und lässt sich einfrieren.

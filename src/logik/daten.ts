@@ -3,8 +3,17 @@ import rezepteJson from '../daten/rezepte.json'
 import type { Abteilung, Produkt, Profil, Rezept } from './typen'
 
 export const KATALOG = katalogJson as unknown as Record<string, Produkt>
-export const REZEPTE = rezepteJson as unknown as Rezept[]
-export const REZEPT: Record<string, Rezept> = Object.fromEntries(REZEPTE.map((r) => [r.id, r]))
+/** feste Sammlung */
+const SAMMLUNG = rezepteJson as unknown as Rezept[]
+/** Sammlung und selbst erfundene Gerichte. Beides wird nur über setzeErfundene geändert. */
+export const REZEPTE: Rezept[] = [...SAMMLUNG]
+export const REZEPT: Record<string, Rezept> = Object.fromEntries(SAMMLUNG.map((r) => [r.id, r]))
+export function setzeErfundene(rs: Rezept[]) {
+  for (const r of REZEPTE.splice(SAMMLUNG.length)) delete REZEPT[r.id]
+  for (const r of rs) { REZEPTE.push(r); REZEPT[r.id] = r }
+}
+/** Dasselbe Gericht in anderen Versionen, z. B. mit Tofu statt Hähnchen */
+export const verwandte = (r: Rezept) => REZEPTE.filter((x) => x.familie === r.familie && x.id !== r.id)
 
 export const ABTEILUNGEN: [Abteilung, string][] = [
   ['obst', 'Obst & Gemüse'],

@@ -1,0 +1,834 @@
+# Putengeschnetzeltes mit Kohlrabi, Pilzen und Senfsauce
+id: putengeschnetzeltes-kohlrabi
+info: Der Klassiker, entschlackt: knackiger Kohlrabi, cremige Sauce ohne Sahne.
+zeit: 25
+kueche: deutsch
+kinder: ja
+geraete: herd
+= Pfanne
+- 600 g pute | in feinen Streifen
+- 2 el rapsoel
+- 2 stk kohlrabi | in feinen Stiften
+- 400 g champignon | in Scheiben
+- 2 stk schalotte | fein gewürfelt
+- 300 g erbsen-tk
+- 1 tl bruehe
+- 1 el staerke
+- 1 el senf
+- 200 g frischkaese
+- 0.5 bund petersilie | gehackt
+= Dazu
+- 300 g spaetzle
+1. Champignons in der Hälfte vom Öl bei größter Hitze 6 Minuten bräunen und herausnehmen.
+2. Putenstreifen salzen und im restlichen Öl in zwei Portionen je 2 Minuten scharf anbraten, herausnehmen.
+3. Schalotten und Kohlrabi in derselben Pfanne 4 Minuten braten. Brühe in 300 ml Wasser auflösen, angießen und 3 Minuten köcheln.
+4. Stärke mit etwas kaltem Wasser verrühren und einrühren. Frischkäse, Senf und Erbsen zugeben, 2 Minuten sanft erwärmen.
+5. Spätzle in Salzwasser erwärmen. Fleisch und Pilze in die Sauce geben, nicht mehr kochen, mit Salz und Pfeffer abschmecken.
+anrichten: Spätzle seitlich, Geschnetzeltes großzügig darüber, Petersilie und Kohlrabistifte nach oben.
+wissen: Fleisch und Pilze kommen getrennt in die Pfanne. Zusammen kühlen sie das Fett ab und kochen im eigenen Saft.
+tipp: Zarte Kohlrabiblätter fein schneiden und mitgaren.
+reste: Hält 2 Tage, sanft erwärmen.
+~ Pilzgeschnetzeltes mit Räuchertofu und Kohlrabi
+id: pilzgeschnetzeltes-raeuchertofu
+info: Cremige Senfsauce, knackiger Kohlrabi, kross gebratener Räuchertofu.
+tausch: pute > 400 g raeuchertofu | in feinen Streifen
+wort: Putenstreifen > Räuchertofu
+wort: Fleisch > Tofu
+schritt 2: Räuchertofu im restlichen Öl 6 Minuten kross braten, herausnehmen.
+
+# Senfeier mit Spinat und Linsen
+id: senfeier-spinat-linsen
+info: DDR-Klassiker mit Linsen statt Kartoffelbrei und Skyr statt Mehlschwitze.
+zeit: 30
+kueche: deutsch
+kinder: ja
+geraete: herd
+= Eier und Linsen
+- 8 stk ei
+- 240 g tellerlinsen
+- 300 g moehre | fein gewürfelt
+- 1 el essig
+= Spinat
+- 500 g babyspinat
+- 1 stk zwiebel | fein gewürfelt
+- 1 el butter
+- 1 prise muskat
+= Senfsauce
+- 1 tl bruehe
+- 1 el staerke
+- 3 el senf
+- 250 g skyr
+- 0.5 bund dill | gehackt
+1. Linsen in 1 Liter ungesalzenem Wasser 22 Minuten garen, Möhren die letzten 6 Minuten mitkochen. Abgießen, mit Essig und Salz würzen.
+2. Eier 7 Minuten kochen, abschrecken und pellen.
+3. Zwiebel in der Butter 4 Minuten glasig dünsten, Spinat zugeben, zusammenfallen lassen, mit Muskat und Salz würzen.
+4. Brühe in 250 ml Wasser auflösen und aufkochen. Stärke mit etwas kaltem Wasser verrühren, einrühren, 1 Minute kochen. Vom Herd nehmen, Senf und Skyr einrühren.
+5. Mit Dill, Salz und einer Prise Zucker nach Geschmack abschmecken, nicht mehr kochen.
+anrichten: Linsen und Spinat nebeneinander, Eier halbiert darauf, Sauce in der Mitte darüber.
+wissen: Senf verliert beim Kochen seine Schärfe. Erst neben dem Herd eingerührt bleibt er lebendig.
+tipp: Mittelscharfer Senf für die Basis, ein Teelöffel grober für den Biss.
+reste: Linsen und Spinat halten 2 Tage.
+
+# Bratkartoffel-Pfanne mit Räucherforelle, Ei und Gurkensalat
+id: bratkartoffeln-forelle
+info: Knusprige Kartoffeln, lauwarmer Fisch, sahniger Gurkensalat mit Dill.
+zeit: 30
+kueche: deutsch
+kinder: ja
+geraete: herd
+= Pfanne
+- 700 g kartoffel | in 1 cm großen Würfeln
+- 2 el rapsoel
+- 1 bund fruehlingszwiebel | in Ringen
+- 300 g erbsen-tk
+- 300 g raeucherforelle | in groben Stücken
+- 4 stk ei
+= Gurkensalat
+- 2 stk gurke | in dünnen Scheiben
+- 250 g skyr
+- 1 el essig
+- 1 bund dill | gehackt
+1. Kartoffeln in kaltem Wasser abspülen und sehr gut abtrocknen. Im Öl bei mittlerer Hitze 15 bis 18 Minuten braten, nur alle paar Minuten wenden.
+2. Gurken salzen, 5 Minuten ziehen lassen und ausdrücken. Mit Skyr, Essig, Dill und Pfeffer mischen.
+3. Eier 7 Minuten kochen, abschrecken und pellen.
+4. Erbsen und Frühlingszwiebeln die letzten 3 Minuten zu den Kartoffeln geben, salzen.
+5. Vom Herd nehmen, Räucherforelle nur unterheben, damit sie lauwarm wird.
+anrichten: Kartoffeln flach auf den Teller, Forelle obenauf zupfen, Ei halbiert, Gurkensalat daneben.
+wissen: Die abgespülte Stärke würde in der Pfanne kleben und verbrennen. Ohne sie werden auch rohe Kartoffeln knusprig.
+tipp: Salz erst am Ende. Es zieht Wasser und macht Bratkartoffeln weich.
+reste: Kalt als Kartoffelsalat mit dem restlichen Dressing.
+
+# Kräuterrührei mit Räucherlachs, Gurke und Vollkornbrot
+id: ruehrei-raeucherlachs
+info: Cremiges Rührei, kein trockenes. Das schnellste gute Abendessen.
+zeit: 15
+kueche: deutsch
+kinder: ja
+geraete: herd
+= Rührei
+- 10 stk ei
+- 250 g huettenkaese
+- 20 g butter
+- 1 bund schnittlauch | in Röllchen
+= Dazu
+- 200 g raeucherlachs
+- 4 scheibe vollkorntoast | getoastet
+- 2 stk gurke | in Scheiben
+- 1 bund radieschen | in Scheiben
+- 250 g kirschtomate | halbiert
+- 300 g erbsen-tk | heiß überbrüht
+- 1 el essig
+- 1 el olivenoel
+1. Gurken, Radieschen, Tomaten und Erbsen mit Essig, Öl und Salz mischen.
+2. Eier mit einer Gabel nur kurz verschlagen, salzen.
+3. Butter bei kleiner Hitze schmelzen. Eier hineingeben und mit einem Teigschaber langsam vom Rand zur Mitte schieben, 4 bis 5 Minuten.
+4. Solange die Masse noch glänzt, vom Herd nehmen, körnigen Frischkäse und Schnittlauch unterziehen.
+5. Brot toasten und alles sofort servieren.
+anrichten: Brot, Rührei darauf, Lachs in lockeren Falten, Salat daneben, Pfeffer.
+wissen: Rührei gart in der eigenen Hitze weiter. Was in der Pfanne perfekt aussieht, ist auf dem Teller trocken.
+tipp: Kleine Hitze, viel Geduld. Die großen weichen Flocken entstehen nur so.
+reste: Frisch essen.
+~ Kräuterrührei mit Spinat, Feta und Vollkornbrot
+id: ruehrei-spinat-feta
+info: Cremiges Rührei mit Spinat und Feta. Das schnellste gute Abendessen.
+tausch: raeucherlachs > 100 g feta
+dazu: Rührei > 300 g babyspinat
+wort: Lachs in lockeren Falten > Feta darüberbröseln
+schritt 2: Spinat in einer großen Pfanne zusammenfallen lassen und gut ausdrücken. Eier mit einer Gabel nur kurz verschlagen, salzen.
+schritt 4: Solange die Masse noch glänzt, vom Herd nehmen, Spinat, körnigen Frischkäse und Schnittlauch unterziehen.
+
+# Grüner Bohneneintopf mit Räuchertofu und Birne
+id: bohnen-birnen-raeuchertofu
+info: Norddeutscher Klassiker ohne Speck: süße Birne, rauchige Würfel, ein Spritzer Essig.
+zeit: 30
+kueche: deutsch
+kinder: ja
+geraete: herd
+= Eintopf
+- 450 g raeuchertofu | in Würfeln
+- 2 el rapsoel
+- 2 stk zwiebel | gewürfelt
+- 400 g kartoffel | in 2 cm großen Würfeln
+- 800 g bohnen-tk
+- 1 el bruehe
+- 1 tl thymian
+- 500 g weisse-bohne | abgespült
+- 2 stk birne | in Spalten
+- 2 el essig
+- 1 el senf
+= Obenauf
+- 0.5 bund petersilie | gehackt
+1. Räuchertofu im Öl 6 Minuten kross braten und herausnehmen.
+2. Zwiebeln im selben Fett 4 Minuten braten. Kartoffeln, Brühe, Thymian und 900 ml Wasser zugeben, 8 Minuten köcheln.
+3. Grüne Bohnen zugeben und 6 Minuten weitergaren.
+4. Weiße Bohnen und Birnen hineinlegen und 4 Minuten sanft ziehen lassen.
+5. Mit Essig, Senf, Salz und Pfeffer abschmecken, Tofu unterheben.
+anrichten: In tiefe Teller, Birnenspalten nach oben, krossen Tofu und Petersilie darüber.
+wissen: Süß, salzig, sauer und rauchig in einem Löffel. Das macht Birnen, Bohnen und Speck seit 200 Jahren so gut.
+tipp: Feste Kochbirnen halten die Form. Weiche erst ganz zum Schluss zugeben.
+reste: Hält 3 Tage.
+
+# Rosenkohl-Pfanne mit Hähnchen, Birne und Haselnüssen
+id: rosenkohl-haehnchen-birne
+info: Rosenkohl, dunkel gebraten statt totgekocht. So mögen ihn auch Skeptiker.
+zeit: 30
+kueche: deutsch
+geraete: herd
+= Pfanne
+- 800 g rosenkohl | halbiert
+- 600 g haehnchenbrust | in Streifen
+- 3 el rapsoel
+- 2 stk birne | in Spalten
+- 1 stk zwiebel-rot | in Spalten
+- 40 g haselnuss | grob gehackt
+- 1 el balsamico
+- 1 el senf
+- 1 tl thymian
+= Creme
+- 250 g skyr
+- 500 g weisse-bohne | abgespült
+- 0.5 stk zitrone
+1. Rosenkohl mit der Schnittfläche nach unten in der Hälfte vom Öl bei mittlerer Hitze 6 Minuten braten, ohne zu rühren. 80 ml Wasser angießen, zugedeckt 4 Minuten dämpfen, herausnehmen.
+2. Hähnchen salzen und im restlichen Öl bei starker Hitze 4 Minuten bräunen.
+3. Zwiebel, Birnen, Haselnüsse und Thymian zugeben und 3 Minuten mitbraten.
+4. Bohnen mit 50 ml Wasser erwärmen, mit Skyr, Zitronensaft und Salz zerdrücken, bis es cremig ist.
+5. Rosenkohl zurückgeben, mit Balsamico, Senf und Salz glasieren.
+anrichten: Creme ausstreichen, Pfanneninhalt darauf, Haselnüsse und dunkle Schnittflächen nach oben.
+wissen: Die Bitterkeit im Rosenkohl kommt vom langen Kochen. Scharf gebraten wird er nussig und süß.
+tipp: Der Rosenkohl ist richtig, wenn die Schnittfläche fast schwarzbraun ist.
+reste: Hält 2 Tage, schmeckt kalt als Salat.
+~ Rosenkohl-Pfanne mit Räuchertofu, Birne und Haselnüssen
+id: rosenkohl-raeuchertofu-birne
+info: Dunkel gebratener Rosenkohl, rauchiger Tofu, süße Birne. Rein pflanzlich.
+tausch: haehnchenbrust > 400 g raeuchertofu | in Streifen
+ohne: skyr
+tausch: rapsoel > 2 el rapsoel
+dazu: Creme > 1 zehe knoblauch | gerieben
+wort: Hähnchen > Tofu
+schritt 4: Bohnen mit Knoblauch und 80 ml Wasser erwärmen, mit Zitronensaft und Salz zerdrücken, bis es cremig ist.
+
+# Brotzeit-Teller mit Bohnencreme, Ei und eingelegtem Gemüse
+id: brotzeit-teller
+info: Abendbrot, aber richtig gut: schneller Bohnenaufstrich, Ei, Rohkost, gutes Brot.
+zeit: 20
+kueche: deutsch
+kinder: ja
+geraete: herd, mixer
+= Aufstrich
+- 500 g weisse-bohne | abgespült
+- 250 g quark
+- 1 el olivenoel
+- 1 el senf
+- 1 zehe knoblauch
+- 0.5 stk zitrone
+= Gemüse
+- 2 stk kohlrabi | in Stiften
+- 300 g moehre | in Stiften
+- 1 bund radieschen | in Scheiben
+- 1 stk gurke | in Scheiben
+- 3 el essig
+- 1 tl zucker
+= Dazu
+- 6 stk ei
+- 4 scheibe mischbrot
+- 30 g kuerbiskern
+- 1 bund schnittlauch | in Röllchen
+1. Essig mit Zucker, Salz und 50 ml heißem Wasser verrühren. Radieschen und Gurke darin 10 Minuten ziehen lassen.
+2. Eier 7 Minuten kochen, abschrecken, pellen.
+3. Bohnen, Quark, Öl, Senf, Knoblauch und Zitronensaft sehr cremig mixen, kräftig salzen.
+4. Kürbiskerne ohne Fett rösten, bis sie springen.
+5. Brot toasten, Kohlrabi und Möhren zum Dippen bereitstellen.
+anrichten: Aufstrich in die Mitte, Kerne und Schnittlauch darüber, Gemüse und halbierte Eier im Kreis.
+wissen: Zehn Minuten in warmer Essiglösung reichen, damit Gemüse wie eingelegt schmeckt und knackig bleibt.
+tipp: Auch Blumenkohl oder Zwiebeln lassen sich so in Minuten einlegen.
+reste: Aufstrich hält 3 Tage.
+
+# Grüne Shakshuka mit Erbsen, Spinat und Feta
+id: gruene-shakshuka
+info: Eier in einem Nest aus Spinat, Erbsen und Kräutern. Leicht und doch sättigend.
+zeit: 25
+kueche: orientalisch
+kinder: ja
+geraete: herd
+= Pfanne
+- 2 el olivenoel
+- 1 stk lauch | in feinen Ringen
+- 400 g zucchini | grob geraspelt
+- 3 zehe knoblauch | in Scheiben
+- 2 tl kreuzkuemmel
+- 1 tl koriandersaat
+- 600 g babyspinat
+- 400 g erbsen-tk
+- 10 stk ei
+- 100 g feta
+= Obenauf
+- 300 g skyr
+- 1 stk zitrone
+- 0.5 bund dill | gehackt
+- 0.5 bund minze | gehackt
+1. Lauch und Zucchini im Öl bei starker Hitze 6 Minuten braten, bis die Flüssigkeit weg ist. Knoblauch, Kreuzkümmel und Koriander 1 Minute mitbraten.
+2. Spinat in Portionen zugeben und zusammenfallen lassen. Erbsen unterheben, salzen und 2 Minuten garen.
+3. Mulden drücken, Eier hineinschlagen, Feta darüberbröseln.
+4. Zugedeckt bei kleiner Hitze 6 bis 7 Minuten garen, bis das Eiweiß fest und das Eigelb noch weich ist.
+5. Skyr mit Zitronenabrieb, Zitronensaft und Salz verrühren.
+anrichten: In der Pfanne auf den Tisch, Skyr in Klecksen, viel Dill und Minze, Pfeffer.
+wissen: Der Deckel macht den Unterschied: Dampf gart das Eiweiß von oben, ohne dass das Eigelb fest wird.
+tipp: Mit einem Löffel Harissa im Skyr wird es für Erwachsene spannend.
+reste: Gemüse hält 2 Tage, Eier frisch.
+
+# Auberginen-Involtini mit Ricotta auf Linsen-Tomaten-Sauce
+id: auberginen-involtini
+info: Zarte Auberginenscheiben, gefüllt und überbacken. Wenig Kohlenhydrate, viel Geschmack.
+zeit: 50
+aktiv: 30
+kueche: italienisch
+geraete: herd, ofen
+= Röllchen
+- 3 stk aubergine | längs in 5 mm dicken Scheiben
+- 2 el olivenoel
+- 250 g ricotta
+- 300 g huettenkaese | abgetropft
+- 2 stk ei
+- 60 g hartkaese
+- 1 bund basilikum | gehackt
+= Sauce
+- 1 el olivenoel
+- 1 stk zwiebel | fein gewürfelt
+- 3 zehe knoblauch | gehackt
+- 100 g rote-linsen | abgespült
+- 800 g tomaten-dose
+- 1 tl oregano
+= Obenauf
+- 125 g mozzarella
+- 125 g rucola
+1. Ofen auf 220 °C Ober-/Unterhitze vorheizen. Auberginen mit Öl bepinseln, salzen und auf zwei Blechen 15 Minuten weich backen.
+2. Zwiebel und Knoblauch im Öl 4 Minuten dünsten. Linsen, Tomaten, Oregano und 250 ml Wasser zugeben und 14 Minuten köcheln, salzen.
+3. Ricotta, Frischkäse, Ei, Hartkäse, Basilikum, Salz und Pfeffer verrühren.
+4. Auf jede Auberginenscheibe einen Löffel Füllung geben und aufrollen. Sauce in eine Form geben, Röllchen dicht hineinsetzen, Mozzarella darüberzupfen.
+5. 15 Minuten backen, bis der Käse goldene Flecken hat. 5 Minuten ruhen lassen.
+anrichten: Sauce als Spiegel, Röllchen daraufsetzen, Rucola locker obenauf.
+wissen: Die Scheiben müssen ganz weich sein, bevor sie gerollt werden. Halbgare Aubergine bricht und schmeckt schwammig.
+tipp: Lässt sich komplett am Vortag vorbereiten und dann nur noch backen.
+reste: Hält 3 Tage.
+
+# Blumenkohlsteak mit Romesco und Bohnencreme
+id: blumenkohlsteak-romesco
+info: Dicke Scheiben, dunkel geröstet, auf samtiger Creme. Vegan, ohne Soja und Gluten.
+zeit: 40
+aktiv: 20
+kueche: spanisch
+geraete: herd, ofen, mixer
+= Steaks
+- 1400 g blumenkohl | in 3 cm dicken Scheiben, Reste als Röschen
+- 2 el olivenoel
+- 1 tl raeucherpaprika
+= Romesco
+- 250 g roestpaprika | abgetropft
+- 80 g mandel
+- 1 zehe knoblauch
+- 1 el essig
+- 1 el tomatenmark
+= Bohnencreme
+- 1000 g weisse-bohne | abgespült
+- 1 zehe knoblauch
+- 1 stk zitrone
+= Salat
+- 125 g rucola
+- 30 g kuerbiskern
+1. Ofen auf 230 °C Ober-/Unterhitze vorheizen. Blumenkohl mit Öl, Räucherpaprika und Salz einreiben und auf einem Blech 25 bis 28 Minuten rösten, nach der Hälfte wenden.
+2. Mandeln und Kürbiskerne ohne Fett goldbraun rösten. Kerne beiseitelegen.
+3. Geröstete Paprika, Mandeln, Knoblauch, Essig, Tomatenmark und Salz zu einer groben Paste mixen.
+4. Bohnen mit Knoblauch und 200 ml Wasser 5 Minuten köcheln, mit Zitronensaft und Salz sehr fein pürieren.
+5. Rucola mit etwas Zitronensaft und Salz mischen.
+anrichten: Bohnencreme ausstreichen, Steak darauf, Romesco quer darüber, Rucola und Kerne obenauf.
+wissen: Der Strunk hält die Scheibe zusammen. Schneide deshalb aus der Mitte, der Rest röstet als Röschen mit.
+tipp: Romesco passt zu allem. Mach doppelt so viel und friere sie ein.
+reste: Cremes halten 4 Tage.
+
+# Salt-and-Pepper-Tofu mit Gurkensalat und Edamame
+id: salt-pepper-tofu
+info: Knusprig, pfeffrig, mit viel Frischem. Wenig Kohlenhydrate, richtig viel Eiweiß.
+zeit: 25
+kueche: asiatisch
+schaerfe: 1
+geraete: herd
+= Tofu
+- 900 g tofu | in 2 cm großen Würfeln, gepresst
+- 2 el staerke
+- 1 tl pfeffer | grob zerstoßen
+- 3 el rapsoel
+- 1 bund fruehlingszwiebel | in Ringen
+- 1 stk chili | in Ringen
+- 4 zehe knoblauch | in Scheiben
+= Salat
+- 2 stk gurke | angedrückt, in Stücken
+- 400 g spitzkohl | fein gehobelt
+- 300 g edamame
+- 2 el reisessig
+- 1 el sojasauce
+- 1 tl sesamoel
+- 1 el sesam
+1. Gurken und Spitzkohl mit Salz mischen und 5 Minuten ziehen lassen, Flüssigkeit abgießen. Edamame 4 Minuten in Salzwasser kochen und abgießen.
+2. Stärke mit Pfeffer und 1 TL Salz mischen, Tofu darin wenden.
+3. Tofu im heißen Öl in zwei Portionen je 7 Minuten rundum knusprig braten.
+4. Frühlingszwiebeln, Chili und Knoblauch 1 Minute mitbraten, bis der Knoblauch goldgelb ist.
+5. Salat und Edamame mit Essig, Sojasauce, Sesamöl und Sesam mischen.
+anrichten: Salat als Bett, Tofu obenauf, Knoblauch, Chili und Frühlingszwiebeln aus der Pfanne darüber.
+wissen: Stärke bindet die letzte Feuchtigkeit und wird zu einer hauchdünnen, glasigen Kruste.
+tipp: Pfeffer frisch zerstoßen. Gemahlen aus der Dose schmeckt hier nach Staub.
+reste: Tofu im Ofen wieder aufknuspern.
+~ Salt-and-Pepper-Garnelen mit Gurkensalat und Edamame
+id: salt-pepper-garnelen
+info: Knusprig, pfeffrig, in 20 Minuten fertig. Wenig Kohlenhydrate, viel Eiweiß.
+zeit: 20
+tausch: tofu > 700 g garnele | aufgetaut, sehr trocken getupft
+wort: Tofu > Garnelen
+schritt 3: Garnelen im heißen Öl in zwei Portionen je Seite 1 bis 2 Minuten knusprig braten.
+reste: Salat hält 1 Tag, Garnelen frisch essen.
+
+# Tofu-Scramble mit Pilzen, Spinat und Kirschtomaten
+id: tofu-scramble
+info: Veganes Rührei, cremig statt krümelig, mit geröstetem Brot.
+zeit: 20
+kueche: amerikanisch
+kinder: ja
+geraete: herd
+= Scramble
+- 900 g tofu | grob zerkrümelt
+- 2 el rapsoel
+- 400 g champignon | in Scheiben
+- 1 bund fruehlingszwiebel | in Ringen
+- 1 tl kurkuma
+- 1 tl raeucherpaprika
+- 100 ml hafersahne
+- 1 tl senf
+- 300 g babyspinat
+- 300 g kirschtomate | halbiert
+= Dazu
+- 4 scheibe mischbrot
+- 1 stk avocado | in Scheiben
+- 0.5 bund schnittlauch | in Röllchen
+1. Champignons im Öl bei starker Hitze 6 Minuten bräunen.
+2. Tofu zugeben und 5 Minuten mitbraten, bis er stellenweise goldbraun ist. Kurkuma und Räucherpaprika 30 Sekunden mitrösten.
+3. Hafercreme, Senf und Frühlingszwiebeln unterrühren, 2 Minuten cremig einkochen, salzen und pfeffern.
+4. Spinat und Tomaten unterheben, bis der Spinat zusammenfällt.
+5. Brot toasten, mit Avocado belegen und salzen.
+anrichten: Brot auf den Teller, Scramble darüber, Schnittlauch und Pfeffer.
+wissen: Tofu mit der Hand zerkrümeln, nicht schneiden. Die raue Oberfläche nimmt Gewürze besser auf.
+tipp: Seidentofu zur Hälfte dazu macht es noch cremiger.
+reste: Hält 2 Tage, gut im Wrap.
+
+# Thai-Omelett mit Sprossen, Garnelen und Kräutersalat
+id: thai-omelett-garnelen
+info: Außen kross gebacken, innen saftig. Streetfood aus Bangkok, leicht gemacht.
+zeit: 20
+kueche: asiatisch
+schaerfe: 1
+geraete: herd
+= Omelett
+- 8 stk ei
+- 400 g garnele | aufgetaut, grob gehackt
+- 1 bund fruehlingszwiebel | in Ringen
+- 1 el fischsauce
+- 3 el rapsoel
+= Salat
+- 180 g sprossen | abgetropft
+- 400 g spitzkohl | fein gehobelt
+- 300 g moehre | in feinen Streifen
+- 1 stk gurke | in Stiften
+- 0.5 bund koriander
+- 0.5 bund minze
+- 3 stk limette
+- 2 el sojasauce
+- 1 el zucker
+- 1 stk chili | fein gehackt
+- 40 g erdnuss | gehackt
+1. Limettensaft, Sojasauce, Zucker und Chili verrühren. Spitzkohl, Möhren, Gurke und Sprossen darin wenden.
+2. Eier mit Fischsauce und 2 EL Wasser schaumig schlagen, Garnelen und Frühlingszwiebeln unterheben.
+3. Öl in einer Pfanne sehr heiß werden lassen. Masse in Portionen hineingießen, sie soll sofort aufgehen, und 2 Minuten braten.
+4. Wenden und 1 Minute weiterbraten, auf Küchenpapier abtropfen lassen.
+5. Kräuter unter den Salat heben.
+anrichten: Omelett in breite Streifen schneiden, auf den Salat legen, Erdnüsse und Kräuter darüber.
+wissen: Heißes Öl lässt die Eimasse aufblähen wie einen Krapfen. Bei kleiner Hitze würde sie das Fett nur aufsaugen.
+tipp: Masse aus etwas Höhe eingießen, das gibt die typischen Spitzen.
+reste: Salat hält 1 Tag.
+~ Thai-Omelett mit Sprossen, Edamame und Kräutersalat
+id: thai-omelett-edamame
+info: Außen kross gebacken, innen saftig, mit Edamame und viel Frischem.
+tausch: garnele > 300 g edamame | aufgetaut
+tausch: ei > 10 stk ei
+tausch: fischsauce > 1 el sojasauce
+wort: Fischsauce > Sojasauce
+wort: Garnelen > Edamame
+
+# Linsennudeln Arrabbiata mit Brokkoli und weißen Bohnen
+id: linsennudeln-arrabbiata
+info: Scharfe Tomatensauce, grüner Brokkoli, sehr viel Eiweiß. Vegan und sojafrei.
+zeit: 25
+kueche: italienisch
+schaerfe: 2
+geraete: herd
+= Sauce
+- 3 el olivenoel
+- 5 zehe knoblauch | in Scheiben
+- 1 tl chiliflocken
+- 2 el tomatenmark
+- 800 g tomaten-dose
+- 250 g weisse-bohne | abgespült
+= Nudeln
+- 360 g linsennudel
+- 700 g brokkoli | in Röschen
+- 0.5 bund petersilie | gehackt
+- 30 g mandel | gehackt, geröstet
+1. Knoblauch im Öl bei kleiner Hitze 3 Minuten goldgelb ziehen lassen. Chiliflocken 20 Sekunden mitrösten.
+2. Tomatenmark 1 Minute mitrösten, Tomaten zugeben, salzen und 12 Minuten einkochen.
+3. Nudeln in Salzwasser garen, Brokkoli die letzten 4 Minuten mitkochen. 100 ml Kochwasser aufheben.
+4. Bohnen in der Sauce erwärmen, Nudeln und Brokkoli mit etwas Kochwasser unterschwenken.
+5. Petersilie unterheben und abschmecken.
+anrichten: In tiefe Teller, Brokkoli nach oben, geröstete Mandeln wie Parmesan darüber.
+wissen: Knoblauch kalt mit dem Öl aufsetzen. So gibt er sein Aroma langsam ab und verbrennt nicht.
+tipp: Linsennudeln schäumen stark. Großer Topf und öfter umrühren.
+reste: Hält 2 Tage.
+~ Linsennudeln alla Norma mit Aubergine und Ricotta
+id: linsennudeln-norma
+info: Siziliens Lieblingspasta: geröstete Aubergine, Tomate, Basilikum und Ricotta.
+zeit: 35
+schaerfe: 0
+tausch: brokkoli > 2 stk aubergine | in 2 cm großen Würfeln
+tausch: petersilie > 1 bund basilikum
+tausch: mandel > 250 g ricotta
+tausch: chiliflocken > 1 tl oregano
+ohne: weisse-bohne
+wort: Brokkoli nach oben, geröstete Mandeln wie Parmesan > Aubergine nach oben, Ricotta in Flocken
+wort: Petersilie > Basilikum
+schritt 1: Aubergine salzen und in zwei Dritteln vom Öl bei starker Hitze 10 Minuten rundum goldbraun braten, herausnehmen. Knoblauch im restlichen Öl 2 Minuten goldgelb braten, Oregano zugeben.
+schritt 3: Nudeln in Salzwasser garen. 100 ml Kochwasser aufheben.
+schritt 4: Aubergine in der Sauce erwärmen, Nudeln mit etwas Kochwasser unterschwenken.
+wissen: Aubergine saugt zuerst alles Öl auf und gibt es wieder ab, sobald sie gar ist. Nicht nachgießen.
+
+# Hummus-Teller mit geröstetem Blumenkohl und Belugalinsen
+id: hummus-blumenkohl-linsen
+info: Selbst gemachter Hummus, warm und fluffig, mit viel obendrauf.
+zeit: 40
+aktiv: 20
+kueche: orientalisch
+geraete: herd, ofen, mixer
+= Hummus
+- 530 g kichererbse
+- 4 el tahini
+- 1 stk zitrone
+- 1 zehe knoblauch
+- 1 tl kreuzkuemmel
+= Blumenkohl
+- 1000 g blumenkohl | in Röschen
+- 2 el olivenoel
+- 1 tl raeucherpaprika
+- 1 tl koriandersaat
+= Linsen und Salat
+- 200 g belugalinse
+- 300 g tomate | fein gewürfelt
+- 1 stk gurke | fein gewürfelt
+- 1 bund petersilie | gehackt
+- 1 stk zitrone
+= Obenauf
+- 40 g kuerbiskern
+- 1 tl sumach
+1. Ofen auf 230 °C Ober-/Unterhitze vorheizen. Blumenkohl mit Öl, Räucherpaprika, Koriander und Salz auf einem Blech 22 bis 25 Minuten rösten.
+2. Linsen in 900 ml ungesalzenem Wasser 22 Minuten garen und abgießen.
+3. Kichererbsen samt Flüssigkeit 5 Minuten kochen. Abgießen, Kochwasser auffangen. Heiß mit Tahini, Zitronensaft, Knoblauch, Kreuzkümmel, Salz und 100 ml Kochwasser 3 Minuten sehr fein mixen.
+4. Linsen mit Tomaten, Gurke, Petersilie, Zitronensaft und Salz mischen.
+5. Kürbiskerne ohne Fett rösten.
+anrichten: Hummus mit dem Löffel kreisförmig ausstreichen, Linsen und Blumenkohl hinein, Kerne und Sumach darüber.
+wissen: Heiße Kichererbsen werden im Mixer doppelt so cremig wie kalte. Drei Minuten durchhalten lohnt sich.
+tipp: Ein Eiswürfel zum Schluss macht den Hummus heller und luftiger.
+reste: Hummus hält 4 Tage.
+
+# Pasta e Ceci mit Linsennudeln, Rosmarin und Spinat
+id: pasta-e-ceci
+info: Römischer Seelenwärmer: dicke Suppe oder flüssige Pasta, niemand weiß es genau.
+zeit: 30
+kueche: italienisch
+kinder: ja
+geraete: herd
+= Topf
+- 3 el olivenoel
+- 1 stk zwiebel | fein gewürfelt
+- 300 g moehre | fein gewürfelt
+- 4 zehe knoblauch | gehackt
+- 2 tl rosmarin
+- 3 el tomatenmark
+- 530 g kichererbse | samt Flüssigkeit
+- 400 g tomaten-dose
+- 1 el bruehe
+- 240 g linsennudel
+- 400 g babyspinat
+- 1 stk zitrone
+1. Zwiebel und Möhren im Öl 6 Minuten braten. Knoblauch, Rosmarin und Tomatenmark 2 Minuten mitrösten.
+2. Ein Drittel der Kichererbsen mit der Gabel zerdrücken. Alle Kichererbsen samt Flüssigkeit, Tomaten, Brühe und 1 Liter Wasser zugeben, 8 Minuten köcheln.
+3. Nudeln direkt im Topf garen und dabei oft umrühren.
+4. Spinat unterheben, bis er zusammenfällt.
+5. Mit Zitronensaft, Salz und viel Pfeffer abschmecken, 3 Minuten ruhen lassen.
+anrichten: In tiefe Teller, ein Faden Olivenöl und Rosmarin darüber.
+wissen: Die Stärke der Nudeln bleibt im Topf und bindet alles. Darum werden sie nicht extra gekocht.
+tipp: Zu dick? Heißes Wasser. Zu dünn? Zwei Minuten warten.
+reste: Zieht stark an, mit Wasser lockern. Hält 2 Tage.
+~ Pasta e Fagioli mit Ei und Parmesan
+id: pasta-e-fagioli-ei
+info: Bohnen statt Kichererbsen, dazu Parmesan und ein wachsweiches Ei.
+tausch: kichererbse > 500 g weisse-bohne | samt Flüssigkeit
+dazu: Topf > 4 stk ei
+dazu: Topf > 60 g hartkaese
+wort: Kichererbsen > Bohnen
+schritt 5: Eier 7 Minuten kochen und pellen. Suppe mit Zitronensaft, Salz und viel Pfeffer abschmecken, 3 Minuten ruhen lassen.
+anrichten: In tiefe Teller, halbiertes Ei in die Mitte, Hartkäse und ein Faden Olivenöl darüber.
+
+# Dunkler Brokkoli mit weißen Bohnen, Mozzarella und Zitrone
+id: brokkoli-bohnen-mozzarella
+info: Dunkel gerösteter Brokkoli, warme Bohnen, zerzupfter Mozzarella. Wenig Aufwand.
+zeit: 25
+kueche: italienisch
+geraete: herd
+= Pfanne
+- 1000 g brokkoli | in langen Röschen mit Stiel
+- 3 el olivenoel
+- 4 zehe knoblauch | in Scheiben
+- 0.5 tl chiliflocken
+- 750 g weisse-bohne | abgespült
+- 1 stk zitrone
+- 300 g kirschtomate | halbiert
+= Obenauf
+- 250 g mozzarella
+- 30 g mandel | gehackt
+- 0.5 bund basilikum
+1. Brokkoli in zwei Dritteln vom Öl bei starker Hitze 5 Minuten braten, bis er schwarze Stellen hat. 60 ml Wasser angießen, zugedeckt 3 Minuten dämpfen und herausnehmen.
+2. Knoblauch und Chiliflocken im restlichen Öl 1 Minute goldgelb braten.
+3. Tomaten und Bohnen zugeben, 5 Minuten schmoren, ein paar Bohnen zerdrücken. Mit Zitronensaft und Salz abschmecken.
+4. Mandeln ohne Fett rösten.
+5. Brokkoli auf die Bohnen legen und vom Herd nehmen.
+anrichten: Mozzarella zerzupfen und auf das heiße Gemüse geben, Zitronenabrieb, Mandeln und Basilikum darüber.
+wissen: Mozzarella 30 Minuten vorher aus dem Kühlschrank nehmen. Kalt schmeckt er nach nichts.
+tipp: Den Stiel schälen und mitbraten, er ist der beste Teil.
+reste: Hält 2 Tage, Mozzarella frisch dazu.
+
+# Halloumi-Spieße mit Zucchini und Tomaten-Bohnen-Salat
+id: halloumi-spiesse
+info: Aus der Pfanne oder vom Grill, mit Zitronen-Oregano-Marinade.
+zeit: 25
+kueche: griechisch
+kinder: ja
+geraete: herd
+= Spieße
+- 300 g halloumi | in Würfeln
+- 600 g zucchini | in dicken Scheiben
+- 2 stk paprika | in Stücken
+- 1 el olivenoel
+- 1 tl oregano
+- 1 stk zitrone
+= Salat
+- 500 g weisse-bohne | abgespült
+- 500 g tomate | gewürfelt
+- 1 stk gurke | gewürfelt
+- 1 stk zwiebel-rot | fein gewürfelt
+- 1 bund petersilie | gehackt
+- 1 el essig
+= Dip
+- 400 g skyr
+- 1 zehe knoblauch | gerieben
+- 0.5 bund minze | gehackt
+1. Öl, Oregano, Zitronenabrieb und etwas Zitronensaft verrühren, Halloumi, Zucchini und Paprika darin wenden.
+2. Auf Spieße stecken oder lose in einer heißen Pfanne rundum 8 bis 10 Minuten braten, bis alles goldbraun ist.
+3. Bohnen, Tomaten, Gurke, Zwiebel, Petersilie, Essig und Salz mischen.
+4. Skyr mit Knoblauch, Minze und Salz verrühren.
+5. Restlichen Zitronensaft über die heißen Spieße geben.
+anrichten: Salat flach, Spieße kreuzweise darauf, Dip daneben.
+wissen: Halloumi nicht salzen und heiß servieren. Abgekühlt wird er fest und quietscht.
+tipp: Holzspieße vorher 20 Minuten wässern, falls du grillst.
+reste: Salat hält 2 Tage.
+~ Puten-Spieße mit Zucchini und Tomaten-Bohnen-Salat
+id: puten-spiesse
+info: Saftige Pute, Zitrone und Oregano, dazu ein Salat mit Substanz.
+tausch: halloumi > 600 g pute | in Würfeln
+tausch: olivenoel > 2 el olivenoel
+wort: Halloumi > Pute
+wissen: Putenwürfel gleich groß schneiden, etwa 2,5 cm. Dann sind alle Stücke gleichzeitig saftig gar.
+tipp: Zehn Minuten in der Marinade reichen. Zitrone macht das Fleisch sonst mehlig.
+
+# Gefüllte Zucchini mit Linsen-Pilz-Füllung und Ziegenkäse
+id: gefuellte-zucchini-linsen
+info: Zucchinischiffchen mit dunkler, würziger Füllung und cremigem Käse.
+zeit: 45
+aktiv: 25
+kueche: mediterran
+geraete: herd, ofen
+= Zucchini
+- 1200 g zucchini | längs halbiert, ausgehöhlt
+- 1 el olivenoel
+= Füllung
+- 250 g tellerlinsen
+- 300 g champignon | fein gehackt
+- 1 stk zwiebel | fein gewürfelt
+- 2 zehe knoblauch | gehackt
+- 1 el olivenoel
+- 2 el tomatenmark
+- 1 tl thymian
+- 1 el balsamico
+- 30 g walnuss | gehackt
+- 125 g ziegenkaese
+= Dazu
+- 300 g skyr
+- 125 g rucola
+- 1 stk zitrone
+1. Linsen in 1 Liter ungesalzenem Wasser 22 Minuten garen und abgießen. Ofen auf 210 °C Ober-/Unterhitze vorheizen.
+2. Zucchini mit Öl und Salz einreiben und mit der Schnittfläche nach unten auf einem Blech 10 Minuten vorbacken.
+3. Champignons, Zwiebel und gehacktes Zucchinifleisch im Öl bei starker Hitze 8 Minuten braten. Knoblauch, Tomatenmark und Thymian 1 Minute mitrösten, mit Balsamico ablöschen.
+4. Linsen und Walnüsse unterheben, kräftig salzen und pfeffern. Zucchini wenden, füllen und mit Ziegenkäse belegen.
+5. 12 Minuten überbacken. Skyr mit Zitronensaft und Salz verrühren.
+anrichten: Skyr ausstreichen, Schiffchen daraufsetzen, Rucola mit etwas Zitrone daneben.
+wissen: Umgedreht vorgebacken verliert die Zucchini Wasser, bevor die Füllung hineinkommt. So wird nichts matschig.
+tipp: Das ausgehöhlte Fruchtfleisch gehört in die Füllung, nicht in den Müll.
+reste: Hält 3 Tage.
+~ Gefüllte Zucchini mit Hack, Pilzen und Feta
+id: gefuellte-zucchini-hack
+info: Zucchinischiffchen mit magerem Hack und Feta. Wenig Kohlenhydrate.
+zeit: 40
+tausch: tellerlinsen > 500 g gefluegelhack
+tausch: ziegenkaese > 120 g feta
+ohne: walnuss
+wort: Ziegenkäse belegen > Feta bestreuen
+schritt 1: Ofen auf 210 °C Ober-/Unterhitze vorheizen.
+schritt 3: Hack im Öl bei starker Hitze 5 Minuten krümelig und braun braten. Champignons, Zwiebel und gehacktes Zucchinifleisch 6 Minuten mitbraten. Knoblauch, Tomatenmark und Thymian 1 Minute mitrösten, mit Balsamico ablöschen.
+schritt 4: Kräftig salzen und pfeffern. Zucchini wenden, füllen und mit Feta bestreuen.
+
+# Ćevapčići mit Ajvar-Paprika und Krautsalat
+id: cevapcici-ajvar
+info: Hausgemachte Röllchen, schnelles Ajvar aus gerösteter Paprika, knackiger Salat.
+zeit: 35
+kueche: balkan
+kinder: ja
+geraete: herd, mixer
+= Röllchen
+- 500 g hack-rind
+- 2 zehe knoblauch | fein gerieben
+- 1 stk zwiebel | fein gerieben
+- 2 tl paprikapulver
+- 1 tl backpulver
+- 1 el rapsoel
+= Ajvar
+- 300 g roestpaprika | abgetropft
+- 1 el tomatenmark
+- 1 zehe knoblauch
+- 1 el essig
+= Salat
+- 600 g weisskohl | fein gehobelt
+- 1 stk gurke | in Scheiben
+- 400 g tomate | in Spalten
+- 3 el essig
+- 1 tl zucker
+= Dazu
+- 500 g weisse-bohne | abgespült
+- 200 g skyr
+1. Hack mit Knoblauch, Zwiebel, Paprikapulver, Backpulver, Salz und 2 EL Wasser 3 Minuten kräftig kneten. Fingerdicke Röllchen formen.
+2. Weißkohl mit Essig, Zucker und Salz 2 Minuten kneten, Gurke und Tomaten unterheben.
+3. Geröstete Paprika, Tomatenmark, Knoblauch, Essig und Salz grob mixen. Ein Drittel davon mit den Bohnen in einem Topf 5 Minuten erwärmen.
+4. Röllchen im Öl bei starker Hitze 7 bis 8 Minuten rundum dunkel braten.
+5. Skyr salzen und glatt rühren.
+anrichten: Bohnen auf den Teller, Röllchen parallel darauf, Ajvar und Skyr in Tupfen, Salat daneben.
+wissen: Backpulver und langes Kneten machen das Hack federnd und saftig. Das ist das Geheimnis jeder Ćevapi-Bude.
+tipp: Masse über Nacht kalt stellen, wenn du Zeit hast.
+reste: Halten 2 Tage, gut im Fladenbrot.
+
+# Đuveč-Reis mit Paprika, Erbsen und Feta
+id: duvec-reis-feta
+info: Balkanischer Gemüsereis, hier mit mehr Gemüse als Reis und einer Haube aus Feta.
+zeit: 45
+aktiv: 15
+kueche: balkan
+kinder: ja
+geraete: herd
+= Reis
+- 2 el olivenoel
+- 2 stk zwiebel | gewürfelt
+- 3 stk paprika | gewürfelt
+- 300 g moehre | gewürfelt
+- 3 zehe knoblauch | gehackt
+- 2 el tomatenmark
+- 1 el paprikapulver
+- 180 g reis
+- 400 g tomaten-dose
+- 1 el bruehe
+- 400 g erbsen-tk
+- 250 g weisse-bohne | abgespült
+= Obenauf
+- 200 g feta
+- 400 g skyr
+- 0.5 bund petersilie | gehackt
+1. Zwiebeln, Paprika und Möhren im Öl 8 Minuten braten. Knoblauch, Tomatenmark und Paprikapulver 1 Minute mitrösten.
+2. Reis 1 Minute mitrühren. Tomaten, Brühe und 450 ml Wasser zugeben, aufkochen und zugedeckt bei kleiner Hitze 15 Minuten garen.
+3. Erbsen und Bohnen obenauf geben, weitere 5 Minuten zugedeckt garen.
+4. Vom Herd nehmen und 5 Minuten ruhen lassen, dann auflockern und abschmecken.
+5. Skyr mit etwas Salz glatt rühren.
+anrichten: Im Topf servieren, Feta und Petersilie darüber, Skyr daneben.
+wissen: Paprikapulver verbrennt in Sekunden. Sofort mit Flüssigkeit ablöschen, sonst wird es bitter.
+tipp: Der Boden darf leicht ansetzen, das gibt Röstaroma.
+reste: Hält 3 Tage, in der Pfanne gebraten fast besser.
+
+# Seelachs im Päckchen mit Fenchel, Tomaten und weißen Bohnen
+id: seelachs-paeckchen-fenchel
+info: Alles gart im eigenen Dampf. Kein Geruch in der Küche, kein Abwasch.
+zeit: 35
+aktiv: 15
+kueche: mediterran
+kinder: ja
+geraete: ofen
+= Päckchen
+- 700 g seelachs | aufgetaut, trocken getupft
+- 400 g fenchel | sehr fein gehobelt
+- 400 g kirschtomate | halbiert
+- 750 g weisse-bohne | abgespült
+- 1 stk orange | in Scheiben
+- 60 g olive
+- 3 el olivenoel
+- 1 tl thymian
+= Dazu
+- 200 g skyr
+- 0.5 bund petersilie | gehackt
+1. Ofen auf 200 °C Ober-/Unterhitze vorheizen. Backpapier in große Stücke schneiden, eins pro Person.
+2. Bohnen, Fenchel, Tomaten und Oliven mit zwei Dritteln vom Öl, Thymian und Salz mischen und auf dem Papier verteilen.
+3. Seelachs salzen, daraufsetzen, mit Orangenscheiben belegen und mit restlichem Öl beträufeln.
+4. Papier zu dichten Päckchen falten und auf einem Blech 16 bis 18 Minuten backen.
+5. Skyr mit Petersilie und Salz verrühren.
+anrichten: Päckchen auf den Teller setzen und erst am Tisch öffnen, der Duft ist die halbe Miete.
+wissen: Im geschlossenen Papier sind es höchstens 100 °C. Magerer Fisch bleibt so garantiert saftig.
+tipp: Fenchel wirklich hauchdünn hobeln, sonst ist er nicht gleichzeitig mit dem Fisch gar.
+reste: Kalt mit Zitrone als Salat, 1 Tag.
+
+# Ofenlachs bei niedriger Hitze mit Kohlrabi-Apfel-Salat
+id: ofenlachs-kohlrabi-apfel
+info: Bei niedriger Hitze gegarter Lachs, butterzart, dazu ein knackiger, kalter Salat.
+zeit: 30
+aktiv: 15
+kueche: deutsch
+geraete: herd, ofen
+= Lachs
+- 500 g lachs | aufgetaut, in Portionsstücken
+- 1 el olivenoel
+- 1 el dijon
+- 0.5 bund dill | gehackt
+= Salat
+- 3 stk kohlrabi | in feinen Stiften
+- 2 stk apfel | in feinen Stiften
+- 250 g skyr
+- 1 stk zitrone
+- 1 bund radieschen | in Scheiben
+= Linsen
+- 200 g belugalinse
+- 1 el essig
+1. Ofen auf 120 °C Ober-/Unterhitze vorheizen. Lachs salzen, mit Öl und Senf bestreichen und auf einem Blech 20 bis 22 Minuten garen.
+2. Linsen in 800 ml ungesalzenem Wasser 22 Minuten garen, abgießen, mit Essig und Salz würzen.
+3. Skyr mit Zitronensaft, Zitronenabrieb, Salz und Pfeffer verrühren.
+4. Kohlrabi, Äpfel und Radieschen mit dem Skyr mischen.
+5. Lachs mit Dill bestreuen.
+anrichten: Linsen als Streifen, Lachs darauf, Salat hoch danebensetzen.
+wissen: Bei 120 °C bleibt das Eiweiß im Fisch statt als weißer Schaum auszutreten. So garen ihn Restaurants.
+tipp: Fertig ist er, wenn er sich auf leichten Druck in Lamellen teilt.
+reste: Kalt zerzupft auf Brot.

@@ -4,9 +4,11 @@ import { kochtage, plusTage, tageZwischen, wochentag } from './datum'
 import { menge, schrittText, zeitenIn } from './format'
 import { findePlz, laedenBei } from './geo'
 import { KETTEN, preisIn } from './ketten'
-import { alternativen, hindernisse, passende, planeWoche } from './planer'
+import { auftrag, pruefeErfundenes } from './erfinden'
+import { alternativen, auswahl, erfuelltZiele, hindernisse, istRot, mitHuelsen, passende, planeWoche } from './planer'
+import { pruefeTeller, REGELN } from './teller.mjs'
 import type { Profil } from './typen'
-import { besterKauf, portionen, rezeptPreis, warenkorb } from './warenkorb'
+import { besterKauf, portionen, rezeptPreis, summenRechner, warenkorb } from './warenkorb'
 
 const BASIS = Object.values(KATALOG).filter((p) => p.vorrat === 'basis').map((p) => p.id)
 const profil = (x: Partial<Profil> = {}): Profil => ({
@@ -33,10 +35,7 @@ describe('Einkauf', () => {
   })
   it('teilt Packungen zwischen Gerichten, statt doppelt zu kaufen', () => {
     const o = { portionen: 2, kette: 'lidl', vorrat: new Set(BASIS) }
-    const a = warenkorb(['spaghetti-bolognese'], o), id = REZEPTE.find((r) => r.id === 'spaghetti-bolognese') ? 'spaghetti-bolognese' : REZEPTE[0].id
-    const doppelt = warenkorb([id, id], o)
-    expect(doppelt.summe).toBeLessThan(2 * warenkorb([id], o).summe)
-    expect(a.summe).toBeGreaterThanOrEqual(0)
+    for (const { id } of REZEPTE.slice(0, 20)) expect(warenkorb([id, id], o).summe, id).toBeLessThan(2 * warenkorb([id], o).summe)
   })
   it('kauft nichts, was im Vorrat ist, und nutzt haltbare Reste', () => {
     const r = REZEPTE[0], ids = r.zutaten.map((z) => z.id)
@@ -53,14 +52,20 @@ describe('Einkauf', () => {
       expect(p.kauf.reduce((s, k) => s + k.anzahl * preisIn('rewe', KATALOG[p.id], k.packung.preis), 0)).toBeCloseTo(p.preis, 2)
     }
   })
+  it('der schnelle Rechner des Planers kommt auf denselben Betrag wie der Einkaufszettel', () => {
+    for (const [i, kette] of ['lidl', 'rewe', 'denns'].entries()) {
+      const o = { portionen: i + 1, kette, vorrat: new Set(BASIS), reste: { reis: 300, tofu: 50, moehre: 400 } }, rechne = summenRechner(o)
+      for (let k = 0; k < 60; k++) { const rs = [0, 1, 2, 3, 4].map((t) => REZEPTE[(k * 37 + t * 53) % REZEPTE.length]); expect(rechne(rs)).toBeCloseTo(warenkorb(rs.map((r) => r.id), o).summe, 1) }
+    }
+  })
   it('Kinder zählen ¾', () => {
     expect(portionen({ erwachsene: 2, kinder: 4 })).toBe(5)
     expect(portionen({ erwachsene: 1, kinder: 0 })).toBe(1)
   })
-  it('jedes Rezept kostet beim Discounter zwischen 0,50 € und 6 € pro Portion', () => {
+  it('jedes Rezept kostet beim Discounter zwischen 1 € und 6 € pro Portion', () => {
     for (const r of REZEPTE) {
       const p = rezeptPreis(r, 'lidl', new Set(BASIS))
-      expect(p, r.id).toBeGreaterThan(0.5)
+      expect(p, r.id).toBeGreaterThan(1)
       expect(p, r.id).toBeLessThan(6)
     }
   })
@@ -122,6 +127,36 @@ describe('Planer', () => {
   it('gibt null zurück, wenn nichts passt', () => {
     expect(woche(profil({ geraete: [] }))).toBeNull()
   })
+  it('Ziele gelten für jedes Gericht im Plan, nicht nur ungefähr', () => {
+    for (const ziele of [['eiweiss'], ['kohlenhydratarm'], ['kalorienarm'], ['ballaststoffe'], ['eiweiss', 'kohlenhydratarm']] as Profil['ziele'][]) for (const diaet of ['alles', 'vegetarisch'] as const) {
+      const p = profil({ ziele, diaet, budget: 90 }), { stufe } = auswahl(p, 1)
+      expect(stufe, `${ziele} ${diaet}`).toBeLessThan(3)
+      for (const saat of [1, 2, 3]) for (const e of woche(p, { saat })!.essen) expect(erfuelltZiele(REZEPT[e.rezept], p, stufe), `${ziele} ${e.rezept}`).toBe(true)
+    }
+    const fleisch = woche(profil({ ziele: ['eiweiss'], budget: 90 }))!.essen.map((e) => REZEPT[e.rezept].eiweiss)
+    expect(Math.min(...fleisch)).toBeGreaterThanOrEqual(40)
+  })
+  it('lockert Ziele nur, wenn die Auswahl sonst zu klein ist', () => {
+    expect(auswahl(profil({ ziele: ['eiweiss'] })).stufe).toBe(0)
+    const eng = auswahl(profil({ diaet: 'vegan', allergene: ['soja'], ziele: ['eiweiss', 'kalorienarm'], zeit: 30 }))
+    expect(eng.stufe).toBeGreaterThan(0)
+    expect(eng.rezepte.length).toBeGreaterThan(0)
+  })
+  it('plant ausgewogen: kein Gericht doppelt, rotes Fleisch selten, Hülsenfrüchte dabei', () => {
+    let huelsen = 0
+    for (let saat = 1; saat <= 10; saat++) {
+      const rs = planeWoche({ profil: profil({ budget: 100 }), kette: 'rewe', tage: kochtage('2027-01-04', [0, 1, 2, 3, 4, 5, 6]), budget: 100, saat })!.essen.map((e) => REZEPT[e.rezept])
+      expect(new Set(rs.map((r) => r.familie)).size).toBe(7)
+      expect(rs.filter(istRot).length).toBeLessThanOrEqual(2)
+      if (rs.some(mitHuelsen)) huelsen++
+    }
+    expect(huelsen).toBeGreaterThanOrEqual(9)
+  })
+  it('plant nur, was gerade Saison hat', () => {
+    const nichtJetzt = REZEPTE.filter((r) => r.saison && !r.saison.includes(1))
+    expect(nichtJetzt.length).toBeGreaterThan(0)
+    expect(auswahl(profil(), 1).rezepte.some((r) => nichtJetzt.includes(r))).toBe(false)
+  })
   it('bevorzugt Lieblingsküchen und Kindgerechtes', () => {
     const ital = [1, 2, 3, 4].flatMap((saat) => woche(profil({ kuechen: ['italienisch'] }), { saat })!.essen).filter((e) => REZEPT[e.rezept].kueche === 'italienisch').length
     expect(ital).toBeGreaterThanOrEqual(10)
@@ -166,6 +201,52 @@ describe('Anzeige', () => {
     expect(plusTage('2027-03-27', 2)).toBe('2027-03-29')
     expect(tageZwischen('2027-03-27', '2027-03-29')).toBe(2)
     expect(wochentag('2027-01-01')).toBe(4)
+  })
+})
+
+describe('Rezepte', () => {
+  it('jedes Gericht ist ein ausgewogener Teller', () => {
+    expect(REZEPTE.length).toBeGreaterThanOrEqual(300)
+    for (const r of REZEPTE) expect(pruefeTeller(r, REGELN), r.id).toEqual([])
+  })
+  it('für jede Ernährungsform gibt es genug Auswahl, auch mit viel Eiweiß', () => {
+    for (const [x, n] of [[{}, 150], [{ zeit: 30 }, 50], [{ ziele: ['eiweiss'] }, 100], [{ diaet: 'vegetarisch' }, 100], [{ diaet: 'vegetarisch', ziele: ['eiweiss'] }, 30], [{ diaet: 'vegan' }, 50], [{ allergene: ['gluten'] }, 80], [{ allergene: ['milch'] }, 70]] as [Partial<Profil>, number][])
+      expect(new Set(auswahl(profil(x)).rezepte.map((r) => r.familie)).size, JSON.stringify(x)).toBeGreaterThanOrEqual(n)
+  })
+})
+
+describe('Gericht erfinden', () => {
+  // So antwortet Claude: dieselbe Form wie das Beispiel im Auftrag
+  const antwort = (id: string) => { const r = structuredClone(REZEPT[id]); return { titel: r.titel, info: r.info, kueche: r.kueche, zeit: r.zeit, aktiv: r.aktiv, schaerfe: r.schaerfe, kinder: r.kinder, geraete: r.geraete, zutaten: r.zutaten as unknown[], schritte: r.schritte, anrichten: r.anrichten, wissen: r.wissen, tipp: r.tipp, reste: r.reste } }
+  it('rechnet Nährwerte und Allergene selbst und übernimmt ein gutes Rezept', () => {
+    const { rezept, fehler } = pruefeErfundenes(antwort('miso-tofu-spitzkohl'), profil())
+    expect(fehler).toEqual([])
+    const alt = REZEPT['miso-tofu-spitzkohl']
+    expect([rezept!.kcal, rezept!.eiweiss, rezept!.allergene, rezept!.teller]).toEqual([alt.kcal, alt.eiweiss, alt.allergene, alt.teller])
+    expect(rezept!.erfunden).toBe(true)
+  })
+  it('lehnt ab, was nicht passt', () => {
+    const gut = () => antwort('miso-tofu-spitzkohl'), faellt = (x: unknown, p = profil()) => pruefeErfundenes(x, p).fehler.join(' ')
+    for (const x of [null, 'Text', [], {}, { titel: 'X', schritte: 'a', zutaten: 5 }]) expect(faellt(x)).not.toBe('')
+    expect(faellt({ ...gut(), zutaten: [...gut().zutaten, { id: 'einhorn', menge: 1, einheit: 'g' }] })).toContain('einhorn')
+    expect(faellt({ ...gut(), zutaten: [...gut().zutaten, { id: '__proto__', menge: 1, einheit: 'g' }] })).toContain('__proto__')
+    expect(faellt({ ...gut(), zutaten: [...gut().zutaten, { id: 'ei', menge: 2, einheit: 'liter' }] })).toContain('Einheit')
+    expect(faellt(gut(), profil({ allergene: ['soja'] }))).toContain('passt nicht')
+    expect(faellt({ ...gut(), zutaten: gut().zutaten.filter((z) => (z as { id: string }).id !== 'tofu') })).toContain('Eiweiß')
+    // nur im Text erwähnt, aber für Allergiker wichtig
+    expect(faellt({ ...gut(), tipp: 'Dazu passt Halloumi.' }, profil({ allergene: ['milch'] }))).toContain('Halloumi')
+  })
+  it('jedes Rezept der Sammlung würde die Prüfung bestehen', () => {
+    const schlecht = REZEPTE.map((r) => [r.id, pruefeErfundenes(antwort(r.id), profil()).fehler] as const).filter(([, f]) => f.length)
+    expect(schlecht).toEqual([])
+  })
+  it('schickt nur erlaubte Zutaten und bleibt klein genug', () => {
+    const text = auftrag('etwas Cremiges', profil({ diaet: 'vegan', allergene: ['gluten'] }), 1)
+    expect(text).toContain('etwas Cremiges')
+    const liste = text.slice(text.indexOf('Zutatenliste (id'))
+    expect(liste).not.toMatch(/^(haehnchenbrust|ei|milch|couscous) \|/m)
+    expect(liste).toMatch(/^tofu \|/m)
+    expect(text.length).toBeLessThan(60_000)
   })
 })
 

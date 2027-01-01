@@ -1,56 +1,83 @@
 import { useMemo, useState } from 'react'
-import { Foto, Herz, Icon, Mehr, RundTaste, Taste, Zeichen } from '../bausteine/Bausteine'
-import { ALLERGEN_NAME, KATALOG, KUECHEN, REZEPT, SCHAERFEN } from '../logik/daten'
+import { Herz, Icon, Mehr, RezeptTeller, RundTaste, Taste, Zeichen } from '../bausteine/Bausteine'
+import { useClaude } from '../logik/claude'
+import { ALLERGEN_NAME, KATALOG, KUECHEN, REZEPT, SCHAERFEN, verwandte } from '../logik/daten'
 import { kurzDatum, tagName } from '../logik/datum'
 import { euro, menge, mehrzahl, schrittText } from '../logik/format'
 import { hindernisse, kuecheVon } from '../logik/planer'
-import { entferneEssen, hauptmarkt, schalteFavorit, setzeEssen, setzeGekocht, useSpeicher } from '../logik/speicher'
+import { entferneEssen, hauptmarkt, loescheErfundenes, schalteFavorit, setzeEssen, setzeGekocht, speichereErfundenes, useSpeicher } from '../logik/speicher'
 import { ersetze, gehe, melde, zurueck } from '../logik/weg'
 import { portionen, rezeptPreis } from '../logik/warenkorb'
+import type { Rezept, RezeptZutat } from '../logik/typen'
+
+const WUERZEN = 'Zum Würzen'
+/** Zutaten nach Komponenten, Reihenfolge wie im Rezept, Salz und Pfeffer am Schluss */
+function komponenten(r: Rezept): [string, RezeptZutat[]][] {
+  const g = new Map<string, RezeptZutat[]>()
+  for (const z of r.zutaten) { const t = z.teil ?? ''; g.set(t, [...(g.get(t) ?? []), z]) }
+  return [...g].sort(([a], [b]) => Number(a === WUERZEN) - Number(b === WUERZEN))
+}
 
 export function RezeptSeite({ id, datum }: { id: string; datum?: string }) {
-  const profil = useSpeicher((s) => s.profil), favorit = useSpeicher((s) => s.favoriten.includes(id)), plan = useSpeicher((s) => s.plan)
-  const r = REZEPT[id], [n, setN] = useState(() => portionen(profil)), [unten, setUnten] = useState(false)
+  const profil = useSpeicher((s) => s.profil), favorit = useSpeicher((s) => s.favoriten.includes(id)), plan = useSpeicher((s) => s.plan), claude = useClaude()
+  const [r] = useState(() => REZEPT[id]), [n, setN] = useState(() => portionen(profil)), [unten, setUnten] = useState(false)
   const vorrat = useMemo(() => new Set(profil.vorrat), [profil.vorrat]), f = n / r.portionen
   const proPortion = rezeptPreis(r, hauptmarkt(profil), vorrat), essen = plan?.essen.find((e) => e.datum === datum && e.rezept === id)
   const probleme = hindernisse(r, profil), ernst = probleme.some((p) => p.startsWith('Enthält'))
+  const auch = useMemo(() => verwandte(r).filter((x) => !hindernisse(x, profil).length).slice(0, 4), [r, profil])
+  const abwandeln = claude ? [{ text: 'Von Claude abwandeln lassen', icon: 'sparkles', wechsel: true, tu: () => ersetze({ art: 'erfinden', vorlage: id, datum }) }] : []
+  const loeschen = r.erfunden ? [{ text: 'Rezept löschen', icon: 'hourglass', rot: true, tief: 2, tu: () => { const alt = useSpeicher.getState().plan; loescheErfundenes(id); melde('Rezept gelöscht', () => { speichereErfundenes(r); useSpeicher.setState({ plan: alt }) }) } }] : []
   const menue = () => gehe({
     art: 'menue', titel: r.titel, punkte: essen ? [
-      { text: 'Gegen ein anderes Gericht tauschen', icon: 'sparkles', wechsel: true, tu: () => ersetze({ art: 'tauschen', datum: essen.datum }) },
+      { text: 'Gegen ein anderes Gericht tauschen', icon: 'pan', wechsel: true, tu: () => ersetze({ art: 'tauschen', datum: essen.datum }) },
       { text: 'Auf einen anderen Tag legen', icon: 'calendar', wechsel: true, tu: () => ersetze({ art: 'verschieben', datum: essen.datum }) },
-      { text: essen.gekocht ? 'Doch noch nicht gekocht' : 'Als gekocht markieren', icon: 'pan', tu: () => setzeGekocht(essen.datum, !essen.gekocht) },
+      { text: essen.gekocht ? 'Doch noch nicht gekocht' : 'Als gekocht markieren', icon: 'party', tu: () => setzeGekocht(essen.datum, !essen.gekocht) },
+      ...abwandeln,
       { text: 'Aus dem Plan nehmen', icon: 'hourglass', rot: true, tief: 2, tu: () => { const e = essen; entferneEssen(e.datum); melde('Aus dem Plan genommen', () => setzeEssen(e.datum, e.rezept)) } },
-    ] : [{ text: 'In den Plan legen', icon: 'calendar', wechsel: true, tu: () => ersetze({ art: 'einplanen', id }) }],
+      ...loeschen,
+    ] : [{ text: 'In den Plan legen', icon: 'calendar', wechsel: true, tu: () => ersetze({ art: 'einplanen', id }) }, ...abwandeln, ...loeschen],
   })
+  /** für den Tag, von dem man kommt, direkt einplanen */
+  const fuerTag = () => { const alt = plan; setzeEssen(datum!, id); zurueck(9); melde(`${tagName(datum!)}: ${r.titel}`, () => useSpeicher.setState({ plan: alt })) }
   return (
     <div className="huelle darueber">
-      <div className="seite rezept" onScroll={(e) => setUnten(e.currentTarget.scrollTop > 300)}>
+      <div className="seite rezept" onScroll={(e) => setUnten(e.currentTarget.scrollTop > 230)}>
         <div className="rezept-kopf"><div className={unten ? 'fest' : ''}><RundTaste name="zurueck" text="Zurück" onClick={() => zurueck()} /><strong aria-hidden="true">{r.titel}</strong><RundTaste text={favorit ? 'Kein Favorit mehr' : 'Als Favorit merken'} onClick={() => schalteFavorit(id)}><Herz voll={favorit} /></RundTaste><Mehr onClick={menue} /></div></div>
-        <div className="rezept-foto"><Foto id={id} sofort /></div>
+        <div className="rezept-bild"><RezeptTeller r={r} className="gross" /></div>
         <div className="rezept-karte">
-          {datum && <span className="leise">{tagName(datum)}, {kurzDatum(datum)}</span>}
-          <h1>{r.titel}</h1><p>{r.info}</p>
+          {essen && <span className="leise">{tagName(essen.datum)}, {kurzDatum(essen.datum)}</span>}
+          <h1 lang="de">{r.titel}</h1><p>{r.info}</p>
           {probleme.length > 0 && <div className={`warnung ${ernst ? 'rot' : ''}`} style={{ margin: '14px 0 0' }}><span>{probleme.join(' · ')}</span></div>}
-          <div className="werte"><div><b>{r.zeit} Min.</b><small>Zeit</small></div><div><b>{euro(proPortion)}</b><small>Pro Portion</small></div><div><b>{euro(proPortion * n)}</b><small>Gesamt</small></div></div>
-          <div className="marken"><span>{KUECHEN.find((k) => k.id === kuecheVon(r))?.name}</span>{['vegetarisch', 'vegan', 'pescetarisch'].includes(r.diaet) && <span>{r.diaet[0].toUpperCase() + r.diaet.slice(1)}</span>}{r.schaerfe > 0 && <span><Icon name="chili" groesse={17} />{SCHAERFEN[r.schaerfe]}</span>}{r.kinder && <span>Kinderfreundlich</span>}{r.geraete.filter((g) => g !== 'herd').map((g) => <span key={g}><Icon name={g} groesse={18} />{g === 'ofen' ? 'Backofen' : 'Mixer'}</span>)}</div>
+          <p className="eckdaten"><Zeichen name="uhr" groesse={17} /><span>{r.zeit} Min.{r.aktiv < r.zeit - 4 && <small> ({r.aktiv} aktiv)</small>}</span><span>{euro(proPortion)}<small> pro Portion</small></span></p>
+          <div className="kasten werte vier"><div><b>{r.eiweiss} g</b><small>Eiweiß</small></div><div><b>{r.gemuese} g</b><small>Gemüse</small></div><div><b>{r.ballaststoffe} g</b><small>Ballaststoffe</small></div><div><b>{r.kcal}</b><small>kcal</small></div></div>
+          <div className="marken">{r.erfunden && <span><Icon name="sparkles" groesse={18} />Von Claude erfunden</span>}<span>{KUECHEN.find((k) => k.id === kuecheVon(r))?.name}</span>{['vegetarisch', 'vegan', 'pescetarisch'].includes(r.diaet) && <span>{r.diaet[0].toUpperCase() + r.diaet.slice(1)}</span>}{r.schaerfe > 0 && <span><Icon name="chili" groesse={17} />{SCHAERFEN[r.schaerfe]}</span>}{r.kinder && <span>Kinderfreundlich</span>}{r.geraete.filter((g) => g !== 'herd').map((g) => <span key={g}><Icon name={g} groesse={18} />{g === 'ofen' ? 'Backofen' : 'Mixer'}</span>)}</div>
 
           <h2>Zutaten<span className="mini"><button type="button" aria-label="Weniger Portionen" disabled={n <= 1} onClick={() => setN(n - 1)}><Zeichen name="minus" groesse={18} /></button><span aria-live="polite">{mehrzahl(n, 'Portion', 'Portionen')}</span><button type="button" aria-label="Mehr Portionen" disabled={n >= 16} onClick={() => setN(n + 1)}><Zeichen name="plus" groesse={18} /></button></span></h2>
-          <div className="kasten liste">{r.zutaten.map((z) => (
-            <div key={z.id} className="zutat"><Icon name={KATALOG[z.id].icon} groesse={34} /><span><b>{KATALOG[z.id].name}</b>{z.hinweis && <small>{z.hinweis}</small>}</span><em>{menge(z.menge * f, z.einheit)}</em>{vorrat.has(z.id) && <span className="da" title="Hast du zu Hause"><Zeichen name="haken" groesse={18} dicke={3} /><span className="nurleser">zu Hause</span></span>}</div>
-          ))}</div>
+          {komponenten(r).map(([teil, zutaten]) => (
+            <section key={teil} className="komponente">
+              {teil && <h3>{teil}</h3>}
+              <div className="kasten liste">{zutaten.map((z) => {
+                const k = KATALOG[z.id]
+                return <div key={z.id} className="zutat"><Icon name={k.icon} groesse={34} /><span><b>{k.name}</b>{z.hinweis && <small>{z.hinweis}</small>}{k.ersatz && !vorrat.has(z.id) && <small className="ersatz">Ersatz: {k.ersatz}</small>}</span><em>{teil === WUERZEN ? 'nach Geschmack' : menge(z.menge * f, z.einheit)}</em>{vorrat.has(z.id) && <span className="da" title="Hast du zu Hause"><Zeichen name="haken" groesse={18} dicke={3} /><span className="nurleser">zu Hause</span></span>}</div>
+              })}</div>
+            </section>
+          ))}
 
           <h2>Zubereitung</h2>
           <ol className="schritte">{r.schritte.map((s, i) => <li key={i}><b>{i + 1}</b><span>{schrittText(s, f)}</span></li>)}</ol>
+          {r.anrichten && <div className="merk anrichten"><Icon name="teller" groesse={32} /><span><b>Anrichten</b>{schrittText(r.anrichten, f)}</span></div>}
           {r.airfryer && profil.geraete.includes('airfryer') && <div className="merk"><Icon name="airfryer" groesse={32} /><span><b>Heißluftfritteuse</b>{r.airfryer}</span></div>}
-          <div className="merk"><Icon name="sparkles" groesse={32} /><span><b>Tipp</b>{r.tipp}</span></div>
-          <div className="merk"><Icon name="basket" groesse={32} /><span><b>Reste</b>{r.reste}</span></div>
 
-          <h2>Pro Portion</h2>
-          <div className="kasten"><div className="werte" style={{ margin: 0, gridTemplateColumns: 'repeat(4, 1fr)' }}><div><b>{r.kcal}</b><small>kcal</small></div><div><b>{r.eiweiss} g</b><small>Eiweiß</small></div><div><b>{r.kohlenhydrate} g</b><small>Kohlenh.</small></div><div><b>{r.ballaststoffe} g</b><small>Ballastst.</small></div></div></div>
-          <p className="fussnote" style={{ textAlign: 'left', margin: '12px 2px 0' }}>{r.allergene.length ? `Enthält ${r.allergene.map((a) => ALLERGEN_NAME[a]).join(', ')}. ` : ''}Nährwerte sind Richtwerte. Prüf bei Allergien die Etiketten deiner Produkte. Das Foto zeigt ein Beispiel.</p>
+          {(r.wissen || r.tipp || r.reste) && <h2>Aus der Profiküche</h2>}
+          {r.wissen && <div className="merk"><Icon name="sparkles" groesse={32} /><span><b>Warum das klappt</b>{r.wissen}</span></div>}
+          {r.tipp && <div className="merk"><Icon name="pan" groesse={32} /><span><b>Tipp</b>{r.tipp}</span></div>}
+          {r.reste && <div className="merk"><Icon name="basket" groesse={32} /><span><b>Reste</b>{r.reste}</span></div>}
+
+          {auch.length > 0 && <><h2>Auch als</h2><div className="kasten liste">{auch.map((x) => <button key={x.id} type="button" className="zeile mitteller" onClick={() => gehe({ art: 'rezept', id: x.id, datum })}><RezeptTeller r={x} /><span>{x.titel}<small>{x.zeit} Min. · {x.eiweiss} g Eiweiß</small></span><Zeichen name="weiter" groesse={18} /></button>)}</div></>}
+          <p className="fussnote" style={{ textAlign: 'left', margin: '18px 2px 0' }}>Außerdem pro Portion: {r.kohlenhydrate} g Kohlenhydrate, {r.fett} g Fett. {r.allergene.length ? `Enthält ${r.allergene.map((a) => ALLERGEN_NAME[a]).join(', ')}. ` : ''}Nährwerte sind Richtwerte. Prüf bei Allergien die Etiketten deiner Produkte.{r.erfunden && ' Dieses Rezept hat Claude geschrieben, es wurde nicht nachgekocht.'}</p>
         </div>
       </div>
-      <div className="fuss">{essen || plan === null ? <Taste onClick={() => gehe({ art: 'kochen', id, datum: essen?.datum, portionen: n })}>Jetzt kochen</Taste> : <div style={{ display: 'flex', gap: 10 }}><Taste onClick={() => gehe({ art: 'einplanen', id })}>In den Plan</Taste><Taste art="leise" onClick={() => gehe({ art: 'kochen', id, portionen: n })}>Kochen</Taste></div>}</div>
+      <div className="fuss">{essen || plan === null ? <Taste onClick={() => gehe({ art: 'kochen', id, datum: essen?.datum, portionen: n })}>Jetzt kochen</Taste> : <div style={{ display: 'flex', gap: 10 }}>{datum ? <Taste onClick={fuerTag}>Für {tagName(datum)} einplanen</Taste> : <Taste onClick={() => gehe({ art: 'einplanen', id })}>In den Plan</Taste>}<Taste art="leise" onClick={() => gehe({ art: 'kochen', id, portionen: n })}>Kochen</Taste></div>}</div>
     </div>
   )
 }

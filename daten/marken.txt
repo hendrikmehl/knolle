@@ -3,7 +3,6 @@
 butter | lidl=Milbona; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=Gutes Land; norma=Landfein; globus=Korrekt; alnatura=Alnatura; jedentag=Jeden Tag
 milch | lidl=Milbona; aldi=Milsani; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=Gutes Land; norma=Landfein; globus=Korrekt; tegut=tegut; alnatura=Alnatura; denns=dennree; jedentag=Jeden Tag
 sahne | lidl=Milbona; aldi=Milsani; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=Gutes Land; norma=Landfein; tegut=tegut; alnatura=Alnatura; denns=dennree; jedentag=Jeden Tag
-schmand | lidl=Milbona; aldi=Milsani; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=Gutes Land; globus=Globus; denns=dennree; jedentag=Jeden Tag
 saure-sahne | lidl=Milbona; aldi=Milsani; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=Gutes Land; norma=Landfein; tegut=tegut; alnatura=Alnatura; denns=dennree; jedentag=Jeden Tag
 joghurt | lidl=Milbona; aldi=Milsani; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=Gutes Land; norma=Landfein; tegut=tegut; alnatura=Alnatura; jedentag=Jeden Tag
 quark | lidl=Milbona; aldi=Milsani; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=Gutes Land; norma=Landfein; tegut=tegut; alnatura=Alnatura; denns=dennree; jedentag=Jeden Tag
@@ -11,21 +10,13 @@ frischkaese | lidl=Milbona; aldi=Milsani; kaufland=K-Classic; rewe=ja!; edeka=Gu
 mozzarella | lidl=Milbona; aldi=Cucina; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=San Fabio; netto=Mondo Italiano; norma=Villa Gusto; alnatura=Alnatura; denns=dennree; jedentag=Jeden Tag
 reibekaese | lidl=Milbona; aldi=Hofburger; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=Gutes Land; globus=Korrekt; tegut=tegut; alnatura=Alnatura; denns=dennree; jedentag=Jeden Tag
 hartkaese | lidl=Milbona; aldi=Cucina; kaufland=K-Favourites; edeka=Gut & Günstig; penny=San Fabio; netto=Mondo Italiano; norma=Villa Gusto
-gouda | lidl=Milbona; aldi=Milsani; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=Gutes Land; tegut=tegut; alnatura=Alnatura; denns=dennree; jedentag=Jeden Tag
 feta | lidl=Milbona; aldi=Lyttos; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Orto Mio; netto=Gutes Land; alnatura=Alnatura; denns=dennree; jedentag=Jeden Tag
 halloumi | lidl=Eridanous; aldi=Lyttos; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; alnatura=Alnatura
 tofu | lidl=Vemondo; rewe=REWE Bio; edeka=EDEKA; penny=Penny; norma=Bio Sonne; tegut=tegut; alnatura=Alnatura; denns=dennree; jedentag=Jeden Tag
-gnocchi | lidl=Chef Select; aldi=Cucina; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=San Fabio; netto=Mondo Italiano; norma=Villa Gusto; tegut=tegut; alnatura=Alnatura; jedentag=Jeden Tag
 spaetzle | lidl=Chef Select; aldi=Landfreude; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=BioBio; norma=Bio Sonne; globus=Korrekt; tegut=tegut; alnatura=Alnatura; jedentag=Jeden Tag
-tortellini | lidl=Chef Select; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=San Fabio; netto=Mondo Italiano; tegut=tegut; alnatura=Alnatura
-maultasche | lidl=Chef Select; aldi=Landfreude; rewe=ja!; edeka=EDEKA; penny=Penny; netto=BioBio
-pizzateig | lidl=Chef Select; aldi=Cucina; rewe=ja!; edeka=Gut & Günstig; penny=Penny; tegut=tegut; alnatura=Alnatura; jedentag=Jeden Tag
-quicheteig | lidl=Belbake; kaufland=K-Classic; edeka=Gut & Günstig
 spaghetti | lidl=Combino; aldi=Cucina; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=San Fabio; netto=Mondo Italiano; norma=Villa Gusto; globus=Korrekt; tegut=tegut; alnatura=Alnatura; denns=dennree; jedentag=Jeden Tag
 penne | lidl=Combino; aldi=Cucina; kaufland=K-Favourites; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=Mondo Italiano; norma=Villa Gusto; tegut=tegut; alnatura=Alnatura; denns=dennree; jedentag=Jeden Tag
 fusilli | lidl=Combino; aldi=Cucina; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=Mondo Italiano; norma=Villa Gusto; alnatura=Alnatura; denns=dennree
-farfalle | lidl=Combino; aldi=Cucina; kaufland=K-Classic; tegut=tegut; alnatura=Alnatura; denns=dennree
-bandnudel | aldi=Cucina; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=San Fabio; netto=Mondo Italiano; tegut=tegut; alnatura=Alnatura
 lasagneplatte | lidl=Combino; aldi=Cucina; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=San Fabio; netto=Mondo Italiano; norma=Villa Gusto; globus=Globus; alnatura=Alnatura; denns=dennree
 mienudel | aldi=Asia Green Garden; rewe=REWE Beste Wahl; penny=Penny; netto=Satori; globus=Globus; alnatura=Alnatura
 reisnudel | aldi=Asia Green Garden
@@ -38,13 +29,10 @@ rote-linsen | lidl=Golden Sun; aldi=Happy Harvest; kaufland=K-Classic; rewe=ja!;
 tellerlinsen | aldi=Bon-Ri; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Naturgut; netto=Beste Ernte; globus=Globus; tegut=tegut; alnatura=Alnatura; denns=dennree
 cashew | lidl=Alesto; aldi=Happy Harvest; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=Clarkys; tegut=tegut; alnatura=Alnatura; denns=dennree; jedentag=Jeden Tag
 erdnuss | lidl=Alesto; aldi=Trader Joe's; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=Clarkys; tegut=tegut; alnatura=Alnatura; denns=dennree; jedentag=Jeden Tag
-tortillachips | lidl=Snack Day; aldi=Sun Snacks; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=Clarkys; tegut=tegut; denns=dennree; jedentag=Jeden Tag
-roestzwiebel | aldi=Le Gusto; kaufland=K-Classic; rewe=REWE Beste Wahl; edeka=Gut & Günstig; penny=Penny
 kichererbse | lidl=Freshona; aldi=King's Crown; kaufland=K-Classic; rewe=ja!; edeka=EDEKA; penny=Penny; netto=Beste Ernte; norma=Bio Sonne; globus=Globus; tegut=tegut; alnatura=Alnatura; denns=dennree; jedentag=Jeden Tag
 kidneybohne | lidl=Freshona; aldi=King's Crown; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=Beste Ernte; globus=Korrekt; tegut=tegut; alnatura=Alnatura; denns=dennree; jedentag=Jeden Tag
 weisse-bohne | lidl=Freshona; aldi=King's Crown; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=Beste Ernte; globus=Globus; tegut=tegut; alnatura=Alnatura; denns=dennree; jedentag=Jeden Tag
 schwarze-bohne | aldi=King's Crown; kaufland=K-Classic; rewe=REWE Beste Wahl; edeka=Gut & Günstig; netto=Beste Ernte
-baked-beans | lidl=Freshona; aldi=Trader Joe's; kaufland=K-Classic; rewe=REWE Beste Wahl; edeka=EDEKA; penny=Penny; netto=Beste Ernte; globus=Globus; alnatura=Alnatura; denns=dennree; jedentag=Jeden Tag
 mais | lidl=Freshona; aldi=King's Crown; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=Beste Ernte; globus=Globus; alnatura=Alnatura; denns=dennree; jedentag=Jeden Tag
 tomaten-dose | lidl=Baresa; aldi=Cucina; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=San Fabio; netto=Mondo Italiano; norma=Villa Gusto; globus=Globus; denns=dennree; jedentag=Jeden Tag
 passata | lidl=Baresa; aldi=King's Crown; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=Mondo Italiano; norma=Villa Gusto; globus=Globus; tegut=tegut; alnatura=Alnatura; denns=dennree; jedentag=Jeden Tag
@@ -53,14 +41,11 @@ kokosmilch | aldi=Asia Green Garden; kaufland=K-Classic; rewe=ja!; edeka=Gut & G
 olive | lidl=Baresa; aldi=King's Crown; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Orto Mio; jedentag=Jeden Tag
 sauerkraut | lidl=Freshona; aldi=King's Crown; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=Beste Ernte; tegut=tegut; alnatura=Alnatura; denns=dennree; jedentag=Jeden Tag
 pesto | lidl=Baresa; aldi=Cucina; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=San Fabio; netto=Mondo Italiano; norma=Villa Gusto; globus=Globus; tegut=tegut; alnatura=Alnatura; jedentag=Jeden Tag
-apfelmus | lidl=Freshona; aldi=Sweet Valley; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=Beste Ernte; globus=Globus; tegut=tegut; denns=dennree; jedentag=Jeden Tag
-preiselbeeren | lidl=Freshona; aldi=Sweet Valley; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=Beste Ernte; tegut=tegut; alnatura=Alnatura; jedentag=Jeden Tag
 salsa | lidl=Snack Day; aldi=Sun Snacks; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=Clarkys; tegut=tegut; denns=dennree; jedentag=Jeden Tag
 gewuerzgurke | lidl=Freshona; aldi=Gartenkrone; kaufland=K-Classic; rewe=REWE Beste Wahl; edeka=Gut & Günstig; penny=Penny; netto=Beste Ernte; globus=Globus; tegut=tegut; alnatura=Alnatura; denns=dennree; jedentag=Jeden Tag
 spinat-tk | lidl=Freshona; aldi=All Seasons; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=BioBio; globus=Globus; tegut=tegut; alnatura=Alnatura; denns=dennree; jedentag=Jeden Tag
 erbsen-tk | lidl=Freshona; aldi=King's Crown; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=Beste Ernte; norma=Bio Sonne; globus=Globus; tegut=tegut; alnatura=Alnatura; denns=dennree; jedentag=Jeden Tag
 bohnen-tk | lidl=Freshona; aldi=King's Crown; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=Beste Ernte; norma=Bio Sonne; globus=Globus; tegut=tegut; alnatura=Alnatura; denns=dennree; jedentag=Jeden Tag
-pommes | lidl=Harvest Basket; aldi=Speisezeit; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=BioBio; globus=Korrekt; tegut=tegut; jedentag=Jeden Tag
 mehl | lidl=Belbake; aldi=Happy Harvest; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=Kornmühle; globus=Globus; tegut=tegut; alnatura=Alnatura; denns=dennree; jedentag=Jeden Tag
 zucker | lidl=Belbake; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; denns=dennree; jedentag=Jeden Tag
 paniermehl | lidl=Belbake; aldi=Goldähren; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=Kornmühle; norma=Bio Sonne; jedentag=Jeden Tag
@@ -69,25 +54,16 @@ rapsoel | aldi=Bellasan; kaufland=K-Classic; rewe=ja!; edeka=EDEKA; penny=Penny;
 balsamico | lidl=Italiamo; aldi=Cucina; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Best Moments; netto=Mondo Italiano; norma=Villa Gusto; globus=Globus; alnatura=Alnatura; denns=dennree; jedentag=Jeden Tag
 sojasauce | lidl=Kania; aldi=Asia Green Garden; kaufland=K-Classic; rewe=REWE Beste Wahl; edeka=Gut & Günstig; penny=Penny; alnatura=Alnatura; denns=dennree
 ketchup | lidl=Kania; aldi=Delikato; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=BioBio; globus=Korrekt; tegut=tegut; alnatura=Alnatura; denns=dennree; jedentag=Jeden Tag
-mayo | lidl=Kania; aldi=Delikato; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; alnatura=Alnatura; denns=dennree; jedentag=Jeden Tag
 senf | lidl=Kania; aldi=Delikato; rewe=ja!; edeka=Gut & Günstig; penny=Penny; tegut=tegut; alnatura=Alnatura; denns=dennree
 honig | lidl=Maribel; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=BioBio; tegut=tegut; alnatura=Alnatura; denns=dennree; jedentag=Jeden Tag
 toastbrot | lidl=Grafschafter; aldi=Goldähren; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=Kornmühle; alnatura=Alnatura; jedentag=Jeden Tag
 vollkorntoast | lidl=Grafschafter; aldi=Goldähren; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=Kornmühle; norma=Gutes aus der Bäckerei; jedentag=Jeden Tag
-burgerbroetchen | lidl=Grafschafter; aldi=Goldähren; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny
 wrap | lidl=Grafschafter; aldi=Goldähren; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=Kornmühle; globus=Globus
-baguette | lidl=Grafschafter; aldi=Goldähren; rewe=ja!; edeka=Gut & Günstig; netto=Kornmühle; jedentag=Jeden Tag
 hack-gemischt | lidl=Metzgerfrisch; aldi=Meine Metzgerei; rewe=ja!; edeka=Gut & Günstig; penny=Mühlenhof; netto=Gut Ponholz; globus=Globus; denns=dennree; jedentag=Jeden Tag
 hack-rind | lidl=Landjunker; aldi=Meine Metzgerei; kaufland=K-Purland; rewe=ja!; edeka=Gut & Günstig; penny=Mühlenhof; netto=Gut Ponholz; globus=Globus; jedentag=Jeden Tag
 haehnchenbrust | lidl=Dulano; aldi=Güldenhof; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Mühlenhof; netto=Hofmaier; norma=Gut Langenhof; globus=Globus; tegut=tegut; jedentag=Jeden Tag
-speck | lidl=Dulano; aldi=Gut Drei Eichen; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Mühlenhof; netto=Hofmaier; alnatura=Alnatura; jedentag=Jeden Tag
-kochschinken | lidl=Dulano; aldi=Gut Drei Eichen; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Mühlenhof; netto=Hofmaier; globus=Globus; tegut=tegut; jedentag=Jeden Tag
-bratwurst | lidl=Dulano; aldi=Gut Drei Eichen; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=Gut Ponholz; globus=Globus; jedentag=Jeden Tag
-nuernberger | lidl=Metzgerfrisch; aldi=Gut Drei Eichen; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Mühlenhof; netto=BioBio; denns=dennree; jedentag=Jeden Tag
-wiener | lidl=Dulano; aldi=Gut Drei Eichen; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; netto=Hofmaier; globus=Globus; tegut=tegut; alnatura=Alnatura; jedentag=Jeden Tag
 lachs | lidl=Ocean Sea; aldi=Golden Seafood; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Berida; netto=BioBio; norma=Bio Sonne; globus=Globus; denns=dennree; jedentag=Jeden Tag
 seelachs | lidl=Ocean Sea; aldi=Golden Seafood; kaufland=K-Classic; rewe=REWE Beste Wahl; edeka=Gut & Günstig; penny=Berida; globus=Globus; jedentag=Jeden Tag
-fischstaebchen | lidl=Ocean Sea; aldi=Golden Seafood; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Berida; tegut=tegut; jedentag=Jeden Tag
 garnele | lidl=Ocean Sea; aldi=Golden Seafood; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Berida; netto=BioBio
 thunfisch | lidl=Nixe; aldi=Almare; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; penny=Penny; globus=Globus; alnatura=Alnatura; jedentag=Jeden Tag
 ei | aldi=Landfreude; kaufland=K-Classic; rewe=ja!; edeka=Gut & Günstig; netto=BioBio; norma=Bio Sonne; globus=Globus; tegut=tegut; alnatura=Alnatura; denns=dennree; jedentag=Jeden Tag

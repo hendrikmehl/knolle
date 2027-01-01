@@ -1,9 +1,9 @@
 # Produktkatalog von Knolle
 # id | Name | Abteilung | Icon | Basiseinheit | kcal (je 100 g/ml, bei Stück-Einheiten je Einheit) | Packungen Menge:Preis[:Bezeichnung]; ... | Umrechnung in Basiseinheit | Merkmale | Vorrat
-# Preise: Eigenmarken-Niveau Discounter in Euro, abgeglichen mit Open Prices (Kassenbons Deutschland, Okt. 2025 bis Dez. 2026). Merkmale: a=Allergen, d=Abneigung, fleisch/fisch/tier = Ernährungsform. Vorrat: b = Grundausstattung, v = häufig im Vorrat
+# Preise: Eigenmarken-Niveau Discounter in Euro, abgeglichen mit Open Prices (Kassenbons Deutschland, Okt. 2025 bis Dez. 2026). Merkmale: a=Allergen, d=Abneigung, fleisch/fisch/tier (voll = oft nur im Vollsortiment) = Ernährungsform. Vorrat: b = Grundausstattung, v = häufig im Vorrat
 
 zwiebel|Zwiebeln|obst|onion|g|40|1000:1.19:1-kg-Netz|stk=100|d=zwiebel|v
-zwiebel-rot|Rote Zwiebeln|obst|onion|g|40|500:0.89:500-g-Netz|stk=100|d=zwiebel|
+zwiebel-rot|Rote Zwiebeln|obst|zwiebel_rot|g|40|500:0.89:500-g-Netz|stk=100|d=zwiebel|
 fruehlingszwiebel|Frühlingszwiebeln|obst|leafy|bund|40|1:0.49:1 Bund|stk=0.17|d=zwiebel|
 knoblauch|Knoblauch|obst|garlic|zehe|4|12:0.69:1 Knolle|g=0.25|d=knoblauch|v
 ingwer|Ingwer|obst|ginger|g|80|150:0.75:150 g|el=12||
@@ -43,8 +43,6 @@ koriander|Koriander|obst|herb|bund|8|1:0.99:1 Bund|el=0.15|d=koriander|
 toastbrot|Buttertoast|brot|bread|scheibe|65|20:0.79:500-g-Packung||a=gluten,milch;tier|
 vollkorntoast|Vollkorntoast|brot|bread|scheibe|60|20:0.79:500-g-Packung||a=gluten|
 mischbrot|Weizenmischbrot, geschnitten|brot|bread|scheibe|105|12:0.99:500-g-Packung||a=gluten|
-baguette|Baguette zum Aufbacken|brot|baguette|stk|390|2:0.99:2er-Pack, 300 g||a=gluten|
-burgerbroetchen|Burgerbrötchen|brot|burgerbun|stk|165|6:0.99:6er-Pack||a=gluten,sesam|
 wrap|Weizen-Tortillas|brot|flatbread|stk|190|6:1.19:6er-Pack, 370 g||a=gluten|
 pita|Pitabrot|brot|flatbread|stk|200|5:1.29:5er-Pack, 400 g||a=gluten|
 naan|Naanbrot|brot|flatbread|stk|330|2:1.69:2er-Pack||a=gluten,milch;tier|
@@ -53,54 +51,36 @@ hack-gemischt|Hackfleisch, gemischt|fleisch|meat|g|240|500:4.99:500-g-Packung||d
 hack-rind|Rinderhackfleisch|fleisch|meat|g|220|500:6.49:500-g-Packung||d=rind;fleisch|
 haehnchenbrust|Hähnchenbrustfilet|fleisch|poultry|g|105|400:4.99:400-g-Packung;600:6.49:600-g-Packung;1000:9.99:1-kg-Packung|stk=180|d=gefluegel;fleisch|
 haehnchenschenkel|Hähnchenschenkel|fleisch|poultry|g|150|1000:4.49:1-kg-Packung|stk=250|d=gefluegel;fleisch|
-pute|Putengeschnetzeltes|fleisch|poultry|g|110|400:4.59:400-g-Packung||d=gefluegel;fleisch|
+pute|Putenbrust|fleisch|poultry|g|110|400:4.59:400-g-Packung||d=gefluegel;fleisch|
 schnitzel|Schweineschnitzel|fleisch|meat|g|110|500:3.99:500-g-Packung|stk=125|d=schwein;fleisch|
 gulasch|Rindergulasch|fleisch|meat|g|135|500:8.49:500-g-Packung||d=rind;fleisch|
-speck|Schinkenwürfel|fleisch|bacon|g|190|250:2.79:2 × 125 g||d=schwein;fleisch|
-kochschinken|Kochschinken|fleisch|bacon|g|110|200:1.59:200-g-Packung|scheibe=20|d=schwein;fleisch|
-bratwurst|Rostbratwurst|fleisch|sausage|stk|250|5:2.99:5er-Pack, 400 g||a=senf,sellerie;d=schwein;fleisch|
-nuernberger|Nürnberger Rostbratwürstchen|fleisch|sausage|stk|80|14:2.99:14er-Pack, 300 g||d=schwein;fleisch|
-wiener|Wiener Würstchen|fleisch|sausage|stk|125|8:3.19:8er-Pack, 400 g||a=senf;d=schwein;fleisch|
-cabanossi|Cabanossi|fleisch|sausage|g|330|250:2.79:250-g-Packung||a=senf;d=schwein;fleisch|
-gyros|Schweinegyros, gewürzt|fleisch|meat|g|150|500:4.79:500-g-Packung||a=senf;d=schwein;fleisch|
 
 lachs|Lachsfilet, tiefgekühlt|fisch|fish|g|200|250:4.99:2 × 125 g;500:9.49:4 × 125 g|stk=125|a=fisch;d=fisch;fisch|
 seelachs|Seelachsfilet, tiefgekühlt|fisch|fish|g|75|400:3.79:400-g-Packung;800:6.99:800-g-Packung|stk=133|a=fisch;d=fisch;fisch|
 garnele|Garnelen, tiefgekühlt|fisch|shrimp|g|75|250:3.79:250-g-Beutel||a=krebstiere;d=fisch;fisch|
-fischstaebchen|Fischstäbchen|fisch|fish|stk|58|15:2.49:15er-Pack, 450 g||a=fisch,gluten;d=fisch;fisch|
 thunfisch|Thunfisch in eigenem Saft|konserven|dose_fisch|g|110|140:1.19:Dose, 195 g||a=fisch;d=fisch;fisch|v
 
 milch|Milch, 3,5 %|kuehl|milk|ml|64|1000:0.95:1 Liter|el=15|a=milch;tier|v
 butter|Butter|kuehl|butter|g|740|250:0.99:250-g-Packung|el=12,tl=4|a=milch;tier|v
 sahne|Schlagsahne|kuehl|milk|ml|300|200:0.89:200-g-Becher||a=milch;tier|
-schmand|Schmand|kuehl|yogurt|g|240|200:0.79:200-g-Becher|el=20|a=milch;tier|
 saure-sahne|Saure Sahne|kuehl|yogurt|g|115|200:0.59:200-g-Becher|el=20|a=milch;tier|
 creme-fraiche|Crème fraîche|kuehl|yogurt|g|300|200:0.85:200-g-Becher|el=20|a=milch;tier|
 joghurt|Naturjoghurt|kuehl|yogurt|g|65|500:0.89:500-g-Becher|el=15|a=milch;tier|
-quark|Speisequark, 20 %|kuehl|yogurt|g|105|500:1.25:500-g-Becher|el=20|a=milch;tier|
+quark|Magerquark|kuehl|yogurt|g|67|500:1.25:500-g-Becher|el=20|a=milch;tier|
 frischkaese|Frischkäse|kuehl|cheese|g|240|200:0.99:200-g-Packung|el=20|a=milch;tier|
 mozzarella|Mozzarella|kuehl|cheese|g|240|125:0.69:125-g-Kugel|stk=125|a=milch;tier|
 reibekaese|Reibekäse|kuehl|cheese|g|350|250:1.79:250-g-Beutel||a=milch;tier|
 hartkaese|Italienischer Hartkäse, gerieben|kuehl|cheese|g|390|100:1.49:100-g-Beutel|el=8|a=milch;tier|
-gouda|Gouda in Scheiben|kuehl|cheese|g|350|250:1.79:250-g-Packung|scheibe=25|a=milch;tier|
 cheddar|Cheddar in Scheiben|kuehl|cheese|g|390|150:1.49:150-g-Packung|scheibe=25|a=milch;tier|
 feta|Hirtenkäse|kuehl|cheese|g|260|200:1.49:200-g-Packung||a=milch;d=feta;tier|
 halloumi|Grillkäse (Halloumi)|kuehl|cheese|g|320|200:2.19:200-g-Packung||a=milch;tier|
 ei|Eier, Bodenhaltung|kuehl|egg|stk|85|10:2.49:10er-Pack||a=ei;d=ei;tier|v
 tofu|Tofu, natur|kuehl|tofu|g|125|400:1.89:2 × 200 g||a=soja;d=tofu|
-gnocchi|Gnocchi|kuehl|potato|g|165|500:1.69:500-g-Packung||a=gluten,ei;tier|
 spaetzle|Spätzle, frisch|kuehl|pasta|g|170|500:1.69:500-g-Packung||a=gluten,ei;tier|
-tortellini|Tortellini mit Käsefüllung|kuehl|pasta|g|260|500:1.99:500-g-Packung||a=gluten,ei,milch;tier|
-maultasche|Maultaschen|kuehl|dumpling|g|200|500:2.49:500-g-Packung||a=gluten,ei,senf,sellerie;d=schwein;fleisch|
-pizzateig|Pizzateig, frisch|kuehl|pizza|g|260|400:1.19:400-g-Rolle||a=gluten|
-quicheteig|Quiche- und Tarteteig|kuehl|pie|g|400|300:1.19:300-g-Rolle||a=gluten|
 
 spaghetti|Spaghetti|trocken|pasta|g|355|500:0.69:500-g-Packung||a=gluten|v
 penne|Penne|trocken|pasta|g|355|500:0.69:500-g-Packung||a=gluten|v
 fusilli|Fusilli|trocken|pasta|g|355|500:0.69:500-g-Packung||a=gluten|v
-farfalle|Farfalle|trocken|pasta|g|355|500:0.89:500-g-Packung||a=gluten|
-rigatoni|Rigatoni|trocken|pasta|g|355|500:0.79:500-g-Packung||a=gluten|
-bandnudel|Bandnudeln|trocken|pasta|g|360|500:1.29:500-g-Packung||a=gluten,ei;tier|
 lasagneplatte|Lasagneplatten|trocken|pasta|g|355|500:0.99:500-g-Packung||a=gluten|
 mienudel|Mie-Nudeln|trocken|noodles|g|350|250:0.89:250-g-Packung||a=gluten|
 reisnudel|Reisbandnudeln|trocken|noodles|g|360|250:1.19:250-g-Packung|||
@@ -113,14 +93,11 @@ rote-linsen|Rote Linsen|trocken|beans|g|340|500:1.19:500-g-Packung||d=huelsenfru
 tellerlinsen|Tellerlinsen|trocken|beans|g|325|500:1.19:500-g-Packung||d=huelsenfruechte|
 cashew|Cashewkerne|trocken|nut|g|590|200:2.69:200-g-Beutel||a=nuesse|
 erdnuss|Erdnüsse, geröstet|trocken|peanut|g|610|200:1.19:200-g-Dose||a=erdnuss|
-tortillachips|Tortilla-Chips|trocken|flatbread|g|490|300:1.49:300-g-Beutel|||
-roestzwiebel|Röstzwiebeln|trocken|onion|g|590|150:1.19:150-g-Dose|el=6|a=gluten;d=zwiebel|
 
 kichererbse|Kichererbsen|konserven|dose_hell|g|120|265:0.59:Dose, 400 g||d=huelsenfruechte|v
 kidneybohne|Kidneybohnen|konserven|dose_rot|g|105|255:0.65:Dose, 400 g||d=huelsenfruechte|v
 weisse-bohne|Weiße Bohnen|konserven|dose_weiss|g|100|250:0.69:Dose, 400 g||d=huelsenfruechte|
 schwarze-bohne|Schwarze Bohnen|konserven|dose_schwarz|g|105|240:0.99:Dose, 400 g||d=huelsenfruechte|
-baked-beans|Baked Beans in Tomatensauce|konserven|dose_rot|g|80|420:0.89:Dose, 420 g||d=huelsenfruechte,tomate|
 mais|Mais|konserven|corn|g|90|285:0.79:Dose, 285 g||d=mais|v
 tomaten-dose|Gehackte Tomaten|konserven|tomatocan|g|22|400:0.59:Dose, 400 g||d=tomate|v
 passata|Passierte Tomaten|konserven|tomatocan|g|30|500:0.69:500-g-Packung||d=tomate|v
@@ -131,8 +108,6 @@ kaper|Kapern|konserven|gurkenglas|g|25|60:0.99:Glas, 60 g|el=10||
 sauerkraut|Sauerkraut|konserven|leafy|g|19|770:1.19:Dose, 810 g||d=kohl|
 pesto|Pesto alla Genovese|konserven|pesto|g|430|190:0.99:Glas, 190 g|el=18|a=milch,nuesse;tier|
 getr-tomaten|Getrocknete Tomaten in Öl|konserven|tomatocan|g|200|190:1.79:Glas, 340 g||d=tomate|
-preiselbeeren|Wildpreiselbeeren|konserven|marmelade|g|180|400:1.99:Glas, 400 g|el=20||
-apfelmus|Apfelmus|konserven|apple|g|70|700:0.99:Glas, 700 g|||
 jalapeno|Jalapeños|konserven|greenchili|g|20|165:1.29:Glas, 330 g|el=12||
 salsa|Tomaten-Salsa|konserven|salsa|g|40|300:1.49:Glas, 300 g|el=18|d=tomate|
 gewuerzgurke|Gewürzgurken|konserven|gurkenglas|stk|8|12:1.49:Glas, 670 g||a=senf|
@@ -141,14 +116,12 @@ sprossen|Mungobohnensprossen|konserven|sprossen|g|25|180:0.99:Glas, 330 g|||
 spinat-tk|Blattspinat, tiefgekühlt|tk|leafy|g|20|600:1.69:600-g-Packung||d=spinat|
 erbsen-tk|Erbsen, tiefgekühlt|tk|pea|g|80|750:1.69:750-g-Beutel||d=huelsenfruechte|
 bohnen-tk|Grüne Bohnen, tiefgekühlt|tk|pea|g|30|750:1.59:750-g-Beutel|||
-pommes|Backofen-Pommes, tiefgekühlt|tk|fries|g|150|1000:1.79:1-kg-Beutel|||
 
 mehl|Weizenmehl, Type 405|backen|mehl|g|345|1000:0.79:1-kg-Packung|el=10|a=gluten|b
-zucker|Zucker|backen|zucker|g|400|1000:0.99:1-kg-Packung|el=13,tl=4||b
+zucker|Zucker|backen|zucker|g|400|1000:0.99:1-kg-Packung|el=13,tl=4,prise=1||b
 staerke|Speisestärke|backen|staerke|g|350|400:0.89:400-g-Packung|el=8,tl=3||v
 paniermehl|Paniermehl|backen|paniermehl|g|350|400:0.69:400-g-Packung|el=10|a=gluten|v
 backpulver|Backpulver|backen|backpulver|g|150|150:0.45:10 × 15 g|tl=4||v
-puderzucker|Puderzucker|backen|puderzucker|g|400|250:0.49:250-g-Packung|el=8||v
 
 olivenoel|Olivenöl|gewuerze|oel_oliven|ml|820|750:5.99:750-ml-Flasche|el=13,tl=4||b
 rapsoel|Rapsöl|gewuerze|oel_raps|ml|820|1000:1.49:1-Liter-Flasche|el=13,tl=4||b
@@ -161,7 +134,6 @@ fischsauce|Fischsauce|gewuerze|fischsauce|ml|40|200:1.99:200-ml-Flasche|el=15,tl
 currypaste|Rote Currypaste|gewuerze|currypaste|g|110|125:1.89:Glas, 125 g|el=18,tl=6|a=krebstiere;d=fisch;fisch|
 chilisauce|Sriracha-Chilisauce|gewuerze|chilisauce|ml|100|250:1.99:Flasche, 250 ml|el=15,tl=5||
 ketchup|Tomatenketchup|gewuerze|ketchup|g|100|500:1.29:500-ml-Flasche|el=18|d=tomate|v
-mayo|Mayonnaise|gewuerze|mayo|g|700|250:0.99:250-ml-Glas|el=15|a=ei,senf;d=ei;tier|v
 senf|Mittelscharfer Senf|gewuerze|senf|g|85|250:0.59:250-ml-Glas|el=15,tl=5|a=senf|b
 honig|Honig|gewuerze|honey|g|320|500:2.69:500-g-Glas|el=20,tl=7|tier|v
 bruehe|Gemüsebrühe, Pulver|gewuerze|bruehe|g|200|120:1.49:120-g-Dose|tl=4,el=12|a=sellerie|b
@@ -180,3 +152,73 @@ chiliflocken|Chiliflocken|gewuerze|flocken|g|300|30:0.99:30-g-Dose|tl=1.5,prise=
 zimt|Zimt, gemahlen|gewuerze|braun|g|250|40:0.59:40-g-Dose|tl=2.5,prise=0.3||v
 muskat|Muskatnuss, gemahlen|gewuerze|garam|g|500|35:1.29:35-g-Dose|prise=0.3,tl=2||v
 lorbeer|Lorbeerblätter|gewuerze|herb|stk|0|20:0.79:Packung|||v
+suesskartoffel|Süßkartoffeln|obst|suesskartoffel|g|86|1000:1.99:1-kg-Netz|stk=300||
+fenchel|Fenchel|obst|fenchel|g|25|500:1.49:2 Knollen, ca. 500 g|stk=250||
+rote-bete|Rote Bete, gegart|obst|rotebete|g|43|500:1.19:500-g-Packung|stk=90||
+pak-choi|Pak Choi|obst|pakchoi|g|15|300:1.69:300-g-Packung|stk=150|d=kohl|
+spitzkohl|Spitzkohl|obst|spitzkohl|g|25|900:1.59:1 Kopf, ca. 900 g|stk=900|d=kohl|
+rotkohl|Rotkohl, frisch|obst|rotkohl|g|29|1200:1.49:1 Kopf, ca. 1,2 kg|stk=1200|d=kohl|
+babyspinat|Babyspinat|obst|spinat|g|23|150:1.49:150-g-Beutel;500:2.69:500-g-Beutel||d=spinat|
+rosenkohl|Rosenkohl|obst|rosenkohl|g|36|500:1.29:500-g-Netz||d=kohl|
+knollensellerie|Knollensellerie|obst|sellerie|g|20|900:1.49:1 Knolle, ca. 900 g|stk=900|a=sellerie|
+kohlrabi|Kohlrabi|obst|kohlrabi|stk|60|1:0.79:1 Stück|g=0.004||
+spargel-gruen|Grüner Spargel|obst|spargel|g|20|500:3.49:500-g-Bund|||
+zuckerschoten|Zuckerschoten|obst|pea|g|42|200:1.79:200-g-Schale|||
+feldsalat|Feldsalat|obst|salad|g|17|150:1.39:150-g-Schale|||
+radicchio|Radicchio|obst|rotkohl|g|20|250:1.49:1 Kopf, ca. 250 g|||
+kraeuterseitling|Kräuterseitlinge|obst|mushroom|g|33|250:2.49:250-g-Schale||d=pilze;voll|
+schalotte|Schalotten|obst|zwiebel_rot|g|45|250:0.99:250-g-Netz|stk=25|d=zwiebel|
+orange|Orangen|obst|orange|stk|75|1:0.59:1 Stück;6:2.29:1,5-kg-Netz|||
+birne|Birnen|obst|birne|g|57|1000:2.29:1-kg-Schale|stk=170||
+mango|Mango|obst|mango|stk|200|1:1.49:1 Stück|||
+granatapfel|Granatapfel|obst|granatapfel|stk|160|1:1.49:1 Stück|||
+trauben|Weintrauben|obst|trauben|g|70|500:1.99:500-g-Schale|||
+minze|Minze|obst|herb|bund|8|1:1.29:1 Topf oder Bund|el=0.15||
+dill|Dill|obst|herb|bund|8|1:0.99:1 Bund|el=0.15||
+rinderhueft|Rinderhüftsteak|fleisch|meat|g|118|400:8.99:400-g-Packung||d=rind;fleisch|
+schweinefilet|Schweinefilet|fleisch|meat|g|106|500:5.99:1 Stück, ca. 500 g||d=schwein;fleisch|
+gefluegelhack|Putenhackfleisch|fleisch|poultry|g|135|400:3.79:400-g-Packung||d=gefluegel;fleisch|
+serrano|Luftgetrockneter Schinken|fleisch|bacon|g|230|80:1.99:80-g-Packung|scheibe=13|d=schwein;fleisch|
+kabeljau|Kabeljaufilet, tiefgekühlt|fisch|fish|g|77|400:5.99:400-g-Packung|stk=150|a=fisch;d=fisch;fisch|
+raeucherlachs|Räucherlachs|fisch|fish|g|185|200:4.99:200-g-Packung||a=fisch;d=fisch;fisch|
+raeucherforelle|Räucherforellenfilet|fisch|fish|g|130|125:2.49:125-g-Packung||a=fisch;d=fisch;fisch|
+skyr|Skyr, natur|kuehl|yogurt|g|64|500:1.29:500-g-Becher|el=20|a=milch;tier|
+huettenkaese|Körniger Frischkäse|kuehl|yogurt|g|95|200:0.99:200-g-Becher|el=20|a=milch;tier|
+ricotta|Ricotta|kuehl|yogurt|g|150|250:1.39:250-g-Becher|el=20|a=milch;tier|
+ziegenkaese|Ziegenweichkäse, Rolle|kuehl|cheese|g|290|200:2.49:200-g-Rolle||a=milch;tier|
+buttermilch|Buttermilch|kuehl|milk|ml|37|500:0.65:500-ml-Becher|el=15|a=milch;tier|
+raeuchertofu|Räuchertofu|kuehl|raeuchertofu|g|170|350:2.29:2 × 175 g||a=soja;d=tofu|
+tempeh|Tempeh, natur|kuehl|raeuchertofu|g|180|200:2.99:200-g-Packung||a=soja;d=tofu;voll|
+sojajoghurt|Sojajoghurt, ungesüßt|kuehl|yogurt|g|50|500:1.29:500-g-Becher|el=15|a=soja|
+hafersahne|Hafer-Kochcreme|kuehl|milk|ml|130|200:0.79:200-ml-Packung||a=gluten|
+quinoa|Quinoa|trocken|rice|g|365|400:2.99:400-g-Packung|||
+belugalinse|Belugalinsen|trocken|linsen_dunkel|g|330|500:2.29:500-g-Packung||d=huelsenfruechte|
+linsennudel|Nudeln aus roten Linsen|trocken|linsennudel|g|345|250:1.79:250-g-Packung||d=huelsenfruechte|
+vollkornspaghetti|Vollkornspaghetti|trocken|pasta|g|345|500:0.89:500-g-Packung||a=gluten|
+vollkornpenne|Vollkornpenne|trocken|pasta|g|345|500:0.89:500-g-Packung||a=gluten|
+naturreis|Vollkornreis|trocken|rice|g|350|1000:1.99:1-kg-Packung|||
+graupen|Perlgraupen|trocken|getreide|g|340|500:1.19:500-g-Packung||a=gluten|
+polenta|Polenta (Maisgrieß)|trocken|corn|g|350|500:1.15:500-g-Packung|||
+haferflocken|Haferflocken, kernig|trocken|getreide|g|370|500:0.85:500-g-Packung|el=10|a=gluten|v
+soba|Soba-Nudeln|trocken|noodles|g|345|250:2.49:250-g-Packung||a=gluten;voll|
+sojagranulat|Sojagranulat|trocken|sojagranulat|g|330|200:1.99:200-g-Beutel||a=soja;voll|
+mandel|Mandeln|trocken|nut|g|610|200:2.29:200-g-Beutel|el=10|a=nuesse|
+walnuss|Walnusskerne|trocken|nut|g|690|200:2.49:200-g-Beutel|el=8|a=nuesse|
+haselnuss|Haselnusskerne|trocken|nut|g|650|200:2.49:200-g-Beutel|el=10|a=nuesse|
+kuerbiskern|Kürbiskerne|trocken|kerne|g|590|200:2.69:200-g-Beutel|el=10||
+sonnenblumenkern|Sonnenblumenkerne|trocken|kerne|g|600|400:1.19:400-g-Beutel|el=10||
+artischocke|Artischockenherzen|konserven|gurkenglas|g|30|165:1.99:Glas, 340 g|||
+roestpaprika|Geröstete Paprika|konserven|roestpaprika|g|30|350:1.99:Glas, 400 g||d=paprika|
+tahini|Tahini (Sesammus)|gewuerze|tahini|g|640|250:3.49:250-g-Glas|el=18,tl=6|a=sesam|
+harissa|Harissa-Paste|gewuerze|harissa|g|120|100:1.79:100-g-Glas|el=18,tl=6||
+miso|Helle Misopaste|gewuerze|miso|g|190|200:4.49:200-g-Packung|el=18,tl=6|a=soja;voll|
+gochujang|Gochujang (Chilipaste)|gewuerze|gochujang|g|220|200:3.99:200-g-Dose|el=18,tl=6|a=soja,gluten;voll|
+dijon|Dijon-Senf|gewuerze|senf|g|150|200:0.99:200-g-Glas|el=15,tl=5|a=senf|
+erdnussmus|Erdnussmus|gewuerze|erdnussmus|g|620|250:1.89:250-g-Glas|el=18,tl=6|a=erdnuss|
+reisessig|Reisessig|gewuerze|essig|ml|25|250:1.79:250-ml-Flasche|el=15,tl=5||
+ahornsirup|Ahornsirup|gewuerze|ahornsirup|ml|340|250:3.79:250-ml-Flasche|el=15,tl=5||
+raeucherpaprika|Räucherpaprikapulver|gewuerze|paprikapulver|g|300|45:1.79:45-g-Dose|tl=2.5,el=7|d=paprika|
+sumach|Sumach|gewuerze|sumach|g|290|40:2.29:40-g-Dose|tl=2.5,el=7|voll|
+koriandersaat|Koriander, gemahlen|gewuerze|braun|g|330|25:0.99:25-g-Dose|tl=2||
+ras-el-hanout|Ras el Hanout|gewuerze|garam|g|320|35:1.79:35-g-Dose|tl=2.5,el=7||
+edamame|Edamame, geschält, tiefgekühlt|tk|pea|g|125|300:3.69:300-g-Beutel||a=soja;d=huelsenfruechte;voll|

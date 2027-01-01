@@ -10,7 +10,7 @@ const SPIELRAUM = 0.94
 
 // Was angebrochen bis zur nächsten Woche hält und dann nicht neu gekauft werden muss
 const HALTBARE_ABTEILUNG = ['trocken', 'tk', 'backen', 'gewuerze']
-const HALTBAR = ['zwiebel', 'zwiebel-rot', 'knoblauch', 'ingwer', 'kartoffel', 'kartoffel-mehlig', 'moehre', 'ei', 'butter', 'hartkaese', 'tomatenmark', 'preiselbeeren', 'kaper', 'gewuerzgurke', 'jalapeno', 'getr-tomaten', 'salsa', 'pesto']
+const HALTBAR = ['zwiebel', 'schalotte', 'rotkohl', 'weisskohl', 'rote-bete', 'knollensellerie', 'kuerbis', 'suesskartoffel', 'miso', 'gochujang', 'harissa', 'tahini', 'raeuchertofu', 'apfel', 'zwiebel-rot', 'knoblauch', 'ingwer', 'kartoffel', 'kartoffel-mehlig', 'moehre', 'ei', 'butter', 'hartkaese', 'tomatenmark', 'kaper', 'gewuerzgurke', 'jalapeno', 'getr-tomaten', 'salsa', 'pesto']
 export const istHaltbar = (p: Produkt) => HALTBARE_ABTEILUNG.includes(p.abteilung) || HALTBAR.includes(p.id)
 
 type Kauf = { packung: Packung; anzahl: number }[]
@@ -87,6 +87,43 @@ export function warenkorb(rezeptIds: string[], o: KorbOptionen): Warenkorb {
   // Nicht angetastete Reste bleiben liegen
   for (const id in o.reste) if (!bedarf.has(id)) reste[id] = o.reste[id]
   return { posten, vorhanden, summe: Math.round(summe * 100) / 100, reste }
+}
+
+/** Wie warenkorb().summe, aber für die Suche des Planers: rechnet tausende Kombinationen in Millisekunden. */
+export function summenRechner(o: KorbOptionen): (rs: Rezept[]) => number {
+  const nummer = new Map<string, number>(), produkte: Produkt[] = [], rest: number[] = [], preise: Map<number, number>[] = [], menge: number[] = []
+  const bedarf = new Map<string, number[]>()
+  const von = (r: Rezept) => {
+    const alt = bedarf.get(r.id)
+    if (alt) return alt
+    const liste: number[] = []
+    for (const z of r.zutaten) {
+      if (o.vorrat.has(z.id)) continue
+      let n = nummer.get(z.id)
+      if (n === undefined) { n = produkte.length; nummer.set(z.id, n); produkte.push(KATALOG[z.id]); rest.push(o.reste?.[z.id] ?? 0); preise.push(new Map()); menge.push(0) }
+      liste.push(n, (z.basis * o.portionen) / r.portionen)
+    }
+    bedarf.set(r.id, liste)
+    return liste
+  }
+  return (rs) => {
+    const benutzt: number[] = []
+    for (const r of rs) {
+      const l = von(r)
+      for (let i = 0; i < l.length; i += 2) { if (!menge[l[i]]) benutzt.push(l[i]); menge[l[i]] += l[i + 1] }
+    }
+    let summe = 0
+    for (const n of benutzt) {
+      const m = menge[n], offen = m - rest[n]
+      menge[n] = 0
+      if (offen <= m * (1 - SPIELRAUM)) continue
+      const schluessel = Math.round(offen * 100)
+      let preis = preise[n].get(schluessel)
+      if (preis === undefined) { preis = besterKauf(produkte[n], offen, o.kette).preis; preise[n].set(schluessel, preis) }
+      summe += preis
+    }
+    return Math.round(summe * 100) / 100
+  }
 }
 
 /** Anteiliger Warenwert einer Zutat: nur die verbrauchte Menge zum günstigsten Grundpreis. */

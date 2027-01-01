@@ -1,4 +1,4 @@
-# Fremde Daten und Bilder
+# Fremde Daten und Symbole
 
 | Was | Quelle | Lizenz |
 |---|---|---|
@@ -8,8 +8,7 @@
 | Umrisse (`src/daten/umriss.json`) | Natural Earth | gemeinfrei |
 | Eigenmarken (`daten/marken.txt`) | Open Food Facts | ODbL 1.0 |
 | Ein Teil der Symbole (`public/icons.webp`) | Fluent Emoji, Microsoft | MIT |
-| Rezeptfotos (`public/rezepte/`, zugeschnitten) | Flickr, einzeln in `daten/bildnachweise.json` | CC BY 2.0 |
 
-`daten/marken.txt` und die Preise in `daten/katalog.txt` sind von Open Food Facts abgeleitet und stehen deshalb ebenfalls unter der ODbL. Die Fotos sind Beispielbilder, sie zeigen nicht das nachgekochte Rezept. In der App stehen alle Nachweise unter *Profil → Daten & Bildnachweise*.
+`daten/marken.txt` und die Preise in `daten/katalog.txt` sind von Open Food Facts abgeleitet und stehen deshalb ebenfalls unter der ODbL. In der App stehen alle Nachweise unter *Profil → Daten & Quellen*.
 
 Namen und Marken der Handelsketten gehören ihren Inhabern.

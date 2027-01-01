@@ -1,0 +1,939 @@
+# Kabeljau auf Belugalinsen mit Fenchel-Orangen-Salat
+id: kabeljau-belugalinsen
+info: Sanft gegarter Fisch, würzige Linsen und ein knackiger, frischer Salat.
+zeit: 40
+aktiv: 25
+kueche: mediterran
+geraete: herd, ofen
+= Linsen
+- 240 g belugalinse
+- 2 stk schalotte | fein gewürfelt
+- 250 g moehre | in 5-mm-Würfeln
+- 1 el olivenoel
+- 1 el dijon
+- 2 el balsamico
+= Fenchel-Orangen-Salat
+- 500 g fenchel | hauchdünn gehobelt, Grün aufheben
+- 2 stk orange | filetiert, Saft aufgefangen
+- 2 el olivenoel
+- 0.5 stk zitrone | Saft
+= Fisch
+- 600 g kabeljau | aufgetaut, trocken getupft
+- 1 el olivenoel
+1. Ofen auf 120 °C Ober-/Unterhitze vorheizen. Linsen in einem Sieb abspülen und in 1 Liter ungesalzenem Wasser 22 bis 25 Minuten köcheln, bis sie weich sind, aber noch Biss haben.
+2. Fenchel mit einer kräftigen Prise Salz, Zitronensaft und Orangensaft 2 Minuten durchkneten, bis er glasig und biegsam wird. Orangenfilets und Olivenöl unterheben, ziehen lassen.
+3. Kabeljau rundum salzen, in eine mit Olivenöl bestrichene Form legen, mit Öl bepinseln und im Ofen 15 bis 18 Minuten garen. Er ist fertig, wenn sich die Lamellen mit leichtem Druck verschieben (Kerntemperatur 52 °C).
+4. Schalotten und Möhren in Olivenöl bei mittlerer Hitze 6 Minuten glasig braten. Linsen abgießen, dazugeben, mit Balsamico und Senf glänzend rühren. Jetzt erst salzen und pfeffern.
+5. Linsen auf warme Teller geben, Kabeljau in große Lamellen zupfen und darauflegen, Salat daneben.
+anrichten: Linsen flach in die Mitte streichen, Fisch leicht versetzt auflegen, Salat hoch aufhäufen und mit Fenchelgrün und ein paar Tropfen vom Salatsaft abschließen.
+wissen: Bei 120 °C gart Fisch so langsam, dass kaum Eiweiß austritt. Er bleibt glasig und saftig, und du hast Zeit für den Rest.
+tipp: Schneide die Orangenfilets über einer Schüssel aus den Trennhäuten, so fängst du den Saft für den Salat auf.
+reste: Linsen und Salat schmecken am nächsten Tag kalt als Salat. Fisch am selben Tag aufessen.
+~ Räuchertofu auf Belugalinsen mit Fenchel-Orangen-Salat
+id: raeuchertofu-belugalinsen
+info: Knusprig gebratener Räuchertofu statt Fisch, dazu Linsen und frischer Fenchel.
+geraete: herd
+zeit: 35
+tausch: kabeljau > 525 g raeuchertofu | in 1 cm dicken Scheiben
+wort: Fisch > Tofu
+schritt 1: Linsen in einem Sieb abspülen und in 1 Liter ungesalzenem Wasser 22 bis 25 Minuten köcheln, bis sie weich sind, aber noch Biss haben.
+schritt 3: Tofu trocken tupfen und im Olivenöl bei starker Hitze 3 Minuten je Seite braten, bis er eine dunkle, knusprige Kruste hat.
+schritt 5: Linsen auf warme Teller geben, Tofuscheiben darauf fächern, Salat daneben.
+wissen: Räuchertofu bringt Salz und Rauch schon mit. Er braucht nur Hitze und eine trockene Oberfläche, damit er knusprig wird.
+reste: Alles zusammen hält sich 3 Tage und schmeckt kalt als Salat.
+
+# Miso-Lachs mit Sesam-Spitzkohl und Vollkornreis
+id: miso-lachs-spitzkohl
+info: Lachs mit karamellisierter Miso-Glasur auf kurz gebratenem Spitzkohl.
+zeit: 40
+aktiv: 20
+kueche: asiatisch
+geraete: herd, ofen
+kinder: ja
+= Reis
+- 240 g naturreis
+= Lachs
+- 500 g lachs | aufgetaut, in Portionsstücken
+- 2 el miso
+- 1 el honig
+- 1 el sojasauce
+- 1 el reisessig
+= Spitzkohl
+- 900 g spitzkohl | in 1 cm breiten Streifen
+- 200 g moehre | in feinen Streifen
+- 1 el rapsoel
+- 20 g ingwer | gerieben
+- 1 el sesamoel
+- 2 el sesam | geröstet
+1. Reis abspülen und in 600 ml Salzwasser zugedeckt bei kleiner Hitze 30 Minuten garen, dann 5 Minuten ohne Hitze quellen lassen.
+2. Miso, Honig, Sojasauce und Essig glatt rühren. Lachs trocken tupfen, auf ein Blech mit Backpapier setzen, oben dick mit der Glasur bestreichen und 10 Minuten ziehen lassen. Grillfunktion des Ofens auf 220 °C vorheizen.
+3. Lachs im oberen Drittel des Ofens 7 bis 9 Minuten grillen, bis die Glasur blubbert und dunkle Flecken bekommt. Innen soll er noch leicht glasig sein (48 bis 50 °C).
+4. Eine große Pfanne mit Rapsöl sehr heiß werden lassen. Möhre und Spitzkohl darin 4 Minuten unter Schwenken braten, sodass die Ränder bräunen und die Mitte knackig bleibt. Ingwer 30 Sekunden mitbraten, salzen.
+5. Vom Herd nehmen, Sesamöl und die Hälfte vom Sesam untermischen. Mit Reis und Lachs servieren.
+anrichten: Reis als flachen Kreis, Spitzkohl locker darauf, Lachs obenauf und mit dem restlichen Sesam bestreuen.
+wissen: Miso enthält Zucker und Eiweiß und bräunt deshalb rasend schnell. Genau die dunklen Stellen schmecken am besten, also bleib am Ofen stehen.
+tipp: Streich die Glasur nur oben auf. Was auf das Blech läuft, verbrennt.
+reste: Kalter Lachs, Kohl und Reis ergeben am nächsten Tag eine Bowl mit etwas Sojasauce.
+~ Miso-Tofu mit Sesam-Spitzkohl und Vollkornreis
+id: miso-tofu-spitzkohl
+info: Gebackener Tofu mit karamellisierter Miso-Glasur auf kurz gebratenem Spitzkohl.
+tausch: lachs > 600 g tofu | 10 Minuten zwischen Küchenpapier gepresst, in 2 cm dicken Scheiben
+tausch: honig > 1 el ahornsirup
+wort: Lachs > Tofu
+wort: Honig > Ahornsirup
+schritt 3: Tofu im oberen Drittel des Ofens 12 bis 14 Minuten grillen, bis die Glasur blubbert und dunkle Flecken bekommt.
+
+# Lachs auf Rote-Bete-Graupen mit Dill-Skyr
+id: lachs-rote-bete-graupen
+info: Cremige Graupen in kräftigem Rot, gebratener Lachs und kühler Dill-Skyr.
+zeit: 45
+aktiv: 30
+kueche: deutsch
+geraete: herd
+= Graupen
+- 240 g graupen
+- 2 stk schalotte | fein gewürfelt
+- 500 g rote-bete | die Hälfte gerieben, der Rest in Würfeln
+- 200 g knollensellerie | in kleinen Würfeln
+- 1 el olivenoel
+- 1 el bruehe
+- 1 el essig
+= Lachs
+- 500 g lachs | aufgetaut, in Portionsstücken
+- 1 el rapsoel
+= Dill-Skyr
+- 250 g skyr
+- 1 bund dill | fein geschnitten
+- 0.5 stk zitrone | Saft und Abrieb
+- 1 stk apfel | in feinen Stiften
+1. Brühe mit 1 Liter heißem Wasser anrühren. Schalotten und Sellerie in Olivenöl 4 Minuten glasig braten, Graupen zugeben und 1 Minute mitrösten.
+2. Ein Drittel der Brühe angießen und bei mittlerer Hitze unter gelegentlichem Rühren einkochen. Nach und nach den Rest zugeben, insgesamt 28 bis 30 Minuten, bis die Graupen weich sind und sämig fließen.
+3. Skyr mit Dill, Zitronensaft und Abrieb, Salz und Pfeffer verrühren.
+4. Geriebene und gewürfelte Bete in die Graupen rühren und 4 Minuten erhitzen. Mit Essig und Salz abschmecken, die Säure hebt das Erdige der Bete.
+5. Lachs trocken tupfen, salzen und im heißen Rapsöl 4 Minuten auf der ersten Seite braten, ohne ihn zu bewegen. Wenden, Pfanne vom Herd ziehen und 2 Minuten nachziehen lassen.
+anrichten: Graupen in tiefe Teller geben und den Teller einmal aufklopfen, damit sie verlaufen. Lachs daraufsetzen, daneben ein Löffel Dill-Skyr, darüber die Apfelstifte.
+wissen: Beim Rühren löst sich Stärke aus den Graupen und bindet die Brühe. So wird das Gericht cremig, ganz ohne Sahne.
+tipp: Gib die Bete erst am Ende dazu. Lange gekocht verliert sie ihr leuchtendes Rot.
+reste: Graupen dicken nach. Mit einem Schuss Wasser erwärmen, sie halten 3 Tage.
+~ Rote-Bete-Graupen mit Ziegenkäse, Walnüssen und Dill-Skyr
+id: rote-bete-graupen-ziegenkaese
+info: Cremige Graupen in kräftigem Rot mit warmem Ziegenkäse und gerösteten Walnüssen.
+tausch: lachs > 200 g ziegenkaese | in dicken Scheiben
+tausch: skyr > 400 g skyr
+ohne: rapsoel
+dazu: Lachs > 60 g walnuss | grob gehackt
+wort: Lachs > Ziegenkäse
+schritt 5: Walnüsse in einer trockenen Pfanne 3 Minuten rösten, bis sie duften. Ziegenkäse auf die heißen Graupen legen und 2 Minuten mit Deckel anschmelzen lassen.
+
+# Kabeljau in Harissa-Tomaten mit Kichererbsen und Spinat
+id: kabeljau-harissa-kichererbsen
+info: Ein Topf, kräftige Gewürze, zarter Fisch. Schmeckt nach Urlaub in Tunis.
+zeit: 30
+aktiv: 20
+kueche: orientalisch
+schaerfe: 2
+geraete: herd
+= Sud
+- 200 g zwiebel | in feinen Streifen
+- 4 zehe knoblauch | in Scheiben
+- 250 g fenchel | in feinen Streifen
+- 2 el olivenoel
+- 2 tl kreuzkuemmel
+- 1.5 el harissa
+- 800 g tomaten-dose
+- 530 g kichererbse | abgetropft
+- 200 g babyspinat
+= Fisch
+- 600 g kabeljau | aufgetaut, in Portionsstücken
+= Zum Abschluss
+- 200 g joghurt
+- 1 stk zitrone
+- 0.5 bund koriander
+1. Zwiebel und Fenchel mit einer Prise Salz in Olivenöl bei mittlerer Hitze 8 Minuten weich und goldgelb braten. Knoblauch und Kreuzkümmel 1 Minute mitrösten.
+2. Harissa einrühren und 30 Sekunden anrösten. Tomaten und Kichererbsen zugeben, 10 Minuten offen köcheln, bis der Sud dicklich wird.
+3. Spinat unterheben und zusammenfallen lassen. Mit Salz und etwas Zitronenabrieb abschmecken.
+4. Kabeljau salzen, in den Sud drücken, sodass er halb bedeckt ist. Deckel auflegen und bei kleinster Hitze 6 bis 8 Minuten ziehen lassen, nicht kochen.
+5. Joghurt mit Zitronensaft und Salz glatt rühren. Zum Servieren darüberziehen und Koriander darauf zupfen.
+anrichten: In tiefen Tellern, Fisch obenauf, Joghurt in Streifen darüber, dazu ein Zitronenspalt.
+wissen: Gewürze und Harissa geben ihr Aroma an Fett ab, nicht an Wasser. Darum kommen sie vor den Tomaten in den Topf.
+tipp: Schmeck den Sud ab, bevor der Fisch hineinkommt. Danach sollte nicht mehr gerührt werden.
+reste: Sud ohne Fisch hält 3 Tage und lässt sich einfrieren.
+~ Shakshuka mit Harissa, Kichererbsen und Spinat
+id: shakshuka-kichererbsen
+info: Pochierte Eier in würzigem Tomatensud mit Kichererbsen, Spinat und Joghurt.
+tausch: kabeljau > 8 stk ei
+tausch: joghurt > 400 g skyr
+wort: Fisch > Eier
+wort: Joghurt > Skyr
+schritt 4: Kleine Mulden in den Sud drücken, in jede ein Ei schlagen und salzen. Mit Deckel bei kleiner Hitze 6 bis 8 Minuten stocken lassen, das Eigelb soll noch weich sein.
+tipp: Schlag jedes Ei erst in eine Tasse, dann rutscht es sauber in die Mulde.
+anrichten: In tiefen Tellern mit je zwei Eiern, Skyr in Streifen darüber, dazu ein Zitronenspalt.
+
+# Garnelen auf weißer Bohnencreme mit Brokkoli und Chili
+id: garnelen-bohnencreme
+info: Seidige Bohnencreme, scharf gebratene Garnelen, Brokkoli mit Röstaromen.
+zeit: 25
+kueche: italienisch
+schaerfe: 1
+geraete: herd, mixer
+= Bohnencreme
+- 750 g weisse-bohne | abgetropft, Flüssigkeit aufheben
+- 2 zehe knoblauch
+- 2 el olivenoel
+- 0.5 stk zitrone | Saft
+= Brokkoli
+- 1000 g brokkoli | in schmalen Röschen, Stiel in Scheiben
+- 1 el olivenoel
+= Garnelen
+- 500 g garnele | aufgetaut, trocken getupft
+- 1 el olivenoel
+- 2 zehe knoblauch | in Scheiben
+- 0.5 tl chiliflocken
+- 0.5 stk zitrone
+- 0.5 bund petersilie | gehackt
+- 20 g butter
+1. Knoblauch für die Creme halbieren und mit den Bohnen in 150 ml ihrer Flüssigkeit 5 Minuten köcheln. Mit Olivenöl und Zitronensaft sehr fein pürieren, salzen und warm halten.
+2. Brokkoli im Olivenöl in einer breiten Pfanne bei starker Hitze 4 Minuten anbraten, bis er dunkle Flecken hat. Salzen, 50 ml Wasser angießen, Deckel auflegen und 3 Minuten dämpfen.
+3. Garnelen salzen. Olivenöl in einer zweiten Pfanne stark erhitzen, Garnelen nebeneinander hineinlegen und 90 Sekunden braten, ohne sie zu bewegen. Wenden.
+4. Knoblauch, Chiliflocken und Butter zugeben und noch 1 Minute schwenken, bis die Garnelen gerade rosa sind. Zitronensaft und Petersilie dazu, sofort vom Herd nehmen.
+anrichten: Bohnencreme mit dem Löffelrücken zu einer Mulde streichen, Brokkoli hinein, Garnelen darauf, mit der Chili-Knoblauch-Butter beträufeln.
+wissen: Nasse Garnelen kochen statt zu braten. Gut abgetrocknet und mit Platz in der Pfanne bekommen sie Röstaromen und bleiben saftig.
+tipp: Lass die Creme etwas flüssiger, als du denkst. Auf dem Teller zieht sie an.
+reste: Die Creme ist am nächsten Tag ein Brotaufstrich. Garnelen nicht aufwärmen.
+~ Pilze und pochiertes Ei auf weißer Bohnencreme mit Brokkoli
+id: bohnencreme-pilze-ei
+info: Seidige Bohnencreme, kross gebratene Pilze, Brokkoli und ein Ei mit flüssigem Kern.
+schaerfe: 0
+kinder: ja
+tausch: garnele > 500 g champignon | geviertelt
+dazu: Garnelen > 8 stk ei
+ohne: chiliflocken
+wort: Garnelen > Pilze
+schritt 3: Pilze im Olivenöl bei starker Hitze 6 Minuten braten und erst salzen, wenn sie gebräunt sind. Währenddessen Eier in 2 Liter leicht siedendem Wasser mit einem Schuss Zitronensaft 3 bis 4 Minuten pochieren.
+schritt 4: Knoblauch und Butter zu den Pilzen geben und 1 Minute schwenken. Petersilie unterheben. Eier mit einer Schaumkelle herausheben und abtropfen lassen.
+anrichten: Bohnencreme zu einer Mulde streichen, Brokkoli und Pilze hinein, die Eier obenauf und erst am Tisch anstechen.
+wissen: Pilze geben beim Salzen Wasser ab. Wer erst nach dem Bräunen salzt, bekommt Kruste statt Sud.
+reste: Die Creme ist am nächsten Tag ein Brotaufstrich. Pilze und Brokkoli halten 2 Tage.
+
+# Lauwarmer Thunfisch-Bohnen-Salat mit Artischocken und Ei
+id: thunfisch-bohnen-salat
+info: Nizza-Salat neu gedacht: grüne Bohnen, Artischocken, Kapern und wachsweiches Ei.
+zeit: 25
+kueche: franzoesisch
+geraete: herd
+= Salat
+- 600 g bohnen-tk
+- 400 g kirschtomate | halbiert
+- 165 g artischocke | abgetropft, geviertelt
+- 500 g weisse-bohne | abgespült
+- 1 stk zwiebel-rot | in hauchdünnen Ringen
+- 280 g thunfisch | abgetropft
+- 4 stk ei
+- 2 el kaper
+= Vinaigrette
+- 1 el dijon
+- 3 el essig
+- 4 el olivenoel
+- 0.5 bund petersilie | gehackt
+1. Zwiebelringe mit Essig und einer Prise Salz in einer großen Schüssel mischen und ziehen lassen. Das nimmt die Schärfe und färbt sie rosa.
+2. Eier in kochendes Wasser legen und 7 Minuten kochen, dann kalt abschrecken. Im selben Wasser die grünen Bohnen mit reichlich Salz 5 Minuten garen, bis sie gerade noch Biss haben.
+3. Senf und Olivenöl zu den Zwiebeln rühren, bis die Vinaigrette bindet. Mit Pfeffer abschmecken.
+4. Grüne Bohnen gut abtropfen lassen und noch warm mit weißen Bohnen, Tomaten, Artischocken, Kapern und Petersilie in der Vinaigrette wenden. Thunfisch in großen Stücken unterheben.
+5. Eier pellen, halbieren und darauflegen.
+anrichten: Auf einer großen Platte, Thunfisch in Stücken sichtbar obenauf, Eigelb leicht salzen und pfeffern.
+wissen: Warme Bohnen saugen Dressing auf wie ein Schwamm. Kalt angemacht schmeckt derselbe Salat nur halb so kräftig.
+tipp: Nimm Thunfisch im eigenen Saft und gutes Olivenöl für die Vinaigrette.
+reste: Ohne Ei hält der Salat 2 Tage und schmeckt durchgezogen sogar besser.
+
+# Rotes Fischcurry mit Zuckerschoten und Thaibasilikum
+id: rotes-fischcurry
+info: Seelachs gart in Kokos-Curry-Sud, das Gemüse bleibt knackig.
+zeit: 30
+kueche: asiatisch
+schaerfe: 2
+geraete: herd
+= Reis
+- 240 g basmati
+= Curry
+- 1 el rapsoel
+- 2 el currypaste
+- 20 g ingwer | in feinen Streifen
+- 400 ml kokosmilch
+- 2 stk paprika | in Streifen
+- 200 g zuckerschoten
+- 250 g champignon | geviertelt
+- 300 g pak-choi | geviertelt
+- 1 el fischsauce
+- 1 tl zucker
+- 1 stk limette
+- 700 g seelachs | aufgetaut, in 4 cm großen Stücken
+- 0.5 bund basilikum
+1. Reis abspülen, mit 400 ml Salzwasser aufkochen und zugedeckt bei kleinster Hitze 12 Minuten garen. Vom Herd ziehen und 5 Minuten ruhen lassen.
+2. Rapsöl erhitzen, Currypaste und Ingwer darin 2 Minuten rösten, bis es intensiv duftet und sich das Öl rot färbt.
+3. Champignons 2 Minuten mitbraten. Kokosmilch und 150 ml Wasser angießen, 5 Minuten köcheln. Mit Fischsauce und Zucker würzen.
+4. Paprika und Pak Choi 3 Minuten, dann Zuckerschoten 1 Minute mitgaren.
+5. Seelachs leicht salzen, in das siedende Curry legen, Hitze ganz klein stellen und zugedeckt 4 bis 5 Minuten ziehen lassen. Limettensaft und Basilikum erst am Tisch dazu.
+anrichten: Curry in Schalen, Gemüse nach oben holen, Basilikumblätter und Limettenspalt darauf, Reis extra.
+wissen: Limettensaft verliert beim Kochen seine Frische und wird bitter. Er kommt deshalb immer zum Schluss.
+tipp: Schneide den Fisch nicht zu klein, sonst zerfällt er beim Servieren.
+reste: Curry vorsichtig erwärmen und am nächsten Tag essen.
+~ Rotes Tofu-Curry mit Zuckerschoten und Thaibasilikum
+id: rotes-tofu-curry
+info: Knuspriger Tofu im Kokos-Curry-Sud, das Gemüse bleibt knackig.
+tausch: seelachs > 600 g tofu | gepresst, in 2 cm großen Würfeln
+tausch: fischsauce > 2 el sojasauce
+tausch: currypaste > 1.5 el curry
+dazu: Curry > 1 tl chiliflocken
+dazu: Curry > 1 el tomatenmark
+wort: Fischsauce > Sojasauce
+schritt 2: Tofu im Rapsöl rundum 8 Minuten goldbraun braten und herausnehmen. Im restlichen Fett Ingwer, Currypulver, Tomatenmark und Chiliflocken 1 Minute rösten.
+schritt 5: Tofu zurück ins Curry geben und 2 Minuten erwärmen. Limettensaft und Basilikum erst am Tisch dazu.
+tipp: Brate den Tofu zuerst und gib ihn erst am Ende zurück, dann behält er seine Kruste.
+reste: Hält 3 Tage im Kühlschrank und schmeckt aufgewärmt noch kräftiger.
+
+# Räucherforelle mit Linsensalat, Apfel und Roter Bete
+id: raeucherforelle-linsensalat
+info: Rauchig, säuerlich, knackig. Ein kompletter Salat, der richtig satt macht.
+zeit: 30
+aktiv: 20
+kueche: deutsch
+geraete: herd
+= Linsen
+- 260 g tellerlinsen
+- 1 stk lorbeer
+- 2 stk schalotte | sehr fein gewürfelt
+= Dressing
+- 3 el essig
+- 1 el dijon
+- 1 tl honig
+- 3 el olivenoel
+= Salat
+- 500 g rote-bete | in Spalten
+- 2 stk apfel | in dünnen Scheiben
+- 150 g feldsalat
+- 375 g raeucherforelle
+= Schnittlauch-Skyr
+- 250 g skyr
+- 1 tl dijon
+- 0.5 bund schnittlauch | in Röllchen
+1. Linsen mit Lorbeer in 1 Liter ungesalzenem Wasser 22 bis 25 Minuten köcheln, bis sie weich sind, aber ihre Form halten.
+2. Schalotten mit Essig und einer kräftigen Prise Salz 5 Minuten ziehen lassen. Senf, Honig und Olivenöl unterschlagen.
+3. Linsen abgießen, Lorbeer entfernen und die Linsen noch heiß in zwei Drittel des Dressings wenden. Mit Salz und Pfeffer kräftig abschmecken.
+4. Rote Bete mit etwas vom restlichen Dressing mischen. Skyr mit Senf, Schnittlauch und Salz verrühren.
+5. Feldsalat und Apfel im restlichen Dressing wenden. Forelle in große Stücke zupfen.
+anrichten: Skyr auf den Teller streichen, Linsen und Bete darauf, dann Salat, Apfel und zuletzt die Forelle.
+wissen: Linsen werden in ungesalzenem Wasser gleichmäßiger weich. Gesalzen wird heiß nach dem Abgießen, dann zieht es ein.
+tipp: Nimm die Forelle 20 Minuten vorher aus dem Kühlschrank. Zimmerwarm schmeckt sie viel feiner.
+reste: Linsen und Bete halten 3 Tage. Feldsalat immer frisch anmachen.
+
+# Seelachs mit Haselnusskruste, Selleriepüree und Rosenkohl
+id: seelachs-haselnuss-sellerie
+info: Nussige Kruste, samtiges Püree, Rosenkohl mit dunklen Röststellen.
+zeit: 45
+aktiv: 30
+kueche: deutsch
+geraete: herd, ofen, mixer
+= Selleriepüree
+- 900 g knollensellerie | geschält, in Würfeln
+- 250 g kartoffel-mehlig | in Würfeln
+- 200 ml milch
+- 20 g butter
+- 1 prise muskat
+= Rosenkohl
+- 500 g rosenkohl | halbiert
+- 1 el olivenoel
+= Fisch
+- 700 g seelachs | aufgetaut, trocken getupft
+- 70 g haselnuss | fein gehackt
+- 3 el paniermehl
+- 1 el dijon
+- 0.5 bund petersilie | gehackt
+- 0.5 stk zitrone
+1. Ofen auf 200 °C Ober-/Unterhitze vorheizen. Sellerie und Kartoffeln mit Milch, 200 ml Wasser und Salz zugedeckt 20 Minuten weich kochen.
+2. Rosenkohl mit Olivenöl und Salz mischen und mit der Schnittfläche nach unten auf ein Blech legen. 20 Minuten rösten.
+3. Haselnüsse, Paniermehl, Petersilie und Zitronenabrieb mischen. Seelachs salzen, oben dünn mit Senf bestreichen und die Nussmischung fest andrücken.
+4. Fisch nach 8 Minuten zum Rosenkohl auf das Blech setzen und die restlichen 12 Minuten mitgaren, bis die Kruste goldbraun ist.
+5. Gemüse abgießen, dabei die Kochflüssigkeit auffangen. Mit Butter und Muskat pürieren und so viel Flüssigkeit zugeben, bis das Püree glänzt und weich fließt.
+anrichten: Püree mit dem Löffel zu einem Bogen ziehen, Fisch anlehnen, Rosenkohl mit der braunen Seite nach oben, ein paar Tropfen Zitrone.
+wissen: Rosenkohl wird beim Rösten süß und nussig, beim Kochen kohlig. Die Schnittfläche muss Kontakt zum heißen Blech haben.
+tipp: Hack die Nüsse mit dem Messer. Gemahlene Nüsse werden fettig statt knusprig.
+reste: Püree hält 3 Tage und wird mit Brühe verdünnt zur Selleriesuppe.
+
+# Ofenkabeljau mit Salsa verde, Kartoffeln und grünen Bohnen
+id: ofenkabeljau-salsa-verde
+info: Ein Blech, dazu eine leuchtend grüne Kräutersauce mit Kapern und Zitrone.
+zeit: 45
+aktiv: 20
+kueche: italienisch
+kinder: ja
+geraete: herd, ofen
+= Blech
+- 700 g kartoffel | in Spalten
+- 600 g bohnen-tk
+- 400 g kirschtomate
+- 2 el olivenoel
+- 700 g kabeljau | aufgetaut, in Portionsstücken
+= Salsa verde
+- 1 bund petersilie | sehr fein gehackt
+- 0.5 bund basilikum | sehr fein gehackt
+- 2 el kaper | gehackt
+- 1 zehe knoblauch | fein gerieben
+- 1 tl dijon
+- 1 stk zitrone
+- 4 el olivenoel
+1. Ofen auf 210 °C Ober-/Unterhitze vorheizen. Kartoffeln mit der Hälfte vom Öl und Salz auf einem Blech verteilen und 20 Minuten rösten.
+2. Bohnen in kochendem Salzwasser 3 Minuten vorgaren, abgießen und mit dem restlichen Öl mischen.
+3. Kartoffeln wenden, Bohnen und Tomaten dazugeben und weitere 8 Minuten rösten.
+4. Kabeljau salzen, zwischen das Gemüse setzen und 8 bis 10 Minuten garen, bis er sich blättrig teilen lässt (52 bis 54 °C).
+5. Für die Salsa Kräuter, Kapern, Knoblauch, Senf, Zitronenabrieb und Olivenöl verrühren. Zitronensaft erst kurz vor dem Servieren zugeben, dann bleibt sie grün.
+anrichten: Kartoffeln und Bohnen als Bett, Fisch darauf, Salsa verde großzügig quer darüber.
+wissen: Säure lässt Chlorophyll braun werden. Darum kommt der Zitronensaft in letzter Minute an die Kräuter.
+tipp: Mach die doppelte Menge Salsa. Sie passt auch zu Eiern, Hähnchen und Brot.
+reste: Salsa hält mit Öl bedeckt 4 Tage. Kalte Kartoffeln mit Bohnen ergeben einen Salat.
+
+# Linsennudeln mit Garnelen, Zucchini und geschmorten Tomaten
+id: linsennudeln-garnelen
+info: Eiweißreiche Nudeln, geschmorte Kirschtomaten, Zitrone und ein Hauch Chili.
+zeit: 25
+kueche: italienisch
+schaerfe: 1
+geraete: herd
+= Sauce
+- 600 g kirschtomate
+- 4 zehe knoblauch | in Scheiben
+- 3 el olivenoel
+- 0.5 tl chiliflocken
+- 500 g zucchini | in 5-mm-Scheiben
+= Garnelen und Nudeln
+- 300 g linsennudel
+- 500 g garnele | aufgetaut, trocken getupft
+- 1 stk zitrone
+- 0.5 bund basilikum
+- 30 g hartkaese
+1. Zucchini in etwas Olivenöl bei starker Hitze 5 Minuten goldbraun braten, salzen und herausnehmen.
+2. Garnelen salzen und in derselben Pfanne mit etwas Öl je Seite 1 Minute braten. Ebenfalls herausnehmen, sie garen später nach.
+3. Restliches Öl, Knoblauch und Chiliflocken bei kleiner Hitze 1 Minute ziehen lassen. Tomaten zugeben, salzen und zugedeckt 8 Minuten schmoren, bis sie platzen. Mit der Gabel leicht andrücken.
+4. Nudeln in reichlich Salzwasser 1 Minute kürzer als angegeben garen. 200 ml Kochwasser aufheben.
+5. Nudeln und 100 ml Kochwasser in die Sauce geben und 1 Minute schwenken, bis sie glänzt. Garnelen, Zucchini, Zitronenabrieb, etwas Saft und Hartkäse unterheben. Basilikum darüber zupfen.
+anrichten: In vorgewärmten tiefen Tellern, Garnelen nach oben holen, Basilikum und ein letzter Faden Olivenöl.
+wissen: Das stärkehaltige Kochwasser verbindet Öl und Tomatensaft zu einer Sauce. Ohne Wasser bleibt beides getrennt auf dem Teller.
+tipp: Linsennudeln werden schnell weich. Probier zwei Minuten vor Ende der Packungszeit.
+reste: Am nächsten Tag kalt als Nudelsalat mit etwas Zitronensaft.
+~ Linsennudeln mit Zucchini, geschmorten Tomaten und Ricotta
+id: linsennudeln-ricotta
+info: Eiweißreiche Nudeln, geschmorte Kirschtomaten und kühler Zitronen-Ricotta.
+schaerfe: 0
+kinder: ja
+tausch: garnele > 250 g ricotta
+tausch: hartkaese > 60 g hartkaese
+tausch: linsennudel > 380 g linsennudel
+ohne: chiliflocken
+wort: Garnelen und Nudeln > Nudeln und Ricotta
+schritt 2: Ricotta mit Zitronenabrieb, Salz und Pfeffer glatt rühren.
+schritt 3: Restliches Öl und Knoblauch bei kleiner Hitze 1 Minute ziehen lassen. Tomaten zugeben, salzen und zugedeckt 8 Minuten schmoren, bis sie platzen. Mit der Gabel leicht andrücken.
+schritt 5: Nudeln und 100 ml Kochwasser in die Sauce geben und 1 Minute schwenken, bis sie glänzt. Zucchini, etwas Zitronensaft und Hartkäse unterheben. Ricotta in Flocken darauf setzen, Basilikum darüber zupfen.
+anrichten: In vorgewärmten tiefen Tellern, Ricotta in Flocken obenauf, Basilikum und ein letzter Faden Olivenöl.
+
+# Fisch-Tacos mit Rotkohl-Slaw, schwarzen Bohnen und Limetten-Skyr
+id: fisch-tacos
+info: Gewürzter Kabeljau, knackiger Kohl, cremiger Skyr. Alle bauen selbst.
+zeit: 30
+kueche: mexikanisch
+kinder: ja
+schaerfe: 1
+geraete: herd
+= Slaw
+- 700 g rotkohl | hauchdünn gehobelt
+- 2 stk moehre | grob geraspelt
+- 2 stk limette
+- 1 tl honig
+- 0.5 bund koriander | gehackt
+= Limetten-Skyr
+- 250 g skyr
+- 1 el chilisauce
+= Füllung
+- 600 g kabeljau | aufgetaut, in 3 cm breiten Streifen
+- 2 tl kreuzkuemmel
+- 1 tl raeucherpaprika
+- 2 el rapsoel
+- 240 g schwarze-bohne | abgespült
+- 1 stk avocado | in Scheiben
+- 6 stk wrap | halbiert oder klein ausgestochen
+1. Rotkohl mit der Hälfte vom Limettensaft, Honig und reichlich Salz 2 Minuten kräftig kneten, bis er weich wird und glänzt. Möhren und Koriander untermischen.
+2. Skyr mit Chilisauce, Limettenabrieb, etwas Limettensaft und Salz verrühren.
+3. Kreuzkümmel, Räucherpaprika und Salz mischen. Kabeljau trocken tupfen und darin wenden.
+4. Bohnen mit 50 ml Wasser und einer Prise Salz 3 Minuten erwärmen, leicht andrücken. Wraps in einer trockenen Pfanne je Seite 30 Sekunden erhitzen, bis sie braune Flecken haben, und in ein Tuch einschlagen.
+5. Rapsöl in einer Pfanne erhitzen, Fisch 2 Minuten je Seite braten. Wraps mit Bohnen, Slaw, Fisch, Avocado und Skyr füllen.
+anrichten: Alles in Schalen auf den Tisch stellen, Limettenspalten dazu, jeder baut selbst.
+wissen: Durch Kneten mit Salz und Säure brechen die Zellwände im Kohl auf. Er schmeckt dann frisch und nicht mehr roh.
+tipp: Der Slaw darf ruhig eine Stunde vorher fertig sein.
+reste: Slaw hält 3 Tage im Kühlschrank und passt in jedes Sandwich.
+~ Räuchertofu-Tacos mit Rotkohl-Slaw und schwarzen Bohnen
+id: raeuchertofu-tacos
+info: Krosser Räuchertofu, knackiger Kohl und cremige Limettensauce, komplett vegan.
+tausch: kabeljau > 525 g raeuchertofu | grob zerkrümelt
+tausch: skyr > 250 g sojajoghurt
+tausch: honig > 1 tl zucker
+wort: Limetten-Skyr > Limetten-Joghurt
+wort: Skyr > Joghurt
+wort: Honig > Zucker
+wort: Fisch > Tofu
+wort: Kabeljau > Tofu
+schritt 5: Rapsöl in einer Pfanne stark erhitzen und den Tofu 5 Minuten braten, bis er rundum kross ist. Wraps mit Bohnen, Slaw, Tofu, Avocado und Joghurt füllen.
+
+# Provenzalische Fischsuppe mit Fenchel und Paprika-Rouille
+id: fischsuppe-rouille
+info: Klarer Tomaten-Fenchel-Sud mit zweierlei Meer und einer würzigen Rouille.
+zeit: 40
+aktiv: 25
+kueche: franzoesisch
+geraete: herd, mixer
+= Suppe
+- 500 g fenchel | in feinen Streifen
+- 1 stk lauch | in Ringen
+- 300 g moehre | in Scheiben
+- 400 g kartoffel | in 1-cm-Würfeln
+- 2 el olivenoel
+- 3 zehe knoblauch
+- 400 g tomaten-dose
+- 1 tl thymian
+- 0.5 tl kurkuma
+- 1 el bruehe
+- 1 stk orange | 2 Streifen Schale, Saft
+- 400 g seelachs | aufgetaut, in 3 cm großen Stücken
+- 250 g garnele | aufgetaut
+= Rouille
+- 150 g roestpaprika | gut abgetropft
+- 150 g skyr
+- 1 zehe knoblauch
+- 1 tl raeucherpaprika
+- 1 el olivenoel
+= Dazu
+- 4 scheibe mischbrot | geröstet
+1. Fenchel, Lauch und Möhren im Olivenöl mit einer Prise Salz bei mittlerer Hitze 8 Minuten weich dünsten, ohne dass sie Farbe nehmen. Knoblauch, Thymian und Kurkuma 1 Minute mitbraten.
+2. Tomaten, Brühe, 1 Liter Wasser, Orangenschale und Kartoffeln zugeben. 15 Minuten köcheln, bis die Kartoffeln weich sind.
+3. Geröstete Paprika, Skyr, Knoblauch, Räucherpaprika und Öl für die Rouille fein mixen, salzen.
+4. Suppe mit Orangensaft, Salz und Pfeffer kräftig abschmecken, Orangenschale entfernen. Hitze so klein stellen, dass nichts mehr sprudelt.
+5. Seelachs und Garnelen leicht salzen, in die Suppe geben und 4 Minuten ziehen lassen. Brot rösten und dick mit Rouille bestreichen.
+anrichten: Fisch und Gemüse zuerst in die Teller, dann heißen Sud angießen. Brot mit Rouille auf den Rand legen.
+wissen: Die Orangenschale ist der Trick aus Marseille: Sie gibt der Suppe Tiefe, ohne nach Orange zu schmecken.
+tipp: Koch die Suppe bis Schritt 4 vor. Der Fisch kommt erst, wenn alle am Tisch sitzen.
+reste: Ohne Fisch lässt sich die Suppe gut einfrieren.
+
+# Senf-Dill-Lachs mit Kohlrabi-Erbsen-Gemüse
+id: senf-lachs-kohlrabi
+info: Frühlingsküche das ganze Jahr: zarter Lachs auf cremigem Kohlrabi.
+zeit: 35
+kueche: deutsch
+kinder: ja
+geraete: herd, ofen
+= Lachs
+- 500 g lachs | aufgetaut, in Portionsstücken
+- 1.5 el dijon
+- 1 tl honig
+- 0.5 bund dill | fein geschnitten
+- 2 el paniermehl
+- 1 el olivenoel
+= Kohlrabi-Gemüse
+- 3 stk kohlrabi | in 1 cm dicken Stiften
+- 300 g erbsen-tk
+- 1 stk zwiebel | fein gewürfelt
+- 1 el butter
+- 1 tl bruehe
+- 150 g frischkaese
+- 0.5 stk zitrone
+- 0.5 bund dill | fein geschnitten
+= Dazu
+- 500 g kartoffel
+1. Ofen auf 180 °C Ober-/Unterhitze vorheizen. Kartoffeln in Salzwasser 20 Minuten kochen.
+2. Senf, Honig und Dill verrühren. Lachs salzen, auf ein Blech setzen, oben bestreichen, Paniermehl darüberstreuen und mit Olivenöl beträufeln.
+3. Zwiebel in Butter glasig dünsten. Kohlrabi mit Brühe und 150 ml Wasser zugeben und zugedeckt 8 Minuten garen, bis er weich ist, aber noch Biss hat.
+4. Lachs in den Ofen geben und 11 bis 13 Minuten backen, bis die Kruste goldgelb und der Kern noch glasig ist.
+5. Erbsen 3 Minuten beim Kohlrabi mitgaren. Frischkäse einrühren, mit Zitronensaft, Salz und Pfeffer abschmecken, Dill unterheben.
+anrichten: Gemüse in einen tiefen Teller, Lachs darauf, Kartoffeln in Butterresten schwenken und danebenlegen.
+wissen: Senf ist Kleber und Würze zugleich. Er hält die Brösel fest und schützt die Oberfläche vor dem Austrocknen.
+tipp: Junge, zarte Kohlrabiblätter fein schneiden und mitgaren. Sie schmecken wie milder Spinat.
+reste: Gemüse hält 2 Tage. Kalter Lachs passt aufs Brot.
+
+# Vollkornspaghetti Puttanesca mit Thunfisch und Brokkoli
+id: puttanesca-thunfisch
+info: Der schnelle Klassiker aus Neapel, mit viel Gemüse und doppeltem Eiweiß.
+zeit: 25
+kueche: italienisch
+schaerfe: 1
+geraete: herd
+= Sauce
+- 3 el olivenoel
+- 4 zehe knoblauch | in Scheiben
+- 0.5 tl chiliflocken
+- 2 el tomatenmark
+- 800 g tomaten-dose
+- 100 g olive | grob gehackt
+- 3 el kaper
+- 420 g thunfisch | abgetropft
+- 0.5 bund petersilie | gehackt
+= Nudeln
+- 280 g vollkornspaghetti
+- 800 g brokkoli | in kleinen Röschen
+1. Knoblauch und Chiliflocken im Olivenöl bei kleiner Hitze 2 Minuten ziehen lassen, der Knoblauch darf nur blond werden. Tomatenmark 1 Minute mitrösten.
+2. Tomaten, Oliven und Kapern zugeben und bei mittlerer Hitze 12 Minuten offen einkochen, bis die Sauce dick ist.
+3. Spaghetti in Salzwasser garen und für die letzten 4 Minuten den Brokkoli mit in den Topf geben. 150 ml Kochwasser aufheben.
+4. Spaghetti und Brokkoli tropfnass in die Sauce geben, mit etwas Kochwasser 1 Minute kräftig schwenken, bis alles überzogen ist.
+5. Thunfisch in großen Stücken und Petersilie unterheben, nur kurz erwärmen. Erst jetzt salzen, Kapern und Oliven bringen schon viel mit.
+anrichten: Mit einer Gabel in die Schöpfkelle drehen und als Nest setzen. Thunfisch und Petersilie obenauf.
+wissen: Brokkoli und Nudeln im selben Topf sparen Zeit. Ein Teil der Röschen zerfällt und macht die Sauce sämig.
+tipp: Spül gesalzene Kapern ab, sonst wird die Sauce schnell zu salzig.
+reste: Hält 2 Tage. In der Pfanne mit etwas Wasser erwärmen.
+~ Linsennudeln Puttanesca mit Brokkoli und Kichererbsen
+id: puttanesca-kichererbsen
+info: Oliven, Kapern, Chili und Knoblauch. Vegan, ohne Soja und ohne Gluten.
+tausch: thunfisch > 265 g kichererbse | abgespült
+tausch: vollkornspaghetti > 340 g linsennudel
+wort: Spaghetti > Nudeln
+wort: Thunfisch > Kichererbsen
+schritt 5: Kichererbsen und Petersilie unterheben, kurz erwärmen. Erst jetzt salzen, Kapern und Oliven bringen schon viel mit.
+
+# Garnelen Saganaki mit Fenchel, Feta und Bulgur
+id: garnelen-saganaki
+info: Griechische Taverne aus einer Pfanne: Tomate, Fenchel, Feta, Garnelen.
+zeit: 30
+kueche: griechisch
+schaerfe: 1
+geraete: herd
+= Bulgur
+- 220 g bulgur
+- 1 tl bruehe
+= Pfanne
+- 500 g fenchel | in feinen Streifen
+- 1 stk zwiebel-rot | in Streifen
+- 2 el olivenoel
+- 3 zehe knoblauch | in Scheiben
+- 1 tl oregano
+- 0.5 tl chiliflocken
+- 800 g tomaten-dose
+- 1 tl honig
+- 500 g garnele | aufgetaut, trocken getupft
+- 150 g feta
+- 0.5 bund dill | gezupft
+1. Brühe in 450 ml kochendem Wasser auflösen, Bulgur einrühren und zugedeckt ohne Hitze 15 Minuten quellen lassen.
+2. Fenchel und Zwiebel im Olivenöl 8 Minuten braten, bis die Ränder goldbraun sind. Knoblauch, Oregano und Chiliflocken 1 Minute mitbraten.
+3. Tomaten und Honig zugeben und 10 Minuten kräftig einkochen. Die Sauce soll dick sein, denn Garnelen und Feta geben noch Flüssigkeit ab. Salzen und pfeffern.
+4. Garnelen salzen und nebeneinander in die Sauce drücken. Feta in Stücken darüber verteilen, Deckel auflegen und 4 bis 5 Minuten garen, bis die Garnelen rosa und fest sind.
+5. Dill über die Pfanne zupfen und mit dem Bulgur servieren.
+anrichten: Die Pfanne direkt auf den Tisch stellen, Bulgur in einer Schüssel dazu.
+wissen: Feta schmilzt nicht, er wird nur weich und cremig. So bleiben salzige Inseln in der süßen Tomatensauce.
+tipp: Ein Spritzer Ouzo oder etwas gemahlener Fenchel verstärkt das Anisaroma.
+reste: Sauce ohne Garnelen hält 3 Tage und schmeckt zu Ei oder Nudeln.
+~ Bohnen Saganaki mit Fenchel, Feta und Bulgur
+id: bohnen-saganaki
+info: Riesige cremige Bohnen statt Garnelen in süß geschmorter Tomatensauce.
+tausch: garnele > 750 g weisse-bohne | abgespült
+tausch: bulgur > 140 g bulgur
+tausch: feta > 200 g feta
+dazu: Pfanne > 200 g skyr
+wort: Garnelen und Feta geben > Feta gibt
+schritt 1: Brühe in 300 ml kochendem Wasser auflösen, Bulgur einrühren und zugedeckt ohne Hitze 15 Minuten quellen lassen.
+schritt 3: Tomaten und Honig zugeben und 10 Minuten kräftig einkochen, bis die Sauce dick ist. Salzen und pfeffern.
+schritt 4: Bohnen in die Sauce rühren. Feta in Stücken darüber verteilen, Deckel auflegen und 5 Minuten garen.
+schritt 5: Dill über die Pfanne zupfen und mit Bulgur und Skyr servieren.
+reste: Hält 3 Tage und schmeckt kalt auf Brot.
+
+# Kabeljau mit geröstetem Blumenkohl und Mandel-Kapern-Butter
+id: kabeljau-blumenkohl-mandelbutter
+info: Brasserie-Küche: nussiger Blumenkohl, zarter Fisch, braune Butter mit Kapern.
+zeit: 40
+aktiv: 20
+kueche: franzoesisch
+geraete: herd, ofen
+= Blumenkohl und Linsen
+- 1200 g blumenkohl | in 1,5 cm dicken Scheiben
+- 2 el olivenoel
+- 200 g tellerlinsen
+- 1 stk lorbeer
+= Fisch
+- 700 g kabeljau | aufgetaut, in Portionsstücken
+- 1 el rapsoel
+= Mandel-Kapern-Butter
+- 50 g butter
+- 40 g mandel | grob gehackt
+- 2 el kaper
+- 1 stk zitrone
+- 0.5 bund petersilie | gehackt
+1. Ofen auf 220 °C Ober-/Unterhitze vorheizen. Blumenkohl mit Olivenöl und Salz auf einem Blech verteilen und 25 Minuten rösten, nach der Hälfte wenden.
+2. Linsen mit Lorbeer in 800 ml ungesalzenem Wasser 22 bis 25 Minuten garen. Abgießen, salzen und mit einem Spritzer Zitronensaft abschmecken.
+3. Kabeljau sehr gut trocken tupfen und salzen. Im Rapsöl bei mittlerer bis starker Hitze 4 Minuten braten, dann wenden und neben dem Herd 2 Minuten nachziehen lassen. Herausnehmen.
+4. Butter in derselben Pfanne aufschäumen lassen, Mandeln zugeben und 2 bis 3 Minuten rühren, bis die Butter nussig riecht und haselnussbraun ist. Kapern zugeben, vom Herd nehmen, mit Zitronensaft ablöschen.
+5. Petersilie in die Butter rühren und sofort servieren.
+anrichten: Linsen und Blumenkohl verteilen, Fisch darauf, Mandel-Kapern-Butter löffelweise darüber.
+wissen: Braune Butter entsteht, wenn das Milcheiweiß röstet. Zitronensaft stoppt den Vorgang genau im richtigen Moment.
+tipp: Der Strunk vom Blumenkohl ist das Beste. In Scheiben geröstet schmeckt er fast wie Nuss.
+reste: Blumenkohl und Linsen ergeben mit Joghurt am nächsten Tag ein kaltes Mittagessen.
+
+# Lachsfrikadellen mit Gurken-Radieschen-Salat und Kartoffelstampf
+id: lachsfrikadellen
+info: Außen kross, innen saftig. Dazu ein kühler Salat mit Dill.
+zeit: 40
+kueche: deutsch
+kinder: ja
+geraete: herd
+= Frikadellen
+- 500 g lachs | aufgetaut, sehr trocken getupft
+- 1 stk ei
+- 3 el haferflocken
+- 1 el dijon
+- 0.5 bund dill | gehackt
+- 2 el rapsoel
+= Stampf
+- 700 g kartoffel-mehlig | geschält, in Stücken
+- 300 g erbsen-tk
+- 150 ml milch
+- 1 el butter
+= Gurkensalat
+- 2 stk gurke | in dünnen Scheiben
+- 1 bund radieschen | in dünnen Scheiben
+- 200 g skyr
+- 2 el essig
+- 1 tl zucker
+- 0.5 bund dill | gehackt
+1. Kartoffeln in Salzwasser 18 Minuten weich kochen, die Erbsen für die letzten 3 Minuten dazugeben.
+2. Gurken und Radieschen mit einer kräftigen Prise Salz mischen und 10 Minuten ziehen lassen. Wasser abgießen, leicht ausdrücken. Skyr, Essig, Zucker und Dill unterrühren.
+3. Ein Drittel vom Lachs sehr fein hacken, bis es klebt, den Rest in kleine Würfel schneiden. Mit Ei, Haferflocken, Senf, Dill, Salz und Pfeffer mischen und 5 Minuten quellen lassen.
+4. Mit feuchten Händen pro Person zwei flache Frikadellen formen und im Rapsöl bei mittlerer Hitze 3 bis 4 Minuten je Seite goldbraun braten.
+5. Kartoffeln und Erbsen abgießen, mit heißer Milch und Butter grob stampfen, salzen.
+anrichten: Stampf grob auf den Teller, zwei Frikadellen anlehnen, Salat in einer kleinen Schale dazu.
+wissen: Fein gehackter Fisch bindet wie Ei, die Würfel bleiben saftig. Im Mixer püriert würden die Frikadellen gummiartig.
+tipp: Stell die geformten Frikadellen 15 Minuten kalt, dann halten sie in der Pfanne besser zusammen.
+reste: Kalte Frikadellen sind ein großartiger Brotbelag für den nächsten Tag.
+~ Thunfischfrikadellen mit Gurken-Radieschen-Salat und Kartoffelstampf
+id: thunfischfrikadellen
+info: Aus dem Vorrat gezaubert: saftige Frikadellen mit kühlem Salat.
+tausch: lachs > 420 g thunfisch | sehr gut abgetropft
+wort: Lachs > Thunfisch
+
+# Tandoori-Seelachs mit Kichererbsen-Kachumber
+id: tandoori-seelachs
+info: In Joghurt marinierter Fisch aus dem heißen Ofen auf frischem Gurken-Tomaten-Salat.
+zeit: 35
+aktiv: 20
+kueche: indisch
+schaerfe: 2
+geraete: herd, ofen
+= Fisch
+- 700 g seelachs | aufgetaut, trocken getupft
+- 150 g skyr
+- 1 el garam-masala
+- 1 tl kurkuma
+- 2 tl paprikapulver
+- 0.5 tl chiliflocken
+- 15 g ingwer | gerieben
+- 2 zehe knoblauch | gerieben
+- 0.5 stk zitrone
+- 1 el rapsoel
+= Kachumber
+- 1 stk gurke | in kleinen Würfeln
+- 500 g tomate | in kleinen Würfeln
+- 1 stk zwiebel-rot | fein gewürfelt
+- 265 g kichererbse | abgespült
+- 0.5 bund koriander | gehackt
+- 0.5 bund minze | gehackt
+- 1 stk zitrone
+- 1 tl kreuzkuemmel
+= Reis und Raita
+- 220 g basmati
+- 150 g skyr
+1. Skyr mit Garam Masala, Kurkuma, Paprikapulver, Chiliflocken, Ingwer, Knoblauch, Zitronensaft, Öl und Salz verrühren. Fisch darin wenden und ziehen lassen. Ofen mit Blech auf 240 °C Oberhitze vorheizen.
+2. Reis abspülen, mit 350 ml Salzwasser aufkochen, zugedeckt 12 Minuten bei kleinster Hitze garen und 5 Minuten ruhen lassen.
+3. Kreuzkümmel in einer trockenen Pfanne 30 Sekunden rösten. Mit Gurke, Tomaten, Zwiebel, Kichererbsen, Kräutern, Zitronensaft und Salz mischen.
+4. Fisch auf Backpapier auf das heiße Blech legen und im oberen Drittel 10 bis 12 Minuten garen, bis die Marinade dunkle Spitzen hat.
+5. Restlichen Skyr mit etwas Wasser und Salz cremig rühren und dazu reichen.
+anrichten: Reis und Kachumber nebeneinander, Fisch darauf, Skyr in Tupfen, ein paar Minzblätter.
+wissen: Die Milchsäure im Skyr macht den Fisch zart und die Marinade bräunt wie im Tandoor-Ofen.
+tipp: Mehr als 30 Minuten sollte der Fisch nicht marinieren, sonst wird er mürbe.
+reste: Kachumber am selben Tag essen, Reis und Fisch kalt als Lunch-Bowl.
+~ Tandoori-Blumenkohl mit Kichererbsen-Kachumber
+id: tandoori-blumenkohl
+info: Blumenkohl mit dunkler Joghurtkruste auf frischem Gurken-Tomaten-Salat.
+zeit: 45
+tausch: seelachs > 1000 g blumenkohl | in großen Röschen
+tausch: kichererbse > 530 g kichererbse | abgespült
+tausch: basmati > 160 g basmati
+tausch: skyr > 200 g skyr
+tausch: skyr@Reis und Raita > 400 g skyr
+wort: Fisch > Blumenkohl
+schritt 4: Blumenkohl auf Backpapier auf das heiße Blech legen und im oberen Drittel 25 Minuten rösten, bis die Marinade dunkle Spitzen hat und ein Messer leicht hineingleitet.
+wissen: Die Marinade aus Skyr und Gewürzen trocknet im heißen Ofen zu einer Kruste wie im Tandoor.
+tipp: Schneide die Röschen groß, dann bleiben sie innen saftig.
+
+# Räucherlachs-Bowl mit grünem Spargel, Quinoa und Ei
+id: raeucherlachs-spargel-bowl
+info: Frühling in einer Schale, mit Zitronen-Dill-Skyr und wachsweichem Ei.
+zeit: 30
+kueche: deutsch
+geraete: herd
+= Quinoa
+- 200 g quinoa
+= Gemüse
+- 500 g spargel-gruen | unteres Drittel geschält, in Stücken
+- 1 stk gurke | in Halbmonden
+- 1 bund radieschen | in dünnen Scheiben
+- 1 el olivenoel
+= Zitronen-Dill-Skyr
+- 300 g skyr
+- 1 stk zitrone
+- 0.5 bund dill | gehackt
+- 1 tl dijon
+= Topping
+- 200 g raeucherlachs
+- 4 stk ei
+1. Quinoa heiß abspülen, damit die Bitterstoffe weggehen. In 400 ml Salzwasser 15 Minuten köcheln und 5 Minuten zugedeckt ausdampfen lassen.
+2. Eier 7 Minuten kochen und kalt abschrecken.
+3. Spargel im Olivenöl bei starker Hitze 5 Minuten braten, bis er Farbe hat und noch knackt. Salzen und mit Zitronenabrieb würzen.
+4. Skyr mit Zitronensaft, Dill, Senf, Salz und Pfeffer glatt rühren.
+5. Quinoa mit etwas Zitronensaft und Salz auflockern. Mit Spargel, Gurke, Radieschen, Lachs und Ei in Schalen verteilen.
+anrichten: Zutaten in Gruppen nebeneinander legen statt zu mischen. Lachs zu Rosen drehen, Skyr in die Mitte.
+wissen: Gebraten schmeckt Spargel viel kräftiger als gekocht, weil nichts ins Wasser verloren geht.
+tipp: Außerhalb der Saison passt Brokkoli genauso gut.
+reste: Ohne Dressing hält die Bowl einen Tag und ist ein gutes Mittagessen.
+~ Räucherlachs-Bowl mit Brokkoli, Quinoa und Ei
+id: raeucherlachs-brokkoli-bowl
+info: Gebratener Brokkoli, feiner Lachs, zitronige Creme. Das ganze Jahr über.
+tausch: spargel-gruen > 700 g brokkoli | in kleinen Röschen
+wort: Spargel im Olivenöl bei starker Hitze 5 Minuten > Brokkoli im Olivenöl bei starker Hitze 6 Minuten
+wort: Spargel > Brokkoli
+tipp: Ein Schluck Wasser in die heiße Pfanne macht dicke Röschen schneller gar.
+~ Feta-Bowl mit Brokkoli, Quinoa und Ei
+id: feta-brokkoli-quinoa-bowl
+info: Gebratener Brokkoli, salziger Feta, zitronige Creme.
+tausch: spargel-gruen > 800 g brokkoli | in kleinen Röschen
+tausch: raeucherlachs > 150 g feta | zerbröselt
+tausch: skyr > 400 g skyr
+wort: Lachs und Ei > Feta und Ei
+wort: Spargel im Olivenöl bei starker Hitze 5 Minuten > Brokkoli im Olivenöl bei starker Hitze 6 Minuten
+wort: Lachs zu Rosen drehen > Feta darüberbröseln
+wort: Spargel > Brokkoli
+tipp: Ein Schluck Wasser in die heiße Pfanne macht dicke Röschen schneller gar.
+
+# Koreanische Garnelenpfanne mit Spitzkohl und Soba
+id: gochujang-garnelen-soba
+info: Süß, scharf, rauchig. Die Sauce legt sich wie Lack um Garnelen und Nudeln.
+zeit: 25
+kueche: asiatisch
+schaerfe: 2
+geraete: herd
+= Sauce
+- 2 el gochujang
+- 2 el sojasauce
+- 1 el reisessig
+- 1 el honig
+- 1 el sesamoel
+- 2 zehe knoblauch | gerieben
+= Pfanne
+- 250 g soba
+- 600 g spitzkohl | in 2 cm großen Stücken
+- 300 g moehre | in feinen Stiften
+- 1 bund fruehlingszwiebel | in Ringen
+- 2 el rapsoel
+- 500 g garnele | aufgetaut, trocken getupft
+- 2 stk ei
+- 1 el sesam
+1. Gochujang, Sojasauce, Essig, Honig, Sesamöl und Knoblauch mit 3 EL Wasser glatt rühren.
+2. Soba 1 Minute kürzer als angegeben kochen, abgießen und sofort unter kaltem Wasser mit den Händen abspülen, bis sie nicht mehr kleben.
+3. Die Hälfte vom Rapsöl im Wok stark erhitzen. Garnelen 2 Minuten scharf anbraten und herausnehmen. Eier verquirlen, 30 Sekunden stocken lassen, grob zerteilen und dazulegen.
+4. Restliches Öl erhitzen, Möhren und Spitzkohl 4 bis 5 Minuten bei größter Hitze braten, bis der Kohl an den Rändern bräunt.
+5. Soba, Garnelen, Ei und Sauce zugeben und 1 Minute schwenken, bis alles glänzt. Frühlingszwiebeln und Sesam darüber.
+anrichten: Hoch in Schalen türmen, Garnelen obenauf, Frühlingszwiebeln schräg geschnitten.
+wissen: Kaltes Abspülen entfernt die Oberflächenstärke. So bleiben Soba elastisch und verklumpen nicht in der Pfanne.
+tipp: Brat lieber in zwei Runden als in einer vollen Pfanne, sonst dünstet der Kohl.
+reste: Hält 1 Tag, kalt als Nudelsalat mit etwas Limette.
+~ Koreanische Tofupfanne mit Spitzkohl und Soba
+id: gochujang-tofu-soba
+info: Scharf-süße Sauce, krosser Tofu, knackiger Kohl.
+tausch: garnele > 500 g tofu | in Würfeln, trocken getupft
+tausch: soba > 220 g soba
+wort: Garnelen > Tofu
+schritt 3: Die Hälfte vom Rapsöl im Wok stark erhitzen. Tofu 6 Minuten rundum kross braten und herausnehmen. Eier verquirlen, 30 Sekunden stocken lassen, grob zerteilen und dazulegen.
+
+# Kabeljau Livornese mit cremiger Polenta
+id: kabeljau-livornese-polenta
+info: Hafenküche aus der Toskana: Tomaten, Oliven, Kapern und weiche Polenta.
+zeit: 35
+kueche: italienisch
+geraete: herd
+= Polenta
+- 180 g polenta
+- 400 ml milch
+- 1 tl bruehe
+- 40 g hartkaese
+= Sugo
+- 2 el olivenoel
+- 1 stk zwiebel | fein gewürfelt
+- 250 g staudensellerie | in feinen Scheiben
+- 3 zehe knoblauch | in Scheiben
+- 800 g tomaten-dose
+- 80 g olive
+- 2 el kaper
+- 700 g kabeljau | aufgetaut, in Portionsstücken
+- 0.5 bund petersilie | gehackt
+1. Zwiebel und Sellerie mit einer Prise Salz im Olivenöl 8 Minuten sanft braten, bis sie weich und süß sind. Knoblauch 1 Minute mitbraten.
+2. Tomaten zugeben und mit dem Löffel zerdrücken. Oliven und Kapern dazu, 12 Minuten einkochen.
+3. Milch mit 500 ml Wasser und Brühe aufkochen. Polenta unter Rühren mit dem Schneebesen einrieseln lassen und bei kleinster Hitze 10 bis 15 Minuten quellen lassen, öfter rühren.
+4. Kabeljau salzen, in den Sugo legen, mit etwas Sauce bedecken und zugedeckt bei kleiner Hitze 7 bis 8 Minuten ziehen lassen.
+5. Hartkäse in die Polenta rühren, mit Salz und Pfeffer abschmecken. Ist sie zu fest, etwas heißes Wasser unterschlagen. Petersilie über den Fisch streuen.
+anrichten: Polenta als weichen Spiegel auf den Teller, Sugo in die Mitte, Fisch obenauf.
+wissen: Polenta braucht mehr Zeit zum Quellen als auf der Packung steht. Erst dann schmeckt sie nach Mais und nicht nach Grieß.
+tipp: Koch etwas mehr Polenta. In eine Form gestrichen wird sie fest und lässt sich am nächsten Tag braten.
+reste: Sugo hält 3 Tage. Feste Polenta in Scheiben knusprig braten.
+~ Weiße Bohnen Livornese mit cremiger Polenta und Ei
+id: bohnen-livornese-polenta
+info: Sugo mit Oliven und Kapern, weiche Polenta, ein Ei mit flüssigem Kern.
+tausch: kabeljau > 500 g weisse-bohne | abgespült
+tausch: hartkaese > 80 g hartkaese
+dazu: Sugo > 4 stk ei
+wort: Petersilie über den Fisch streuen > Petersilie über die Eier streuen
+wort: Fisch obenauf > Ei obenauf
+schritt 4: Bohnen in den Sugo geben und 5 Minuten mitziehen lassen, salzen. Eier 6½ Minuten kochen, abschrecken und pellen.
+
+# Ofenlachs mit Brokkoli, Edamame und Sesam-Ingwer-Sauce
+id: ofenlachs-brokkoli-edamame
+info: Alles von einem Blech, dazu eine Sauce, die man auf alles geben möchte.
+zeit: 35
+aktiv: 15
+kueche: asiatisch
+kinder: ja
+geraete: herd, ofen
+= Reis
+- 200 g naturreis
+= Blech
+- 800 g brokkoli | in Röschen, Stiel in Scheiben
+- 200 g edamame
+- 1 el rapsoel
+- 500 g lachs | aufgetaut, in Portionsstücken
+= Sesam-Ingwer-Sauce
+- 3 el sojasauce
+- 1 el tahini
+- 1 el honig
+- 1 stk limette
+- 20 g ingwer | fein gerieben
+- 1 el sesamoel
+- 1 el sesam
+1. Reis abspülen und in 500 ml Salzwasser zugedeckt 30 Minuten garen. Ofen auf 200 °C Ober-/Unterhitze vorheizen.
+2. Brokkoli mit Rapsöl und etwas Salz auf einem Blech verteilen und 10 Minuten rösten.
+3. Sojasauce, Tahini, Honig, Limettensaft, Ingwer und Sesamöl zu einer glatten Sauce rühren.
+4. Edamame unter den Brokkoli mischen, Lachs dazwischensetzen und mit etwas Sauce bestreichen. 10 bis 12 Minuten weitergaren, bis er sich leicht eindrücken lässt.
+5. Reis auflockern, alles anrichten, restliche Sauce und Sesam darüber.
+anrichten: Reis in Schalen, Gemüse und Lachs darauf, Sauce in Fäden darüberziehen.
+wissen: Brokkoli bekommt einen Vorsprung, weil er mehr Hitze braucht. So ist alles im selben Moment fertig.
+tipp: Die Sauce hält in einem Glas eine Woche und passt zu jedem Ofengemüse.
+reste: Am nächsten Tag kalt als Bowl, mit etwas frischer Gurke.
+~ Ofentofu mit Brokkoli, Edamame und Sesam-Ingwer-Sauce
+id: ofentofu-brokkoli-edamame
+info: Knuspriger Tofu vom Blech mit Brokkoli und einer Sauce, die süchtig macht.
+zeit: 40
+tausch: lachs > 600 g tofu | gepresst, in 2 cm großen Würfeln
+tausch: honig > 1 el ahornsirup
+dazu: Blech > 1 el staerke
+wort: Lachs > Tofu
+wort: Honig > Ahornsirup
+schritt 2: Tofu mit Stärke, der Hälfte vom Rapsöl und Salz mischen, auf einer Blechhälfte verteilen und 12 Minuten backen.
+schritt 4: Brokkoli und Edamame mit dem restlichen Öl und etwas Salz auf die freie Blechhälfte geben. Alles weitere 15 Minuten rösten, bis der Tofu goldbraun und knusprig ist.
+wissen: Die Stärke zieht Feuchtigkeit an die Oberfläche und backt zu einer dünnen, knusprigen Hülle.

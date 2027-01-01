@@ -1,0 +1,503 @@
+# Gambas al Ajillo mit weißen Bohnen und Spinat
+id: gambas-bohnen-spinat
+info: Spaniens schnellste Pfanne, mit Bohnen und Spinat zum vollen Essen gemacht.
+zeit: 20
+kueche: spanisch
+schaerfe: 1
+geraete: herd
+= Pfanne
+- 700 g garnele | aufgetaut, sehr trocken getupft
+- 4 el olivenoel
+- 6 zehe knoblauch | in dünnen Scheiben
+- 0.5 tl chiliflocken
+- 1 tl raeucherpaprika
+- 750 g weisse-bohne | abgespült
+- 500 g babyspinat
+- 400 g kirschtomate | halbiert
+- 1 stk zitrone
+- 0.5 bund petersilie | gehackt
+1. Garnelen salzen. In der Hälfte vom Öl bei starker Hitze je Seite 1 Minute braten und herausnehmen.
+2. Restliches Öl mit Knoblauch in die Pfanne geben und bei kleiner Hitze 2 Minuten goldgelb ziehen lassen. Chiliflocken und Räucherpaprika 15 Sekunden mitrösten.
+3. Tomaten zugeben und 4 Minuten schmoren. Bohnen mit 80 ml Wasser 3 Minuten erwärmen, einige zerdrücken.
+4. Spinat unterheben, bis er zusammenfällt. Garnelen zurückgeben und 1 Minute ziehen lassen.
+5. Mit Zitronensaft und Salz abschmecken, Petersilie darüber.
+anrichten: In der Pfanne auf den Tisch, mit Zitronenspalten und einem Löffel für den Sud.
+wissen: Das Knoblauchöl ist die Sauce. Wird der Knoblauch braun statt gold, schmeckt alles bitter, dann lieber neu beginnen.
+tipp: Der Saft der zerdrückten Bohnen bindet das Öl zu einer cremigen Sauce.
+reste: Bohnen und Spinat halten 2 Tage.
+~ Champignons al Ajillo mit weißen Bohnen, Spinat und Ei
+id: champignons-ajillo-bohnen
+info: Der Tapas-Klassiker mit Pilzen, Bohnen und wachsweichen Eiern.
+zeit: 25
+tausch: garnele > 600 g champignon | halbiert
+dazu: Pfanne > 8 stk ei
+tausch: olivenoel > 3 el olivenoel
+wort: Garnelen > Champignons
+schritt 1: Eier 7 Minuten kochen und pellen. Champignons in der Hälfte vom Öl bei größter Hitze 7 Minuten dunkel braten, salzen und herausnehmen.
+anrichten: In der Pfanne auf den Tisch, halbierte Eier obenauf, mit Zitronenspalten.
+
+# Griechischer Linsensalat mit Feta, Gurke und Rösttomaten
+id: griechischer-linsensalat
+info: Was im Bauernsalat gut ist, hier mit Linsen und Skyr als ganzes Essen.
+zeit: 30
+kueche: griechisch
+kinder: ja
+geraete: herd
+= Salat
+- 300 g belugalinse
+- 400 g kirschtomate
+- 2 stk gurke | in Stücken
+- 1 stk paprika | gewürfelt
+- 1 stk zwiebel-rot | in feinen Ringen
+- 80 g olive
+- 150 g feta
+- 1 bund petersilie | gehackt
+= Dressing
+- 3 el olivenoel
+- 3 el essig
+- 1 tl oregano
+- 1 tl dijon
+= Dazu
+- 400 g skyr
+- 0.5 bund dill | gehackt
+1. Linsen in 1,2 Liter ungesalzenem Wasser 22 Minuten garen und abgießen.
+2. Tomaten in einer trockenen, sehr heißen Pfanne 4 Minuten rösten, bis sie dunkle Stellen haben und platzen.
+3. Öl, Essig, Oregano, Senf und Salz verrühren und über die heißen Linsen geben.
+4. Gurken, Paprika, Zwiebel, Oliven, Petersilie und Tomaten unterheben.
+5. Skyr mit Dill und Salz verrühren.
+anrichten: Skyr auf die Platte streichen, Salat locker darauf, Feta in großen Stücken obenauf, Oregano.
+wissen: Trocken geröstete Tomaten verlieren Wasser und gewinnen Süße. Vier Minuten ersetzen einen Nachmittag in der Sonne.
+tipp: Feta am Stück auflegen und erst am Tisch brechen, so macht man es in Griechenland.
+reste: Hält 3 Tage, ideal zum Mitnehmen.
+~ Griechischer Linsensalat mit Hähnchen und Gurke
+id: griechischer-linsensalat-haehnchen
+info: Linsen, Gurke, Oliven und saftiges Hähnchen mit Oregano.
+zeit: 35
+tausch: feta > 500 g haehnchenbrust
+tausch: belugalinse > 200 g belugalinse
+tausch: skyr > 250 g skyr
+wort: Feta in großen Stücken > Hähnchen in Scheiben
+dazu: Salat > 1 el rapsoel
+schritt 2: Hähnchen salzen und im Rapsöl je Seite 5 bis 6 Minuten braten, 5 Minuten ruhen lassen. Tomaten in derselben Pfanne 4 Minuten rösten, bis sie platzen.
+tipp: Hähnchen erst beim Anrichten aufschneiden. So bleibt der Saft im Fleisch.
+
+# Zucchini-Tortilla mit Kichererbsen-Salat
+id: zucchini-tortilla-kichererbsen
+info: Spanische Tortilla ohne Kartoffeln, dafür mit süß geschmorten Zucchini.
+zeit: 30
+kueche: spanisch
+kinder: ja
+geraete: herd
+= Tortilla
+- 800 g zucchini | in dünnen Scheiben
+- 1 stk zwiebel | in feinen Streifen
+- 3 el olivenoel
+- 10 stk ei
+- 200 g huettenkaese
+= Salat
+- 530 g kichererbse | abgespült
+- 200 g roestpaprika | in Streifen
+- 300 g tomate | gewürfelt
+- 0.5 bund petersilie | gehackt
+- 1 el essig
+- 1 tl raeucherpaprika
+1. Zucchini und Zwiebel in zwei Dritteln vom Öl mit Salz bei mittlerer Hitze 12 Minuten weich und goldgelb braten, bis keine Flüssigkeit mehr da ist.
+2. Eier und körnigen Frischkäse verquirlen, salzen, das Gemüse unterheben und 3 Minuten ziehen lassen.
+3. Restliches Öl in der Pfanne erhitzen, Masse hineingeben und bei kleiner Hitze 6 Minuten stocken lassen. Mit einem Teller wenden und 3 Minuten fertig garen.
+4. Kichererbsen, geröstete Paprika, Tomaten, Petersilie, Essig, Räucherpaprika und Salz mischen.
+5. Tortilla 3 Minuten ruhen lassen, dann schneiden.
+anrichten: In Tortenstücke schneiden, innen darf sie noch glänzen, Salat daneben.
+wissen: Warmes Gemüse in der Eimasse startet das Stocken sanft. Dadurch wird die Tortilla innen cremig.
+tipp: Wenden mit Mut: Teller drauf, schnell umdrehen, zurückgleiten lassen.
+reste: Kalt im Brot ein Klassiker. Hält 2 Tage.
+
+# Kabeljau mit Bohnenpüree und Spinat-Mandel-Pfanne
+id: kabeljau-bohnenpueree-spinat
+info: Elegant und leicht: zarter Fisch, samtiges Püree, grüner Spinat mit Mandeln.
+zeit: 25
+kueche: spanisch
+kinder: ja
+geraete: herd, mixer
+= Püree
+- 1000 g weisse-bohne | abgespült
+- 2 zehe knoblauch
+- 1 tl rosmarin
+- 1 stk zitrone
+- 1 el olivenoel
+= Spinat
+- 600 g babyspinat
+- 400 g kirschtomate | halbiert
+- 40 g mandel | grob gehackt
+- 1 el olivenoel
+= Fisch
+- 700 g kabeljau | aufgetaut, sehr trocken getupft
+- 1 el rapsoel
+- 1 tl raeucherpaprika
+1. Bohnen mit Knoblauch, Rosmarin und 200 ml Wasser 6 Minuten köcheln. Mit Öl, Zitronensaft und Salz sehr fein pürieren.
+2. Mandeln im Öl 2 Minuten goldbraun rösten. Tomaten 2 Minuten mitbraten, Spinat zugeben, zusammenfallen lassen und salzen.
+3. Kabeljau salzen und mit Räucherpaprika bestäuben. Im heißen Rapsöl 4 Minuten auf einer Seite braten.
+4. Wenden, Herd ausschalten und 2 Minuten in der Resthitze gar ziehen lassen.
+5. Mit etwas Zitronensaft beträufeln.
+anrichten: Püree als Spiegel, Spinat in die Mitte, Fisch mit der Kruste nach oben, Mandeln darüber.
+wissen: Fisch zu zwei Dritteln auf einer Seite braten, dann nur noch ziehen lassen. So bekommt er Kruste und bleibt glasig.
+tipp: Die Pfanne muss heiß und der Fisch trocken sein, dann klebt nichts.
+reste: Püree hält 4 Tage, auch als Brotaufstrich.
+~ Spiegelei mit Bohnenpüree und Spinat-Mandel-Pfanne
+id: spiegelei-bohnenpueree-spinat
+info: Samtiges Püree, grüner Spinat, knusprige Mandeln und Eier mit flüssigem Gelb.
+zeit: 20
+tausch: kabeljau > 8 stk ei
+wort: Fisch mit der Kruste nach oben > Eier obenauf
+schritt 3: Eier im heißen Rapsöl als Spiegeleier braten, die Ränder sollen knusprig sein. Mit Räucherpaprika und Salz bestäuben.
+schritt 4: -
+schritt 5: Spinat mit etwas Zitronensaft beträufeln.
+wissen: Heißes Öl macht knusprige Ränder, ein Deckel gart das Weiß von oben. Zusammen ergibt das perfekte Spiegeleier.
+tipp: Eier einzeln in eine Tasse schlagen und von dort in die Pfanne gleiten lassen.
+
+# Gegrillte Seitlinge mit Halloumi und Petersilien-Linsen
+id: seitlinge-halloumi-linsen
+info: Fleischig gebratene Pilze, salziger Käse, zitronige Linsen.
+zeit: 30
+kueche: mediterran
+geraete: herd
+= Linsen
+- 280 g belugalinse
+- 2 bund petersilie | gehackt
+- 1 stk zitrone
+- 1 stk schalotte | fein gewürfelt
+- 1 el olivenoel
+= Pfanne
+- 750 g kraeuterseitling | längs in dicken Scheiben
+- 225 g halloumi | in Scheiben
+- 2 el rapsoel
+- 1 tl thymian
+- 1 el balsamico
+= Salat
+- 400 g kirschtomate | halbiert
+- 125 g rucola
+1. Linsen in 1,1 Liter ungesalzenem Wasser 22 Minuten garen und abgießen.
+2. Seitlinge rautenförmig einritzen. Im Öl bei starker Hitze 5 Minuten braten und dabei mit einem Topf beschweren. Wenden, Thymian und Balsamico zugeben, 3 Minuten weiterbraten, salzen.
+3. Halloumi in derselben Pfanne je Seite 2 Minuten goldbraun braten.
+4. Linsen mit Petersilie, Schalotte, Zitronensaft, Öl und Salz mischen.
+5. Tomaten und Rucola mit etwas Salz und Zitrone mischen.
+anrichten: Linsen als Bett, Seitlinge und Halloumi im Wechsel fächern, Salat obenauf.
+wissen: Beschwert man Pilze, tritt Wasser schneller aus und die ganze Fläche bräunt. So bekommen sie Biss wie Fleisch.
+tipp: Pilze erst nach dem Bräunen salzen.
+reste: Linsen und Pilze halten 3 Tage.
+~ Gegrillte Seitlinge mit Räuchertofu und Petersilien-Linsen
+id: seitlinge-raeuchertofu-linsen
+info: Fleischig gebratene Pilze, krosser Tofu, zitronige Linsen. Rein pflanzlich.
+tausch: halloumi > 350 g raeuchertofu | in Scheiben
+wort: Halloumi > Räuchertofu
+
+# Doppelt-Tofu-Pfanne mit Brokkoli und Zuckerschoten
+id: doppelt-tofu-brokkoli
+info: Über 40 g Eiweiß, in 25 Minuten, ganz ohne Pulver. Nur gutes Gemüse und Tofu.
+zeit: 25
+kueche: asiatisch
+kinder: ja
+geraete: herd
+= Pfanne
+- 800 g tofu | in Würfeln, trocken getupft
+- 2 el staerke
+- 2 el rapsoel
+- 800 g brokkoli | in kleinen Röschen
+- 200 g zuckerschoten
+- 200 g edamame
+- 20 g ingwer | in feinen Streifen
+- 3 zehe knoblauch | gehackt
+= Sauce
+- 4 el sojasauce
+- 1 el reisessig
+- 1 el ahornsirup
+- 1 tl staerke
+- 1 el sesam
+= Dazu
+- 120 g basmati
+1. Reis mit 200 ml Salzwasser aufkochen und zugedeckt 12 Minuten garen. Sojasauce, Essig, Ahornsirup, Stärke und 100 ml Wasser verrühren.
+2. Tofu in Stärke wenden und im Öl bei starker Hitze 8 Minuten rundum knusprig braten, herausnehmen.
+3. Brokkoli 3 Minuten braten. 60 ml Wasser und Edamame zugeben, zugedeckt 2 Minuten dämpfen.
+4. Zuckerschoten, Ingwer und Knoblauch 1 Minute mitbraten, sie sollen knacken.
+5. Sauce angießen, aufkochen, Tofu unterschwenken und mit Sesam bestreuen.
+anrichten: Gemüse in die Schale, Tofu obenauf, wenig Reis daneben, Sesam.
+wissen: Tofu und Edamame sind beide Soja und liefern alle essenziellen Aminosäuren.
+tipp: Tofu mit der flachen Hand in ein Küchentuch drücken. Das spart die halbe Bratzeit.
+reste: Hält 2 Tage.
+~ Hähnchen-Pfanne mit Brokkoli, Zuckerschoten und Edamame
+id: haehnchen-brokkoli-edamame
+info: Über 50 g Eiweiß, in 25 Minuten. Viel Grün, wenig Reis.
+tausch: tofu > 600 g haehnchenbrust | in Streifen
+tausch: staerke@Pfanne > 1 el staerke
+wort: Tofu > Hähnchen
+schritt 2: Hähnchen in Stärke wenden und im Öl bei starker Hitze 4 Minuten rundum goldbraun braten, herausnehmen.
+wissen: Die dünne Stärkeschicht hält den Saft im Fleisch und bindet später die Sauce.
+tipp: Fleisch in zwei Portionen braten, damit die Pfanne heiß bleibt.
+
+# Räuchertofu-Salat mit Kartoffeln, Rucola und Senf-Kräuter-Dressing
+id: raeuchertofu-kartoffel-salat
+info: Lauwarmer Kartoffelsalat, der satt macht, mit krossem Tofu und viel Grün.
+zeit: 30
+kueche: deutsch
+kinder: ja
+geraete: herd
+= Salat
+- 500 g kartoffel | in Scheiben
+- 600 g raeuchertofu | in Würfeln
+- 1 el rapsoel
+- 400 g erbsen-tk
+- 2 stk gurke | in Scheiben
+- 1 bund radieschen | in Scheiben
+- 125 g rucola
+= Dressing
+- 1 tl bruehe
+- 2 el senf
+- 3 el essig
+- 1 el olivenoel
+- 1 bund schnittlauch | in Röllchen
+1. Kartoffeln in Salzwasser 10 Minuten garen, Erbsen die letzten 2 Minuten mitkochen, abgießen.
+2. Brühe in 100 ml heißem Wasser auflösen, mit Senf, Essig, Öl, Salz und Pfeffer verrühren.
+3. Dressing über die heißen Kartoffeln gießen und 10 Minuten ziehen lassen, öfter wenden.
+4. Räuchertofu im Rapsöl 7 Minuten rundum kross braten.
+5. Gurken, Radieschen, Schnittlauch und Rucola unter den Salat heben.
+anrichten: Salat locker auf die Platte, Tofu obenauf, damit er kross bleibt, Schnittlauch.
+wissen: Heiße Brühe statt Mayonnaise ist das Geheimnis vom süddeutschen Kartoffelsalat. Die Stärke macht ihn von selbst sämig.
+tipp: Festkochende Kartoffeln nehmen, sonst wird es Brei.
+reste: Ohne Rucola 2 Tage haltbar.
+
+# Gebratener Tempeh mit Erdnuss-Rotkohl-Salat
+id: tempeh-rotkohl-erdnuss
+info: Knackig, nussig, limettig. Ein Salat mit über 35 g Eiweiß.
+zeit: 25
+kueche: asiatisch
+schaerfe: 1
+geraete: herd
+= Tempeh
+- 400 g tempeh | in dünnen Streifen
+- 2 el rapsoel
+- 2 el sojasauce
+- 1 tl zucker
+= Salat
+- 600 g rotkohl | fein gehobelt
+- 300 g moehre | in feinen Streifen
+- 300 g edamame
+- 1 bund fruehlingszwiebel | in Ringen
+- 0.5 bund koriander
+= Dressing
+- 50 g erdnussmus
+- 3 stk limette
+- 1 el sojasauce
+- 1 tl zucker
+- 0.5 tl chiliflocken
+1. Edamame 4 Minuten in Salzwasser kochen und abgießen. Rotkohl mit etwas Limettensaft und Salz 2 Minuten kneten.
+2. Erdnussmus, restlichen Limettensaft, Sojasauce, Zucker, Chiliflocken und 4 EL Wasser cremig rühren.
+3. Tempeh im Öl bei mittlerer Hitze je Seite 3 Minuten knusprig braten. Sojasauce und Zucker zugeben und schwenken, bis alles glänzt.
+4. Rotkohl, Möhren, Edamame, Frühlingszwiebeln und Koriander mit dem Dressing mischen.
+5. Tempeh auf den Salat legen.
+anrichten: Salat hoch auftürmen, Tempeh anlehnen, Koriander und ein Limettenspalt.
+wissen: Kneten bricht die Zellen vom Kohl auf. Er wird zart, glänzt und nimmt das Dressing besser an.
+tipp: Erst Limette, dann Farbe: Mit Säure wird Rotkohl leuchtend pink.
+reste: Hält 2 Tage und zieht gut durch.
+
+# Wintereintopf mit Wirsing, Linsen und Bete
+id: wintereintopf-wirsing-linsen
+info: Erdig, süß, kräftig. Vegan, ohne Soja, ohne Gluten.
+zeit: 45
+aktiv: 15
+kueche: deutsch
+kinder: ja
+geraete: herd
+= Eintopf
+- 2 el rapsoel
+- 2 stk zwiebel | gewürfelt
+- 400 g moehre | in Scheiben
+- 300 g knollensellerie | gewürfelt
+- 2 el tomatenmark
+- 340 g tellerlinsen
+- 1 stk lorbeer
+- 1 tl thymian
+- 500 g wirsing | in Streifen
+- 250 g weisse-bohne | abgespült
+- 1 el bruehe
+- 250 g rote-bete | gewürfelt
+- 3 el essig
+= Obenauf
+- 40 g kuerbiskern
+- 0.5 bund petersilie | gehackt
+1. Zwiebeln, Möhren und Sellerie im Öl 8 Minuten braten. Tomatenmark 2 Minuten mitrösten.
+2. Linsen, Lorbeer, Thymian und 1,6 Liter Wasser zugeben und 15 Minuten köcheln.
+3. Wirsing zugeben und 12 Minuten weitergaren. Bohnen, Brühe und Rote Bete die letzten 5 Minuten mitkochen.
+4. Kürbiskerne ohne Fett rösten, bis sie springen.
+5. Mit Essig, Salz und Pfeffer kräftig abschmecken, Lorbeer entfernen.
+anrichten: In tiefe Teller, Kerne und Petersilie darüber, ein paar Betewürfel nach oben holen.
+wissen: Ein kräftiger Schuss Essig am Ende weckt jeden Eintopf auf. Er ersetzt die Hälfte vom Salz.
+tipp: Rote Bete erst spät zugeben, sonst wird alles pink.
+reste: Hält 4 Tage und lässt sich einfrieren.
+
+# Ofenpaprika mit Hüttenkäse-Kräuter-Füllung und Linsen
+id: ofenpaprika-huettenkaese
+info: Süße Ofenpaprika, kühl-cremige Füllung. Wenig Kalorien, viel Eiweiß.
+zeit: 40
+aktiv: 15
+kueche: griechisch
+kinder: ja
+geraete: herd, ofen
+= Paprika
+- 4 stk paprika | halbiert, entkernt
+- 1 el olivenoel
+- 600 g huettenkaese
+- 100 g feta
+- 2 stk ei
+- 0.5 bund dill | gehackt
+- 1 tl oregano
+= Linsen
+- 200 g tellerlinsen
+- 400 g kirschtomate | halbiert
+- 1 stk zwiebel-rot | fein gewürfelt
+- 2 el essig
+- 1 el olivenoel
+- 125 g rucola
+1. Ofen auf 210 °C Ober-/Unterhitze vorheizen. Paprika mit Öl einreiben, salzen und mit der Öffnung nach unten auf einem Blech 12 Minuten vorbacken.
+2. Linsen in 800 ml ungesalzenem Wasser 22 bis 25 Minuten garen und abgießen.
+3. Körnigen Frischkäse, Feta, Eier, Dill, Oregano und Pfeffer verrühren. Paprika wenden, füllen und 18 Minuten backen, bis die Füllung goldene Flecken hat.
+4. Linsen heiß mit Essig, Öl, Zwiebel und Salz mischen, Tomaten und Rucola unterheben.
+5. Paprika 3 Minuten ruhen lassen.
+anrichten: Linsensalat flach, Paprikahälften darauf, Dill und ein Faden Olivenöl.
+wissen: Mit der Öffnung nach unten läuft das Wasser aus der Paprika. Die Füllung bleibt dadurch fest.
+tipp: Rote und gelbe Paprika sind reif und süß, grüne unreif und herb.
+reste: Kalt sehr gut. Hält 2 Tage.
+
+# Spitzkohl-Lasagne-Pfanne mit Ricotta und Linsen
+id: spitzkohl-lasagne-pfanne
+info: Alles, was Lasagne kann, in einer Pfanne und mit Kohlblättern statt Teig.
+zeit: 40
+aktiv: 20
+kueche: italienisch
+kinder: ja
+geraete: herd
+= Pfanne
+- 800 g spitzkohl | Blätter in großen Stücken
+- 2 el olivenoel
+- 1 stk zwiebel | gewürfelt
+- 300 g moehre | fein gewürfelt
+- 3 zehe knoblauch | gehackt
+- 2 el tomatenmark
+- 200 g rote-linsen | abgespült
+- 800 g tomaten-dose
+- 1 tl oregano
+= Haube
+- 250 g ricotta
+- 250 g huettenkaese
+- 125 g mozzarella
+- 0.5 bund basilikum
+1. Zwiebel und Möhren im Öl 6 Minuten braten. Knoblauch und Tomatenmark 1 Minute mitrösten.
+2. Linsen, Tomaten, Oregano und 400 ml Wasser zugeben, salzen und 10 Minuten köcheln.
+3. Spitzkohl unterheben und zugedeckt 8 Minuten garen, bis er weich ist.
+4. Ricotta und körnigen Frischkäse mit Salz und Pfeffer verrühren und in Klecksen daraufsetzen, Mozzarella darüberzupfen.
+5. Deckel auflegen und bei kleiner Hitze 5 Minuten ziehen lassen, bis der Käse schmilzt.
+anrichten: Mit einem großen Löffel bis zum Boden ausheben, Basilikum darüber.
+wissen: Spitzkohl wird in zehn Minuten so weich und süß wie Nudelteig und bringt Ballaststoffe statt Stärke mit.
+tipp: Den Strunk fein schneiden und schon mit den Möhren braten.
+reste: Hält 3 Tage.
+~ Spitzkohl-Lasagne-Pfanne mit Hack und Ricotta
+id: spitzkohl-lasagne-hack
+info: Lasagne ohne Nudeln: mageres Hack, süßer Kohl, cremige Haube.
+tausch: rote-linsen > 400 g gefluegelhack
+tausch: ricotta > 125 g ricotta
+schritt 1: Hack im Öl bei starker Hitze 5 Minuten krümelig braun braten. Zwiebel und Möhren 6 Minuten mitbraten. Knoblauch und Tomatenmark 1 Minute mitrösten.
+schritt 2: Tomaten und Oregano zugeben, salzen und 10 Minuten einkochen.
+
+# Pochierter Lachs in Zitronen-Erbsen-Sud mit Graupen
+id: lachs-erbsen-sud
+info: Frühling im tiefen Teller. Der Lachs gart neben dem Herd.
+zeit: 40
+aktiv: 20
+kueche: franzoesisch
+kinder: ja
+geraete: herd
+= Graupen
+- 180 g graupen
+= Sud
+- 1 el butter
+- 1 stk lauch | in feinen Ringen
+- 300 g moehre | fein gewürfelt
+- 1 el bruehe
+- 500 g erbsen-tk
+- 1 stk zitrone
+- 500 g lachs | aufgetaut, in großen Würfeln
+- 250 g babyspinat
+- 0.5 bund dill | gehackt
+= Obenauf
+- 200 g skyr
+1. Graupen in Salzwasser 28 Minuten bissfest kochen und abgießen.
+2. Lauch und Möhren in der Butter 6 Minuten dünsten. Brühe und 900 ml Wasser zugeben und 6 Minuten köcheln.
+3. Erbsen und Spinat zugeben und einmal aufkochen. Topf vom Herd nehmen.
+4. Lachs salzen, in den heißen Sud legen, Deckel auflegen und 6 Minuten ziehen lassen.
+5. Zitronenabrieb und Zitronensaft unterrühren, Graupen in Teller verteilen und den Sud darübergeben.
+anrichten: Graupen in die Mitte, Lachs und Gemüse darauf, Sud angießen, Skyr und Dill.
+wissen: Sud, der nicht mehr kocht, hat etwa 80 °C. Das reicht, um Fisch schonend zu garen, und verzeiht zwei Minuten mehr.
+tipp: Graupen getrennt kochen, sonst trüben sie den Sud.
+reste: Ohne Lachs 2 Tage haltbar.
+
+# Vitello-Tonnato-Teller mit Pute, Bohnen und Kapern
+id: pute-tonnato
+info: Dünne Putenscheiben unter leichter Thunfischcreme. Sommerküche aus dem Piemont.
+zeit: 35
+aktiv: 20
+kueche: italienisch
+geraete: herd, mixer
+= Pute
+- 500 g pute | am Stück
+- 1 el bruehe
+- 1 stk lorbeer
+= Creme
+- 140 g thunfisch | abgetropft
+- 200 g skyr
+- 2 el kaper
+- 1 tl dijon
+- 1 stk zitrone
+- 2 el olivenoel
+= Salat
+- 500 g bohnen-tk
+- 400 g kirschtomate | halbiert
+- 400 g kartoffel | in Scheiben
+- 125 g rucola
+- 1 el essig
+1. 1,2 Liter Wasser mit Brühe und Lorbeer aufkochen. Pute hineinlegen, Herd auf kleinste Stufe stellen und 22 bis 25 Minuten ziehen lassen (72 °C). Im Sud lassen, bis alles andere fertig ist.
+2. Kartoffeln in Salzwasser 10 Minuten garen, Bohnen die letzten 5 Minuten mitkochen, abgießen und mit Essig und Salz würzen.
+3. Thunfisch, Skyr, die Hälfte der Kapern, Senf, Zitronensaft, Öl und 2 EL Sud sehr fein mixen, abschmecken.
+4. Pute hauchdünn aufschneiden.
+5. Tomaten und Rucola unter Bohnen und Kartoffeln heben.
+anrichten: Putenscheiben überlappend auslegen, Creme darüberstreichen, Salat in die Mitte, restliche Kapern darüber.
+wissen: Unter dem Siedepunkt gezogenes Fleisch bleibt zart. Sprudelndes Wasser würde es auswringen wie einen Schwamm.
+tipp: Der Sud ist eine fertige Suppe für morgen.
+reste: Pute und Creme halten 2 Tage, perfekt aufs Brot.
+
+# Rindfleisch-Spinat-Pfanne mit Kichererbsen und Zitronen-Skyr
+id: rind-spinat-kichererbsen
+info: Kurz gebratenes Rind, viel Spinat, in 20 Minuten auf dem Tisch.
+zeit: 20
+kueche: mediterran
+kinder: ja
+geraete: herd
+= Pfanne
+- 500 g rinderhueft | in dünnen Streifen
+- 2 el rapsoel
+- 2 tl kreuzkuemmel
+- 2 stk paprika | in Streifen
+- 3 zehe knoblauch | in Scheiben
+- 530 g kichererbse | abgespült
+- 500 g babyspinat
+- 1 el balsamico
+= Skyr
+- 300 g skyr
+- 1 stk zitrone
+- 0.5 bund minze | gehackt
+1. Skyr mit Zitronenabrieb, etwas Zitronensaft, Minze und Salz verrühren.
+2. Fleisch mit der Hälfte vom Kreuzkümmel würzen. In der Hälfte vom Öl bei größter Hitze in zwei Portionen je 1 Minute braten, salzen und herausnehmen.
+3. Paprika und Kichererbsen im restlichen Öl 5 Minuten braten, bis sie Farbe haben. Knoblauch und restlichen Kreuzkümmel 1 Minute mitbraten.
+4. Spinat in Portionen zugeben und zusammenfallen lassen.
+5. Fleisch unterheben, mit Balsamico, Zitronensaft und Salz abschmecken, sofort vom Herd nehmen.
+anrichten: Skyr ausstreichen, Pfanne darauf, Minze und ein paar Tropfen Zitronensaft.
+wissen: Dünne Streifen sind in einer Minute gar. Alles darüber macht mageres Rind zäh.
+tipp: Fleisch 20 Minuten vorher aus dem Kühlschrank nehmen.
+reste: Hält 2 Tage, auch kalt gut.

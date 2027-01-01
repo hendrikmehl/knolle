@@ -6,6 +6,7 @@ import { ArtikelBlatt, EinplanenBlatt, MenueBlatt, PostenBlatt, TauschBlatt, Tex
 import { Bauen } from './seiten/Bauen'
 import { Einrichtung } from './seiten/Einrichtung'
 import { EinkaufSeite } from './seiten/Einkauf'
+import { ErfindenSeite } from './seiten/Erfinden'
 import { Kochen } from './seiten/Kochen'
 import { PlanSeite } from './seiten/Plan'
 import { FrageSeite, ProfilSeite, QuellenSeite } from './seiten/Profil'
@@ -29,6 +30,7 @@ const zeige = (s: Seite) => {
     case 'kochen': return <Kochen {...s} />
     case 'frage': return <FrageSeite id={s.id} />
     case 'quellen': return <QuellenSeite />
+    case 'erfinden': return <ErfindenSeite {...s} />
     case 'tauschen': return <TauschBlatt {...s} />
     case 'verschieben': return <VerschiebeBlatt {...s} />
     case 'einplanen': return <EinplanenBlatt {...s} />
@@ -53,7 +55,7 @@ function Leiste() {
 export function App() {
   const fertig = useSpeicher((s) => s.fertig), plan = useSpeicher((s) => s.plan), setze = useSpeicher((s) => s.setze)
   const { reiter, stapel, meldung } = useWeg()
-  const [modus, setModus] = useState<'normal' | 'bauen' | 'vorschau'>('normal')
+  const [modus, setModus] = useState<'normal' | 'bauen'>(() => (fertig && !plan ? 'bauen' : 'normal')) // ohne Plan (z. B. nach einem Update der Rezepte) gleich einen neuen bauen
   const [, setTag] = useState(heute())
   useEffect(() => {
     const bauen = () => { useWeg.setState({ stapel: [] }); setModus('bauen') }
@@ -63,15 +65,14 @@ export function App() {
     return () => { window.removeEventListener('knolle-bauen', bauen); document.removeEventListener('visibilitychange', sicht) }
   }, [])
 
-  if (modus === 'bauen') return <Bauen fertig={() => setModus('vorschau')} abbrechen={() => { setModus('normal'); if (fertig) useWeg.setState({ reiter: 'profil' }); else setze({ schritt: 9 }) }} budgetAendern={() => { setModus('normal'); setze({ fertig: false, schritt: FRAGEN.length - 1 }) }} />
+  if (modus === 'bauen') return <Bauen fertig={() => { useWeg.setState({ reiter: 'plan' }); setModus('normal') }} abbrechen={() => { setModus('normal'); if (fertig) useWeg.setState({ reiter: 'profil' }); else setze({ schritt: 9 }) }} budgetAendern={() => { setModus('normal'); setze({ fertig: false, schritt: FRAGEN.length - 1 }) }} />
   if (!fertig || !plan) return <Einrichtung bauen={() => setModus('bauen')} />
-  if (modus === 'vorschau') return <PlanSeite vorschau los={() => { useWeg.setState({ reiter: 'plan' }); setModus('normal') }} />
   const Seite = { plan: PlanSeite, einkauf: EinkaufSeite, rezepte: RezepteSeite, profil: ProfilSeite }[reiter]
   return (
     <>
       <div inert={stapel.length > 0} style={{ display: 'contents' }}><Seite key={reiter} /><Leiste /></div>
       {stapel.map((s, i) => <div key={i} inert={i < stapel.length - 1} style={{ display: 'contents' }}>{zeige(s)}</div>)}
-      {meldung && <div className="meldung" role="status" key={meldung.nr}>{meldung.text}{meldung.zurueck && <button type="button" onClick={() => { meldung.zurueck!(); useWeg.setState({ meldung: null }) }}>Rückgängig</button>}</div>}
+      {meldung && <div className="meldung" role="status" key={meldung.nr}>{meldung.text}{meldung.zurueck && <button type="button" onClick={() => { meldung.zurueck!(); useWeg.setState({ meldung: null }) }}>{meldung.knopf}</button>}</div>}
     </>
   )
 }

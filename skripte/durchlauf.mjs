@@ -9,6 +9,7 @@ import { WURZEL } from './lesen.mjs'
 
 const lade = () => { for (const ort of [WURZEL, execSync('npm root -g').toString().trim()]) try { return createRequire(join(ort, 'x.js'))('playwright') } catch { /* nächster Ort */ } throw new Error('Playwright fehlt: npm i -g playwright && npx playwright install chromium') }
 const { chromium } = lade()
+const REZEPT = Object.fromEntries(JSON.parse(readFileSync(join(WURZEL, 'src/daten/rezepte.json'), 'utf8')).map((r) => [r.id, r]))
 const AUS = join(WURZEL, 'test-ausgabe'); mkdirSync(AUS, { recursive: true })
 const ART = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.webp': 'image/webp', '.png': 'image/png', '.svg': 'image/svg+xml', '.webmanifest': 'application/manifest+json' }
 const server = createServer((q, a) => {
@@ -34,7 +35,7 @@ async function neu(name, groesse = { width: 390, height: 844 }, extra = {}) {
 const breit = async (x) => pruefe(await x.s.evaluate(() => [...document.querySelectorAll('.seite,.frage,.blatt-inhalt,.kochen-mitte')].every((e) => e.scrollWidth <= e.clientWidth + 1)), `${x.name}: nichts ragt seitlich heraus`)
 const weiter = async (x, text = 'Weiter') => { await x.taste(text).click(); await x.s.waitForTimeout(450) }
 
-async function einrichten(x, { plz = '10115', kinder = 0, maerkte = ['Lidl', 'REWE'], diaet, allergien = [], nicht = [], budget, monat, bilder } = {}) {
+async function einrichten(x, { plz = '10115', kinder = 0, maerkte = ['Lidl', 'REWE'], diaet, ziele = [], allergien = [], nicht = [], budget, monat, bilder } = {}) {
   const { s, bild } = x
   await s.goto(URL_)
   await s.getByText('Wie lautet deine Postleitzahl?').waitFor()
@@ -55,7 +56,8 @@ async function einrichten(x, { plz = '10115', kinder = 0, maerkte = ['Lidl', 'RE
   if (bilder) await bild('tage'); await breit(x); await weiter(x)
   if (diaet) await s.getByRole('radio', { name: diaet, exact: true }).click()
   if (bilder) await bild('diaet'); await weiter(x)
-  if (bilder) await bild('ziele'); await weiter(x, 'Überspringen')
+  for (const z of ziele) await s.getByRole('checkbox', { name: new RegExp(z) }).click()
+  if (bilder) await bild('ziele'); await weiter(x, ziele.length ? 'Weiter' : 'Überspringen')
   for (const a of allergien) await s.getByRole('checkbox', { name: a, exact: true }).click()
   if (bilder) await bild('allergien'); await weiter(x, allergien.length ? 'Weiter' : 'Überspringen')
   for (const a of nicht) await s.getByRole('button', { name: a, exact: true }).click()
@@ -71,13 +73,11 @@ async function einrichten(x, { plz = '10115', kinder = 0, maerkte = ['Lidl', 'RE
   if (budget) await s.getByLabel('Budget', { exact: true }).fill(String(budget))
   await s.waitForTimeout(500); if (bilder) await bild('budget'); await breit(x)
   await x.taste(monat ? 'Meinen Monat planen' : 'Meine Woche planen').click()
-  if (bilder) for (const [ms, n] of [[1200, 'planen'], [1900, 'geschmack'], [2300, 'preise'], [2000, 'vorrat'], [2100, 'liste'], [2000, 'summe']]) { await s.waitForTimeout(ms); await bild(`bauen-${n}`) }
-  await x.taste('Meinen Plan ansehen').waitFor({ timeout: 20000 })
+  if (bilder) for (const [ms, n] of [[900, 'planen'], [1500, 'geschmack'], [1400, 'preise'], [1100, 'vorrat'], [1100, 'liste']]) { await s.waitForTimeout(ms); await bild(`bauen-${n}`) }
+  await x.taste('Zum Wochenplan').waitFor({ timeout: 20000 })
   await s.waitForTimeout(400); await bild('bauen-ergebnis')
-  await x.taste('Meinen Plan ansehen').click()
-  await s.getByText('Los geht’s').waitFor(); await s.waitForTimeout(500); if (bilder) await bild('vorschau')
-  await x.taste('Los geht’s').click()
-  await s.locator('.leiste').waitFor(); await s.waitForTimeout(400)
+  await x.taste('Zum Wochenplan').click(); await s.waitForTimeout(400)
+  pruefe(await s.locator('.leiste').isVisible() && await s.locator('.gericht').first().isVisible() && await s.locator('.darueber').count() === 0, `${x.name}: nach dem Planen direkt im Menü mit der Woche`)
 }
 const geld = (t) => Number(t.replace(/[^\d,]/g, '').replace(',', '.'))
 const zustand = (s) => s.evaluate(() => JSON.parse(localStorage.getItem('knolle')).state)
@@ -85,16 +85,18 @@ const zustand = (s) => s.evaluate(() => JSON.parse(localStorage.getItem('knolle'
 const laeufe = {
   async familie() {
     const x = await neu('familie'), { s, bild } = x
-    await einrichten(x, { kinder: 2, nicht: ['Koriander', 'Aubergine'], budget: 70, bilder: true })
+    await einrichten(x, { kinder: 2, nicht: ['Koriander', 'Aubergine'], ziele: ['Viel Eiweiß'], budget: 90, bilder: true })
     await bild('plan'); await breit(x)
     let z = await zustand(s)
     pruefe(z.plan.essen.length === 5, 'familie: 5 Abendessen geplant')
+    pruefe(z.plan.essen.every((e) => REZEPT[e.rezept].eiweiss >= 40), `familie: jedes Gericht hat mindestens 40 g Eiweiß (${z.plan.essen.map((e) => REZEPT[e.rezept].eiweiss)})`)
     const summe = geld(await s.locator('.budget-zeile strong').getAttribute('aria-label') ?? await s.locator('.budget-zeile .rollzahl').getAttribute('aria-label'))
-    pruefe(summe > 10 && summe <= 70, `familie: ${summe} € liegt im Budget von 70 €`)
+    pruefe(summe > 10 && summe <= 90, `familie: ${summe} € liegt im Budget von 90 €`)
     await s.locator('.seite').evaluate((e) => e.scrollTo(0, 520)); await s.waitForTimeout(300); await bild('plan-unten')
     // Rezept öffnen
     await s.locator('.gericht:not(.leer)').nth(1).click(); await s.waitForTimeout(600); await bild('rezept'); await breit(x)
     await s.locator('.rezept').evaluate((e) => e.scrollTo(0, 560)); await s.waitForTimeout(300); await bild('rezept-zutaten')
+    await s.locator('.rezept').evaluate((e) => e.scrollTo(0, 1300)); await s.waitForTimeout(300); await bild('rezept-schritte')
     await s.locator('.rezept').evaluate((e) => e.scrollTo(0, 99999)); await s.waitForTimeout(300); await bild('rezept-unten')
     await s.getByLabel('Mehr', { exact: true }).last().click(); await s.waitForTimeout(450); await bild('rezept-menue')
     // Tauschen über das Menü
@@ -126,10 +128,11 @@ const laeufe = {
     pruefe(kopie.includes('Kaffee') && kopie.includes('Obst & Gemüse'), 'familie: Liste wird kopiert')
     // Kochen
     await s.locator('.leiste button').nth(0).click(); await s.waitForTimeout(300)
+    await s.locator('.gericht:not(.leer)').first().click(); await s.waitForTimeout(500)
     await s.getByRole('button', { name: 'Jetzt kochen' }).click(); await s.waitForTimeout(500); await bild('kochen')
     let schritte = 0
     while (await x.taste('Weiter').count()) { const t = s.locator('.wecker button', { hasText: 'starten' }); if (schritte < 2 && await t.count()) { await t.first().click(); await s.waitForTimeout(300); await bild('kochen-timer') } await weiter(x); schritte++ }
-    await x.taste('Fertig gekocht').click(); await s.waitForTimeout(400); await bild('kochen-fertig')
+    await bild('kochen-anrichten'); await x.taste('Fertig gekocht').click(); await s.waitForTimeout(400); await bild('kochen-fertig')
     await x.taste('Fertig').click(); await s.waitForTimeout(500)
     pruefe((await zustand(s)).plan.essen.filter((e) => e.gekocht).length === 1, 'familie: Gericht ist als gekocht markiert')
     // leerer Tag
@@ -143,10 +146,10 @@ const laeufe = {
     // Rezepte
     await s.locator('.leiste button').nth(2).click(); await s.waitForTimeout(500); await bild('rezepte'); await breit(x)
     await s.getByLabel('Rezepte suchen').fill('linsen'); await s.waitForTimeout(300)
-    pruefe(await s.locator('.rezeptkarte').count() >= 2, 'familie: Suche findet Linsengerichte')
-    await s.locator('.herz').first().click(); await s.getByLabel('Rezepte suchen').fill('')
+    pruefe(await s.locator('.rezeptzeile').count() >= 8, 'familie: Suche findet Linsengerichte')
+    await s.locator('.merken').first().click(); await s.getByLabel('Rezepte suchen').fill('')
     await s.getByRole('tab', { name: 'Favoriten' }).click(); await s.waitForTimeout(200)
-    pruefe(await s.locator('.rezeptkarte').count() === 1, 'familie: Favorit gespeichert')
+    pruefe(await s.locator('.rezeptzeile').count() === 1, 'familie: Favorit gespeichert')
     // Profil
     await s.locator('.leiste button').nth(3).click(); await s.waitForTimeout(300); await bild('profil'); await breit(x)
     await s.getByRole('button', { name: /Ernährung/ }).click(); await s.waitForTimeout(400); await bild('profil-frage')
@@ -158,23 +161,64 @@ const laeufe = {
     const stand = JSON.stringify((await zustand(s)).plan)
     await s.reload(); await s.locator('.leiste').waitFor()
     pruefe(JSON.stringify((await zustand(s)).plan) === stand, 'familie: Plan bleibt nach dem Neuladen erhalten')
-    await s.locator('.leiste button').nth(3).click(); await s.getByRole('button', { name: /Bildnachweise/ }).click(); await s.waitForTimeout(500); await bild('quellen'); await breit(x)
+    await s.locator('.leiste button').nth(3).click(); await s.getByRole('button', { name: /Quellen/ }).click(); await s.waitForTimeout(500); await bild('quellen'); await breit(x)
     await s.goBack(); await s.waitForTimeout(400)
     pruefe(await s.locator('.quellen').count() === 0 && await s.locator('.leiste').count() === 1, 'familie: Zurück-Taste des Geräts schließt nur die Seite')
     await s.getByRole('button', { name: 'Alles löschen' }).click(); await s.getByRole('button', { name: 'Ja, alles löschen' }).click()
     await s.getByText('Wie lautet deine Postleitzahl?').waitFor()
     pruefe(true, 'familie: Alles löschen führt zum Anfang')
   },
+  // Die App läuft in Claude: ein nachgestellter Claude antwortet, erst mit Fehlern, dann richtig
+  async claude() {
+    const x = await neu('claude'), { s, bild } = x, r = REZEPT['miso-tofu-spitzkohl']
+    const gut = { ...Object.fromEntries(['info', 'kueche', 'zeit', 'aktiv', 'schaerfe', 'kinder', 'geraete', 'zutaten', 'schritte', 'anrichten', 'wissen', 'tipp', 'reste'].map((k) => [k, r[k]])), titel: 'Testgericht <b>Miso</b>' }
+    await s.addInitScript((antworten) => {
+      window.anfragen = []
+      window.claude = { use: async (n) => (n === 'sample' ? { json: (text, o) => new Promise((ja, nein) => {
+        window.anfragen.push(text.length)
+        const a = antworten[Math.min(window.anfragen.length, antworten.length) - 1]
+        setTimeout(() => o.onText?.({ text: `{"titel":"${a.titel}"` }), 300)
+        setTimeout(() => ja(a), 1500)
+        o.signal?.addEventListener('abort', () => nein({ code: 'cancelled' }))
+      }) } : null) }
+    }, [{ ...gut, zutaten: gut.zutaten.filter((z) => z.id !== 'tofu') }, gut])
+    await einrichten(x, { budget: 80 })
+    await s.locator('.leiste button').nth(2).click(); await s.waitForTimeout(400); await bild('rezepte')
+    await s.getByRole('button', { name: /Gericht erfinden/ }).click(); await s.waitForTimeout(500)
+    await s.getByLabel('Dein Wunsch').fill('etwas mit Miso'); await bild('erfinden'); await breit(x)
+    await x.taste('Erfinden').click(); await s.waitForTimeout(700); await bild('denkt')
+    await s.locator('.rezept').waitFor({ timeout: 8000 }); await s.waitForTimeout(500); await bild('ergebnis')
+    pruefe(await s.evaluate(() => window.anfragen.length) === 2, 'claude: fehlerhafter Entwurf wird genau einmal nachgebessert')
+    pruefe((await s.locator('.rezept h1').textContent()) === gut.titel, 'claude: Antwort erscheint als Text, nicht als HTML')
+    await x.taste('In den Plan').click(); await s.waitForTimeout(500); await s.locator('.blatt .zeile').nth(1).click(); await s.waitForTimeout(500)
+    const z = await zustand(s)
+    pruefe(z.erfunden.length === 1 && z.plan.essen.some((e) => e.rezept === z.erfunden[0].id), 'claude: erfundenes Gericht liegt im Plan')
+    await s.reload(); await s.locator('.leiste').waitFor(); await s.waitForTimeout(400)
+    pruefe(await s.locator('.gericht', { hasText: 'Testgericht' }).count() === 1, 'claude: nach dem Neuladen noch da')
+    await s.locator('.gericht', { hasText: 'Testgericht' }).click(); await s.waitForTimeout(500)
+    await s.getByLabel('Mehr', { exact: true }).last().click(); await s.waitForTimeout(400); await bild('menue')
+    await s.getByRole('button', { name: 'Rezept löschen' }).click(); await s.waitForTimeout(600)
+    pruefe(await s.locator('.gericht', { hasText: 'Testgericht' }).count() === 0 && (await zustand(s)).erfunden.length === 0, 'claude: löschen entfernt es auch aus dem Plan')
+  },
+  // Wer die App schon vor dem neuen Rezeptbestand benutzt hat
+  async umzug() {
+    const x = await neu('umzug'), { s } = x
+    await s.addInitScript(() => { if (!localStorage.getItem('knolle')) localStorage.setItem('knolle', JSON.stringify({ version: 1, state: { profil: { plz: '10115', ort: 'Berlin', lat: 52.53, lon: 13.38, ketten: ['lidl'], erwachsene: 2, kinder: 0, kindgerecht: true, tage: [0, 2, 4], diaet: 'alles', ziele: ['eiweiss'], allergene: [], abneigungen: [], schaerfe: 1, zeit: 45, geraete: ['herd', 'ofen'], kuechen: [], vorrat: ['salz', 'pommes', 'olivenoel'], budget: 45, zeitraum: 'woche', guenstig: false }, schritt: 13, fertig: true, plan: { start: '2026-12-28', budgetProWoche: 45, essen: [{ datum: '2026-12-31', rezept: 'pizza-margherita' }] }, haken: { a: true }, habIch: {}, eigene: [{ id: '1', text: 'Kaffee', erledigt: false }], favoriten: ['nachos'] } })) })
+    await s.goto(URL_); await x.taste('Zum Wochenplan').waitFor({ timeout: 20000 }); await x.taste('Zum Wochenplan').click(); await s.waitForTimeout(400)
+    const z = await zustand(s)
+    pruefe(z.plan.essen.length === 3 && z.plan.essen.every((e) => REZEPT[e.rezept].eiweiss >= 40), 'umzug: Angaben bleiben, neuer Plan statt alter Rezepte')
+    pruefe(z.favoriten.length === 0 && !z.profil.vorrat.includes('pommes') && z.eigene.length === 1, 'umzug: Gestrichenes verschwindet, eigene Artikel bleiben')
+  },
   async single() {
     const x = await neu('single', { width: 360, height: 640 })
-    await einrichten(x, { plz: '01945', maerkte: ['Netto'], diaet: 'Vegan', allergien: ['Nüsse'], budget: 30 })
+    await einrichten(x, { plz: '01945', maerkte: ['Netto'], diaet: 'Vegan', allergien: ['Nüsse'], budget: 45 })
     await x.bild('plan')
     await x.s.locator('.leiste button').nth(1).click(); await x.s.waitForTimeout(400); await x.bild('einkauf')
     pruefe(await x.s.locator('.maerkte').count() === 0, 'single: kein Marktvergleich bei nur einem Markt')
   },
   async monat() {
     const x = await neu('monat')
-    await einrichten(x, { plz: '80331', maerkte: ['ALDI SÜD', 'EDEKA'], monat: true, budget: 200 })
+    await einrichten(x, { plz: '80331', maerkte: ['ALDI SÜD', 'EDEKA'], monat: true, budget: 260 })
     await x.bild('plan')
     const z = await zustand(x.s), ids = z.plan.essen.map((e) => e.rezept)
     pruefe(ids.length === 20, 'monat: 20 Abendessen')
@@ -184,7 +228,7 @@ const laeufe = {
   },
   async knapp() {
     const x = await neu('knapp', { width: 390, height: 844 }, { reducedMotion: 'reduce' })
-    await einrichten(x, { plz: '26122', kinder: 3, budget: 23 })
+    await einrichten(x, { plz: '26122', kinder: 3, budget: 42 })
     await x.bild('plan'); await breit(x)
     // gesperrter Speicher: App läuft trotzdem
     const y = await neu('ohnespeicher', { width: 1280, height: 860 }, { isMobile: false })

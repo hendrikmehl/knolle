@@ -1,15 +1,17 @@
 import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react'
 import iconsJson from '../daten/icons.json'
 import { KETTE } from '../logik/ketten'
+import type { Rezept } from '../logik/typen'
 import { zurueck } from '../logik/weg'
 
 const BASIS = import.meta.env.BASE_URL
 const { spalten, zeilen, icons } = iconsJson as { spalten: number; zeilen: number; icons: Record<string, number> }
 
 /** Bildchen aus der gemeinsamen Grafik public/icons.webp */
-export function Icon({ name, groesse = 32, className = '' }: { name: string; groesse?: number; className?: string }) {
+export function Icon({ name, groesse = 32, className = '', lage }: { name: string; groesse?: number | string; className?: string; lage?: CSSProperties }) {
   const n = icons[name] ?? 0
   const stil: CSSProperties = {
+    ...lage,
     width: groesse, height: groesse, backgroundImage: `url(${BASIS}icons.webp)`, backgroundSize: `${spalten * 100}% ${zeilen * 100}%`,
     backgroundPosition: `${((n % spalten) / (spalten - 1)) * 100}% ${(Math.floor(n / spalten) / (zeilen - 1)) * 100}%`,
   }
@@ -51,10 +53,29 @@ export const Symbol = ({ groesse = 30 }: { groesse?: number }) => (
 )
 export const Marke = () => <div className="marke"><Symbol /><span>Knolle</span></div>
 
-export const Foto = ({ id, className = '', sofort }: { id: string; className?: string; sofort?: boolean }) => (
-  <img className={`foto ${className}`} src={`${BASIS}rezepte/${id}.webp`} alt="" loading={sofort ? 'eager' : 'lazy'} decoding="async" draggable={false} />
-)
-export const vorladenFoto = (id: string) => { new Image().src = `${BASIS}rezepte/${id}.webp` }
+// Farbton des Hintergrunds nach dem, was im Mittelpunkt steht
+const TON: Record<string, string> = { fisch: '#cfe3ea', gefluegel: '#f3e0bb', rind: '#efcfc4', schwein: '#f3d5cf', tofu: '#dbe6c9', huelsen: '#ecd9bf', 'milch-ei': '#f6e7b4' }
+// Mitte (x, y) und Größe der bis zu vier Bilder, in Prozent des Tellers
+const LAGE: Record<number, [number, number, number][]> = {
+  1: [[50, 50, 58]], 2: [[38, 44, 46], [64, 60, 42]], 3: [[37, 39, 44], [66, 46, 36], [47, 69, 36]], 4: [[37, 38, 44], [66, 38, 34], [35, 69, 32], [63, 67, 37]],
+}
+/** Der angerichtete Teller: gezeichnet aus den wichtigsten Zutaten statt fotografiert */
+export function Teller({ icons, ton = '#e9e3d6', dreh = 0, className = '' }: { icons: string[]; ton?: string; dreh?: number; className?: string }) {
+  const lage = LAGE[Math.min(4, Math.max(1, icons.length))]
+  return (
+    <span className={`teller ${className}`} style={{ '--ton': ton } as CSSProperties} aria-hidden="true">
+      <i>{icons.slice(0, 4).map((name, n) => {
+        const [x, y, g] = lage[n], w = (dreh * Math.PI) / 180, dx = x - 50, dy = y - 50
+        return <Icon key={name} name={name} groesse={`${g}%`} lage={{ left: `${50 + dx * Math.cos(w) - dy * Math.sin(w) - g / 2}%`, top: `${50 + dx * Math.sin(w) + dy * Math.cos(w) - g / 2}%` }} />
+      })}</i>
+    </span>
+  )
+}
+export function RezeptTeller({ r, className }: { r: Rezept; className?: string }) {
+  let z = 0
+  for (const c of r.familie) z = (z * 31 + c.charCodeAt(0)) % 997
+  return <Teller icons={r.teller} ton={TON[r.eiweissart]} dreh={[0, 90, 180, 270, 45, 315][z % 6]} className={className} />
+}
 
 /** Kachel in den Farben der Kette, mit dem Namen als Schrift statt Logo */
 export function KettenKachel({ id, klein }: { id: string; klein?: boolean }) {

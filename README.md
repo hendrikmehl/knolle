@@ -18,44 +18,61 @@ npm run test:e2e   # kompletter Durchlauf im Browser (vorher bauen, braucht Play
 
 **GitHub Pages:** Unter *Settings → Pages* als Quelle „GitHub Actions“ wählen und unter *Settings → Secrets and variables → Actions → Variables* die Variable `PAGES` mit dem Wert `an` anlegen. Danach geht jeder Push auf `main` online. Auf dem Handy über „Zum Home-Bildschirm“ installieren, dann läuft die App auch ohne Netz.
 
-## Datenbank oder LLM?
+## Rezepte: Sammlung und Claude
 
-Die Rezepte kommen aus einer geprüften Datenbank, nicht aus einem LLM-Aufruf pro Nutzer.
+Beides zusammen. Der Wochenplan kommt aus einer festen Sammlung mit **302 Gerichten** (193 Grundgerichte, viele davon auch mit Fisch, Tofu oder Hülsenfrüchten statt Fleisch). Läuft Knolle als Artefakt in Claude, kommt „Gericht erfinden“ dazu.
 
-| | Datenbank | LLM-Aufruf je Plan |
+| | Sammlung | Claude erfindet |
 |---|---|---|
-| Mengen und Garzeiten | einmal geprüft, immer gleich | jedes Mal neu, jedes Mal anders |
-| Allergene | aus den Zutaten berechnet | nicht garantierbar |
-| Preis und Packungen | exakt aus dem Katalog gerechnet | geraten |
-| Tempo und Kosten | sofort, kostenlos, offline | Sekunden, Kosten je Plan |
-| Auswahl | wächst nur, wenn jemand Rezepte ergänzt | praktisch unbegrenzt |
+| Wofür | Wochenplan, Tauschen, Stöbern | ein Wunschgericht, Reste, eine Abwandlung |
+| Tempo | sofort, auch ohne Netz | unter einer Minute, über das Claude-Konto der Person |
+| Nährwerte, Allergene, Preis | aus den Zutaten berechnet | genauso: Claude darf nur Zutaten aus dem Katalog nehmen |
+| Regeln für den Teller | der Build bricht ab, wenn ein Gericht sie verfehlt | dieselben Regeln, sonst wird einmal nachgebessert oder abgelehnt |
 
-Ein LLM lohnt sich an einer anderen Stelle: als Autor für neue Entwürfe. Das Textformat unten ist dafür gemacht. Den Entwurf prüft `npm run daten`, danach kocht ihn ein Mensch nach.
+**Jeder Teller**, auch ein erfundener, hat je Portion mindestens 30 g Eiweiß, 200 g Gemüse oder Obst und 6 g Ballaststoffe bei 380 bis 800 kcal (`REGELN` in `src/logik/teller.mjs`).
 
-## Rezepte
+**Ziele sind Grenzen.** „Viel Eiweiß“ heißt: nur Gerichte ab 40 g. Lässt das zusammen mit den übrigen Angaben zu wenig Auswahl, geht der Planer auf 35 g und sagt es (`ZIELWERTE` in `src/logik/planer.ts`).
 
-`daten/rezepte/*.txt`, ein Rezept sieht so aus (Mengen für 4 Portionen):
+### Ein Rezept schreiben
+
+`daten/rezepte/*.txt`, Mengen für 4 Portionen:
 
 ```
-# Spaghetti Napoli
-id: spaghetti-napoli
-info: Die einfachste Tomatensauce der Welt, richtig gemacht.
-zeit: 25
-kueche: italienisch
+# Miso-Lachs mit Sesam-Spitzkohl und Vollkornreis
+id: miso-lachs-spitzkohl
+info: Ein Satz, der Lust macht.
+zeit: 40
+aktiv: 20
+kueche: asiatisch
 kinder: ja
-geraete: herd
-- 500 g spaghetti
-- 1 stk zwiebel | fein gewürfelt
+geraete: herd, ofen
+= Lachs
+- 500 g lachs | in 4 Stücken
+= Zum Würzen
+- 1 tl salz
 1. Erster Schritt.
+anrichten: …
+wissen: warum es klappt
 tipp: …
 reste: …
+
+~ Miso-Tofu mit Sesam-Spitzkohl und Vollkornreis
+id: miso-tofu-spitzkohl
+tausch: lachs > 600 g tofu | in Scheiben
+schritt 2: …
 ```
 
-Zutaten verweisen auf `daten/katalog.txt`. Daraus berechnet der Build Ernährungsform, Allergene, Schärfe, Nährwerte und Packungen. Er bricht ab, wenn eine Zutat im Katalog fehlt, eine Einheit nicht umrechenbar ist, ein Schritt länger dauert als die Gesamtzeit oder Foto oder Bildnachweis fehlen. Zutaten, die in keinem Schritt vorkommen, meldet er als Hinweis.
+`~` ist eine Variante: Sie übernimmt alles vom Gericht darüber und ändert nur, was dasteht (`tausch`, `ohne`, `dazu`, `wort`, `schritt`). Der Planer legt nie zwei Varianten desselben Gerichts in eine Woche.
 
-Neues Rezept: Text ergänzen, Foto als `public/rezepte/<id>.webp` (880 × 660) ablegen, Nachweis in `daten/bildnachweise.json` eintragen, `npm run daten`.
+Zutaten verweisen auf `daten/katalog.txt`. Daraus berechnet der Build Ernährungsform, Allergene, Saison, Nährwerte und Packungen. Er bricht unter anderem ab, wenn eine Zutat fehlt, eine Einheit nicht umrechenbar ist, ein Schritt länger dauert als die Gesamtzeit, ein Gerät nicht angegeben ist oder der Teller die Regeln verfehlt.
 
-**Stand der Rezepte:** 112 Gerichte, von einer KI geschrieben und automatisch geprüft, aber noch nicht nachgekocht. Vor einer Veröffentlichung im Store sollte jemand sie testen.
+```bash
+node skripte/pruefen.mjs    # prüfen, ohne zu schreiben, mit Nährwerten je Gericht
+node skripte/deckung.mjs    # wie viele Gerichte gibt es für welche Kombination?
+npm run daten               # prüfen und nach src/daten/ schreiben
+```
+
+**Stand der Rezepte:** von einer KI geschrieben und automatisch geprüft, aber noch nicht nachgekocht. Vor einer Veröffentlichung im Store sollte jemand sie testen.
 
 ## Preise
 
@@ -65,13 +82,13 @@ Preise sind **Schätzungen** auf Eigenmarken-Niveau, keine Live-Preise. Basis is
 
 | Ordner | Inhalt |
 |---|---|
-| `daten/` | Katalog, Nährwerte, Eigenmarken, Rezepte, Bildnachweise (von Hand pflegbar) |
+| `daten/` | Katalog, Nährwerte, Saison, Ersatz, Eigenmarken, Rezepte (von Hand pflegbar) |
 | `skripte/` | Prüfung und Bau der Daten, Browser-Durchlauf |
-| `src/logik/` | Warenkorb, Planer, Ketten, Karte, Speicher, Tests |
+| `src/logik/` | Warenkorb, Planer, Teller-Regeln, Claude, Ketten, Karte, Speicher, Tests |
 | `src/seiten/` | Einrichtung, Plan, Einkauf, Rezepte, Kochen, Profil |
 | `src/daten/` | erzeugte Daten, Märkte, Postleitzahlen |
 
-Der Planer filtert erst hart (Allergene, Ernährung, Abneigungen, Geräte, Zeit, Schärfe). Dann sucht er die Woche mit dem besten Mix aus Geschmack, Abwechslung und echtem Packungspreis. Reste haltbarer Packungen zählen in die nächste Woche.
+Der Planer filtert erst hart (Allergene, Ernährung, Abneigungen, Geräte, Zeit, Schärfe, Ziele, Saison). Dann sucht er die Woche mit dem besten Mix aus Geschmack, Ausgewogenheit und echtem Packungspreis: Fisch ein- bis zweimal, rotes Fleisch höchstens zweimal, Hülsenfrüchte dabei, Beilagen und Küchen im Wechsel. Reste haltbarer Packungen zählen in die nächste Woche.
 
 ## In den App Store
 

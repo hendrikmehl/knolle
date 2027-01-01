@@ -1,10 +1,10 @@
 import { create } from 'zustand'
 import { createJSONStorage, persist, type StateStorage } from 'zustand/middleware'
 import { useMemo } from 'react'
-import { KATALOG, REZEPT } from './daten'
+import { KATALOG, REZEPT, setzeErfundene } from './daten'
 import { heute, kochtage, plusTage, tageZwischen } from './datum'
 import { hindernisse, planeWoche } from './planer'
-import type { Abendessen, Plan, Profil, Warenkorb } from './typen'
+import type { Abendessen, Plan, Profil, Rezept, Warenkorb } from './typen'
 import { portionen, warenkorb } from './warenkorb'
 
 // localStorage kann gesperrt sein (privater Modus, eingebettete Seite): dann läuft die App ohne Speichern weiter.
@@ -35,6 +35,8 @@ interface Zustand {
   habIch: Record<string, boolean>
   eigene: EigenerArtikel[]
   favoriten: string[]
+  /** von Claude erfundene Gerichte */
+  erfunden: Rezept[]
   setze: (x: Partial<Zustand>) => void
   setzeProfil: (x: Partial<Profil>) => void
 }
@@ -42,19 +44,44 @@ interface Zustand {
 export const useSpeicher = create<Zustand>()(
   persist(
     (set) => ({
-      profil: LEERES_PROFIL, schritt: 0, fertig: false, plan: null, haken: {}, habIch: {}, eigene: [], favoriten: [],
+      profil: LEERES_PROFIL, schritt: 0, fertig: false, plan: null, haken: {}, habIch: {}, eigene: [], favoriten: [], erfunden: [],
       setze: (x) => set(x),
       setzeProfil: (x) => set((s) => ({ profil: { ...s.profil, ...x } })),
     }),
     {
-      name: 'knolle', version: 1, storage: createJSONStorage(() => sicher),
+      name: 'knolle', version: 2, storage: createJSONStorage(() => sicher),
       partialize: ({ setze: _a, setzeProfil: _b, ...rest }) => rest,
       // neue Felder aus Updates bekommen ihren Standardwert
-      merge: (alt, neu) => { const a = (alt ?? {}) as Partial<Zustand>; return { ...neu, ...a, profil: { ...neu.profil, ...a.profil } } },
+      merge: (alt, neu) => bereinige({ ...neu, ...(alt as Partial<Zustand>), profil: { ...neu.profil, ...(alt as Partial<Zustand>)?.profil } }),
+      // Version 1 hatte andere Rezepte: Angaben bleiben, der Plan entsteht beim Öffnen neu (siehe App)
+      migrate: (alt, version) => (version < 2 ? { ...(alt as Zustand), plan: null, haken: {}, habIch: {}, favoriten: [] } : (alt as Zustand)),
     },
   ),
 )
 const hole = useSpeicher.getState
+
+/** Gespeichertes an die aktuelle Sammlung anpassen: gestrichene Rezepte und Produkte verschwinden, statt die App abstürzen zu lassen. */
+function bereinige(z: Zustand): Zustand {
+  const erfunden = z.erfunden.filter((r) => r.zutaten?.every((x) => KATALOG[x.id]))
+  setzeErfundene(erfunden)
+  const essen = z.plan?.essen.filter((e) => REZEPT[e.rezept]) ?? []
+  return {
+    ...z, erfunden, favoriten: z.favoriten.filter((id) => REZEPT[id]), profil: { ...z.profil, vorrat: z.profil.vorrat.filter((id) => KATALOG[id]) },
+    plan: z.plan && (essen.length || !z.plan.essen.length) ? { ...z.plan, essen } : null,
+  }
+}
+
+export function speichereErfundenes(r: Rezept) {
+  const erfunden = [r, ...hole().erfunden.filter((x) => x.id !== r.id)].slice(0, 60)
+  setzeErfundene(erfunden)
+  hole().setze({ erfunden })
+}
+/** Löscht ein erfundenes Gericht, auch aus Plan und Favoriten. */
+export function loescheErfundenes(id: string) {
+  const { erfunden, plan, favoriten, setze } = hole()
+  setze({ erfunden: erfunden.filter((r) => r.id !== id), favoriten: favoriten.filter((x) => x !== id), plan: plan && { ...plan, essen: plan.essen.filter((e) => e.rezept !== id) } })
+  setzeErfundene(erfunden.filter((r) => r.id !== id))
+}
 
 export const hauptmarkt = (p: Profil) => p.ketten[0] ?? 'lidl'
 export const wochenBudget = (p: Profil) => (p.zeitraum === 'monat' ? p.budget / 4 : p.budget)
@@ -151,4 +178,4 @@ export const schalteFavorit = (id: string) => {
 }
 export const schalteHaken = (k: string) => { const { haken, setze } = hole(); setze({ haken: { ...haken, [k]: !haken[k] } }) }
 export const setzeHabIch = (k: string, an: boolean) => { const { habIch, setze } = hole(); setze({ habIch: { ...habIch, [k]: an } }) }
-export const allesLoeschen = () => hole().setze({ profil: LEERES_PROFIL, schritt: 0, fertig: false, plan: null, haken: {}, habIch: {}, eigene: [], favoriten: [] })
+export const allesLoeschen = () => hole().setze({ profil: LEERES_PROFIL, schritt: 0, fertig: false, plan: null, haken: {}, habIch: {}, eigene: [], favoriten: [], erfunden: [] })

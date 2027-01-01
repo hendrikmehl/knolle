@@ -16,6 +16,7 @@ export type Seite =
   | { art: 'kochen'; id: string; datum?: string; portionen: number }
   | { art: 'frage'; id: string }
   | { art: 'quellen' }
+  | { art: 'erfinden'; datum?: string; vorlage?: string }
   | { art: 'tauschen'; datum: string }
   | { art: 'verschieben'; datum: string }
   | { art: 'einplanen'; id: string }
@@ -27,7 +28,7 @@ export type Seite =
 interface Weg {
   reiter: Reiter
   stapel: Seite[]
-  meldung: { text: string; zurueck?: () => void; nr: number } | null
+  meldung: { text: string; zurueck?: () => void; knopf?: string; nr: number } | null
 }
 export const useWeg = create<Weg>()(() => ({ reiter: 'plan', stapel: [], meldung: null }))
 
@@ -60,8 +61,8 @@ export function zeigeReiter(reiter: Reiter) {
 }
 
 let nr = 0
-export function melde(text: string, rueckgaengig?: () => void) {
+export function melde(text: string, rueckgaengig?: () => void, knopf = 'Rückgängig') {
   const n = ++nr
-  useWeg.setState({ meldung: { text, zurueck: rueckgaengig, nr: n } })
+  useWeg.setState({ meldung: { text, zurueck: rueckgaengig, knopf, nr: n } })
   setTimeout(() => useWeg.setState((s) => (s.meldung?.nr === n ? { meldung: null } : s)), rueckgaengig ? 5000 : 2600)
 }
