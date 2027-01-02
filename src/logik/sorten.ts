@@ -17,6 +17,8 @@ export const SORTEN: [string, string, string, string, (r: Rezept) => boolean][] 
   ['s-fleisch', 'Viel mit Fleisch', 'meat', 'Schnitzel, Frikadellen, Braten', (r) => ['gefluegel', 'rind', 'schwein', 'lamm'].includes(r.eiweissart)],
   ['s-fisch', 'Viel mit Fisch', 'fish', 'Lachs, Fischstäbchen, Garnelen', (r) => r.eiweissart === 'fisch'],
 ]
+/** Nur zum Filtern unter Rezepte, nicht als Vorliebe wählbar */
+export const NUR_FILTER = ['s-fleisch', 's-fisch']
 export const SORTE_NAME = Object.fromEntries(SORTEN.map((s) => [s[0], s[1]]))
 const ERKENNE = Object.fromEntries(SORTEN.map((s) => [s[0], s[4]]))
 

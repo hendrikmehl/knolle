@@ -7,7 +7,7 @@ import { KETTE, KETTEN, beiMarkt } from '../../logik/ketten'
 import { MAHLNAME, kochplaetze, mahlText, proWoche } from '../../logik/mahl'
 import { ZIELWERTE, planeWoche, zielSumme } from '../../logik/planer'
 import { STUFEN } from '../../logik/skala.mjs'
-import { artName, sortenFuer } from '../../logik/sorten'
+import { NUR_FILTER, artName, sortenFuer } from '../../logik/sorten'
 import { GRUNDVORRAT, hauptmarkt } from '../../logik/speicher'
 import type { Mahl, Profil } from '../../logik/typen'
 import { portionen } from '../../logik/warenkorb'
@@ -163,7 +163,7 @@ const Abneigungen = ({ p, setze }: { p: Profil; setze: Setze }) => (
 function Gern({ p, setze }: { p: Profil; setze: Setze }) {
   const gruppen: [string, [string, string, string][]][] = [
     ['So gekocht', ARTEN.map(([id, name, icon]) => [id, name, icon])],
-    ['Gerichte', sortenFuer(p.diaet).map(([id, name, icon]) => [id, name.replace('Kartoffelg', 'Kartoffel\u00adg'), icon])],
+    ['Gerichte', sortenFuer(p.diaet).filter(([id]) => !NUR_FILTER.includes(id)).map(([id, name, icon]) => [id, name.replace('Kartoffelg', 'Kartoffel\u00adg'), icon])],
     ['Küchen', KUECHEN.map((k) => [k.id, k.name, k.icon])],
   ]
   return <>{gruppen.map(([titel, punkte]) => (

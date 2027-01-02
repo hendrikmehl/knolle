@@ -7,6 +7,7 @@ import { OHNE_MARKT } from './ketten'
 import { essenFolge, kochplaetze, mahlVon, nochOffen, platzFolge, platzVon, tagVon } from './mahl'
 import { hindernisse, planeWoche } from './planer'
 import { ausgefallen } from './skala.mjs'
+import { NUR_FILTER } from './sorten'
 import { HUELSEN } from './teller.mjs'
 import type { Essen, Plan, Platz, Profil, Rezept, Warenkorb } from './typen'
 import { portionen, warenkorb } from './warenkorb'
@@ -79,7 +80,7 @@ function bereinige(z: Zustand): Zustand {
   // ältere Pläne kannten nur Abendessen
   const essen = (z.plan?.essen ?? []).filter((e) => holeZurueck(e.rezept)).map((e): Essen => ({ ...e, mahl: e.mahl ?? 'abend' }))
   return {
-    ...z, erfunden, favoriten: z.favoriten.filter(holeZurueck), profil: { ...z.profil, vorrat: z.profil.vorrat.filter((id) => KATALOG[id]) },
+    ...z, erfunden, favoriten: z.favoriten.filter(holeZurueck), profil: { ...z.profil, vorrat: z.profil.vorrat.filter((id) => KATALOG[id]), kuechen: z.profil.kuechen.filter((id) => !NUR_FILTER.includes(id)) },
     plan: z.plan && (essen.length || !z.plan.essen.length) ? { ...z.plan, essen } : null,
   }
 }

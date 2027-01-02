@@ -84,7 +84,8 @@ async function einrichten(x, { plz = '10115', kinder = 0, maerkte = ['Lidl', 'RE
   if (nicht.length) { await s.getByRole('button', { name: /mag ich gar nicht/ }).click(); for (const a of nicht) await s.getByRole('button', { name: a, exact: true }).click(); await s.waitForTimeout(250); if (bilder) await bild('abneigungen'); await breit(x) }
   if (arten.length || kuechen.length) {
     await s.getByRole('button', { name: /besonders oft/ }).click()
-    // Küchen, Gerichte und Kochweise stehen alle auf einer Ebene
+    // Kochweise, Gerichte und Küchen stehen alle auf einer Ebene
+    pruefe((await s.locator('.klappe-inhalt h2').allTextContents()).join() === 'So gekocht,Gerichte,Küchen' && await s.getByRole('region', { name: 'Gerichte' }).getByRole('button').count() === 6, `${x.name}: Vorlieben zeigen drei Gruppen, davon 6 Gerichte`)
     for (const a of [...arten, ...kuechen]) await s.locator('.klappe-inhalt').getByRole('button', { name: new RegExp(a) }).click()
     await bild('gern'); await breit(x)
   }
@@ -361,7 +362,7 @@ const laeufe = {
     const x = await neu('altplan'), { s } = x, ids = ['miso-lachs-spitzkohl', 'linsen-bolognese']
     await s.addInitScript((ids) => {
       const tag = (n) => { const d = new Date(); d.setDate(d.getDate() + n); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}` }
-      if (!localStorage.getItem('knolle')) localStorage.setItem('knolle', JSON.stringify({ version: 2, state: { profil: { plz: '10115', ort: 'Berlin', lat: 52.53, lon: 13.38, ketten: ['lidl'], erwachsene: 2, kinder: 0, kindgerecht: true, tage: [0, 2, 4], diaet: 'alles', ziele: [], allergene: [], abneigungen: [], schaerfe: 1, zeit: 45, geraete: ['herd', 'ofen'], kuechen: [], vorrat: [], budget: 60, zeitraum: 'woche', guenstig: false }, fertig: true, schritt: 12, plan: { start: tag(0), budgetProWoche: 60, essen: [{ datum: tag(0), rezept: ids[0] }, { datum: tag(2), rezept: ids[1] }] }, haken: {}, habIch: {}, eigene: [], favoriten: [], erfunden: [] } }))
+      if (!localStorage.getItem('knolle')) localStorage.setItem('knolle', JSON.stringify({ version: 2, state: { profil: { plz: '10115', ort: 'Berlin', lat: 52.53, lon: 13.38, ketten: ['lidl'], erwachsene: 2, kinder: 0, kindgerecht: true, tage: [0, 2, 4], diaet: 'alles', ziele: [], allergene: [], abneigungen: [], schaerfe: 1, zeit: 45, geraete: ['herd', 'ofen'], kuechen: ['s-fleisch', 's-nudeln'], vorrat: [], budget: 60, zeitraum: 'woche', guenstig: false }, fertig: true, schritt: 12, plan: { start: tag(0), budgetProWoche: 60, essen: [{ datum: tag(0), rezept: ids[0] }, { datum: tag(2), rezept: ids[1] }] }, haken: {}, habIch: {}, eigene: [], favoriten: [], erfunden: [] } }))
     }, ids)
     await s.goto(URL_); await s.locator('.gericht-reihe').first().waitFor(); await s.waitForTimeout(300); await x.bild('plan')
     pruefe((await s.locator('.gericht-text b').allTextContents()).join() === ids.map((i) => REZEPT[i].titel).join(), 'altplan: gespeicherter Plan bleibt und zeigt die neuen Titel')
@@ -369,6 +370,7 @@ const laeufe = {
     pruefe(await s.getByText('Knolle plant jetzt anders').count() === 1, 'altplan: bietet an, neu zu planen, statt den Plan zu löschen')
     await s.getByRole('button', { name: 'Behalten' }).click(); pruefe(await s.getByText('Knolle plant jetzt anders').count() === 0, 'altplan: Hinweis lässt sich wegtippen')
     await aussuchen(s, s.locator('.gericht-reihe').first()); await s.locator('.blatt .zeile').first().click(); await s.waitForTimeout(500)
+    pruefe((await zustand(s)).profil.kuechen.join() === 's-nudeln', 'altplan: entfernte Vorlieben verschwinden aus dem Profil, die anderen bleiben')
     const e = (await zustand(s)).plan.essen
     pruefe(e.length === 2 && e.every((y) => y.mahl === 'abend') && e[0].rezept !== ids[0], 'altplan: alte Einträge zählen als Abendessen')
   },
