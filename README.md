@@ -49,7 +49,7 @@ Beides zusammen. Der Wochenplan kommt aus einer festen Sammlung mit **10.000 Ger
 
 **Suche nach Zutaten.** Unter „Rezepte“ und beim Aussuchen für einen Tag lassen sich mehrere Zutaten eingeben (`src/logik/suche.ts`). Gezeigt werden Gerichte, die alle enthalten, sonst die mit den meisten Treffern. Welche Zutaten in den Baukasten-Gerichten stecken, steht gepackt in `src/daten/zutaten.json` und wird erst bei Bedarf geladen.
 
-**Wie ausgefallen?** Jedes Gericht hat einen Wert von 1 (Nudeln mit Tomatensauce) bis 5 (Linsennudeln mit Hüttenkäse), siehe `src/logik/skala.mjs`. Der Schieberegler in der Einrichtung steht in der Mitte. Der Planer nimmt nur Gerichte in der Nähe des Reglers, solange davon genug da sind.
+**Wie ausgefallen?** Jedes Gericht hat einen Wert von 1 (kennt jeder) bis 5 (ungewöhnliche Zutaten), siehe `src/logik/skala.mjs`. Der Schieberegler in der Einrichtung steht in der Mitte. Der Planer nimmt nur Gerichte in der Nähe des Reglers, solange davon genug da sind.
 
 **Salat ist keine Hauptmahlzeit.** Salate und Bowls kommen nur in den Plan, wenn jemand „Bowls & Salate“ ausgewählt hat. Unter „Rezepte“ stehen sie immer.
 

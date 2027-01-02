@@ -3,7 +3,7 @@
 import { TEIL1 } from './gerichte.mjs'
 import { TEIL2 } from './gerichte2.mjs'
 import { B, G, streu } from './teile.mjs'
-import { BESONDERS, bekanntheit } from './typisch.mjs'
+import { NUR_EINZELN, bekanntheit } from './typisch.mjs'
 import { ausEigen, ausGrund } from '../skala.mjs'
 import { HUELSEN, inBasis } from '../teller.mjs'
 import { jeSchritt, wuerze } from '../worte.mjs'
@@ -53,13 +53,12 @@ function reihum(ids) {
   for (let i = 0; listen.some((l) => i < l.length); i++) for (const l of listen) if (i < l.length) aus.push(l[i])
   return aus
 }
-/** Reihenfolge, in der die Kombinationen eines Grundrezepts in die Sammlung kommen: erst was jeder kennt, mit ein paar besonderen Zutaten dazwischen, dann der Rest */
+/** Reihenfolge, in der die Kombinationen eines Grundrezepts in die Sammlung kommen: erst was jeder kennt, dann der Rest */
 export function reihenfolge(vorlage) {
-  const bekannt = [], besonders = [], rest = []
+  const bekannt = [], rest = []
   for (const args of VORLAGEN[vorlage].kombis()) {
-    const fach = args.some((a) => a.split('+').some((x) => BESONDERS.includes(x))) ? besonders : bekanntheit(vorlage, args) ? bekannt : rest
-    fach.push([familieVon(vorlage, args), idVon(vorlage, args)])
+    if (args.some((a) => a.split('+').some((x) => NUR_EINZELN.includes(x)))) continue
+    ;(bekanntheit(vorlage, args) ? bekannt : rest).push([familieVon(vorlage, args), idVon(vorlage, args)])
   }
-  const [a, b, c] = [bekannt, besonders, rest].map(reihum)
-  return [...a.slice(0, 60), ...b.slice(0, 50), ...a.slice(60), ...c, ...b.slice(50)]
+  return [...reihum(bekannt), ...reihum(rest)]
 }

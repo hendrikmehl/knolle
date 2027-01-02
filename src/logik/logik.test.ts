@@ -7,7 +7,7 @@ import { KETTEN, preisIn } from './ketten'
 import { auftrag, pruefeErfundenes } from './erfinden'
 import { KETTE, OHNE_MARKT, markeIn } from './ketten'
 import { kochplaetze, mahlText, mahlVon, nochOffen, platz, platzVon } from './mahl'
-import { alternativen, artHinweis, auswahl, erfuelltZiele, hindernisse, istRot, kuecheVon, passende, planeWoche } from './planer'
+import { alternativen, artHinweis, auswahl, erfuelltZiele, gemischt, geschmack, hindernisse, jeFamilieEins, los, istRot, kuecheVon, passende, planeWoche } from './planer'
 import { ausId } from './sammlung'
 import { istSalat } from './skala.mjs'
 import { berechne, EINFACH, istEinfach, pruefeArten, pruefeTeller, REGELN } from './teller.mjs'
@@ -442,6 +442,28 @@ describe('Normaler Alltag', () => {
       expect(rs.filter((r) => !r.bekannt).map((r) => r.titel), diaet).toEqual([])
       // ein Gericht mit Namen, nicht nur Gemüse mit etwas dazu
       expect(rs.filter((r) => r.bekannt === 2).length / rs.length, diaet).toBeGreaterThan(0.6)
+    }
+  })
+  it('Listen sind gemischt: nicht dreimal Enchiladas und sechsmal Gnocchi', () => {
+    for (const diaet of ['alles', 'vegetarisch'] as const) for (const [id] of sortenFuer(diaet)) {
+      const p = profil({ diaet }), wert = (r: (typeof REZEPTE)[number]) => geschmack(r, p, new Set()) + los(r.id)
+      const alle = jeFamilieEins(passende(p).filter((r) => gehoertZu(r, id)).sort((a, b) => wert(b) - wert(a)), (r) => r), liste = gemischt(alle, wert, (r) => r)
+      expect([...liste].map((r) => r.id).sort()).toEqual(alle.map((r) => r.id).sort()) // nichts geht verloren
+      const oben = liste.slice(0, 12).map((r) => r.titel)
+      if (id === 's-auflauf') for (const wort of ['gnocchi', 'enchilada', 'lasagne', 'quiche', 'nudelauflauf']) expect(oben.filter((t) => t.toLowerCase().includes(wort)).length, `${wort} ${diaet}: ${oben.join(' | ')}`).toBeLessThanOrEqual(3)
+      // nie zweimal hintereinander dasselbe Grundrezept
+      for (let i = 1; i < 12; i++) if (liste[i]?.grund) expect(liste[i].grund, `${id} ${diaet}`).not.toBe(liste[i - 1].grund)
+    }
+  })
+  it('keine einzelne besondere Zutat macht sich breit', () => {
+    const mit = (rs: typeof REZEPTE, id: string) => rs.filter((r) => r.zutaten.some((z) => z.id === id)).length
+    for (const id of ['topinambur', 'raclette']) { expect(mit(REZEPTE, id), id).toBeGreaterThan(0); expect(mit(REZEPTE, id), id).toBeLessThan(10) }
+    for (const diaet of ['alles', 'vegetarisch'] as const) {
+      const rs = gerichte(profil({ diaet, zeit: 45, budget: 70 }), 16)
+      expect(mit(rs, 'topinambur'), diaet).toBe(0)
+      expect(mit(rs, 'raclette') / rs.length, diaet).toBeLessThanOrEqual(0.04)
+      expect((mit(rs, 'huettenkaese') + mit(rs, 'linsennudel')) / rs.length, diaet).toBeLessThanOrEqual(0.06)
+      expect((mit(rs, 'tofu') + mit(rs, 'raeuchertofu')) / rs.length, diaet).toBeLessThanOrEqual(0.3)
     }
   })
   it('viel Gemüse gibt es nur auf Wunsch, dann aber wirklich', () => {

@@ -88,6 +88,8 @@ export function artHinweis(p: Profil, rs: Rezept[]): string | null {
 }
 
 const EIGENWILLIG = ['lamm', 'blauschimmel', 'muscheln']
+/** Typisch für Fitness-Küche. Im normalen Alltag nur selten, außer jemand will viel Eiweiß. */
+const FITNESS = ['huettenkaese', 'linsennudel']
 const DISCOUNTER = ['lidl', 'aldi-sued', 'aldi-nord', 'penny', 'netto', 'norma']
 /** Zutaten, die es in den gewählten Märkten vermutlich nicht gibt */
 export const schwerZuFinden = (r: Rezept, p: Profil) =>
@@ -103,12 +105,15 @@ export function geschmack(r: Rezept, p: Profil, favoriten: ReadonlySet<string>):
   if (!r.erfunden) s += p.ausgefallen <= 3 ? [-2, 0.3, 0.9][r.bekannt] + (r.bekannt && !r.grund ? 1.5 : 0) : p.ausgefallen <= 4 ? [-0.4, 0, 0.5][r.bekannt] + (r.grund ? 0 : 1.2) : r.grund ? 0 : 1.2
   // Muscheln, Wild und Schimmelkäse mag nicht jeder. Sie kommen vor, aber nicht ständig.
   if (p.ausgefallen <= 3 && r.abneigungen.some((a) => EIGENWILLIG.includes(a))) s -= 1.6
+  if (p.ausgefallen <= 3 && !p.ziele.includes('eiweiss') && !r.grund && r.zutaten.some((z) => FITNESS.includes(z.id))) s -= 2.5
+  // Wer vegetarisch isst, will nicht automatisch jede Woche dreimal Tofu
+  if (p.ausgefallen <= 3 && p.diaet !== 'vegan' && r.abneigungen.includes('tofu')) s -= 1.5
   // Gemüse gehört dazu, aber ein Berg davon nur auf Wunsch
   if (!p.ziele.includes('gemuese') && p.ausgefallen <= 3) s -= 0.6 * kappe((r.gemuese - 260) / 100, 0, 2)
   const { arten, laender } = vorlieben(p)
   if (laender.length) s += laender.includes(kuecheVon(r)) ? 2.4 : -0.8
   // Wer „Einfach & simpel“ ankreuzt, will das nicht nur ab und zu. Deshalb wiegen Kategorien schwerer als Küchen.
-  if (arten.length) s += arten.some((a) => gehoertZu(r, a)) ? 3.5 : -4
+  if (arten.length) s += arten.some((a) => gehoertZu(r, a)) ? 4 : -6
   if (p.kinder > 0 && p.kindgerecht) s += r.kinder ? 1.8 : -3
   // innerhalb der erlaubten Gerichte noch etwas mehr vom Gewünschten
   if (p.ziele.includes('eiweiss')) s += kappe((r.eiweiss - 42) / 8, -1.5, 1.5)
@@ -328,14 +333,28 @@ export function alternativen(o: { profil: Profil; kette: string; andere: string[
   return gemischt(liste, (x) => x.note, (x) => x.rezept)
 }
 
-/** Sortiert nach Wert, aber so, dass nicht fünfmal hintereinander dasselbe Grundrezept mit anderem Gemüse steht */
-export function gemischt<T>(liste: T[], wert: (x: T) => number, rezept: (x: T) => Rezept): T[] {
-  const oft = new Map<string, number>()
-  return [...liste].sort((a, b) => wert(b) - wert(a)).map((x) => {
-    const g = rezept(x).grund, n = g ? (oft.get(g) ?? 0) : 0
-    if (g) oft.set(g, n + 1)
-    return { x, w: wert(x) - n * 0.9 }
-  }).sort((a, b) => b.w - a.w).map(({ x }) => x)
+// Gerichte, die man am Namen als „schon wieder“ erkennt, egal ob einzeln geschrieben oder aus dem Baukasten
+const NAMEN = ['gnocchi', 'enchilada', 'lasagne', 'cannelloni', 'quiche', 'gratin', 'flammkuchen', 'burger', 'wraps', 'tacos', 'quesadilla', 'burrito', 'falafel', 'fladenbrot', 'risotto', 'frikadelle', 'bällchen', 'schnitzel', 'omelett', 'rührei', 'pfannkuchen', 'bratkartoffel', 'ofenkartoffel', 'spätzle', 'gulasch', 'chili', 'curry', 'suppe', 'eintopf', 'gebratene nudeln', 'gebratener reis', 'shakshuka', 'bowl', 'salat']
+const artVon = (r: Rezept) => { const t = r.titel.split(' mit ')[0].toLowerCase(); return NAMEN.find((n) => t.includes(n)) ?? r.grund }
+/** Sortiert nach Wert, aber gemischt: Dasselbe Gericht mit anderem Gemüse kommt erst nach ein paar anderen wieder. Weiter unten reicht die einfache Reihenfolge. */
+export function gemischt<T>(liste: T[], wert: (x: T) => number, rezept: (x: T) => Rezept, tief = 400): T[] {
+  interface Schlange { xs: { x: T; w: number }[]; i: number; oft: number; zuletzt: number }
+  const schlangen = new Map<string | undefined, Schlange>(), sortiert = liste.map((x) => ({ x, w: wert(x) })).sort((a, b) => b.w - a.w)
+  for (const e of sortiert) { const a = artVon(rezept(e.x)); let q = schlangen.get(a); if (!q) schlangen.set(a, (q = { xs: [], i: 0, oft: 0, zuletzt: -99 })); q.xs.push(e) }
+  const einzeln = schlangen.get(undefined), aus: T[] = [], schon = new Set<T>()
+  while (aus.length < Math.min(tief, sortiert.length)) {
+    let best: Schlange | null = null, bw = -Infinity
+    for (const q of schlangen.values()) if (q.i < q.xs.length) {
+      const w = q.xs[q.i].w - (q === einzeln ? 0 : q.oft * 0.9 + 2.5 * Math.max(0, 5 - (aus.length - q.zuletzt)))
+      if (w > bw) { bw = w; best = q }
+    }
+    const { x } = best!.xs[best!.i++]
+    best!.oft++
+    best!.zuletzt = aus.length
+    aus.push(x)
+    schon.add(x)
+  }
+  return aus.length < sortiert.length ? [...aus, ...sortiert.filter((e) => !schon.has(e.x)).map((e) => e.x)] : aus
 }
 
 /** Aus mehreren Versionen eines Gerichts die erste behalten (die Liste ist schon sortiert). */

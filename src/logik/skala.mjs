@@ -2,11 +2,11 @@
 
 /** id, Name, Beschreibung für den Schieberegler */
 export const STUFEN = [
-  [1, 'Ganz klassisch', 'Nudeln mit Tomatensauce, Frikadellen, Fischstäbchen'],
-  [2, 'Eher klassisch', 'Was man kennt, mit kleinen Extras'],
+  [1, 'Ganz klassisch', 'Nur Gerichte, die jeder kennt'],
+  [2, 'Eher klassisch', 'Bekanntes mit kleinen Extras'],
   [3, 'Die Mitte', 'Bekannte Gerichte, bunt gemischt'],
-  [4, 'Gern mal anders', 'Mehr Gewürze und neue Kombinationen'],
-  [5, 'Ausgefallen', 'Ungewöhnliche Zutaten, viel zum Entdecken'],
+  [4, 'Gern mal anders', 'Öfter mal etwas Neues'],
+  [5, 'Ausgefallen', 'Viel Neues, auch ungewöhnliche Zutaten'],
 ]
 export const stufenName = (x) => STUFEN[Math.min(4, Math.max(0, Math.round(x) - 1))][1]
 

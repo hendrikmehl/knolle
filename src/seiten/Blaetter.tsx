@@ -39,7 +39,7 @@ export function TauschBlatt({ platz }: Von<'tauschen'>) {
   const { liste, voll } = useMemo(() => {
     if (filter === 'alle' && !s.suche) return { liste: ideen.map((x) => x.rezept), voll: true }
     const fav = new Set(favoriten), sorte = SORTEN.some((x) => x[0] === filter)
-    const alle = passende(s.suche ? { ...profil, zeit: 0 } : profil).filter((r) => r.id !== bisher && (filter === 'favoriten' ? fav.has(r.id) : filter === 'schnell' ? r.zeit <= 30 : !sorte || gehoertZu(r, filter)) && (s.suche || filter === 'favoriten' || profil.kuechen.includes('bowl') || !istSalat(r)))
+    const alle = passende(s.suche || sorte ? { ...profil, zeit: 0 } : profil).filter((r) => r.id !== bisher && (filter === 'favoriten' ? fav.has(r.id) : filter === 'schnell' ? r.zeit <= 30 : !sorte || gehoertZu(r, filter)) && (s.suche || filter === 'favoriten' || profil.kuechen.includes('bowl') || !istSalat(r)))
     const wahl = s.suche ? besteTreffer(alle, s.suche, s.begriffe.length) : { liste: alle, voll: true }
     const sortiert = wahl.liste.map((r) => ({ r, w: geschmack(r, profil, fav) + los(r.id) * 2 + (s.suche?.(r).titel ?? 0) * 3 })).sort((a, b) => b.w - a.w)
     return { liste: (s.suche ? gemischt(sortiert, (x) => x.w, (x) => x.r) : gemischt(jeFamilieEins(sortiert, (x) => x.r), (x) => x.w, (x) => x.r)).map((x) => x.r), voll: wahl.voll }

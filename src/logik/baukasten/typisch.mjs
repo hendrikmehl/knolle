@@ -15,7 +15,7 @@ const TYPISCH = {
   bolognese: [2, 'moehre champignon zucchini paprika moehre+champignon', 'hack putenhack linsen'],
   lasagne: [2, 'spinat zucchini champignon aubergine paprika champignon+spinat aubergine+zucchini', 'hack putenhack ricotta lachs linsen'],
   gnocchi: [2, 'champignon spinat brokkoli kirschtomate zucchini champignon+spinat spinat+kirschtomate zucchini+kirschtomate', `${FLEISCH} ${KAESE} lachs garnele`],
-  gnocchiauflauf: [2, 'spinat champignon zucchini brokkoli paprika champignon+spinat zucchini+paprika', `${FLEISCH} mozzarella feta raclette`],
+  gnocchiauflauf: [2, 'spinat champignon zucchini brokkoli paprika champignon+spinat zucchini+paprika', `${FLEISCH} mozzarella feta`],
   tortellini: [2, 'spinat champignon erbsen brokkoli kirschtomate zucchini lauch champignon+erbsen spinat+kirschtomate champignon+spinat champignon+zucchini zucchini+kirschtomate', ''],
   rahmpfanne: [2, `${HELL} paprika zucchini spinat rosenkohl`, 'haehnchen pute filet schwein rind lachs seelachs kabeljau ei hack'],
   mittelmeer: [1, 'zucchini paprika champignon aubergine bohnen zucchini+paprika', 'haehnchen pute hack putenhack garnele kabeljau seelachs'],
@@ -27,9 +27,9 @@ const TYPISCH = {
   blech: [1, 'paprika zucchini brokkoli moehre champignon bohnen zucchini+paprika paprika+kirschtomate zucchini+kirschtomate', 'haehnchen pute lachs seelachs kabeljau feta'],
   schenkel: [2, 'moehre paprika zucchini champignon bohnen zucchini+paprika lauch', ''],
   ofenfisch: [1, 'spinat lauch brokkoli zucchini kirschtomate bohnen moehre champignon', 'lachs seelachs kabeljau'],
-  kartoffelauflauf: [2, 'brokkoli lauch champignon spinat blumenkohl zucchini paprika moehre wirsing brokkoli+moehre champignon+lauch blumenkohl+brokkoli', `${FLEISCH} lachs feta raclette ohne`],
+  kartoffelauflauf: [2, 'brokkoli lauch champignon spinat blumenkohl zucchini paprika moehre wirsing brokkoli+moehre champignon+lauch blumenkohl+brokkoli', `${FLEISCH} lachs feta ohne`],
   bauernpfanne: [2, 'paprika champignon lauch zucchini bohnen spinat champignon+lauch', `${FLEISCH} feta ohne`],
-  ofenkartoffel: [2, 'champignon spinat paprika brokkoli lauch mais paprika+mais kirschtomate', 'haehnchen pute hack rlachs thunfisch feta schinken garnele raclette'],
+  ofenkartoffel: [2, 'champignon spinat paprika brokkoli lauch mais paprika+mais kirschtomate', 'haehnchen pute hack rlachs thunfisch feta schinken garnele'],
   eintopf: [2, 'moehre lauch bohnen kohlrabi wirsing spitzkohl erbsen moehre+lauch kohlrabi+moehre moehre+erbsen spitzkohl+moehre wirsing+moehre bohnen+moehre', `${FLEISCH} weisse linsen kidney`],
   cremesuppe: [2, 'moehre kuerbis brokkoli blumenkohl lauch erbsen tomate zucchini champignon kohlrabi', 'speck rlachs garnele feta haehnchen schinken hack'],
   chili: [2, 'mais paprika paprika+mais', 'hack putenhack haehnchen linsen'],
@@ -52,7 +52,7 @@ const TYPISCH = {
   eiertomate: [2, 'paprika spinat aubergine zucchini paprika+spinat zucchini+paprika', 'feta kichererbse'],
   pfannkuchen: [2, 'spinat champignon lauch brokkoli paprika kirschtomate champignon+spinat champignon+lauch', `${FLEISCH} feta rlachs ricotta mozzarella`],
   quiche: [2, 'lauch spinat brokkoli champignon zucchini paprika kirschtomate champignon+lauch spinat+kirschtomate lauch+spinat', 'speck schinken lachs rlachs feta haehnchen thunfisch ohne'],
-  flammkuchen: [2, 'lauch champignon kirschtomate zucchini spinat paprika champignon+lauch', 'speck schinken rlachs feta raclette'],
+  flammkuchen: [2, 'lauch champignon kirschtomate zucchini spinat paprika champignon+lauch', 'speck schinken rlachs feta'],
   gefuellt: [2, 'ohne mais champignon', 'hack putenhack feta linsen paprika zucchini aubergine'],
 }
 const liste = (s) => new Set(s.split(' ').filter(Boolean)), REGELN = Object.fromEntries(Object.entries(TYPISCH).map(([v, [n, g, p]]) => [v, { n, g: liste(g), p: liste(p) }]))
@@ -69,5 +69,5 @@ export function bekanntheit(vorlage, args) {
   // Mit nur einem Gemüse erkennt man ein Gericht am schnellsten
   return args.some((a) => a.includes('+')) ? 1 : r.n
 }
-/** Ausgefallenere Gemüse und Käse, nach denen gezielt gesucht wird. Davon soll es in jedem passenden Grundrezept welche geben. */
-export const BESONDERS = ['pastinake', 'topinambur', 'mangold', 'steckruebe', 'raclette']
+/** Dafür gibt es ein paar einzeln geschriebene Gerichte, das genügt. In jedem Auflauf und jeder Suppe noch eine Variante davon braucht niemand. Gespeicherte Gerichte lassen sich weiter öffnen. */
+export const NUR_EINZELN = ['topinambur', 'raclette']

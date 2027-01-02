@@ -95,8 +95,8 @@ async function einrichten(x, { plz = '10115', kinder = 0, maerkte = ['Lidl', 'RE
   const regler = s.getByLabel('Wie ausgefallen', { exact: true })
   pruefe(await regler.inputValue() === '3', `${x.name}: Schieberegler steht anfangs in der Mitte`)
   if (bilder || stufe) await bild('ausgefallen')
-  if (stufe) { const vorher = await s.locator('.beispiele').innerText(); await regler.fill(String(stufe)); await s.waitForTimeout(250); await bild(`ausgefallen-${stufe}`); pruefe(await s.locator('.beispiele').innerText() !== vorher, `${x.name}: Beispiele ändern sich mit dem Schieberegler`) }
-  pruefe(await s.locator('.beispiele li').count() === 4, `${x.name}: vier Beispiele`)
+  pruefe(!/Nudeln|Zum Beispiel|Topinambur/.test(await s.locator('body').innerText()), `${x.name}: Regler-Seite ohne Beispiele`)
+  if (stufe) { const text = s.locator('.stufen p'), vorher = await text.innerText(); await regler.fill(String(stufe)); await s.waitForTimeout(250); await bild(`ausgefallen-${stufe}`); pruefe(await text.innerText() !== vorher, `${x.name}: Erklärung ändert sich mit dem Schieberegler`) }
   await breit(x); await weiter(x)
   if (bilder) await bild('vorrat'); await breit(x); await weiter(x)
   if (monat) await s.getByRole('tab', { name: 'Vier Wochen' }).click()
@@ -308,8 +308,12 @@ const laeufe = {
     await bild('plan-ende'); await breit(x)
     // Rezepte: mehrere Zutaten
     await s.locator('.leiste button').nth(2).click(); await s.waitForTimeout(700); await bild('rezepte')
+    await s.getByRole('tab', { name: /^Aufläufe/ }).click(); await s.waitForTimeout(300); await bild('auflaeufe')
+    const auflauf = (await s.locator('.rezeptzeile b').allTextContents()).slice(0, 10), zahl = (w) => auflauf.filter((t) => t.includes(w)).length
+    pruefe(auflauf.length === 10 && zahl('Gnocchi') <= 2 && zahl('Enchiladas') <= 2 && auflauf.some((t) => t.includes('Lasagne')) && auflauf.some((t) => /Quiche|uflauf/.test(t)), `woche: Aufläufe sind gemischt (${auflauf.join(' | ')})`)
+    await s.getByRole('tab', { name: 'Für dich' }).click(); await s.waitForTimeout(200)
     const suche = s.getByLabel('Gerichte und Zutaten suchen'), treffer = async () => (await s.locator('.rezeptzeile b').allTextContents()).map((n) => Object.values(REZEPT).find((r) => r.titel === n.trim())), hat = (r, id) => r.zutaten.some((z) => z.id === id)
-    await suche.fill('Raclette-Käse'); await s.waitForTimeout(300); pruefe((await treffer()).length > 10 && (await treffer()).every((r) => hat(r, 'raclette')), `woche: „Raclette-Käse“ findet ${(await treffer()).length}+ Gerichte`); await bild('suche-raclette')
+    await suche.fill('Raclette-Käse'); await s.waitForTimeout(300); pruefe((await treffer()).length >= 3 && (await treffer()).every((r) => hat(r, 'raclette')), `woche: „Raclette-Käse“ findet ${(await treffer()).length}+ Gerichte`); await bild('suche-raclette')
     await suche.fill('Raclette-Käse, Topinambur, '); await s.waitForTimeout(400); await bild('suche-zwei')
     pruefe(await s.locator('.begriffe .an').count() === 2 && (await treffer()).length >= 1 && (await treffer()).every((r) => hat(r, 'raclette') && hat(r, 'topinambur')), `woche: zwei Zutaten zusammen (${(await treffer()).map((r) => r.titel).slice(0, 3).join(' | ')})`)
     await suche.fill('lachs,'); await s.waitForTimeout(400); await bild('suche-drei'); pruefe(await s.getByText('Am nächsten kommen').count() === 1 && await s.locator('.rezeptzeile').count() > 0, 'woche: passt nicht alles zusammen, kommt das Ähnlichste')

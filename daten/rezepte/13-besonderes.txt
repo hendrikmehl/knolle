@@ -5,7 +5,6 @@ id: raclette-blech
 info: Raclette-Abend ohne Gerät: alles auf ein Blech, Käse darüber und ab in den Ofen.
 zeit: 55
 aktiv: 20
-stufe: 1.7
 kueche: franzoesisch
 art: hausmannskost, topf
 kinder: ja
@@ -38,7 +37,6 @@ id: gratin-topinambur-raclette
 info: Topinambur schmeckt nussig und leicht süß. Unter geschmolzenem Raclette-Käse wird daraus ein Festessen.
 zeit: 75
 aktiv: 25
-stufe: 3
 kueche: franzoesisch
 art: hausmannskost
 kinder: ja
@@ -70,7 +68,6 @@ id: topinambursuppe
 info: Samtige Suppe mit nussigem Geschmack, wie im Restaurant als Vorspeise, hier zum Sattessen.
 zeit: 40
 aktiv: 20
-stufe: 3
 kueche: deutsch
 art: vorkochen
 kinder: ja
@@ -106,7 +103,6 @@ id: topinambur-pfanne
 info: Wie Bratkartoffeln, nur nussiger. Mit Champignons und Spiegelei.
 zeit: 35
 aktiv: 30
-stufe: 3
 kueche: deutsch
 kinder: ja
 geraete: herd
@@ -134,7 +130,6 @@ id: pastinaken-ofengemuese-feta
 info: Süße Pastinaken und Möhren aus dem Ofen, mit warmem Feta und Honig.
 zeit: 50
 aktiv: 15
-stufe: 2.7
 kueche: mediterran
 art: topf
 kinder: ja
@@ -163,7 +158,6 @@ id: pastinakensuppe-apfel
 info: Milde, leicht süße Wintersuppe mit gebratenen Apfelstücken.
 zeit: 40
 aktiv: 20
-stufe: 2.5
 kueche: deutsch
 art: vorkochen
 kinder: ja
@@ -192,7 +186,6 @@ id: steckruebeneintopf
 info: Norddeutscher Winterklassiker mit Speck und Würstchen, süßlich und herzhaft zugleich.
 zeit: 55
 aktiv: 20
-stufe: 2
 kueche: deutsch
 art: hausmannskost, topf, vorkochen
 kinder: ja
@@ -220,7 +213,6 @@ id: mangold-quiche
 info: Knuspriger Boden, würziger Mangold und cremiger Ziegenkäse.
 zeit: 65
 aktiv: 25
-stufe: 3
 kueche: franzoesisch
 art: vorkochen
 kinder: ja
@@ -250,7 +242,6 @@ id: nudeln-mangold
 info: Schnelle Pasta mit mildem Mangold, Knoblauch und viel Käse.
 zeit: 25
 aktiv: 20
-stufe: 2.5
 kueche: italienisch
 kinder: ja
 geraete: herd
@@ -276,7 +267,6 @@ id: schwarzwurzeln-rahm
 info: Der „Spargel des Winters“ in heller Sauce, fertig aus dem Glas.
 zeit: 30
 aktiv: 20
-stufe: 2.3
 kueche: deutsch
 art: hausmannskost
 kinder: ja
@@ -307,7 +297,6 @@ id: haehnchen-maronen-rosenkohl
 info: Herbst aus einer Pfanne: süße Maronen, nussiger Rosenkohl und saftiges Hähnchen.
 zeit: 40
 aktiv: 30
-stufe: 2.8
 kueche: franzoesisch
 art: topf
 kinder: ja
@@ -368,7 +357,6 @@ id: bandnudeln-steinpilze
 info: Getrocknete Steinpilze geben mehr Aroma als frische. Eine Sauce wie im Restaurant.
 zeit: 35
 aktiv: 25
-stufe: 2.8
 kueche: italienisch
 kinder: ja
 geraete: herd
@@ -536,7 +524,6 @@ id: chorizo-kichererbsen
 info: Spanische Bar-Küche: Das rote Fett der Chorizo würzt die ganze Pfanne.
 zeit: 25
 aktiv: 20
-stufe: 2.7
 kueche: spanisch
 art: topf
 kinder: ja
@@ -879,7 +866,6 @@ id: kabeljau-safran
 info: Zarter Fisch in goldgelber Sahnesauce. Wirkt aufwendig, ist aber schnell gemacht.
 zeit: 40
 aktiv: 25
-stufe: 2.8
 kueche: franzoesisch
 kinder: ja
 geraete: herd
@@ -939,7 +925,6 @@ id: tortellini-birne-walnuss
 info: Gekaufte Tortellini, große Wirkung: gebratene Birne, Walnüsse und Ziegenkäse in Butter.
 zeit: 25
 aktiv: 20
-stufe: 3.5
 kueche: italienisch
 kinder: ja
 geraete: herd
@@ -992,7 +977,6 @@ id: topinambur-kartoffel-pfanne-raclette
 info: Knusprige Bratkartoffeln mit Topinambur, darüber schmilzt Raclette-Käse. Dazu Gewürzgurken.
 zeit: 40
 aktiv: 25
-stufe: 3
 kueche: deutsch
 kinder: ja
 geraete: herd

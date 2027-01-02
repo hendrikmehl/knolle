@@ -31,9 +31,9 @@ export function RezepteSeite() {
     const menge = nurFavoriten ? [...new Set([...favoriten, ...gemerkt])].map((id) => REZEPT[id]).filter(Boolean) : REZEPTE
     const passt = menge.filter((r) => nurFavoriten || (istArt(filter) ? gehoertZu(r, filter) : FILTER[filter] ? FILTER[filter](r) : salat || !istSalat(r)))
     const wahl = s.suche ? besteTreffer(passt, s.suche, s.begriffe.length) : { liste: passt, voll: true }
-    // Wer etwas Bestimmtes sucht, nimmt sich dafür auch mal mehr Zeit. Sie steht dabei, schließt aber nichts aus.
-    const wer = s.suche ? { ...profil, zeit: 0 } : profil
-    const bewertet = wahl.liste.map((r) => ({ r, grund: [...hindernisse(r, wer), ...verfehlteZiele(r, profil, Math.min(2, stufe))], wert: filter === 'guenstig' ? -r.preis : filter === 'eiweiss' ? r.eiweiss : geschmack(r, profil, fav) + los(r.familie + heute()) * 2.2 + los(r.id + heute()) * 1.2 + (s.suche?.(r).titel ?? 0) * 3 }))
+    // Wer etwas Bestimmtes sucht, nimmt sich dafür auch mal mehr Zeit: Eine Lasagne dauert eben länger als 45 Minuten. Die Zeit steht dabei, schließt aber nichts aus.
+    const wer = s.suche || istArt(filter) ? { ...profil, zeit: 0 } : profil, zuLang = (r: Rezept) => (profil.zeit && r.zeit > profil.zeit ? 0.8 : 0)
+    const bewertet = wahl.liste.map((r) => ({ r, grund: [...hindernisse(r, wer), ...verfehlteZiele(r, profil, Math.min(2, stufe))], wert: filter === 'guenstig' ? -r.preis : filter === 'eiweiss' ? r.eiweiss : geschmack(r, profil, fav) + los(r.familie + heute()) * 2.2 + los(r.id + heute()) * 1.2 - zuLang(r) + (s.suche?.(r).titel ?? 0) * 3 }))
     if (nurFavoriten && !s.suche) return { liste: bewertet, voll: true } // zuletzt gemerkt zuerst
     const sortiert = bewertet.sort((a, b) => Number(a.grund.length > 0) - Number(b.grund.length > 0) || b.wert - a.wert || (a.r.titel < b.r.titel ? -1 : 1))
     const gemischtNach = (l: typeof sortiert) => gemischt(l, (x) => x.wert - (x.grund.length ? 100 : 0), (x) => x.r)
