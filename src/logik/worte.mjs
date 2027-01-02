@@ -3,7 +3,7 @@ const WOERTER = {
   salz: ['salz'], olivenoel: ['öl'], rapsoel: ['öl', 'bratfett'], bruehe: ['brühe'], hartkaese: ['hartkäse', 'käse'], reibekaese: ['käse'],
   feta: ['feta'], halloumi: ['halloumi', 'grillkäse'], pita: ['pita', 'fladenbrot'], knoedel: ['klöße', 'knödel'], gnocchi: ['gnocchi'], schupfnudel: ['schupfnudel'], 'linsen-dose': ['linsen'], fischstaebchen: ['fischstäbchen'], 'tomaten-dose': ['tomaten'], passata: ['passierte', 'passata'], vollkorntoast: ['brot', 'toast'], kartoffel: ['kartoffel'], 'kartoffel-mehlig': ['kartoffel'],
   'hack-gemischt': ['hack'], 'hack-rind': ['hack'], haehnchenbrust: ['hähnchen', 'fleisch', 'schnitzel', 'filet'], haehnchenschenkel: ['hähnchen', 'schenkel'], pute: ['pute', 'fleisch', 'schnitzel'],
-  gulasch: ['fleisch'], nuernberger: ['würstchen'], wiener: ['wiener', 'würstchen'], bratwurst: ['würste'], gyros: ['gyros'], speck: ['schinken'], kochschinken: ['schinken'],
+  gulasch: ['fleisch'], nuernberger: ['würstchen'], wiener: ['wiener', 'würstchen'], bratwurst: ['bratwurst', 'bratwürste', 'würste', 'brät'], gyros: ['gyros'], speck: ['schinken', 'speck'], kochschinken: ['schinken'],
   seelachs: ['fisch', 'seelachs'], lachs: ['lachs'], garnele: ['garnelen'], paprikapulver: ['paprikapulver'], paprika: ['paprika'], wrap: ['tortilla', 'wrap', 'fladen'], toastbrot: ['toast', 'brot', 'scheiben'],
   mischbrot: ['brot'], burgerbroetchen: ['brötchen'], tortillachips: ['chips'], mienudel: ['mie-nudeln', 'nudeln'], reisnudel: ['reisnudeln'], bandnudel: ['bandnudeln', 'nudeln'],
   basmati: ['reis', 'basmati'], risottoreis: ['reis'], lasagneplatte: ['lasagneplatten'], 'rote-linsen': ['linsen'], tellerlinsen: ['linsen'], kidneybohne: ['bohnen'], 'schwarze-bohne': ['bohnen'],
@@ -20,9 +20,13 @@ const WOERTER = {
   reisessig: ['essig'], raeucherpaprika: ['räucherpaprika', 'paprikapulver'], koriandersaat: ['koriander', 'gewürz'], 'ras-el-hanout': ['ras el hanout'], 'rote-bete': ['bete'], 'pak-choi': ['pak choi', 'pak-choi'], babyspinat: ['spinat'],
   knollensellerie: ['sellerie'], 'spargel-gruen': ['spargel'], kraeuterseitling: ['pilze', 'seitling'], schalotte: ['schalotte'], orange: ['orange'], granatapfel: ['granatapfel'], trauben: ['trauben'], joghurt: ['joghurt'], sahne: ['sahne'],
   suesskartoffel: ['süßkartoffel'], getr: ['tomaten'], 'getr-tomaten': ['tomaten'], tomatenmark: ['tomatenmark'], chiliflocken: ['chiliflocken', 'chili'], 'zwiebel-rot': ['zwiebel'], ingwer: ['ingwer'], hackrind: ['hack'], fenchel: ['fenchel'],
-  lorbeer: ['lorbeer'], schnitzel: ['schnitzel'], maultasche: ['maultaschen'], thunfisch: ['thunfisch'], spaghetti: ['spaghetti', 'nudeln'], penne: ['penne', 'nudeln'], fusilli: ['fusilli', 'nudeln'],
+  lorbeer: ['lorbeer'], schnitzel: ['schnitzel', 'fleisch'], maultasche: ['maultaschen'], thunfisch: ['thunfisch'], spaghetti: ['spaghetti', 'nudeln'], penne: ['penne', 'nudeln'], fusilli: ['fusilli', 'nudeln'],
   farfalle: ['nudeln', 'farfalle'], rigatoni: ['rigatoni'], gewuerzgurke: ['gurke'], jalapeno: ['jalapeño'], basilikum: ['basilikum', 'kräuter'], gurke: ['gurke'], cashew: ['cashew'], 'garam-masala': ['garam masala'],
   honig: ['honig'], kokosmilch: ['kokosmilch'], sesamoel: ['sesamöl'], tofu: ['tofu'], curry: ['curry'], saure: ['saure'], 'saure-sahne': ['saure sahne', 'saurer sahne'], pfeffer: ['pfeffer'],
+  weisskohl: ['weißkohl', 'kohl'], apfelmus: ['apfelmus'], ananas: ['ananas'], rotwein: ['rotwein'], weisswein: ['weißwein'], 'rotkohl-glas': ['rotkohl'], sardellen: ['sardellen'], blauschimmel: ['gorgonzola'], bergkaese: ['bergkäse', 'käse'], blaetterteig: ['blätterteig', 'teig'], cannelloni: ['cannelloni'],
+  knoedelbrot: ['knödelbrot'], baguette: ['baguette', 'brot'], 'haehnchen-ganz': ['hähnchen'], schweinebraten: ['fleisch', 'braten'], rouladen: ['rouladen', 'fleisch'], ofenpommes: ['pommes'], salbei: ['salbei'], 'spargel-weiss': ['spargel'],
+  raclette: ['raclette', 'käse'], camembert: ['camembert'], burrata: ['burrata'], mascarpone: ['mascarpone'], steckruebe: ['steckrübe'], gruenkohl: ['grünkohl'], schwarzwurzel: ['schwarzwurzeln'], maronen: ['maronen'], pfifferling: ['pfifferlinge', 'pilze'], steinpilz: ['steinpilze', 'pilzwasser'],
+  baerlauch: ['bärlauch'], pflaume: ['zwetschge'], preiselbeere: ['preiselbeeren'], leberkaese: ['leberkäse'], lammhack: ['lammhack', 'hack'], lammlachs: ['lamm'], entenbrust: ['ente'], hirsch: ['fleisch'], forelle: ['forelle'], miesmuschel: ['muscheln'], safran: ['safran'],
 }
 export const worte = (id, name) => WOERTER[id] ?? [id.split('-')[0], name.toLowerCase().split(/[ ,]/)[0].replace(/(n|en|s)$/, '')]
 

@@ -1,17 +1,16 @@
 import { useMemo, useState } from 'react'
 import { Icon, RundTaste, Rollseite, Taste, Zeichen } from '../bausteine/Bausteine'
-import { ABNEIGUNGEN, ALLERGENE, ARTEN, DIAETEN, GERAETE, KUECHEN, REZEPTE, ZIELE } from '../logik/daten'
+import { ALLERGENE, DIAETEN, GERAETE, REZEPTE, ZIELE } from '../logik/daten'
 import { TAGE_KURZ } from '../logik/datum'
 import { KETTE } from '../logik/ketten'
 import { mehrzahl } from '../logik/format'
 import { passende } from '../logik/planer'
 import { stufenName } from '../logik/skala.mjs'
-import { REGELN } from '../logik/teller.mjs'
 import { MAHLNAME, mahle, tageFuer } from '../logik/mahl'
 import { OHNE_ORT, allesLoeschen, useSpeicher } from '../logik/speicher'
 import type { Profil } from '../logik/typen'
 import { gehe, melde, useWeg, zurueck } from '../logik/weg'
-import { FRAGE } from './fragen/Fragen'
+import { FRAGE, gernNamen, nichtNamen } from './fragen/Fragen'
 import { zielHinweis } from './Plan'
 
 const namen = (liste: [string | number, string, string][], an: string[]) => liste.filter(([id]) => an.includes(String(id))).map((x) => x[1]).join(', ')
@@ -30,10 +29,10 @@ export function ProfilSeite() {
     ['Geschmack', [
       ['diaet', 'topf', 'Ernährung', DIAETEN.find((d) => d[0] === p.diaet)![1]],
       ['allergien', 'peanut', 'Allergien', namen(ALLERGENE, p.allergene) || 'Keine'],
-      ['abneigungen', 'mushroom', 'Mag ich nicht', namen(ABNEIGUNGEN, p.abneigungen) || 'Nichts'],
-      ['kuechen', 'pizza', 'Am liebsten', [...ARTEN.map((a) => [a[0], a[1]]), ...KUECHEN.map((k) => [k.id, k.name])].filter(([id]) => p.kuechen.includes(id)).map((x) => x[1]).join(', ') || 'Alles'],
+      ['abneigungen', 'mushroom', 'Mag ich nicht', nichtNamen(p) || 'Ich esse fast alles'],
+      ['kuechen', 'pasta', 'Besonders oft', gernNamen(p) || 'Bunt gemischt'],
       ['ausgefallen', 'sparkles', 'Wie ausgefallen', stufenName(p.ausgefallen)],
-      ['ziele', 'salad', 'Darauf achten', namen(ZIELE, p.ziele) || 'Nichts Besonderes'],
+      ['ziele', 'salad', 'Darauf achten', namen(ZIELE, p.ziele) || 'Ganz normales Essen'],
       ['zeit', 'hourglass', 'Kochzeit', p.zeit ? `Bis ${p.zeit} Minuten` : 'Egal'],
       ['geraete', 'pan', 'Geräte', namen(GERAETE, p.geraete)],
     ]],
@@ -95,7 +94,7 @@ export function QuellenSeite() {
     <Rollseite darueber titel="Daten & Quellen" links={<RundTaste name="zurueck" text="Zurück" onClick={() => zurueck()} />}>
       <div className="quellen">
         <h2 style={{ marginTop: 4 }}>Preise</h2><p>Alle Preise sind Schätzungen für Eigenmarken, abgeglichen mit Kassenbons aus <Verweis href="https://prices.openfoodfacts.org">Open Prices</Verweis> (Open Database License, Stand Januar 2027). Sie werden nicht live aus den Märkten abgerufen. Knolle steht in keiner Verbindung zu den genannten Supermärkten; Namen und Marken gehören ihren Inhabern.</p>
-        <h2>Rezepte</h2><p>{GEBAUT.einzeln} Gerichte hat Claude einzeln geschrieben. Die übrigen {GEBAUT.gebaut.toLocaleString('de-DE')} entstehen aus {GEBAUT.grund} Grundrezepten: Für jedes ist festgelegt, welches Gemüse, welches Eiweiß, welche Sauce und welche Beilage zusammenpassen, mit eigenen Garzeiten und Schritten. Jedes Gericht muss je Portion mindestens {REGELN.eiweiss} g Eiweiß, {REGELN.gemuese} g Gemüse und {REGELN.ballaststoffe} g Ballaststoffe bei höchstens {REGELN.kcalBis} kcal erreichen. Nährwerte, Allergene und Packungsgrößen rechnet die App aus den Zutaten aus. Nachgekocht wurden die Gerichte noch nicht, Nährwerte sind Richtwerte.</p>
+        <h2>Rezepte</h2><p>{GEBAUT.einzeln} Gerichte hat Claude einzeln geschrieben. Die übrigen {GEBAUT.gebaut.toLocaleString('de-DE')} entstehen aus {GEBAUT.grund} Grundrezepten: Für jedes ist festgelegt, welches Gemüse, welches Eiweiß, welche Sauce und welche Beilage zusammenpassen, mit eigenen Garzeiten und Schritten. Besonders gesund sind die Gerichte nur, wenn du unter „Darauf achten“ ein Ziel auswählst. Nährwerte, Allergene und Packungsgrößen rechnet die App aus den Zutaten aus. Nachgekocht wurden die Gerichte noch nicht, Nährwerte sind Richtwerte.</p>
         <h2>Märkte & Orte</h2><p>Standorte: <Verweis href="https://overturemaps.org">Overture Maps Foundation</Verweis> (CDLA Permissive 2.0). Postleitzahlen: <Verweis href="https://www.geonames.org">GeoNames</Verweis> (CC BY 4.0). Umrisse: Natural Earth (gemeinfrei).</p>
         <h2>Produkte</h2><p>Zuordnung der Eigenmarken: <Verweis href="https://de.openfoodfacts.org">Open Food Facts</Verweis> (Open Database License).</p>
         <h2>Symbole</h2><p>Zum Teil aus <Verweis href="https://github.com/microsoft/fluentui-emoji">Fluent Emoji</Verweis> von Microsoft (MIT-Lizenz).</p>

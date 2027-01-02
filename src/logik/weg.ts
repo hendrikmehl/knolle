@@ -17,7 +17,7 @@ export type Seite =
   | { art: 'kochen'; id: string; platz?: Platz; portionen: number }
   | { art: 'frage'; id: string }
   | { art: 'quellen' }
-  | { art: 'erfinden'; platz?: Platz; vorlage?: string }
+  | { art: 'erfinden'; platz?: Platz; vorlage?: string; wunsch?: string }
   | { art: 'tauschen'; platz: Platz }
   | { art: 'verschieben'; platz: Platz }
   | { art: 'einplanen'; id: string }

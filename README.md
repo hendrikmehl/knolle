@@ -32,7 +32,7 @@ Ohne das Secret wird nur geprüft und nichts hochgeladen. Soll die Seite offen s
 
 ## Rezepte: Sammlung und Claude
 
-Beides zusammen. Der Wochenplan kommt aus einer festen Sammlung mit **10.000 Gerichten**: 378 sind einzeln geschrieben, 9.622 entstehen aus einem Baukasten mit 48 Grundrezepten. Läuft Knolle als Artefakt in Claude, kommt „Gericht erfinden“ dazu.
+Beides zusammen. Der Wochenplan kommt aus einer festen Sammlung mit **10.000 Gerichten**: 564 sind einzeln geschrieben, 9.436 entstehen aus einem Baukasten mit 48 Grundrezepten. Läuft Knolle als Artefakt in Claude, kommt „Gericht erfinden“ dazu.
 
 | | Sammlung | Claude erfindet |
 |---|---|---|
@@ -41,7 +41,13 @@ Beides zusammen. Der Wochenplan kommt aus einer festen Sammlung mit **10.000 Ger
 | Nährwerte, Allergene, Preis | aus den Zutaten berechnet | genauso: Claude darf nur Zutaten aus dem Katalog nehmen |
 | Regeln für den Teller | der Build bricht ab, wenn ein Gericht sie verfehlt | dieselben Regeln, sonst wird einmal nachgebessert oder abgelehnt |
 
-**Jeder Teller**, auch ein erfundener, hat je Portion mindestens 20 g Eiweiß, 150 g Gemüse oder Obst und 5 g Ballaststoffe bei 380 bis 850 kcal (`REGELN` in `src/logik/teller.mjs`). Strenger wird es erst, wenn jemand ein Ziel wählt.
+**Normales Essen zuerst.** Von Bolognese bis Kohlrouladen gehören die Klassiker dazu. Jede Portion muss satt machen (`REGELN` in `src/logik/teller.mjs`: mindestens 10 g Eiweiß, 350 bis 1.050 kcal). Besonders gesund wird der Plan erst, wenn jemand ein Ziel wählt, zum Beispiel „Viel Gemüse“.
+
+**Erkennbar.** `daten/bekannt.txt` und `src/logik/baukasten/typisch.mjs` sagen, wie bekannt ein Gericht ist: 2 = hat einen Namen, den jeder kennt, 1 = normale Alltagsküche, 0 = eigene Kreation. Bis zur Mitte des Schiebereglers plant Knolle nur 1 und 2.
+
+**Das Budget wird genutzt.** Der Planer zielt auf 93 % des Budgets und nimmt mit mehr Geld bessere Zutaten. Eine Obergrenze je Portion (`HOECHST_JE_PORTION` in `src/logik/planer.ts`) verhindert, dass er bei sehr hohen Budgets Geld verbrennt. „So günstig wie möglich“ schaltet das ab.
+
+**Suche nach Zutaten.** Unter „Rezepte“ und beim Aussuchen für einen Tag lassen sich mehrere Zutaten eingeben (`src/logik/suche.ts`). Gezeigt werden Gerichte, die alle enthalten, sonst die mit den meisten Treffern. Welche Zutaten in den Baukasten-Gerichten stecken, steht gepackt in `src/daten/zutaten.json` und wird erst bei Bedarf geladen.
 
 **Wie ausgefallen?** Jedes Gericht hat einen Wert von 1 (Nudeln mit Tomatensauce) bis 5 (Linsennudeln mit Hüttenkäse), siehe `src/logik/skala.mjs`. Der Schieberegler in der Einrichtung steht in der Mitte. Der Planer nimmt nur Gerichte in der Nähe des Reglers, solange davon genug da sind.
 
@@ -49,7 +55,9 @@ Beides zusammen. Der Wochenplan kommt aus einer festen Sammlung mit **10.000 Ger
 
 **Ziele sind Grenzen.** „Viel Eiweiß“ heißt: nur Gerichte ab 40 g. Lässt das zusammen mit den übrigen Angaben zu wenig Auswahl, geht der Planer auf 35 g und sagt es (`ZIELWERTE` in `src/logik/planer.ts`).
 
-**Kategorien halten, was sie versprechen.** Neben den Küchen gibt es fünf Kategorien (`ARTEN` in `src/logik/daten.ts`). Der Build prüft sie, und ein Test verlangt je Kategorie mindestens 12 verschiedene Gerichte, auch vegan, vegetarisch, ohne Gluten, ohne Milch und bis 30 Minuten.
+**Vorlieben sind freiwillig.** In der Einrichtung ist „Nein, ich esse fast alles“ der Hauptweg. Wer mag, klappt auf und wählt Abneigungen, Sorten wie „Nudelgerichte“ (`src/logik/sorten.ts`), Kategorien oder Länderküchen.
+
+**Kategorien halten, was sie versprechen.** Es gibt fünf davon (`ARTEN` in `src/logik/daten.ts`). Der Build prüft sie, und ein Test verlangt je Kategorie mindestens 12 verschiedene Gerichte, auch vegan, vegetarisch, ohne Gluten, ohne Milch und bis 30 Minuten.
 
 | Kategorie | `art:` | Regel |
 |---|---|---|
@@ -125,7 +133,7 @@ Preise sind **Schätzungen** auf Eigenmarken-Niveau, keine Live-Preise. Basis is
 | `src/seiten/` | Einrichtung, Plan, Einkauf, Rezepte, Kochen, Profil |
 | `src/daten/` | erzeugte Daten, Märkte, Postleitzahlen |
 
-Der Planer filtert erst hart (Allergene, Ernährung, Abneigungen, Geräte, Zeit, Ziele, Saison). Dann sucht er die Woche mit dem besten Mix aus Geschmack, Ausgewogenheit und echtem Packungspreis: Fisch ein- bis zweimal, rotes Fleisch höchstens zweimal, Hülsenfrüchte einmal, aber nicht ständig, Beilagen und Küchen im Wechsel. Reste haltbarer Packungen zählen in die nächste Woche.
+Der Planer filtert erst hart (Allergene, Ernährung, Abneigungen, Geräte, Zeit, Ziele, Saison). Dann sucht er die Woche mit dem besten Mix aus Geschmack, Abwechslung und echtem Packungspreis: Fisch ein- bis zweimal, rotes Fleisch nicht ständig, Beilagen und Küchen im Wechsel. Reste haltbarer Packungen zählen in die nächste Woche.
 
 ## In den App Store
 

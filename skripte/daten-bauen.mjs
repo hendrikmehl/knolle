@@ -41,7 +41,7 @@ for (const f of fehler) console.error('FEHLER  ', f)
 if (fehler.length) { console.error(`\n${fehler.length} Fehler. Es wurde nichts geschrieben.`); process.exit(1) }
 
 // Der Index: je Feld eine Spalte. Zahlen stehen direkt darin, alles andere als Nummer in einer Liste vorkommender Werte.
-const ZAHLEN = ['zeit', 'aktiv', 'kcal', 'eiweiss', 'kohlenhydrate', 'ballaststoffe', 'fett', 'gemuese', 'frische', 'ausgefallen', 'preis']
+const ZAHLEN = ['zeit', 'aktiv', 'kcal', 'eiweiss', 'kohlenhydrate', 'ballaststoffe', 'fett', 'gemuese', 'frische', 'ausgefallen', 'bekannt', 'preis']
 const WERTE = ['kueche', 'arten', 'geraete', 'saettigung', 'eiweissart', 'diaet', 'allergene', 'abneigungen', 'teller', 'saison', 'kinder', 'huelsen', 'airfryer']
 const index = { id: gebaut.map((r) => r.id), titel: gebaut.map((r) => r.titel), zahlen: {}, werte: {} }
 for (const f of ZAHLEN) index.zahlen[f] = gebaut.map((r) => r[f])
@@ -53,7 +53,10 @@ for (const f of WERTE) {
 mkdirSync(join(WURZEL, 'src/daten'), { recursive: true })
 const schreibe = (name, inhalt) => writeFileSync(join(WURZEL, `src/daten/${name}.json`), JSON.stringify(inhalt))
 schreibe('katalog', katalog); schreibe('rezepte', rezepte); schreibe('baukasten', index); schreibe('icons', icons)
+// Zutaten je Gericht aus dem Baukasten für die Suche, in der Reihenfolge des Index: ein Zeichen je Produkt (siehe src/logik/suche.ts)
+const zeichen = Object.fromEntries(Object.keys(katalog).map((id, i) => [id, String.fromCharCode(0x100 + i)]))
+schreibe('zutaten', gebaut.map((r) => [...new Set(r.zutaten.map((z) => zeichen[z.id]))].sort().join('')).join(' '))
 const alle = [...rezepte, ...gebaut], z = (f) => alle.filter(f).length
 console.log(`${Object.keys(katalog).length} Produkte, ${alle.length} Gerichte: ${rezepte.length} einzeln geschrieben, ${gebaut.length} aus ${Object.keys(VORLAGEN).length} Grundrezepten`)
 console.log(`vegan ${z((r) => r.diaet === 'vegan')}, vegetarisch inkl. vegan ${z((r) => ['vegan', 'vegetarisch'].includes(r.diaet))}, glutenfrei ${z((r) => !r.allergene.includes('gluten'))}, milchfrei ${z((r) => !r.allergene.includes('milch'))}, bis 30 Min. ${z((r) => r.zeit <= 30)}, kinderfreundlich ${z((r) => r.kinder)}`)
-console.log('Wie ausgefallen:', [1, 2, 3, 4, 5].map((s) => `${s}: ${z((r) => Math.round(r.ausgefallen) === s)}`).join(', '))
+console.log('Wie ausgefallen:', [1, 2, 3, 4, 5].map((s) => `${s}: ${z((r) => Math.round(r.ausgefallen) === s)}`).join(', '), '· Bekannt:', [2, 1, 0].map((s) => `${s}: ${z((r) => r.bekannt === s)}`).join(', '))

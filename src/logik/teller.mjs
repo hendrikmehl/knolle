@@ -4,16 +4,16 @@
 export const DIAET_NAME = ['alles', 'pescetarisch', 'vegetarisch', 'vegan']
 const DIAET = { fleisch: 0, fisch: 1, tier: 2, pflanze: 3 }
 
-/** Mindestmaße je Portion. Was sie nicht schafft, kommt nicht in die Sammlung. */
-export const REGELN = { eiweiss: 20, gemuese: 150, ballaststoffe: 5, kcalVon: 380, kcalBis: 850 }
+/** Grenzen je Portion: Es muss eine richtige Mahlzeit sein, mehr nicht. Besonders gesund wird es nur, wenn jemand ein Ziel auswählt. */
+export const REGELN = { eiweiss: 10, gemuese: 0, ballaststoffe: 1, kcalVon: 350, kcalBis: 1050 }
 
 export const AIRFRYER = 'Was hier aufs Blech kommt, gelingt auch darin: 20 °C weniger einstellen, etwa ein Viertel kürzer garen und einmal schütteln. Lieber in zwei Runden als den Korb überfüllen.'
 
 // Wovon lebt das Gericht? Für Abwechslung in der Woche.
 const SAETTIGUNG = {
-  nudeln: ['spaghetti', 'penne', 'fusilli', 'farfalle', 'rigatoni', 'bandnudel', 'lasagneplatte', 'mienudel', 'reisnudel', 'tortellini', 'maultasche', 'spaetzle', 'gnocchi', 'schupfnudel', 'vollkornspaghetti', 'vollkornpenne', 'linsennudel', 'soba'],
-  reis: ['reis', 'basmati', 'risottoreis', 'naturreis'], kartoffel: ['kartoffel', 'kartoffel-mehlig', 'suesskartoffel', 'knoedel'], getreide: ['couscous', 'bulgur', 'quinoa', 'graupen', 'polenta', 'haferflocken', 'mehl'],
-  brot: ['toastbrot', 'vollkorntoast', 'mischbrot', 'baguette', 'burgerbroetchen', 'wrap', 'pita', 'naan', 'pizzateig', 'quicheteig'],
+  nudeln: ['spaghetti', 'penne', 'fusilli', 'farfalle', 'rigatoni', 'bandnudel', 'lasagneplatte', 'mienudel', 'reisnudel', 'tortellini', 'maultasche', 'spaetzle', 'gnocchi', 'schupfnudel', 'vollkornspaghetti', 'vollkornpenne', 'linsennudel', 'soba', 'cannelloni'],
+  reis: ['reis', 'basmati', 'risottoreis', 'naturreis'], kartoffel: ['kartoffel', 'kartoffel-mehlig', 'suesskartoffel', 'knoedel', 'ofenpommes', 'topinambur'], getreide: ['couscous', 'bulgur', 'quinoa', 'graupen', 'polenta', 'haferflocken', 'mehl'],
+  brot: ['toastbrot', 'vollkorntoast', 'mischbrot', 'baguette', 'burgerbroetchen', 'wrap', 'pita', 'naan', 'pizzateig', 'quicheteig', 'blaetterteig', 'knoedelbrot'],
   huelsen: ['rote-linsen', 'tellerlinsen', 'belugalinse', 'linsen-dose', 'kichererbse', 'kidneybohne', 'weisse-bohne', 'schwarze-bohne', 'erbsen-tk'],
 }
 // Woher kommt das Eiweiß?
@@ -23,11 +23,11 @@ const QUELLEN = {
 }
 /** Zählen für „einmal die Woche Hülsenfrüchte“ */
 export const HUELSEN = ['kichererbse', 'kidneybohne', 'weisse-bohne', 'schwarze-bohne', 'rote-linsen', 'tellerlinsen', 'belugalinse', 'linsen-dose', 'linsennudel']
-const ZART = ['salatmix', 'rucola', 'basilikum', 'petersilie', 'koriander', 'schnittlauch', 'champignon', 'romana', 'radieschen', 'blaubeere', 'sprossen', 'avocado', 'babyspinat', 'feldsalat', 'dill', 'minze', 'kraeuterseitling', 'pak-choi', 'spargel-gruen']
+const ZART = ['salatmix', 'rucola', 'basilikum', 'petersilie', 'koriander', 'schnittlauch', 'champignon', 'romana', 'radieschen', 'blaubeere', 'sprossen', 'avocado', 'babyspinat', 'feldsalat', 'dill', 'minze', 'kraeuterseitling', 'pak-choi', 'spargel-gruen', 'spargel-weiss', 'baerlauch', 'mangold', 'pfifferling', 'burrata', 'salbei']
 
 // Was als Gemüse und Obst zählt. Kartoffeln, Kräuter, Zitrusfrüchte zum Würzen, Knoblauch und Ingwer nicht.
-const KEIN_GEMUESE = ['kartoffel', 'kartoffel-mehlig', 'suesskartoffel', 'zitrone', 'limette', 'knoblauch', 'ingwer', 'chili', 'avocado', 'basilikum', 'petersilie', 'schnittlauch', 'koriander', 'minze', 'dill']
-const AUCH_GEMUESE = ['tomaten-dose', 'passata', 'sauerkraut', 'artischocke', 'roestpaprika', 'mais', 'spinat-tk', 'erbsen-tk', 'bohnen-tk', 'edamame']
+const KEIN_GEMUESE = ['kartoffel', 'kartoffel-mehlig', 'suesskartoffel', 'zitrone', 'limette', 'knoblauch', 'ingwer', 'chili', 'avocado', 'basilikum', 'petersilie', 'schnittlauch', 'koriander', 'minze', 'dill', 'salbei', 'baerlauch', 'topinambur', 'maronen']
+const AUCH_GEMUESE = ['tomaten-dose', 'passata', 'sauerkraut', 'artischocke', 'roestpaprika', 'mais', 'spinat-tk', 'erbsen-tk', 'bohnen-tk', 'edamame', 'rotkohl-glas', 'schwarzwurzel', 'gruenkohl', 'apfelmus', 'ananas']
 const GRAMM = { romana: 150, orange: 150, mango: 250, granatapfel: 130, fruehlingszwiebel: 100, radieschen: 150 }
 export const istGemuese = (k) => (k.abteilung === 'obst' && !KEIN_GEMUESE.includes(k.id)) || AUCH_GEMUESE.includes(k.id)
 const gramm = (k, menge) => (k.basis === 'g' ? menge : menge * (GRAMM[k.id] ?? (k.einheiten.g ? 1 / k.einheiten.g : 0)))
@@ -54,7 +54,7 @@ export function berechne(r, katalog) {
       : Object.keys(QUELLEN).find((q) => QUELLEN[q].includes(z.id)) ?? (k.art === 'tier' ? 'milch-ei' : null)
     if (art) quellen[art] = (quellen[art] ?? 0) + z.basis * k.naehr[0]
   }
-  const tier = ['fisch', 'gefluegel', 'rind', 'schwein'].filter((a) => (quellen[a] ?? 0) / P >= 8)
+  const tier = ['fisch', 'gefluegel', 'rind', 'schwein', 'lamm'].filter((a) => (quellen[a] ?? 0) / P >= 8)
   const beste = (a) => a.sort((x, y) => quellen[y] - quellen[x])[0]
   const diaet = Math.min(3, ...teile.map(({ k }) => DIAET[k.art]))
   const sammle = (f) => [...new Set(teile.flatMap(({ k }) => k[f]))].sort()
@@ -103,7 +103,7 @@ export function pruefeArten(r) {
   return f
 }
 
-/** Ist das ein ausgewogener Teller? Liste der Verstöße, leer = gut. */
+/** Ist das eine richtige Mahlzeit? Liste der Verstöße, leer = gut. */
 export function pruefeTeller(r, regeln = REGELN) {
   const f = []
   if (r.eiweiss < regeln.eiweiss) f.push(`nur ${r.eiweiss} g Eiweiß (mindestens ${regeln.eiweiss})`)

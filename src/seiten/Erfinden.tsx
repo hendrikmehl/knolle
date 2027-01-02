@@ -11,13 +11,13 @@ import { speichereErfundenes, useSpeicher } from '../logik/speicher'
 import { ersetze, zurueck } from '../logik/weg'
 
 const ZEITGEIST = ['Winterlich und würzig', 'Frühlingshaft und frisch', 'Sommerlich und leicht', 'Herbstlich und würzig'][Math.floor((Number(heute().slice(5, 7)) % 12) / 3)]
-const IDEEN = ['Etwas mit Fisch', 'Viel Gemüse, in 25 Minuten', ZEITGEIST, 'Ein Gericht zum Angeben', 'Aus einer Pfanne', 'Reste: halber Kohl, Feta, Kartoffeln']
+const IDEEN = ['Etwas mit Fisch', 'Schnell, in 25 Minuten', ZEITGEIST, 'Ein Gericht zum Angeben', 'Aus einer Pfanne', 'Reste: halber Kohl, Feta, Kartoffeln']
 const ABWANDELN = ['Schneller', 'Mit weniger Zutaten', 'Mehr Gemüse', 'Ohne Backofen', 'Andere Beilage', 'Kräftiger gewürzt']
 
 /** Claude denkt sich ein Gericht aus, die App prüft und rechnet es durch */
-export function ErfindenSeite({ platz, vorlage }: { platz?: Platz; vorlage?: string }) {
+export function ErfindenSeite({ platz, vorlage, wunsch: anfang = '' }: { platz?: Platz; vorlage?: string; wunsch?: string }) {
   const profil = useSpeicher((s) => s.profil), claude = useClaude()
-  const [wunsch, setWunsch] = useState(''), [stand, setStand] = useState<string | null>(null), [meldung, setMeldung] = useState<string | null>(null)
+  const [wunsch, setWunsch] = useState(anfang), [stand, setStand] = useState<string | null>(null), [meldung, setMeldung] = useState<string | null>(null)
   const abbruch = useRef<AbortController | null>(null), r = vorlage ? REZEPT[vorlage] : undefined
   useEffect(() => () => abbruch.current?.abort(), [])
 

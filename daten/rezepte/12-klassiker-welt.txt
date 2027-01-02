@@ -1,0 +1,1649 @@
+Klassiker aus aller Welt, die man vom Italiener, vom Inder, aus dem Urlaub oder vom Imbiss kennt.
+
+# Chili con Carne mit Reis
+id: chili-con-carne-klassisch
+info: Hack, Bohnen, Mais und Tomaten, lange genug geschmort. Ein Topf für viele Leute.
+zeit: 60
+aktiv: 25
+stufe: 1.7
+kueche: mexikanisch
+art: hausmannskost, vorkochen
+kinder: ja
+geraete: herd
+= Chili
+- 500 g hack-rind
+- 2 stk zwiebel | gewürfelt
+- 2 stk paprika | gewürfelt
+- 3 zehe knoblauch | gehackt
+- 3 el rapsoel
+- 3 el tomatenmark
+- 1 el paprikapulver
+- 2 tl kreuzkuemmel
+- 800 g tomaten-dose
+- 510 g kidneybohne | abgespült
+- 285 g mais | abgetropft
+= Dazu
+- 250 g reis
+- 200 g saure-sahne
+1. Hack im Öl in einem großen Topf bei starker Hitze 8 Minuten dunkelbraun braten. Zwiebeln und Paprika 5 Minuten mitbraten.
+2. Knoblauch, Tomatenmark, Paprikapulver und Kreuzkümmel 1 Minute mitrösten. Tomaten und 200 ml Wasser zugeben, salzen und 30 Minuten bei kleiner Hitze köcheln.
+3. Währenddessen Reis in Salzwasser nach Packung garen.
+4. Bohnen und Mais in das Chili geben, 10 Minuten weiterköcheln und mit Salz und Pfeffer abschmecken.
+anrichten: In tiefe Teller geben, Reis daneben und einen Klecks saure Sahne darauf.
+wissen: Ein Stück dunkle Schokolade oder ein Schluck Kaffee macht Chili tiefer, ohne dass man es herausschmeckt.
+tipp: Wer es scharf mag, stellt Chiliflocken auf den Tisch.
+reste: Hält 4 Tage, wird besser und lässt sich einfrieren.
+~ Chili sin Carne mit Reis
+id: chili-sin-carne-klassisch
+info: Das vegetarische Chili mit viel Bohnen, Linsen und Mais.
+stufe: 2
+tausch: hack-rind > 150 g tellerlinsen
+schritt 1: Zwiebeln und Paprika im Öl in einem großen Topf bei starker Hitze 7 Minuten braten, bis sie Farbe haben.
+schritt 2: Knoblauch, Tomatenmark, Paprikapulver und Kreuzkümmel 1 Minute mitrösten. Linsen, Tomaten und 600 ml Wasser zugeben und 30 Minuten bei kleiner Hitze köcheln. Erst danach salzen.
+
+# Tacos mit Hackfleisch, Käse und Salsa
+id: tacos-hack
+info: Würziges Hack in warmen Fladen, jeder belegt selbst. Gut für einen Abend mit vielen.
+zeit: 25
+aktiv: 20
+stufe: 1.8
+kueche: mexikanisch
+kinder: ja
+geraete: herd
+= Füllung
+- 500 g hack-rind
+- 1 stk zwiebel | fein gewürfelt
+- 2 zehe knoblauch | gehackt
+- 2 el rapsoel
+- 2 tl paprikapulver
+- 2 tl kreuzkuemmel
+- 2 el tomatenmark
+= Zum Belegen
+- 8 stk wrap
+- 1 stk eisbergsalat | in Streifen
+- 300 g tomate | gewürfelt
+- 150 g cheddar | gerieben
+- 200 g saure-sahne
+- 200 g salsa
+1. Hack im Öl bei starker Hitze 7 Minuten krümelig und dunkel braten. Zwiebel und Knoblauch 3 Minuten mitbraten.
+2. Paprikapulver, Kreuzkümmel und Tomatenmark 1 Minute mitrösten, 100 ml Wasser zugeben, einkochen und mit Salz abschmecken.
+3. Wraps in einer trockenen Pfanne je Seite 30 Sekunden erwärmen. Salat, Tomaten, Cheddar, saure Sahne und Salsa in Schälchen auf den Tisch stellen.
+anrichten: Jeder füllt seinen Fladen selbst und klappt ihn zusammen.
+wissen: Gewürze kurz im Fett rösten. Das holt viel mehr Aroma heraus, als sie nur einzurühren.
+tipp: Warme Fladen in ein Tuch wickeln, dann bleiben sie weich.
+reste: Das Hack hält 2 Tage.
+~ Tacos mit schwarzen Bohnen, Käse und Salsa
+id: tacos-bohnen
+info: Würzige schwarze Bohnen in warmen Fladen, jeder belegt selbst.
+stufe: 2.3
+tausch: hack-rind > 510 g schwarze-bohne | abgespült
+schritt 1: Zwiebel und Knoblauch im Öl 4 Minuten braten. Bohnen zugeben und 4 Minuten mitbraten.
+schritt 2: Paprikapulver, Kreuzkümmel und Tomatenmark 1 Minute mitrösten, 100 ml Wasser zugeben, einen Teil der Bohnen zerdrücken und mit Salz abschmecken.
+reste: Die Bohnen halten 2 Tage.
+
+# Burritos mit Hähnchen, Reis und Bohnen
+id: burritos-haehnchen
+info: Prall gefüllte Wraps, kurz in der Pfanne angeröstet, damit sie halten.
+zeit: 40
+aktiv: 30
+stufe: 2
+kueche: mexikanisch
+art: vorkochen
+kinder: ja
+geraete: herd
+= Füllung
+- 150 g reis
+- 450 g haehnchenbrust | in Streifen
+- 1 stk zwiebel | in Streifen
+- 2 stk paprika | in Streifen
+- 3 el rapsoel
+- 2 tl paprikapulver
+- 1 tl kreuzkuemmel
+- 255 g kidneybohne | abgespült
+= Wraps
+- 6 stk wrap
+- 150 g cheddar | gerieben
+- 150 g salsa
+- 150 g saure-sahne
+1. Reis in Salzwasser nach Packung garen.
+2. Hähnchen mit Paprikapulver, Kreuzkümmel und Salz mischen und in zwei Dritteln vom Öl bei starker Hitze 6 Minuten braten. Herausnehmen. Zwiebel und Paprika im übrigen Öl 6 Minuten braten, Bohnen und Hähnchen unterheben.
+3. Wraps mit Reis, Füllung, Cheddar, Salsa und saurer Sahne belegen, die Seiten einschlagen und fest aufrollen.
+4. Burritos mit der Naht nach unten in einer trockenen Pfanne 2 Minuten je Seite anrösten.
+anrichten: Schräg halbieren und mit der Schnittfläche nach oben servieren.
+wissen: Die Naht zuerst anrösten. Der Käse klebt den Wrap dabei zu.
+tipp: In Folie gewickelt sind sie ein gutes Mittagessen für unterwegs.
+reste: Hält 3 Tage im Kühlschrank. In der Pfanne aufwärmen.
+
+# Quesadillas mit Käse und Mais
+id: quesadillas-kaese-mais
+info: Zusammengeklappte Wraps mit geschmolzenem Käse, außen knusprig, dazu Salsa.
+zeit: 20
+aktiv: 20
+stufe: 1.8
+kueche: mexikanisch
+kinder: ja
+geraete: herd
+= Quesadillas
+- 8 stk wrap
+- 250 g cheddar | gerieben
+- 150 g reibekaese
+- 285 g mais | abgetropft
+- 1 stk paprika | fein gewürfelt
+- 1 bund fruehlingszwiebel | in Ringen
+- 2 el rapsoel
+= Dazu
+- 200 g salsa
+- 200 g saure-sahne
+1. Cheddar, Reibekäse, Mais, Paprika und Frühlingszwiebeln mischen.
+2. Wraps zur Hälfte mit der Mischung belegen, zusammenklappen und andrücken.
+3. Nacheinander in wenig Öl bei mittlerer Hitze je Seite 3 Minuten braten, bis der Käse geschmolzen und der Wrap goldbraun ist.
+anrichten: In Dreiecke schneiden, Salsa und saure Sahne zum Dippen dazu.
+wissen: Mittlere Hitze reicht. Bei großer Hitze ist der Wrap dunkel, bevor der Käse schmilzt.
+tipp: Mit Resten vom Hähnchen werden sie noch sättigender.
+reste: Frisch essen. Die Füllung hält 2 Tage.
+~ Quesadillas mit Hähnchen und Käse
+id: quesadillas-haehnchen
+info: Zusammengeklappte Wraps mit Hähnchen und geschmolzenem Käse, außen knusprig.
+stufe: 1.7
+zeit: 30
+aktiv: 30
+tausch: mais > 400 g haehnchenbrust | in kleinen Würfeln
+schritt 1: Hähnchen salzen und in etwas Öl 6 Minuten goldbraun und gar braten. Mit Cheddar, Reibekäse, Paprika und Frühlingszwiebeln mischen.
+tipp: Reste vom Brathähnchen sind hier perfekt aufgehoben.
+
+# Enchiladas mit Hähnchen und Käse
+id: enchiladas-haehnchen
+info: Gerollte Wraps in Tomatensauce, mit viel Käse überbacken.
+zeit: 50
+aktiv: 30
+stufe: 2
+kueche: mexikanisch
+art: vorkochen
+kinder: ja
+geraete: herd, ofen
+= Füllung
+- 500 g haehnchenbrust | in kleinen Würfeln
+- 1 stk zwiebel | gewürfelt
+- 285 g mais | abgetropft
+- 2 el rapsoel
+- 150 g frischkaese
+= Sauce
+- 500 g passata
+- 2 el tomatenmark
+- 2 tl paprikapulver
+- 2 tl kreuzkuemmel
+- 2 zehe knoblauch | gehackt
+= Auflauf
+- 8 stk wrap
+- 200 g cheddar | gerieben
+1. Ofen auf 200 °C Ober-/Unterhitze vorheizen. Passierte Tomaten, Tomatenmark, Paprikapulver, Kreuzkümmel, Knoblauch und Salz in einem Topf 8 Minuten köcheln.
+2. Hähnchen im Öl bei starker Hitze 5 Minuten braten. Zwiebel 3 Minuten mitbraten, Mais und Frischkäse unterrühren und mit Salz und Pfeffer abschmecken.
+3. Füllung auf die Wraps verteilen, aufrollen und mit der Naht nach unten in eine Auflaufform legen. Sauce darübergießen und mit Cheddar bestreuen.
+4. 20 Minuten backen, bis der Käse goldbraun ist.
+anrichten: Zwei Rollen je Teller, frische Kräuter oder saure Sahne dazu.
+wissen: Die Ränder nicht ganz mit Sauce bedecken, dann bleiben sie knusprig.
+tipp: Lässt sich morgens vorbereiten und abends backen.
+reste: Hält 3 Tage im Kühlschrank.
+~ Enchiladas mit Bohnen, Mais und Käse
+id: enchiladas-bohnen
+info: Gerollte Wraps mit Kidneybohnen und Mais in Tomatensauce, mit Käse überbacken.
+stufe: 2.2
+tausch: haehnchenbrust > 510 g kidneybohne | abgespült
+schritt 2: Zwiebel im Öl 4 Minuten braten. Bohnen zugeben, 3 Minuten mitbraten und einen Teil zerdrücken. Mais und Frischkäse unterrühren und mit Salz und Pfeffer abschmecken.
+
+# Fajitas mit Hähnchen und Paprika
+id: fajitas-haehnchen
+info: Heiße Streifen aus der Pfanne, weiche Fladen und kühle Saucen dazu.
+zeit: 30
+aktiv: 25
+stufe: 2
+kueche: mexikanisch
+kinder: ja
+geraete: herd
+= Pfanne
+- 500 g haehnchenbrust | in Streifen
+- 3 stk paprika | in Streifen
+- 2 stk zwiebel | in Spalten
+- 4 el rapsoel
+- 1 el paprikapulver
+- 2 tl kreuzkuemmel
+- 1 stk limette
+= Dazu
+- 8 stk wrap
+- 200 g saure-sahne
+- 200 g salsa
+- 100 g cheddar | gerieben
+1. Hähnchen mit der Hälfte vom Öl, Paprikapulver, Kreuzkümmel und Salz mischen.
+2. Paprika und Zwiebeln im übrigen Öl bei größter Hitze 7 Minuten braten, bis sie dunkle Stellen haben. Herausnehmen.
+3. Hähnchen in derselben Pfanne 6 Minuten braten. Gemüse unterheben und mit Limettensaft, Salz und Pfeffer abschmecken.
+4. Wraps in einer trockenen Pfanne erwärmen.
+anrichten: Pfanne in die Mitte stellen, Wraps, Salsa, saure Sahne und Cheddar dazu. Jeder rollt selbst.
+wissen: Dunkle Stellen an Paprika und Zwiebeln sind gewollt. Sie machen den typischen Geschmack.
+tipp: Die Pfanne muss rauchen, bevor etwas hineinkommt.
+reste: Die Füllung hält 2 Tage.
+
+# Butter Chicken mit Reis
+id: butter-chicken
+info: Zartes Hähnchen in cremiger Tomaten-Butter-Sauce. Mild, auch für Kinder.
+zeit: 45
+aktiv: 30
+stufe: 2
+kueche: indisch
+art: vorkochen
+kinder: ja
+geraete: herd
+= Hähnchen
+- 600 g haehnchenbrust | in Würfeln
+- 150 g joghurt
+- 2 tl garam-masala
+- 1 tl kurkuma
+= Sauce
+- 50 g butter
+- 1 stk zwiebel | fein gewürfelt
+- 3 zehe knoblauch | gehackt
+- 20 g ingwer | fein gerieben
+- 2 el tomatenmark
+- 2 tl paprikapulver
+- 500 g passata
+- 150 ml sahne
+- 1 el honig
+= Beilage
+- 280 g basmati
+1. Hähnchen mit Joghurt, der Hälfte vom Garam Masala, Kurkuma und Salz mischen und 10 Minuten ziehen lassen.
+2. Zwiebel in der Butter 6 Minuten goldgelb braten. Knoblauch, Ingwer, Tomatenmark, Paprikapulver und übriges Garam Masala 1 Minute mitrösten.
+3. Passierte Tomaten zugeben, salzen und 10 Minuten köcheln. Währenddessen Reis in Salzwasser nach Packung garen.
+4. Hähnchen in die Sauce geben und 9 Minuten sanft garen. Sahne und Honig einrühren und mit Salz abschmecken.
+anrichten: Reis in tiefe Teller, Sauce darüber und einen Faden Sahne obenauf.
+wissen: Joghurt macht das Fleisch zart. Die Säure lockert es, bevor es in die Sauce kommt.
+tipp: Ohne Stücke mag man es lieber? Die Sauce vor dem Hähnchen glatt mixen.
+reste: Hält 3 Tage und lässt sich einfrieren.
+~ Butter-Grillkäse mit Reis, indisch gewürzt
+id: butter-paneer
+info: Die vegetarische Version von Butter Chicken, in Indien mit Paneer, hier mit Grillkäse.
+stufe: 2.8
+tausch: haehnchenbrust > 400 g halloumi | in Würfeln
+ohne: joghurt
+wort: Hähnchen > Grillkäse
+schritt 1: Grillkäse mit etwas Butter in einer Pfanne 5 Minuten rundum goldbraun braten und herausnehmen.
+schritt 2: Zwiebel in der übrigen Butter 6 Minuten goldgelb braten. Knoblauch, Ingwer, Tomatenmark, Paprikapulver, Garam Masala und Kurkuma 1 Minute mitrösten.
+schritt 4: Sahne und Honig einrühren, Grillkäse zugeben und 3 Minuten erwärmen. Vorsichtig mit Salz abschmecken, der Käse ist schon salzig.
+wissen: Gewürze im heißen Fett rösten. Erst dann lösen sich ihre Aromen.
+
+# Chicken Tikka Masala mit Reis
+id: chicken-tikka-masala
+info: Im Ofen gebräuntes Hähnchen in würziger Tomaten-Sahne-Sauce.
+zeit: 50
+aktiv: 30
+stufe: 2.3
+kueche: indisch
+art: vorkochen
+kinder: ja
+geraete: herd, ofen
+= Hähnchen
+- 600 g haehnchenbrust | in großen Würfeln
+- 150 g joghurt
+- 1 el paprikapulver
+- 2 tl garam-masala
+- 1 stk zitrone
+= Masala-Sauce
+- 2 stk zwiebel | fein gewürfelt
+- 3 el rapsoel
+- 3 zehe knoblauch | gehackt
+- 20 g ingwer | fein gerieben
+- 2 tl kreuzkuemmel
+- 1 tl kurkuma
+- 400 g tomaten-dose
+- 150 ml sahne
+= Beilage
+- 280 g basmati
+1. Ofen auf 230 °C Ober-/Unterhitze vorheizen. Hähnchen mit Joghurt, Paprikapulver, Garam Masala, Zitronensaft und Salz mischen, auf einem Blech verteilen und 14 Minuten backen, bis die Ränder dunkel werden.
+2. Währenddessen Zwiebeln im Öl 10 Minuten goldbraun braten. Knoblauch, Ingwer, Kreuzkümmel und Kurkuma 1 Minute mitrösten. Tomaten zugeben, salzen und 12 Minuten köcheln.
+3. Reis in Salzwasser nach Packung garen.
+4. Sahne und Hähnchen in die Sauce geben, 4 Minuten ziehen lassen und mit Salz abschmecken.
+anrichten: Mit Reis in tiefen Tellern servieren.
+wissen: Die dunklen Ränder vom Ofen ersetzen den Lehmofen im Restaurant.
+tipp: Zwiebeln wirklich goldbraun braten, das trägt die ganze Sauce.
+reste: Hält 3 Tage und lässt sich einfrieren.
+
+# Hähnchen-Curry mit Kokosmilch und Reis
+id: haehnchen-curry-kokos
+info: Mildes gelbes Curry mit Paprika und Erbsen. Schnell und beliebt bei allen.
+zeit: 35
+aktiv: 25
+stufe: 1.7
+kueche: asiatisch
+art: vorkochen
+kinder: ja
+geraete: herd
+= Curry
+- 500 g haehnchenbrust | in Streifen
+- 1 stk zwiebel | in Streifen
+- 2 stk paprika | in Streifen
+- 200 g erbsen-tk
+- 3 el rapsoel
+- 2 el curry
+- 20 g ingwer | fein gerieben
+- 400 ml kokosmilch
+- 2 tl bruehe
+- 1 stk limette
+= Beilage
+- 280 g basmati
+1. Reis in Salzwasser nach Packung garen.
+2. Hähnchen salzen und in der Hälfte vom Öl bei starker Hitze 5 Minuten goldbraun braten. Herausnehmen.
+3. Zwiebel und Paprika im übrigen Öl 5 Minuten braten. Curry und Ingwer 1 Minute mitrösten, Kokosmilch, Brühe und 100 ml Wasser zugeben und 5 Minuten köcheln.
+4. Erbsen und Hähnchen zugeben, 4 Minuten ziehen lassen und mit Limettensaft und Salz abschmecken.
+anrichten: Neben den Reis in tiefe Teller geben.
+wissen: Currypulver kurz im Fett rösten. Roh eingerührt schmeckt es mehlig.
+tipp: Ein Löffel Mangochutney macht das Curry runder.
+reste: Hält 3 Tage im Kühlschrank.
+
+# Rotes Thai-Curry mit Hähnchen
+id: thai-curry-rot-haehnchen
+info: Scharfes Curry mit Kokosmilch, wie im Thai-Restaurant.
+zeit: 30
+aktiv: 25
+stufe: 2.7
+kueche: asiatisch
+kinder: nein
+scharf: ja
+geraete: herd
+= Curry
+- 500 g haehnchenbrust | in Streifen
+- 3 el currypaste
+- 400 ml kokosmilch
+- 2 stk paprika | in Streifen
+- 250 g bohnen-tk
+- 2 el rapsoel
+- 2 el fischsauce
+- 1 el zucker
+- 1 stk limette
+- 1 bund basilikum
+= Beilage
+- 280 g basmati
+1. Reis in Salzwasser nach Packung garen.
+2. Currypaste im Öl 1 Minute rösten, die Hälfte der Kokosmilch zugeben und 3 Minuten kochen, bis sich Öl absetzt.
+3. Übrige Kokosmilch, 100 ml Wasser, Bohnen und Paprika zugeben und 6 Minuten köcheln. Hähnchen hineinlegen und 6 Minuten sanft gar ziehen lassen.
+4. Mit Fischsauce, Zucker und Limettensaft abschmecken und Basilikum unterheben.
+anrichten: In Schalen geben, Reis extra dazu.
+wissen: Setzt sich an der Oberfläche rotes Öl ab, ist die Paste richtig geröstet.
+tipp: Erst mit weniger Paste anfangen. Die Schärfe ist je nach Marke sehr verschieden.
+reste: Hält 2 Tage im Kühlschrank.
+
+# Gemüse-Curry mit Kokosmilch und Reis
+id: gemuese-curry-kokos
+info: Mildes gelbes Curry mit Blumenkohl und Erbsen, rein pflanzlich.
+zeit: 35
+aktiv: 20
+stufe: 2
+kueche: indisch
+art: vorkochen
+kinder: ja
+geraete: herd
+= Curry
+- 500 g blumenkohl | in kleinen Röschen
+- 300 g kartoffel | klein gewürfelt
+- 200 g erbsen-tk
+- 1 stk zwiebel | gewürfelt
+- 2 zehe knoblauch | gehackt
+- 20 g ingwer | fein gerieben
+- 3 el rapsoel
+- 2 el curry
+- 400 ml kokosmilch
+- 3 tl bruehe
+- 1 stk limette
+= Beilage
+- 280 g basmati
+1. Zwiebel im Öl 4 Minuten braten. Knoblauch, Ingwer und Curry 1 Minute mitrösten.
+2. Blumenkohl und Kartoffeln zugeben und 3 Minuten mitbraten. Kokosmilch, Brühe und 200 ml Wasser zugeben und zugedeckt 15 Minuten köcheln.
+3. Währenddessen Reis in Salzwasser nach Packung garen.
+4. Erbsen 3 Minuten im Curry mitgaren und mit Limettensaft und Salz abschmecken.
+anrichten: Neben den Reis in tiefe Teller geben.
+wissen: Die Kartoffeln geben Stärke ab und machen die Sauce sämig.
+tipp: Jedes feste Gemüse aus dem Kühlschrank passt hier hinein.
+reste: Hält 3 Tage im Kühlschrank.
+
+# Rote-Linsen-Dal mit Reis
+id: dal-rote-linsen
+info: Indischer Linsentopf: cremig, günstig und in einer halben Stunde fertig.
+zeit: 30
+aktiv: 15
+stufe: 2.5
+kueche: indisch
+art: vorkochen
+kinder: ja
+geraete: herd
+= Dal
+- 300 g rote-linsen
+- 1 stk zwiebel | fein gewürfelt
+- 3 zehe knoblauch | gehackt
+- 20 g ingwer | fein gerieben
+- 3 el rapsoel
+- 2 tl kreuzkuemmel
+- 2 tl garam-masala
+- 1 tl kurkuma
+- 400 g tomaten-dose
+- 200 ml kokosmilch
+- 1 stk zitrone
+= Beilage
+- 250 g basmati
+1. Zwiebel im Öl 6 Minuten goldbraun braten. Knoblauch, Ingwer, Kreuzkümmel, Garam Masala und Kurkuma 1 Minute mitrösten.
+2. Linsen, Tomaten, Kokosmilch und 700 ml Wasser zugeben und 18 Minuten köcheln, dabei öfter umrühren.
+3. Währenddessen Reis in Salzwasser nach Packung garen.
+4. Dal mit Zitronensaft und Salz kräftig abschmecken.
+anrichten: In Schalen geben, Reis dazu und ein paar Kräuter darüber.
+wissen: Rote Linsen sind geschält und zerfallen von allein. Deshalb wird der Topf ohne Pürieren cremig.
+tipp: Erst am Ende salzen, dann werden die Linsen schneller weich.
+reste: Hält 4 Tage und lässt sich einfrieren.
+
+# Kichererbsen-Curry mit Tomaten und Reis
+id: chana-masala-klassisch
+info: In Indien heißt es Chana Masala: Kichererbsen in würziger Tomatensauce.
+zeit: 35
+aktiv: 20
+stufe: 2.5
+kueche: indisch
+art: vorkochen
+kinder: ja
+geraete: herd
+= Curry
+- 530 g kichererbse | abgespült
+- 2 stk zwiebel | fein gewürfelt
+- 3 zehe knoblauch | gehackt
+- 20 g ingwer | fein gerieben
+- 4 el rapsoel
+- 2 tl kreuzkuemmel
+- 2 tl garam-masala
+- 1 tl kurkuma
+- 800 g tomaten-dose
+- 1 stk zitrone
+= Beilage
+- 280 g basmati
+1. Zwiebeln im Öl 8 Minuten goldbraun braten. Knoblauch, Ingwer, Kreuzkümmel, Garam Masala und Kurkuma 1 Minute mitrösten.
+2. Tomaten zugeben, salzen und 8 Minuten einkochen. Kichererbsen und 150 ml Wasser zugeben und 10 Minuten köcheln, einen Teil der Kichererbsen zerdrücken.
+3. Währenddessen Reis in Salzwasser nach Packung garen.
+4. Curry mit Zitronensaft und Salz abschmecken.
+anrichten: In tiefe Teller geben, Reis daneben und einen Klecks Joghurt, wer mag.
+wissen: Zerdrückte Kichererbsen binden die Sauce. Mehl oder Sahne braucht es nicht.
+tipp: Die Zwiebeln dürfen richtig Farbe nehmen, sie sind die Basis.
+reste: Hält 4 Tage und lässt sich einfrieren.
+
+# Gebratener Reis mit Ei und Gemüse
+id: gebratener-reis-ei
+info: Aus Reis vom Vortag wird in zehn Minuten ein Abendessen.
+zeit: 30
+aktiv: 20
+stufe: 1.7
+kueche: asiatisch
+kinder: ja
+geraete: herd
+= Pfanne
+- 300 g basmati
+- 5 stk ei
+- 250 g moehre | klein gewürfelt
+- 250 g erbsen-tk
+- 1 bund fruehlingszwiebel | in Ringen
+- 2 zehe knoblauch | gehackt
+- 4 el rapsoel
+- 4 el sojasauce
+- 1 el sesamoel
+1. Reis in Salzwasser nach Packung garen und auf einem flachen Teller ausdampfen lassen.
+2. Eier verquirlen, in etwas Öl 1 Minute zu Rührei braten und herausnehmen.
+3. Möhren im übrigen Öl bei starker Hitze 4 Minuten braten. Knoblauch und Erbsen 2 Minuten mitbraten.
+4. Reis zugeben und 4 Minuten unter Rühren braten. Sojasauce, Sesamöl, Ei und Frühlingszwiebeln unterheben und mit Pfeffer abschmecken.
+anrichten: In Schalen geben und Frühlingszwiebeln darüberstreuen.
+wissen: Kalter, trockener Reis brät körnig. Frischer, feuchter Reis klebt.
+tipp: Am besten gleich doppelt Reis kochen und den Rest am nächsten Tag braten.
+reste: Hält 2 Tage. Kräftig durcherhitzen.
+~ Nasi Goreng mit Hähnchen und Ei
+id: nasi-goreng
+info: Gebratener Reis aus Indonesien mit Hähnchen, Gemüse und einem Spiegelei.
+stufe: 2.3
+zeit: 40
+aktiv: 30
+tausch: ei > 4 stk ei
+dazu: Pfanne > 350 g haehnchenbrust | in kleinen Würfeln
+dazu: Pfanne > 2 tl curry
+schritt 2: Hähnchen salzen, mit dem Curry in etwas Öl 5 Minuten braten und herausnehmen.
+schritt 4: Reis zugeben und 4 Minuten unter Rühren braten. Sojasauce, Sesamöl, Hähnchen und Frühlingszwiebeln unterheben und mit Pfeffer abschmecken.
+schritt 5: Eier in etwas Öl in einer zweiten Pfanne 3 Minuten als Spiegeleier braten.
+anrichten: In Schalen geben und je ein Spiegelei daraufsetzen.
+
+# Hähnchen süß-sauer mit Ananas und Reis
+id: haehnchen-suess-sauer-ananas
+info: Knusprig gebratenes Hähnchen, Paprika und Ananas in süß-saurer Sauce.
+zeit: 35
+aktiv: 30
+stufe: 1.7
+kueche: asiatisch
+kinder: ja
+geraete: herd
+= Hähnchen
+- 500 g haehnchenbrust | in Würfeln
+- 4 el staerke
+- 5 el rapsoel
+= Sauce
+- 340 g ananas
+- 2 stk paprika | in Würfeln
+- 1 stk zwiebel | in Spalten
+- 6 el ketchup
+- 4 el essig
+- 3 el zucker
+- 2 el sojasauce
+= Beilage
+- 280 g basmati
+1. Reis in Salzwasser nach Packung garen. Ketchup, Essig, Zucker, Sojasauce und 120 ml Wasser verrühren.
+2. Hähnchen salzen und in der Stärke wenden. Im Öl bei starker Hitze 7 Minuten rundum knusprig braten und herausnehmen.
+3. Paprika und Zwiebel in derselben Pfanne 4 Minuten braten. Ananas und Sauce zugeben und 3 Minuten kochen, bis alles glänzt.
+4. Hähnchen unterheben und mit Salz abschmecken.
+anrichten: Sofort neben den Reis geben, solange das Hähnchen knusprig ist.
+wissen: Stärke gibt eine dünnere, knusprigere Hülle als Mehl und bindet nebenbei die Sauce.
+tipp: Der Saft aus der Ananasdose kann das Wasser ersetzen. Dann weniger Zucker nehmen.
+reste: Hält 2 Tage. Die Kruste wird dabei weich.
+
+# Teriyaki-Lachs mit Reis und Brokkoli
+id: teriyaki-lachs
+info: Lachs in glänzender Sauce aus Sojasauce, Honig und Ingwer.
+zeit: 30
+aktiv: 20
+stufe: 2.5
+kueche: asiatisch
+kinder: ja
+geraete: herd
+= Lachs
+- 500 g lachs | aufgetaut
+- 2 el rapsoel
+- 500 g brokkoli | in Röschen
+= Teriyaki-Sauce
+- 6 el sojasauce
+- 3 el honig
+- 1 el essig
+- 20 g ingwer | fein gerieben
+- 1 zehe knoblauch | fein gerieben
+- 1 tl staerke
+- 1 el sesam
+= Beilage
+- 280 g basmati
+1. Reis in Salzwasser nach Packung garen. Sojasauce, Honig, Essig, Ingwer, Knoblauch, Stärke und 60 ml Wasser verrühren.
+2. Brokkoli in wenig Salzwasser zugedeckt 5 Minuten bissfest dämpfen.
+3. Lachs trocken tupfen und im Öl bei mittlerer Hitze je Seite 3 Minuten braten. Herausnehmen.
+4. Sauce in die Pfanne geben und 2 Minuten einkochen, bis sie glänzt. Lachs hineinlegen und damit überziehen.
+anrichten: Reis und Brokkoli in Schalen, Lachs darauf, Sauce und Sesam darüber.
+wissen: Die Sauce wird erst klebrig, wenn sie kocht. Dann sofort vom Herd, Honig brennt schnell an.
+tipp: Genauso geht es mit Hähnchenschenkeln ohne Knochen.
+reste: Am nächsten Tag kalt als Bowl.
+~ Teriyaki-Hähnchen mit Reis und Brokkoli
+id: teriyaki-haehnchen
+info: Hähnchen in glänzender Sauce aus Sojasauce, Honig und Ingwer.
+stufe: 2.3
+tausch: lachs > 600 g haehnchenbrust | in Streifen
+schritt 3: Hähnchen trocken tupfen und im Öl bei starker Hitze 6 Minuten goldbraun und gar braten. Herausnehmen.
+schritt 4: Sauce in die Pfanne geben und 2 Minuten einkochen, bis sie glänzt. Hähnchen hineingeben und damit überziehen.
+anrichten: Reis und Brokkoli in Schalen, Hähnchen darauf, Sauce und Sesam darüber.
+tipp: Statt Brokkoli passen grüne Bohnen oder Zuckerschoten.
+reste: Hält 2 Tage im Kühlschrank.
+
+# Gyros mit Pommes, Zaziki und Krautsalat
+id: gyros-pommes
+info: Gyrosteller wie beim Griechen, mit selbst gerührtem Zaziki.
+zeit: 45
+aktiv: 30
+stufe: 1.5
+kueche: griechisch
+art: hausmannskost
+kinder: ja
+geraete: herd, ofen
+= Gyros
+- 600 g schnitzel | in feinen Streifen
+- 1 stk zwiebel | in Streifen
+- 4 el olivenoel
+- 1 el oregano
+- 2 tl paprikapulver
+- 1 tl thymian
+- 2 zehe knoblauch | gehackt
+= Zaziki
+- 400 g joghurt
+- 1 stk gurke | grob geraspelt
+- 1 zehe knoblauch | fein gerieben
+= Krautsalat
+- 400 g spitzkohl | in feinen Streifen
+- 2 el essig
+- 1 tl zucker
+= Beilage
+- 800 g ofenpommes
+1. Ofen auf 220 °C Ober-/Unterhitze vorheizen und Pommes auf einem Blech 22 Minuten backen. Fleisch mit Öl, Oregano, Paprikapulver, Thymian und dem gehackten Knoblauch mischen.
+2. Spitzkohl mit Essig, Zucker und Salz 2 Minuten kräftig kneten. Gurke salzen, ausdrücken und mit Joghurt und geriebenem Knoblauch zu Zaziki verrühren.
+3. Fleisch in einer heißen Pfanne in zwei Runden je 5 Minuten braun braten, Zwiebel in der zweiten Runde mitbraten. Mit Salz und Pfeffer würzen.
+anrichten: Gyros, Pommes, Krautsalat und einen großen Klecks Zaziki auf den Teller geben.
+wissen: In zwei Runden braten, sonst kocht das Fleisch im eigenen Saft.
+tipp: Schon morgens eingelegt schmeckt das Fleisch noch kräftiger.
+reste: Hält 2 Tage. Im Fladenbrot wird daraus Gyros Pita.
+
+# Moussaka mit Hackfleisch und Auberginen
+id: moussaka
+info: Griechischer Auflauf aus Auberginen, Kartoffeln und Hack unter einer goldbraunen Haube.
+zeit: 100
+aktiv: 50
+stufe: 2.3
+kueche: griechisch
+art: hausmannskost, vorkochen
+kinder: ja
+geraete: herd, ofen
+= Gemüse
+- 2 stk aubergine | in Scheiben
+- 500 g kartoffel | geschält, in Scheiben
+- 5 el olivenoel
+= Hacksauce
+- 500 g hack-rind
+- 1 stk zwiebel | gewürfelt
+- 2 zehe knoblauch | gehackt
+- 2 el tomatenmark
+- 400 g tomaten-dose
+- 1 tl oregano
+- 1 prise zimt
+= Haube
+- 40 g butter
+- 4 el mehl
+- 500 ml milch
+- 2 stk ei
+- 80 g reibekaese
+1. Ofen auf 220 °C Ober-/Unterhitze vorheizen. Auberginen und Kartoffeln auf Blechen mit Öl und Salz mischen und 20 Minuten backen.
+2. Hack ohne Fett in einer Pfanne 7 Minuten dunkel braten. Zwiebel, Knoblauch und Tomatenmark 3 Minuten mitbraten. Tomaten, Oregano und Zimt zugeben, salzen und 15 Minuten einkochen.
+3. Butter in einem Topf schmelzen, Mehl 1 Minute anschwitzen, Milch einrühren und 4 Minuten köcheln. Vom Herd nehmen und Eier und Käse einrühren.
+4. Kartoffeln, Auberginen und Hack in eine Form schichten und mit der Haube bedecken. Bei 180 °C 35 Minuten backen und 15 Minuten ruhen lassen.
+anrichten: In Stücke schneiden, dazu passt ein Tomatensalat.
+wissen: Auberginen im Ofen brauchen viel weniger Öl als in der Pfanne.
+tipp: Die Ruhezeit ist wichtig, sonst läuft alles auseinander.
+reste: Hält 3 Tage und schmeckt aufgewärmt fast besser.
+
+# Bifteki mit Ofenkartoffeln und Zaziki
+id: bifteki
+info: Griechische Frikadellen mit flüssigem Fetakern.
+zeit: 50
+aktiv: 30
+stufe: 2
+kueche: griechisch
+kinder: ja
+geraete: herd, ofen
+= Ofenkartoffeln
+- 900 g kartoffel | in Spalten
+- 3 el olivenoel
+- 2 tl oregano
+= Bifteki
+- 600 g hack-gemischt
+- 150 g feta | in 8 Stücken
+- 1 stk ei
+- 5 el paniermehl
+- 1 stk zwiebel | fein gewürfelt
+- 1 zehe knoblauch | gehackt
+- 2 el rapsoel
+= Zaziki
+- 400 g joghurt
+- 1 stk gurke | grob geraspelt
+1. Ofen auf 210 °C Ober-/Unterhitze vorheizen. Kartoffeln mit Olivenöl, der Hälfte vom Oregano und Salz auf einem Blech mischen und 35 Minuten backen.
+2. Hack mit Ei, Paniermehl, Zwiebel, übrigem Oregano, Salz und Pfeffer verkneten. Um die Fetastücke 8 längliche Frikadellen formen und gut verschließen.
+3. Gurke salzen, ausdrücken und mit Joghurt und Knoblauch verrühren.
+4. Bifteki im Rapsöl bei mittlerer Hitze je Seite 6 Minuten braun und durch braten.
+anrichten: Zwei Bifteki mit Kartoffeln und Zaziki auf den Teller geben.
+wissen: Der Feta muss ganz umschlossen sein, sonst läuft er in die Pfanne.
+tipp: Mit nassen Händen formen, dann klebt das Hack nicht.
+reste: Hält 2 Tage.
+
+# Shakshuka: Eier in Tomatensauce mit Feta
+id: shakshuka-feta
+info: Eier, die direkt in würziger Tomaten-Paprika-Sauce garen. Dazu Brot zum Tunken.
+zeit: 35
+aktiv: 20
+stufe: 2.5
+kueche: orientalisch
+art: topf
+kinder: ja
+geraete: herd
+= Pfanne
+- 8 stk ei
+- 2 stk paprika | gewürfelt
+- 1 stk zwiebel | gewürfelt
+- 3 zehe knoblauch | gehackt
+- 4 el olivenoel
+- 2 tl paprikapulver
+- 2 tl kreuzkuemmel
+- 800 g tomaten-dose
+- 150 g feta
+- 0.5 bund petersilie | gehackt
+= Dazu
+- 4 stk pita
+1. Zwiebel und Paprika im Öl in einer großen Pfanne 8 Minuten weich braten. Knoblauch, Paprikapulver und Kreuzkümmel 1 Minute mitrösten.
+2. Tomaten zugeben, salzen und 10 Minuten einkochen, bis die Sauce dick ist.
+3. Mulden in die Sauce drücken, Eier hineinschlagen und zugedeckt bei kleiner Hitze 7 Minuten garen. Das Eiweiß soll fest, das Eigelb noch weich sein.
+4. Feta darüberbröseln und mit Petersilie bestreuen.
+anrichten: In der Pfanne auf den Tisch stellen, Fladenbrot dazu.
+wissen: Die Sauce muss dick sein, bevor die Eier hineinkommen. Sonst schwimmen sie.
+tipp: Schmeckt morgens, mittags und abends.
+reste: Die Sauce hält 3 Tage. Eier frisch hineingeben.
+
+# Falafel im Fladenbrot mit Joghurtsauce
+id: falafel-pita
+info: Außen knusprig, innen saftig, mit frischem Salat im warmen Brot.
+zeit: 40
+aktiv: 35
+stufe: 2.3
+kueche: orientalisch
+kinder: ja
+geraete: herd, mixer
+= Falafel
+- 530 g kichererbse | abgespült
+- 1 stk zwiebel
+- 2 zehe knoblauch
+- 1 bund petersilie
+- 2 tl kreuzkuemmel
+- 5 el mehl
+- 1 tl backpulver
+- 100 ml rapsoel
+= Im Brot
+- 4 stk pita
+- 1 stk gurke | in Scheiben
+- 300 g tomate | in Scheiben
+- 0.5 stk eisbergsalat | in Streifen
+- 300 g joghurt
+- 1 stk zitrone
+1. Kichererbsen sehr gut trocken tupfen. Mit Zwiebel, Knoblauch, Petersilie, Kreuzkümmel und Salz grob pürieren. Mehl und Backpulver unterkneten und 10 Minuten kühl stellen.
+2. Joghurt mit Zitronensaft, Salz und Pfeffer verrühren.
+3. Aus der Masse 16 kleine Bällchen formen, flach drücken und im heißen Öl je Seite 3 Minuten dunkelgoldbraun braten.
+4. Fladenbrot erwärmen, aufschneiden und mit Salat, Gurke, Tomaten, Falafel und Joghurtsauce füllen.
+anrichten: In Papier gewickelt aus der Hand essen.
+wissen: Nur grob pürieren. Eine glatte Masse wird innen klebrig.
+tipp: Zerfallen die Bällchen, hilft ein weiterer Löffel Mehl.
+reste: Die Masse hält 2 Tage im Kühlschrank.
+
+# Köfte mit Bulgur und Joghurt
+id: koefte-bulgur
+info: Türkische Hackröllchen mit Kreuzkümmel, dazu Tomaten-Bulgur.
+zeit: 45
+aktiv: 35
+stufe: 2.3
+kueche: orientalisch
+kinder: ja
+geraete: herd
+= Köfte
+- 600 g hack-rind
+- 1 stk zwiebel | fein gerieben
+- 2 zehe knoblauch | fein gerieben
+- 5 el paniermehl
+- 1 stk ei
+- 2 tl kreuzkuemmel
+- 2 tl paprikapulver
+- 2 el rapsoel
+= Bulgur
+- 250 g bulgur
+- 3 el tomatenmark
+- 1 stk paprika | fein gewürfelt
+- 2 el olivenoel
+- 2 tl bruehe
+= Dazu
+- 300 g joghurt
+- 0.5 bund petersilie | gehackt
+1. Paprika im Olivenöl 3 Minuten braten. Tomatenmark 1 Minute mitrösten. Bulgur, Brühe und 550 ml Wasser zugeben, aufkochen und zugedeckt bei kleiner Hitze 12 Minuten garen.
+2. Hack mit Zwiebel, Knoblauch, Paniermehl, Ei, Kreuzkümmel, Paprikapulver und Salz 3 Minuten kräftig kneten. Zu 16 fingerlangen Röllchen formen.
+3. Köfte im Rapsöl bei mittlerer Hitze 9 Minuten rundum braun und durch braten.
+4. Joghurt mit Salz verrühren und Petersilie unter den Bulgur heben.
+anrichten: Bulgur auf den Teller, Köfte darauf, Joghurt daneben.
+wissen: Kräftiges Kneten verbindet das Eiweiß im Fleisch. So halten die Röllchen zusammen.
+tipp: Schmeckt auch vom Grill.
+reste: Hält 2 Tage.
+
+# Spinat-Feta-Strudel aus Blätterteig
+id: spinat-feta-strudel
+info: Knuspriger Blätterteig, gefüllt mit Spinat und Feta. In Griechenland heißt das Spanakopita.
+zeit: 50
+aktiv: 20
+stufe: 1.8
+kueche: griechisch
+art: vorkochen
+kinder: ja
+geraete: herd, ofen
+= Strudel
+- 550 g blaetterteig
+- 600 g spinat-tk | aufgetaut
+- 250 g feta
+- 2 stk ei
+- 1 stk zwiebel | fein gewürfelt
+- 2 zehe knoblauch | gehackt
+- 2 el olivenoel
+- 1 prise muskat
+- 1 el sesam
+= Dip
+- 300 g joghurt
+- 1 stk zitrone
+1. Ofen auf 200 °C Ober-/Unterhitze vorheizen. Zwiebel und Knoblauch im Öl 4 Minuten glasig braten, gut ausgedrückten Spinat 3 Minuten mitbraten und abkühlen lassen.
+2. Feta zerbröseln und mit einem der Eier unter den Spinat mischen. Mit Pfeffer und Muskat würzen.
+3. Blätterteig entrollen, die Füllung der Länge nach darauf verteilen, einrollen und mit der Naht nach unten auf ein Blech legen. Mit verquirltem Ei bestreichen und mit Sesam bestreuen.
+4. 28 Minuten goldbraun backen. Joghurt mit Zitronensaft und Salz verrühren.
+anrichten: In dicke Scheiben schneiden, Joghurt dazu.
+wissen: Kalter Teig und heißer Ofen: So heben sich die Schichten.
+tipp: Die Oberfläche leicht einschneiden, damit der Dampf entweichen kann.
+reste: Hält 3 Tage und schmeckt auch kalt.
+
+# Paella mit Hähnchen und Garnelen
+id: paella-klassisch
+info: Spanische Reispfanne mit Safran, Hähnchen, Garnelen und Erbsen.
+zeit: 60
+aktiv: 35
+stufe: 2.5
+kueche: spanisch
+art: topf
+kinder: ja
+geraete: herd
+= Pfanne
+- 320 g risottoreis
+- 400 g haehnchenbrust | in Würfeln
+- 300 g garnele | aufgetaut, trocken getupft
+- 1 stk zwiebel | gewürfelt
+- 2 stk paprika | in Streifen
+- 3 zehe knoblauch | gehackt
+- 5 el olivenoel
+- 200 g passata
+- 2 tl paprikapulver
+- 2 prise safran
+- 4 tl bruehe
+- 200 g erbsen-tk
+- 1 stk zitrone | in Spalten
+1. Hähnchen salzen und im Öl in einer weiten Pfanne 5 Minuten goldbraun braten. Zwiebel und Paprika 6 Minuten mitbraten.
+2. Knoblauch, Paprikapulver und passierte Tomaten zugeben und 3 Minuten einkochen. Reis unterrühren.
+3. Safran und Brühe in 900 ml heißem Wasser auflösen und angießen. 10 Minuten kräftig kochen, dann 10 Minuten bei kleiner Hitze. Ab jetzt nicht mehr rühren.
+4. Garnelen und Erbsen auf den Reis legen und zugedeckt 6 Minuten garen. Vom Herd nehmen und 5 Minuten ruhen lassen.
+anrichten: In der Pfanne servieren, Zitronenspalten dazu.
+wissen: Nicht rühren: Unten soll eine knusprige, goldbraune Schicht entstehen. In Spanien streitet man sich darum.
+tipp: Ohne Safran gibt eine Messerspitze Kurkuma wenigstens die Farbe.
+reste: Am nächsten Tag aufessen.
+
+# Spanische Tortilla mit Kartoffeln
+id: tortilla-espanola
+info: Dickes Kartoffelomelett, lauwarm am besten. Dazu Tomatensalat.
+zeit: 45
+aktiv: 30
+stufe: 1.8
+kueche: spanisch
+kinder: ja
+geraete: herd
+= Tortilla
+- 900 g kartoffel | geschält, in dünnen Scheiben
+- 2 stk zwiebel | in Streifen
+- 100 ml olivenoel
+- 8 stk ei
+= Tomatensalat
+- 600 g tomate | in Scheiben
+- 1 el essig
+- 1 el olivenoel
+1. Kartoffeln und Zwiebeln im Öl bei mittlerer Hitze zugedeckt 18 Minuten weich garen, ohne dass sie braun werden. In ein Sieb geben und das Öl auffangen.
+2. Eier mit Salz und Pfeffer verquirlen, die warmen Kartoffeln unterheben und 5 Minuten ziehen lassen.
+3. Etwas vom aufgefangenen Öl in einer Pfanne erhitzen, die Masse hineingeben und 6 Minuten stocken lassen. Mit einem Teller wenden und 3 Minuten fertig garen.
+4. Tomaten mit Essig, Öl und Salz mischen.
+anrichten: In Tortenstücke schneiden, Tomatensalat daneben.
+wissen: Die Kartoffeln garen im Öl, sie braten nicht. So werden sie cremig.
+tipp: In der Mitte darf die Tortilla noch leicht weich sein.
+reste: Hält 2 Tage und schmeckt kalt genauso gut.
+~ Spanische Tortilla mit Chorizo
+id: tortilla-chorizo
+info: Dickes Kartoffelomelett mit knuspriger Chorizo, lauwarm am besten.
+stufe: 2.2
+dazu: Tortilla > 150 g chorizo | in Scheiben
+schritt 3: Chorizo in der Pfanne 3 Minuten knusprig braten und unter die Masse heben. Etwas vom aufgefangenen Öl erhitzen, die Masse hineingeben und 6 Minuten stocken lassen. Mit einem Teller wenden und 3 Minuten fertig garen.
+
+# Ratatouille mit Baguette und Ziegenkäse
+id: ratatouille
+info: Geschmortes Sommergemüse aus Südfrankreich, mit knusprigem Brot.
+zeit: 55
+aktiv: 30
+stufe: 2
+kueche: franzoesisch
+art: vorkochen
+kinder: ja
+geraete: herd
+= Ratatouille
+- 1 stk aubergine | gewürfelt
+- 400 g zucchini | gewürfelt
+- 2 stk paprika | gewürfelt
+- 2 stk zwiebel | gewürfelt
+- 3 zehe knoblauch | gehackt
+- 7 el olivenoel
+- 600 g tomaten-dose
+- 1 el thymian
+= Dazu
+- 375 g baguette
+- 150 g ziegenkaese
+1. Aubergine in der Hälfte vom Öl 7 Minuten goldbraun braten und herausnehmen. Zucchini in etwas Öl 4 Minuten braten und herausnehmen.
+2. Zwiebeln und Paprika im übrigen Öl 8 Minuten weich braten. Knoblauch und Thymian 1 Minute mitbraten.
+3. Tomaten zugeben, salzen und 10 Minuten köcheln. Aubergine und Zucchini unterheben und 10 Minuten sanft weiterschmoren. Mit Salz und Pfeffer abschmecken.
+anrichten: In tiefe Teller geben, Ziegenkäse auf das Brot streichen und dazu reichen.
+wissen: Jedes Gemüse einzeln anbraten. Zusammen in den Topf geworfen wird daraus Brei.
+tipp: Lauwarm schmeckt es am besten.
+reste: Hält 4 Tage und schmeckt jeden Tag besser.
+
+# Pilzrisotto mit Parmesan
+id: pilzrisotto
+info: Cremig gerührt, mit gebratenen Champignons und Steinpilzaroma.
+zeit: 45
+aktiv: 40
+stufe: 2
+kueche: italienisch
+kinder: ja
+geraete: herd
+= Risotto
+- 350 g risottoreis
+- 500 g champignon | in Scheiben
+- 20 g steinpilz
+- 1 stk zwiebel | fein gewürfelt
+- 1 zehe knoblauch | gehackt
+- 3 el olivenoel
+- 4 tl bruehe
+- 50 g butter
+- 80 g hartkaese
+- 0.5 bund petersilie | gehackt
+1. Steinpilze mit 300 ml heißem Wasser übergießen und 15 Minuten ziehen lassen. Brühe in 900 ml Wasser heiß halten.
+2. Champignons im Öl bei starker Hitze 8 Minuten braun braten, salzen und herausnehmen.
+3. Zwiebel und Knoblauch in etwas Butter in einem Topf 4 Minuten glasig braten. Reis 2 Minuten mitrühren. Steinpilze hacken und mit ihrem Wasser zugeben.
+4. Nach und nach die heiße Brühe angießen und 18 Minuten rühren, bis der Reis cremig ist und noch Biss hat.
+5. Vom Herd nehmen, übrige Butter und Hartkäse kräftig unterrühren. Champignons und Petersilie unterheben und mit Salz und Pfeffer abschmecken.
+anrichten: In tiefe Teller geben. Das Risotto soll leicht auseinanderlaufen.
+wissen: Butter und Käse kommen neben dem Herd dazu. Kräftiges Rühren macht die Cremigkeit.
+tipp: Das Steinpilzwasser durch ein Sieb gießen, am Boden sitzt oft etwas Sand.
+reste: Am nächsten Tag zu Talern formen und braten.
+
+# Kürbisrisotto mit Salbeibutter
+id: kuerbisrisotto
+info: Cremiges Risotto mit Hokkaido und knusprigem Salbei.
+zeit: 50
+aktiv: 40
+stufe: 2.3
+kueche: italienisch
+kinder: ja
+geraete: herd
+= Risotto
+- 350 g risottoreis
+- 600 g kuerbis | in kleinen Würfeln
+- 1 stk zwiebel | fein gewürfelt
+- 2 el olivenoel
+- 4 tl bruehe
+- 80 g hartkaese
+= Salbeibutter
+- 60 g butter
+- 0.5 bund salbei
+1. Brühe in 1200 ml Wasser heiß halten. Zwiebel und Kürbis im Öl in einem Topf 6 Minuten anbraten.
+2. Reis 2 Minuten mitrühren. Nach und nach die heiße Brühe angießen und 20 Minuten rühren, bis der Kürbis weich und der Reis cremig ist.
+3. Butter in einer kleinen Pfanne 3 Minuten bräunen und Salbei darin knusprig braten.
+4. Hartkäse und die Hälfte der Salbeibutter unter das Risotto rühren und mit Salz und Pfeffer abschmecken.
+anrichten: In tiefe Teller geben, übrige Butter und Salbei darüber.
+wissen: Ein Teil vom Kürbis zerfällt und färbt das Risotto. Der Rest bleibt in Stücken.
+tipp: Hokkaido muss nicht geschält werden.
+reste: Am nächsten Tag zu Talern formen und braten.
+
+# Cheeseburger mit Ofenpommes
+id: cheeseburger
+info: Saftiges Rindfleisch, geschmolzener Käse und eine schnelle Burgersauce.
+zeit: 35
+aktiv: 25
+stufe: 1.3
+kueche: amerikanisch
+kinder: ja
+geraete: herd, ofen
+= Burger
+- 600 g hack-rind
+- 4 scheibe cheddar
+- 4 stk burgerbroetchen
+- 2 stk tomate | in Scheiben
+- 0.25 stk eisbergsalat
+- 1 stk zwiebel-rot | in Ringen
+- 2 stk gewuerzgurke | in Scheiben
+- 1 el rapsoel
+= Sauce
+- 100 g saure-sahne
+- 3 el ketchup
+- 1 el senf
+= Beilage
+- 800 g ofenpommes
+1. Ofen auf 220 °C Ober-/Unterhitze vorheizen. Pommes auf einem Blech 22 Minuten backen, dabei einmal wenden. Saure Sahne, Ketchup und Senf verrühren.
+2. Hack locker zu 4 flachen Scheiben formen, etwas größer als die Brötchen, und eine Mulde in die Mitte drücken. Erst jetzt salzen und pfeffern.
+3. Hackscheiben im Öl bei starker Hitze 4 Minuten braten, wenden, Cheddar auflegen und 3 Minuten weiterbraten. Brötchen aufschneiden und die Schnittflächen in der Pfanne rösten.
+4. Brötchen mit Sauce bestreichen und mit Salat, Fleisch, Tomate, Zwiebel und Gurke belegen.
+anrichten: Mit Pommes servieren und aus der Hand essen.
+wissen: Hack nicht kneten und erst zum Schluss salzen. Sonst wird der Burger fest wie eine Frikadelle.
+tipp: Die Mulde verhindert, dass sich das Fleisch in der Mitte wölbt.
+reste: Frisch essen.
+
+# Halloumi-Burger mit Ofenpommes
+id: halloumi-burger
+info: Knusprig gebratener Grillkäse im weichen Brötchen, mit Joghurtsauce.
+zeit: 35
+aktiv: 20
+stufe: 2
+kueche: amerikanisch
+kinder: ja
+geraete: herd, ofen
+= Burger
+- 400 g halloumi | in dicken Scheiben
+- 4 stk burgerbroetchen
+- 2 stk tomate | in Scheiben
+- 0.25 stk eisbergsalat
+- 1 stk zwiebel-rot | in Ringen
+- 2 el rapsoel
+= Sauce
+- 150 g joghurt
+- 1 zehe knoblauch | fein gerieben
+- 1 el honig
+- 1 stk zitrone
+= Beilage
+- 800 g ofenpommes
+1. Ofen auf 220 °C Ober-/Unterhitze vorheizen. Pommes auf einem Blech 22 Minuten backen, dabei einmal wenden. Joghurt mit Knoblauch, Honig, Zitronensaft und Salz verrühren.
+2. Halloumi trocken tupfen und im Öl bei mittlerer Hitze je Seite 3 Minuten goldbraun braten. Brötchen aufschneiden und die Schnittflächen kurz mitrösten.
+3. Brötchen mit Sauce bestreichen und mit Salat, Tomate, Halloumi und Zwiebel belegen.
+anrichten: Mit Pommes servieren und aus der Hand essen.
+wissen: Halloumi schmilzt nicht. Deshalb hält er im Burger seine Form.
+tipp: Sofort essen, kalt wird der Käse fest.
+reste: Frisch essen.
+
+# Fish and Chips mit Erbsenpüree
+id: fish-and-chips
+info: Fisch in knusprigem Backteig, dazu Ofenpommes und süßliches Erbsenpüree.
+zeit: 45
+aktiv: 35
+stufe: 1.8
+kueche: britisch
+kinder: ja
+geraete: herd, ofen
+= Fisch
+- 600 g kabeljau | aufgetaut, in breiten Stücken
+- 180 g mehl
+- 2 tl backpulver
+- 120 ml rapsoel
+= Erbsenpüree
+- 450 g erbsen-tk
+- 30 g butter
+= Beilage
+- 700 g ofenpommes
+- 1 stk zitrone | in Spalten
+- 2 el essig
+1. Ofen auf 220 °C Ober-/Unterhitze vorheizen. Pommes auf einem Blech 22 Minuten backen, dabei einmal wenden.
+2. 150 g vom Mehl mit Backpulver, 1 TL Salz und 200 ml eiskaltem Wasser kurz zu einem Teig verrühren.
+3. Erbsen in wenig Salzwasser 4 Minuten garen, abgießen und mit der Butter grob stampfen. Mit Salz und Pfeffer abschmecken.
+4. Fisch trocken tupfen, salzen, im übrigen Mehl wenden und durch den Teig ziehen. Im heißen Öl in einer kleinen Pfanne portionsweise je Seite 4 Minuten goldbraun backen und auf Küchenpapier abtropfen lassen.
+anrichten: Fisch auf die Pommes legen, Erbsenpüree daneben, Essig und Zitrone dazu.
+wissen: Eiskaltes Wasser und wenig Rühren halten den Teig luftig und knusprig.
+tipp: Das Öl ist heiß genug, wenn an einem Holzlöffel Bläschen aufsteigen.
+reste: Frisch essen.
+
+# Shepherd's Pie: Hackauflauf mit Püreehaube
+id: shepherds-pie
+info: Britischer Klassiker: würziges Hack unter einer goldbraunen Decke aus Kartoffelpüree.
+zeit: 65
+aktiv: 35
+stufe: 1.7
+kueche: britisch
+art: hausmannskost, vorkochen
+kinder: ja
+geraete: herd, ofen
+= Füllung
+- 500 g hack-rind
+- 1 stk zwiebel | gewürfelt
+- 250 g moehre | fein gewürfelt
+- 200 g erbsen-tk
+- 2 el rapsoel
+- 2 el tomatenmark
+- 2 tl bruehe
+- 1 el mehl
+- 1 tl thymian
+= Püree
+- 1000 g kartoffel-mehlig | geschält, in Stücken
+- 150 ml milch
+- 50 g butter
+- 80 g cheddar | gerieben
+1. Kartoffeln in Salzwasser 20 Minuten garen, abgießen und mit heißer Milch und Butter stampfen.
+2. Hack im Öl bei starker Hitze 7 Minuten dunkel braten. Zwiebel und Möhren 5 Minuten mitbraten. Tomatenmark, Mehl und Thymian 1 Minute mitrösten, Brühe und 350 ml Wasser zugeben und 8 Minuten köcheln. Erbsen unterheben und mit Salz und Pfeffer abschmecken.
+3. Ofen auf 210 °C Ober-/Unterhitze vorheizen. Füllung in eine Auflaufform geben, Püree darauf verstreichen und mit einer Gabel Rillen ziehen. Cheddar darüberstreuen.
+4. 25 Minuten backen, bis die Spitzen braun sind.
+anrichten: Mit einem großen Löffel bis zum Boden ausstechen.
+wissen: Die Rillen sind nicht nur Deko. An den Kanten wird das Püree knusprig.
+tipp: Mit Lammhack ist es das Original.
+reste: Hält 3 Tage und lässt sich einfrieren.
+
+# Überbackene Auberginen mit Tomate und Parmesan
+id: parmigiana
+info: In Italien heißt das Parmigiana: Schichten aus gebratener Aubergine, Tomatensauce und Käse.
+zeit: 80
+aktiv: 40
+stufe: 2.3
+kueche: italienisch
+art: vorkochen
+kinder: ja
+geraete: herd, ofen
+= Auflauf
+- 3 stk aubergine | in 1 cm dicken Scheiben
+- 7 el olivenoel
+- 250 g mozzarella | in Scheiben
+- 100 g hartkaese
+- 1 bund basilikum
+= Sauce
+- 1 stk zwiebel | fein gewürfelt
+- 2 zehe knoblauch | gehackt
+- 800 g passata
+= Dazu
+- 250 g baguette
+1. Ofen auf 220 °C Ober-/Unterhitze vorheizen. Auberginen mit dem meisten Öl und Salz auf zwei Blechen verteilen und 25 Minuten backen, bis sie braun sind.
+2. Zwiebel und Knoblauch im übrigen Öl 4 Minuten braten. Passierte Tomaten zugeben, salzen und 15 Minuten köcheln.
+3. Auberginen, Sauce, Basilikum, Hartkäse und Mozzarella in eine Auflaufform schichten und mit Käse abschließen. Bei 200 °C 25 Minuten backen und 10 Minuten ruhen lassen.
+anrichten: In Stücke schneiden, Baguette dazu.
+wissen: Gut gebräunte Auberginen sind süß und cremig. Blasse bleiben schwammig.
+tipp: Lauwarm schmeckt es besser als heiß.
+reste: Hält 3 Tage und wird jeden Tag besser.
+
+# Spinatknödel mit brauner Butter und Parmesan
+id: spinatknoedel
+info: Südtiroler Knödel aus Brot und Spinat. Auf jeder Hütte ein Lieblingsgericht.
+zeit: 60
+aktiv: 35
+stufe: 2
+kueche: italienisch
+art: hausmannskost
+kinder: ja
+geraete: herd
+= Knödel
+- 250 g knoedelbrot
+- 200 ml milch
+- 450 g spinat-tk | aufgetaut
+- 3 stk ei
+- 1 stk zwiebel | fein gewürfelt
+- 20 g butter
+- 100 g bergkaese | gerieben
+- 3 el mehl
+- 1 prise muskat
+= Zum Anrichten
+- 100 g butter
+- 60 g hartkaese
+1. Zwiebel in etwas Butter 4 Minuten glasig braten. Spinat sehr gut ausdrücken und fein hacken. Mit warmer Milch, Zwiebel und Knödelbrot mischen und 15 Minuten ziehen lassen.
+2. Eier, Bergkäse, Mehl, Muskat, Salz und Pfeffer unterkneten. Mit nassen Händen 12 Knödel formen.
+3. Knödel in siedendem Salzwasser 14 Minuten gar ziehen lassen.
+4. Übrige Butter in einer Pfanne 4 Minuten bräunen, bis sie nussig duftet.
+anrichten: Drei Knödel je Teller, braune Butter darüber und mit Hartkäse bestreuen.
+wissen: Das Wasser darf nicht sprudeln, sonst lösen sich die Knödel auf.
+tipp: Ein Probeknödel zeigt, ob noch ein Löffel Mehl fehlt.
+reste: Hält 2 Tage. In Scheiben braten.
+
+# Tomatensuppe mit Käsetoast
+id: tomatensuppe-kaesetoast
+info: Cremige Tomatensuppe und ein knuspriges Käsesandwich zum Eintunken.
+zeit: 35
+aktiv: 25
+stufe: 1
+kueche: amerikanisch
+art: hausmannskost
+kinder: ja
+geraete: herd, mixer
+= Suppe
+- 1 stk zwiebel | gewürfelt
+- 2 zehe knoblauch | gehackt
+- 3 el olivenoel
+- 2 el tomatenmark
+- 1200 g tomaten-dose
+- 3 tl bruehe
+- 1 el zucker
+- 150 ml sahne
+= Käsetoast
+- 8 scheibe toastbrot
+- 200 g cheddar
+- 40 g butter
+1. Zwiebel und Knoblauch im Öl 5 Minuten glasig braten. Tomatenmark 1 Minute mitrösten. Tomaten, Brühe, Zucker und 300 ml Wasser zugeben und 15 Minuten köcheln.
+2. Suppe fein pürieren, Sahne einrühren und mit Salz und Pfeffer abschmecken.
+3. Toast mit Cheddar belegen und zusammenklappen. Außen mit Butter bestreichen und in einer Pfanne bei kleiner Hitze je Seite 3 Minuten goldbraun braten.
+anrichten: Suppe in Schalen, Toast diagonal halbiert dazu.
+wissen: Eine Prise Zucker gleicht die Säure der Tomaten aus. Man soll ihn nicht schmecken.
+tipp: Kleine Hitze beim Toast, dann schmilzt der Käse, bevor das Brot verbrennt.
+reste: Die Suppe hält 3 Tage.
+
+# Kürbissuppe mit Kürbiskernen und Brot
+id: kuerbissuppe
+info: Cremige Suppe aus Hokkaido, mit einem Hauch Ingwer.
+zeit: 40
+aktiv: 15
+stufe: 1.5
+kueche: deutsch
+art: hausmannskost, vorkochen
+kinder: ja
+geraete: herd, mixer
+= Suppe
+- 1000 g kuerbis | in Würfeln
+- 300 g kartoffel-mehlig | gewürfelt
+- 1 stk zwiebel | gewürfelt
+- 20 g ingwer | gewürfelt
+- 40 g butter
+- 4 tl bruehe
+- 200 ml sahne
+- 1 prise muskat
+= Dazu
+- 50 g kuerbiskern
+- 8 scheibe mischbrot
+1. Kürbiskerne in einem Topf ohne Fett 3 Minuten rösten und herausnehmen. Butter schmelzen und Zwiebel, Ingwer und Kürbis 5 Minuten darin anbraten.
+2. Kartoffeln, Brühe und 1000 ml Wasser zugeben und 20 Minuten köcheln.
+3. Fein pürieren, Sahne und Muskat einrühren und mit Salz und Pfeffer abschmecken.
+anrichten: In tiefe Teller geben, Kürbiskerne und einen Faden Sahne darauf, Brot dazu.
+wissen: Kürbis kurz anbraten, nicht nur kochen. Das macht ihn süßer und nussiger.
+tipp: Hokkaido mit Schale kochen. Sie wird weich und gibt Farbe.
+reste: Hält 4 Tage und lässt sich einfrieren.
+
+# Französische Zwiebelsuppe mit Käsekruste
+id: zwiebelsuppe
+info: Langsam gebräunte Zwiebeln, kräftige Brühe und überbackenes Brot.
+zeit: 75
+aktiv: 35
+stufe: 2
+kueche: franzoesisch
+art: hausmannskost
+kinder: nein
+geraete: herd, ofen
+= Suppe
+- 1200 g zwiebel | in feinen Streifen
+- 50 g butter
+- 2 el olivenoel
+- 1 el mehl
+- 150 ml weisswein
+- 5 tl bruehe
+- 1 tl thymian
+- 1 stk lorbeer
+= Käsekruste
+- 250 g baguette | in Scheiben
+- 200 g bergkaese | gerieben
+1. Zwiebeln in Butter und Öl in einem großen Topf bei mittlerer Hitze 35 Minuten braten und dabei regelmäßig rühren, bis sie tief goldbraun sind.
+2. Mehl darüberstäuben, 1 Minute rösten, mit Weißwein ablöschen und einkochen. Brühe, Thymian, Lorbeer und 1300 ml Wasser zugeben und 20 Minuten köcheln. Mit Salz und Pfeffer abschmecken.
+3. Ofen auf 230 °C Oberhitze vorheizen. Brot auf einem Blech verteilen, mit Bergkäse bestreuen und 6 Minuten überbacken.
+anrichten: Suppe in Schalen schöpfen und die Käsebrote daraufsetzen.
+wissen: Die Farbe der Zwiebeln ist die Farbe der Suppe. Wer hier eilt, bekommt nur Zwiebelwasser.
+tipp: Ohne Wein: Wasser und einen Löffel Essig nehmen.
+reste: Die Suppe hält 3 Tage.
+
+# Toast Hawaii mit Salat
+id: toast-hawaii
+info: Schinken, Ananas und Käse, im Ofen überbacken. Herrlich altmodisch.
+zeit: 25
+aktiv: 15
+stufe: 1
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: ofen
+= Toast
+- 8 scheibe toastbrot
+- 40 g butter
+- 300 g kochschinken
+- 340 g ananas
+- 200 g raclette
+= Salat
+- 200 g salatmix
+- 1 stk gurke | in Scheiben
+- 3 el olivenoel
+- 1.5 el essig
+- 1 tl senf
+1. Ofen auf 200 °C Ober-/Unterhitze vorheizen. Toast hell rösten und mit Butter bestreichen.
+2. Toast auf ein Blech legen und mit Schinken, Ananas und Raclette-Käse belegen. 10 Minuten überbacken, bis der Käse zerläuft und bräunt.
+3. Öl, Essig, Senf und Salz verrühren und mit Salat und Gurke mischen.
+anrichten: Zwei Toasts je Teller, Salat daneben.
+wissen: Erst toasten, dann belegen. Sonst weicht das Brot durch.
+tipp: Jeder Schmelzkäse oder junger Gouda geht genauso.
+reste: Frisch essen.
+
+# Hot Dogs mit Gurkensalat und Röstzwiebeln
+id: hot-dogs
+info: Dänisch belegt: mit Gurke, Zwiebeln und zwei Saucen.
+zeit: 25
+aktiv: 25
+stufe: 1.2
+kueche: amerikanisch
+kinder: ja
+geraete: herd
+= Hot Dogs
+- 400 g wiener
+- 375 g baguette
+- 2 stk zwiebel | in feinen Ringen
+- 2 el mehl
+- 5 el rapsoel
+= Gurkensalat
+- 1 stk gurke | in dünnen Scheiben
+- 2 el essig
+- 1 el zucker
+= Sauce
+- 100 g saure-sahne
+- 4 el ketchup
+- 2 el senf
+1. Gurke mit Essig, Zucker und Salz mischen und 10 Minuten ziehen lassen. Zwiebelringe in Mehl wenden, im Öl 8 Minuten goldbraun braten und auf Küchenpapier abtropfen lassen.
+2. Würstchen in heißem Wasser 8 Minuten ziehen lassen. Saure Sahne mit der Hälfte vom Senf verrühren.
+3. Baguette in 4 Stücke teilen, längs einschneiden und in einer trockenen Pfanne kurz rösten. Würstchen hineinlegen und mit Sauce, Ketchup und übrigem Senf bestreichen.
+anrichten: Gurken und Röstzwiebeln obenauf und aus der Hand essen.
+wissen: Würstchen nur ziehen lassen. Kochendes Wasser lässt sie platzen.
+tipp: Weiche Hot-Dog-Brötchen gehen natürlich auch.
+reste: Frisch essen.
+
+# Bœuf Bourguignon: Rindfleisch in Rotwein geschmort
+id: boeuf-bourguignon-klassisch
+info: Der große Schmortopf aus dem Burgund, mit Speck, Pilzen und viel Zeit.
+zeit: 180
+aktiv: 45
+stufe: 2.5
+kueche: franzoesisch
+art: hausmannskost, vorkochen
+kinder: nein
+geraete: herd
+= Schmortopf
+- 900 g gulasch
+- 150 g speck
+- 2 stk zwiebel | in Spalten
+- 300 g moehre | in Scheiben
+- 3 zehe knoblauch | gehackt
+- 3 el rapsoel
+- 2 el tomatenmark
+- 2 el mehl
+- 500 ml rotwein
+- 3 tl bruehe
+- 1 el thymian
+- 2 stk lorbeer
+- 300 g champignon | halbiert
+- 20 g butter
+= Beilage
+- 900 g kartoffel-mehlig | geschält, in Stücken
+- 150 ml milch
+- 40 g butter
+1. Fleisch trocken tupfen und im Öl in einem schweren Topf in zwei Runden je 6 Minuten dunkelbraun anbraten. Herausnehmen. Speck, Zwiebeln und Möhren 6 Minuten braten.
+2. Knoblauch, Tomatenmark und Mehl 2 Minuten mitrösten. Mit Rotwein ablöschen und auf die Hälfte einkochen. Brühe, Thymian, Lorbeer, Fleisch und 400 ml Wasser zugeben und zugedeckt 130 Minuten bei kleinster Hitze schmoren.
+3. Nach 100 Minuten Kartoffeln in Salzwasser 20 Minuten garen, abgießen und mit heißer Milch und Butter stampfen.
+4. Champignons in der Butter 7 Minuten braun braten und in den Schmortopf geben. Mit Salz und Pfeffer abschmecken.
+anrichten: Püree in tiefe Teller, Fleisch und Sauce darüber.
+wissen: Der Topf soll nur alle paar Sekunden eine Blase werfen. Kocht er, wird das Fleisch trocken statt zart.
+tipp: Am Vortag kochen. Über Nacht wird der Geschmack tiefer.
+reste: Hält 4 Tage und lässt sich einfrieren.
+
+# Coq au Vin: Hähnchen in Rotwein geschmort
+id: coq-au-vin
+info: Hähnchenschenkel mit Speck und Pilzen in Rotweinsauce. Ein Klassiker für Gäste.
+zeit: 90
+aktiv: 35
+stufe: 2.5
+kueche: franzoesisch
+art: hausmannskost
+kinder: nein
+geraete: herd
+= Schmortopf
+- 1000 g haehnchenschenkel
+- 120 g speck
+- 250 g schalotte | halbiert
+- 250 g moehre | in Scheiben
+- 300 g champignon | halbiert
+- 2 zehe knoblauch | gehackt
+- 3 el rapsoel
+- 2 el mehl
+- 2 el tomatenmark
+- 400 ml rotwein
+- 2 tl bruehe
+- 1 el thymian
+- 2 stk lorbeer
+= Dazu
+- 375 g baguette
+1. Hähnchenschenkel salzen, in Mehl wenden und im Öl in einem weiten Topf je Seite 6 Minuten goldbraun braten. Herausnehmen.
+2. Speck, Schalotten, Möhren und Champignons 8 Minuten im Bratfett braten. Knoblauch und Tomatenmark 1 Minute mitrösten, mit Rotwein ablöschen und 5 Minuten einkochen.
+3. Brühe, Thymian, Lorbeer und 200 ml Wasser zugeben, Schenkel hineinlegen und zugedeckt bei kleiner Hitze 45 Minuten schmoren. Mit Salz und Pfeffer abschmecken.
+anrichten: Im Topf auf den Tisch stellen, Baguette für die Sauce dazu.
+wissen: Wein erst offen einkochen. Dann verfliegt der Alkohol, und der Geschmack bleibt.
+tipp: Die Sauce wird glänzend, wenn man zum Schluss ein Stück kalte Butter einrührt.
+reste: Hält 2 Tage und schmeckt aufgewärmt noch besser.
+
+# Saltimbocca: Schnitzelchen mit Schinken und Salbei
+id: saltimbocca
+info: Dünnes Fleisch mit Schinken und Salbei, in Butter gebraten und mit Weißwein abgelöscht.
+zeit: 40
+aktiv: 30
+stufe: 2.5
+kueche: italienisch
+kinder: nein
+geraete: herd
+= Saltimbocca
+- 600 g pute | in 8 dünnen Scheiben
+- 100 g serrano
+- 0.5 bund salbei
+- 2 el mehl
+- 2 el olivenoel
+- 50 g butter
+- 150 ml weisswein
+= Beilage
+- 900 g kartoffel | geschält, in Spalten
+- 2 el olivenoel
+- 1 tl rosmarin
+1. Kartoffeln im Öl mit Rosmarin in einer großen Pfanne zugedeckt 12 Minuten, dann offen 10 Minuten goldbraun braten. Salzen.
+2. Putenscheiben flach drücken, mit je einer Scheibe Schinken und zwei Salbeiblättern belegen und mit Zahnstochern feststecken. Die untere Seite in Mehl drücken.
+3. Erst mit der Schinkenseite nach unten im Öl bei starker Hitze 2 Minuten braten, wenden und 2 Minuten weiterbraten. Herausnehmen.
+4. Mit Weißwein ablöschen, auf die Hälfte einkochen, vom Herd nehmen und die Butter einrühren. Mit Pfeffer abschmecken und das Fleisch darin wenden.
+anrichten: Zwei Scheiben je Teller, Sauce darüber, Kartoffeln dazu.
+wissen: Der Schinken bringt das Salz mit. Das Fleisch wird deshalb nicht gesalzen.
+tipp: Im Original ist es Kalb. Mit Pute wird es günstiger und genauso zart.
+reste: Am nächsten Tag kalt auf Brot.
+
+# Cordon bleu mit Kartoffelpüree und Erbsen
+id: cordon-bleu
+info: Schnitzel, gefüllt mit Schinken und Käse, der beim Anschneiden herausläuft.
+zeit: 55
+aktiv: 45
+stufe: 1.5
+kueche: franzoesisch
+art: hausmannskost
+kinder: ja
+geraete: herd
+= Cordon bleu
+- 600 g pute | in 8 dünnen Scheiben
+- 120 g kochschinken
+- 120 g bergkaese | in Scheiben
+- 5 el mehl
+- 2 stk ei
+- 100 g paniermehl
+- 100 ml rapsoel
+= Beilage
+- 900 g kartoffel-mehlig | geschält, in Stücken
+- 150 ml milch
+- 40 g butter
+- 400 g erbsen-tk
+1. Kartoffeln in Salzwasser 20 Minuten garen, abgießen und mit heißer Milch und der Hälfte der Butter stampfen.
+2. Die Hälfte der Putenscheiben mit Schinken und Käse belegen, die übrigen darauflegen, die Ränder fest andrücken und mit Zahnstochern schließen. Salzen und pfeffern.
+3. In Mehl, verquirltem Ei und Paniermehl wenden und im Öl bei mittlerer Hitze je Seite 6 Minuten goldbraun braten.
+4. Erbsen mit der übrigen Butter und etwas Wasser 4 Minuten erwärmen und salzen.
+anrichten: Cordon bleu im Ganzen servieren, damit der Käse erst am Tisch herausläuft.
+wissen: Mittlere Hitze, damit innen alles gar ist, bevor die Panade zu dunkel wird.
+tipp: Der Käse muss überall etwa einen Zentimeter Abstand zum Rand haben.
+reste: Hält 1 Tag und schmeckt kalt.
+
+# Rumpsteak mit Pfefferrahmsauce und Pommes
+id: steak-pfefferrahm
+info: Außen dunkel, innen rosa, dazu cremige Sauce mit grob gestoßenem Pfeffer.
+zeit: 35
+aktiv: 25
+stufe: 1.8
+kueche: franzoesisch
+kinder: nein
+geraete: herd, ofen
+= Steak
+- 800 g rinderhueft | in 4 dicken Scheiben
+- 2 el rapsoel
+- 30 g butter
+- 1 tl thymian
+= Pfeffersauce
+- 2 stk schalotte | fein gewürfelt
+- 2 tl pfeffer | grob gestoßen
+- 1 tl bruehe
+- 200 ml sahne
+- 1 tl senf
+= Beilage
+- 800 g ofenpommes
+- 125 g rucola
+1. Ofen auf 220 °C Ober-/Unterhitze vorheizen. Pommes auf einem Blech 22 Minuten backen, dabei einmal wenden.
+2. Steaks trocken tupfen und salzen. Im Öl bei größter Hitze je Seite 2 bis 3 Minuten braten. Butter und Thymian zugeben und die Steaks 1 Minute damit begießen. Herausnehmen und 6 Minuten ruhen lassen.
+3. Schalotten und Pfeffer im Bratfett 2 Minuten braten. Brühe, Sahne, Senf und 80 ml Wasser zugeben, 4 Minuten einkochen und mit Salz abschmecken. Fleischsaft einrühren.
+anrichten: Steak in Scheiben schneiden, Sauce darüber, Pommes und Rucola dazu.
+wissen: In der Ruhezeit verteilt sich der Saft wieder. Sofort angeschnitten läuft er auf den Teller.
+tipp: Wer ein Thermometer hat: 54 °C im Kern ist medium.
+reste: Kalt aufgeschnitten auf Brot.
+
+# Lachs mit Zitronen-Dill-Sauce und Reis
+id: lachs-dillsauce
+info: Im Ofen gegarter Lachs, cremige Dillsauce und lockerer Reis.
+zeit: 30
+aktiv: 15
+stufe: 1.5
+kueche: deutsch
+kinder: ja
+geraete: herd, ofen
+= Lachs
+- 600 g lachs | aufgetaut
+- 2 el olivenoel
+- 1 stk zitrone
+= Dillsauce
+- 30 g butter
+- 2 el mehl
+- 200 ml milch
+- 150 ml sahne
+- 1 tl bruehe
+- 1 bund dill | gehackt
+= Beilage
+- 280 g reis
+1. Ofen auf 150 °C Ober-/Unterhitze vorheizen. Lachs in eine Form legen, mit Öl, Salz und etwas Zitronenabrieb einreiben und 18 Minuten garen.
+2. Reis in Salzwasser nach Packung garen.
+3. Butter in einem Topf schmelzen, Mehl 1 Minute anschwitzen, Milch, Sahne und Brühe einrühren und 5 Minuten köcheln. Dill und etwas Zitronensaft zugeben und mit Salz und Pfeffer abschmecken.
+anrichten: Lachs auf den Reis legen, Sauce darum und etwas Dill obenauf.
+wissen: Niedrige Hitze verzeiht viel. Der Lachs bleibt glasig und saftig.
+tipp: Tritt weißes Eiweiß aus, war der Ofen zu heiß.
+reste: Am nächsten Tag aufessen.
+
+# Garnelen in Knoblauchbutter mit Baguette
+id: garnelen-knoblauch-baguette
+info: Gambas al Ajillo: heiße Garnelen in Knoblauchöl, dazu viel Brot.
+zeit: 20
+aktiv: 15
+stufe: 2.2
+kueche: spanisch
+kinder: ja
+geraete: herd
+= Pfanne
+- 800 g garnele | aufgetaut, trocken getupft
+- 8 zehe knoblauch | in Scheiben
+- 6 el olivenoel
+- 50 g butter
+- 1 tl paprikapulver
+- 1 bund petersilie | gehackt
+- 1 stk zitrone
+= Dazu
+- 375 g baguette
+- 125 g rucola
+1. Knoblauch im Öl bei kleiner Hitze 3 Minuten hellgold werden lassen und herausnehmen.
+2. Garnelen im Knoblauchöl bei größter Hitze je Seite 1 Minute braten und salzen.
+3. Butter, Paprikapulver, Knoblauch, Petersilie und Zitronensaft zugeben und 1 Minute schwenken.
+anrichten: In der Pfanne servieren, Baguette zum Tunken und Rucola dazu.
+wissen: Garnelen sind gar, wenn sie ein C formen. Beim O sind sie schon zu fest.
+tipp: Baguette im Ofen 5 Minuten aufbacken, dann ist es wie frisch.
+reste: Frisch essen.
+
+# Wurstgulasch mit Nudeln
+id: wurstgulasch
+info: Kantinenklassiker mit Würstchen, Paprika und Tomatensauce.
+zeit: 30
+aktiv: 20
+stufe: 1
+kueche: deutsch
+art: hausmannskost, vorkochen
+kinder: ja
+geraete: herd
+= Nudeln
+- 400 g fusilli
+= Gulasch
+- 400 g wiener | in Scheiben
+- 2 stk zwiebel | gewürfelt
+- 2 stk paprika | gewürfelt
+- 2 el rapsoel
+- 3 el tomatenmark
+- 1 el paprikapulver
+- 500 g passata
+- 1 el zucker
+- 2 stk gewuerzgurke | gewürfelt
+1. Zwiebeln und Paprika im Öl 6 Minuten braten. Würstchen 3 Minuten mitbraten.
+2. Tomatenmark und Paprikapulver 1 Minute mitrösten. Passierte Tomaten, Zucker und 200 ml Wasser zugeben und 10 Minuten köcheln.
+3. Währenddessen Nudeln in Salzwasser bissfest kochen. Gewürzgurken in die Sauce geben und mit Salz und Pfeffer abschmecken.
+anrichten: Nudeln in tiefe Teller, Gulasch darüber.
+wissen: Die Gurke bringt Säure in die süßliche Sauce. Ohne fehlt etwas.
+tipp: Ein Löffel vom Gurkenwasser macht die Sauce noch runder.
+reste: Hält 3 Tage im Kühlschrank.
+
+# Sloppy Joes: Hackfleisch-Brötchen mit Krautsalat
+id: sloppy-joes
+info: Burger zum Löffeln: saftiges Hack in Tomatensauce auf weichem Brötchen.
+zeit: 30
+aktiv: 25
+stufe: 1.8
+kueche: amerikanisch
+kinder: ja
+geraete: herd
+= Hack
+- 500 g hack-rind
+- 1 stk zwiebel | fein gewürfelt
+- 1 stk paprika | fein gewürfelt
+- 2 el rapsoel
+- 2 el tomatenmark
+- 300 g passata
+- 4 el ketchup
+- 1 el senf
+- 4 stk burgerbroetchen
+= Krautsalat
+- 400 g spitzkohl | in feinen Streifen
+- 150 g moehre | geraspelt
+- 150 g joghurt
+- 2 el essig
+- 1 tl zucker
+1. Spitzkohl und Möhre mit Essig, Zucker und Salz 2 Minuten kneten. Joghurt unterrühren.
+2. Hack im Öl bei starker Hitze 7 Minuten dunkel braten. Zwiebel und Paprika 4 Minuten mitbraten.
+3. Tomatenmark, passierte Tomaten, Ketchup und Senf zugeben, 8 Minuten dick einkochen und mit Salz und Pfeffer abschmecken. Brötchen aufschneiden und rösten.
+anrichten: Hack auf die untere Hälfte häufen, Deckel drauf, Krautsalat daneben. Servietten bereitlegen.
+wissen: Die Sauce muss so dick sein, dass sie auf dem Löffel stehen bleibt.
+tipp: Ein Teil vom Krautsalat passt auch direkt ins Brötchen.
+reste: Das Hack hält 3 Tage.
+
+# Döner im Fladenbrot mit Hähnchen
+id: doener-haehnchen
+info: Wie vom Imbiss: würziges Hähnchen, Krautsalat und Knoblauchsauce im knusprigen Brot.
+zeit: 35
+aktiv: 30
+stufe: 1.5
+kueche: orientalisch
+kinder: ja
+geraete: herd
+= Fleisch
+- 600 g haehnchenbrust | in feinen Streifen
+- 4 el rapsoel
+- 1 el paprikapulver
+- 2 tl kreuzkuemmel
+- 1 tl oregano
+= Im Brot
+- 4 stk pita
+- 300 g rotkohl | in feinen Streifen
+- 300 g tomate | in Scheiben
+- 0.5 stk eisbergsalat | in Streifen
+- 1 stk zwiebel-rot | in Ringen
+- 1 el essig
+= Sauce
+- 300 g joghurt
+- 2 zehe knoblauch | fein gerieben
+1. Hähnchen mit Öl, Paprikapulver, Kreuzkümmel, Oregano und Salz mischen.
+2. Rotkohl mit Essig und Salz 2 Minuten kneten. Joghurt mit Knoblauch, Salz und Pfeffer verrühren.
+3. Hähnchen in einer großen Pfanne bei größter Hitze in zwei Runden je 5 Minuten dunkel braten.
+4. Fladenbrot rösten, aufschneiden und mit Sauce, Salat, Rotkohl, Tomaten, Zwiebel und Fleisch füllen.
+anrichten: In Papier gewickelt aus der Hand essen.
+wissen: Kleine Streifen und große Hitze geben viele knusprige Ränder, fast wie vom Spieß.
+tipp: Wer es scharf mag, gibt Chiliflocken darüber.
+reste: Das Fleisch hält 2 Tage.
+~ Döner im Fladenbrot mit Halloumi
+id: doener-halloumi
+info: Wie vom Imbiss, nur mit gebratenem Grillkäse, Krautsalat und Knoblauchsauce.
+stufe: 1.8
+tausch: haehnchenbrust > 400 g halloumi | in Streifen
+schritt 1: Halloumi trocken tupfen und mit Öl, Paprikapulver, Kreuzkümmel und Oregano mischen.
+schritt 3: Halloumi in einer großen Pfanne bei mittlerer Hitze 5 Minuten rundum goldbraun braten.
+schritt 4: Fladenbrot rösten, aufschneiden und mit Sauce, Salat, Rotkohl, Tomaten, Zwiebel und Halloumi füllen.
+wissen: Halloumi erst kurz vor dem Essen braten. Kalt wird er fest.
+reste: Frisch essen. Der Krautsalat hält 2 Tage.

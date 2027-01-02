@@ -26,7 +26,7 @@ const REITER: [Reiter, string][] = [['plan', 'Plan'], ['einkauf', 'Einkauf'], ['
 
 const zeige = (s: Seite) => {
   switch (s.art) {
-    case 'rezept': return <RezeptSeite {...s} />
+    case 'rezept': return <RezeptSeite key={s.id} {...s} />
     case 'kochen': return <Kochen {...s} />
     case 'frage': return <FrageSeite id={s.id} />
     case 'quellen': return <QuellenSeite />

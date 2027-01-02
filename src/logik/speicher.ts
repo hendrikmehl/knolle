@@ -44,6 +44,10 @@ interface Zustand {
   favoriten: string[]
   /** von Claude erfundene Gerichte */
   erfunden: Rezept[]
+  /** der Plan stammt noch aus einer älteren Sammlung: einmal anbieten, neu zu planen */
+  altePlanung: boolean
+  /** zeigt auf der Wochenseite, dass man wischen kann, bis es jemand getan hat */
+  wischTipp: boolean
   setze: (x: Partial<Zustand>) => void
   setzeProfil: (x: Partial<Profil>) => void
 }
@@ -51,17 +55,18 @@ interface Zustand {
 export const useSpeicher = create<Zustand>()(
   persist(
     (set) => ({
-      profil: LEERES_PROFIL, schritt: 0, fertig: false, plan: null, haken: {}, habIch: {}, eigene: [], favoriten: [], erfunden: [],
+      profil: LEERES_PROFIL, schritt: 0, fertig: false, plan: null, haken: {}, habIch: {}, eigene: [], favoriten: [], erfunden: [], altePlanung: false, wischTipp: true,
       setze: (x) => set(x),
       setzeProfil: (x) => set((s) => ({ profil: { ...s.profil, ...x } })),
     }),
     {
-      name: 'knolle', version: 2, storage: createJSONStorage(() => sicher),
+      name: 'knolle', version: 3, storage: createJSONStorage(() => sicher),
       partialize: ({ setze: _a, setzeProfil: _b, ...rest }) => rest,
       // neue Felder aus Updates bekommen ihren Standardwert
       merge: (alt, neu) => bereinige({ ...neu, ...(alt as Partial<Zustand>), profil: { ...neu.profil, ...(alt as Partial<Zustand>)?.profil } }),
-      // Version 1 hatte andere Rezepte: Angaben bleiben, der Plan entsteht beim Öffnen neu (siehe App)
-      migrate: (alt, version) => (version < 2 ? { ...(alt as Zustand), plan: null, haken: {}, habIch: {}, favoriten: [] } : (alt as Zustand)),
+      // Version 1 hatte andere Rezepte: Angaben bleiben, der Plan entsteht beim Öffnen neu (siehe App).
+      // Version 2 kannte dieselben Gerichte, plante aber anders: Der Plan bleibt, weil vielleicht schon eingekauft ist, und die Wochenseite bietet an, ihn neu zu machen.
+      migrate: (alt, version) => (version < 2 ? { ...(alt as Zustand), plan: null, haken: {}, habIch: {}, favoriten: [] } : version < 3 ? { ...(alt as Zustand), altePlanung: !!(alt as Zustand).plan } : (alt as Zustand)),
     },
   ),
 )
@@ -188,4 +193,4 @@ export const schalteFavorit = (id: string) => {
 }
 export const schalteHaken = (k: string) => { const { haken, setze } = hole(); setze({ haken: { ...haken, [k]: !haken[k] } }) }
 export const setzeHabIch = (k: string, an: boolean) => { const { habIch, setze } = hole(); setze({ habIch: { ...habIch, [k]: an } }) }
-export const allesLoeschen = () => hole().setze({ profil: LEERES_PROFIL, schritt: 0, fertig: false, plan: null, haken: {}, habIch: {}, eigene: [], favoriten: [], erfunden: [] })
+export const allesLoeschen = () => hole().setze({ profil: LEERES_PROFIL, schritt: 0, fertig: false, plan: null, haken: {}, habIch: {}, eigene: [], favoriten: [], erfunden: [], altePlanung: false, wischTipp: true })

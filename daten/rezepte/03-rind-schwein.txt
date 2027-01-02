@@ -672,6 +672,7 @@ tausch: schnitzel > 550 g haehnchenbrust | waagerecht halbiert, flach geklopft
 id: auberginen-milanese
 info: Knusprige Kruste, cremiger Kern, darüber ein Berg frischer Salat.
 zeit: 35
+wissen: Die Panade soll wellig auf den Scheiben liegen. Fest angedrückt saugt sie sich mit Fett voll.
 tausch: schnitzel > 2 stk aubergine | in 1,5 cm dicken Scheiben
 tausch: hartkaese > 60 g hartkaese
 tausch: ei > 3 stk ei

@@ -1,14 +1,19 @@
 import { useMemo, useState } from 'react'
-import { Blatt, Icon, RezeptTeller, Taste, Zeichen } from '../bausteine/Bausteine'
+import { Blatt, Icon, RezeptTeller, Segment, Taste, Zeichen } from '../bausteine/Bausteine'
+import { besteTreffer, Suchfeld, useSuche } from '../bausteine/Suche'
 import { KATALOG, REZEPT } from '../logik/daten'
 import { TAGE, heute, kurzDatum, plusTage, wochentag } from '../logik/datum'
 import { useClaude } from '../logik/claude'
 import { euro, menge } from '../logik/format'
 import { KETTE, OHNE_MARKT, markeIn } from '../logik/ketten'
 import { mahlVon, mahle, platz as platzAus, platzName, platzVon, tagVon } from '../logik/mahl'
-import { alternativen } from '../logik/planer'
-import { entferneEssen, hauptmarkt, setzeEssen, setzeHabIch, useSpeicher, useWochen, verschiebe, wochenStart } from '../logik/speicher'
-import type { Platz } from '../logik/typen'
+import { gemischt, geschmack, jeFamilieEins, los, passende } from '../logik/planer'
+import { istSalat } from '../logik/skala.mjs'
+import { gehoertZu, SORTEN, sortenFuer } from '../logik/sorten'
+import { hauptmarkt, setzeEssen, setzeHabIch, useSpeicher, useWochen, verschiebe, wochenStart } from '../logik/speicher'
+import type { Platz, Rezept } from '../logik/typen'
+import { portionen, warenkorb } from '../logik/warenkorb'
+import { lege, umfeld, vorschlaegeFuer, zurueckAuf } from '../logik/wuerfeln'
 import { ersetze, gehe, melde, useWeg, zurueck, type Seite } from '../logik/weg'
 import { packungText } from './Einkauf'
 
@@ -23,34 +28,39 @@ export function MenueBlatt({ titel, punkte, hinweis }: Von<'menue'>) {
   )
 }
 
-/** Gericht für eine Mahlzeit wählen: Vorschläge nach Geschmack, mit Preisunterschied für die ganze Woche */
+const SEITE = 15
+/** Gericht für eine Mahlzeit frei aussuchen: Vorschläge, Filter, Suche nach Zutaten, mit Preisunterschied für die ganze Woche */
 export function TauschBlatt({ platz }: Von<'tauschen'>) {
-  const { plan, profil, favoriten } = useSpeicher()
-  const claude = useClaude(), wochen = useWochen(), [suche, setSuche] = useState(''), [zahl, setZahl] = useState(12)
-  const woche = wochen.find((w) => w.start === wochenStart(plan!, tagVon(platz))), bisher = woche?.essen.find((e) => platzVon(e) === platz)?.rezept
-  const liste = useMemo(() => alternativen({
-    profil, kette: hauptmarkt(profil), andere: woche?.essen.filter((e) => platzVon(e) !== platz).map((e) => e.rezept) ?? [], bisher,
-    favoriten: new Set(favoriten), meiden: new Set(plan!.essen.map((e) => e.rezept)), reste: woche?.resteVorher, monat: Number(platz.slice(5, 7)),
-  }), [])
-  const s = suche.trim().toLowerCase(), treffer = s ? liste.filter((a) => `${a.rezept.titel} ${a.rezept.kueche} ${a.rezept.zutaten.map((z) => KATALOG[z.id].name).join(' ')}`.toLowerCase().includes(s)) : liste
-  const nimm = (id: string) => {
-    setzeEssen(platz, id)
-    // liegt die Rezeptseite darunter, zeigt sie jetzt das neue Gericht
-    useWeg.setState((w) => ({ stapel: w.stapel.map((x) => (x.art === 'rezept' && x.platz === platz ? { ...x, id } : x)) }))
-    zurueck()
-    melde(`${REZEPT[id].titel} eingeplant`, () => (bisher ? setzeEssen(platz, bisher) : entferneEssen(platz)))
-  }
+  const { profil, favoriten } = useSpeicher(), claude = useClaude(), s = useSuche()
+  const [filter, setFilter] = useState('alle'), [zahl, setZahl] = useState(SEITE)
+  const [{ woche, bisher, andere }] = useState(() => umfeld(platz)), ideen = useMemo(() => vorschlaegeFuer(platz), [])
+  const korb = { portionen: portionen(profil), kette: hauptmarkt(profil), vorrat: new Set(profil.vorrat), reste: woche?.resteVorher }
+  const mehrFuer = (r: Rezept) => Math.round((warenkorb([...andere, r.id], korb).summe - (woche?.korb.summe ?? 0)) * 100) / 100
+  const { liste, voll } = useMemo(() => {
+    if (filter === 'alle' && !s.suche) return { liste: ideen.map((x) => x.rezept), voll: true }
+    const fav = new Set(favoriten), sorte = SORTEN.some((x) => x[0] === filter)
+    const alle = passende(s.suche ? { ...profil, zeit: 0 } : profil).filter((r) => r.id !== bisher && (filter === 'favoriten' ? fav.has(r.id) : filter === 'schnell' ? r.zeit <= 30 : !sorte || gehoertZu(r, filter)) && (s.suche || filter === 'favoriten' || profil.kuechen.includes('bowl') || !istSalat(r)))
+    const wahl = s.suche ? besteTreffer(alle, s.suche, s.begriffe.length) : { liste: alle, voll: true }
+    const sortiert = wahl.liste.map((r) => ({ r, w: geschmack(r, profil, fav) + los(r.id) * 2 + (s.suche?.(r).titel ?? 0) * 3 })).sort((a, b) => b.w - a.w)
+    return { liste: (s.suche ? gemischt(sortiert, (x) => x.w, (x) => x.r) : gemischt(jeFamilieEins(sortiert, (x) => x.r), (x) => x.w, (x) => x.r)).map((x) => x.r), voll: wahl.voll }
+  }, [filter, s.suche, ideen])
+  const nimm = (id: string) => { lege(platz, id); zurueck(); melde(`${REZEPT[id].titel} eingeplant`, zurueckAuf(platz, bisher)) }
+  const punkte: [string, string][] = [['alle', 'Für dich'], ...(favoriten.length ? [['favoriten', '♥ Favoriten'] as [string, string]] : []), ...sortenFuer(profil.diaet).map((x) => [x[0], x[1]] as [string, string]), ['schnell', 'Bis 30 Min.']]
   return (
-    <Blatt titel={bisher ? 'Tauschen gegen …' : `Was gibt es ${tagVon(platz) === heute() ? 'heute' : `am ${TAGE[wochentag(tagVon(platz))]}`}${mahlVon(platz) === 'mittag' ? ' zu Mittag' : profil.mittag.length ? ' am Abend' : ''}?`} hoch>
-      <label className="suchfeld" style={{ marginBottom: 12 }}><Zeichen name="suche" groesse={20} /><input type="search" placeholder="Gericht oder Zutat" aria-label="Gericht suchen" value={suche} onChange={(e) => setSuche(e.target.value)} /></label>
-      {claude && !s && <button type="button" className="kasten zeile erfinden" onClick={() => ersetze({ art: 'erfinden', platz })}><Icon name="sparkles" groesse={34} /><span>Gericht erfinden lassen<small>Claude schreibt ein neues Rezept für dich</small></span><Zeichen name="weiter" groesse={18} /></button>}
-      {treffer.length ? (
-        <div className="kasten liste">{treffer.slice(0, zahl).map(({ rezept: r, mehr }) => (
-          <button key={r.id} type="button" className="zeile mitteller" onClick={() => nimm(r.id)}><RezeptTeller r={r} /><span>{r.titel}<small>{r.zeit} Min. · {r.eiweiss} g Eiweiß{favoriten.includes(r.id) && ' · Favorit'}</small></span>
+    <Blatt titel={bisher ? 'Was soll es stattdessen geben?' : `Was gibt es ${tagVon(platz) === heute() ? 'heute' : `am ${TAGE[wochentag(tagVon(platz))]}`}${mahlVon(platz) === 'mittag' ? ' zu Mittag' : profil.mittag.length ? ' am Abend' : ''}?`} hoch>
+      <Suchfeld s={s} onChange={() => setZahl(SEITE)} />
+      <Segment wert={filter} punkte={punkte} onChange={(f) => { setFilter(f); setZahl(SEITE) }} />
+      <div className="abstand" />
+      {claude && !s.suche && filter === 'alle' && <button type="button" className="kasten zeile erfinden" onClick={() => ersetze({ art: 'erfinden', platz })}><Icon name="sparkles" groesse={34} /><span>Gericht erfinden lassen<small>Claude schreibt ein neues Rezept für dich</small></span><Zeichen name="weiter" groesse={18} /></button>}
+      {!voll && liste.length > 0 && <p className="trefferzeile">Alles zusammen hat kein Gericht, das zu dir passt. Am nächsten kommen:</p>}
+      {liste.length ? (
+        <div className="kasten liste">{liste.slice(0, zahl).map((r) => {
+          const mehr = mehrFuer(r)
+          return <button key={r.id} type="button" className="zeile mitteller" onClick={() => nimm(r.id)}><RezeptTeller r={r} /><span>{r.titel}<small>{r.zeit} Min.{favoriten.includes(r.id) && ' · Favorit'}</small></span>
             <em className={mehr < 0 ? 'guenstiger' : mehr > 0 ? 'teurer' : ''}>{mehr > 0 ? '+' : mehr < 0 ? '−' : '±'}{euro(Math.abs(mehr))}</em></button>
-        ))}</div>
-      ) : <p className="mitte leise" style={{ padding: 30 }}>Kein passendes Gericht gefunden.</p>}
-      {treffer.length > zahl && <p className="mitte"><button type="button" className="textknopf" onClick={() => setZahl(200)}>Alle {treffer.length} zeigen</button></p>}
+        })}</div>
+      ) : <p className="mitte leise" style={{ padding: 30 }}>Dazu passt kein Gericht, das deinen Angaben entspricht.</p>}
+      {liste.length > zahl && <p className="mitte"><button type="button" className="textknopf" onClick={() => setZahl(zahl + 30)}>Mehr zeigen</button></p>}
       <p className="fussnote">Der Betrag zeigt, wie sich dein Wocheneinkauf ändert.</p>
     </Blatt>
   )

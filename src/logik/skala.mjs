@@ -3,8 +3,8 @@
 /** id, Name, Beschreibung für den Schieberegler */
 export const STUFEN = [
   [1, 'Ganz klassisch', 'Nudeln mit Tomatensauce, Frikadellen, Fischstäbchen'],
-  [2, 'Eher klassisch', 'Bekannte Gerichte mit mehr Gemüse'],
-  [3, 'Die Mitte', 'Alltagsküche mit etwas Abwechslung'],
+  [2, 'Eher klassisch', 'Was man kennt, mit kleinen Extras'],
+  [3, 'Die Mitte', 'Bekannte Gerichte, bunt gemischt'],
   [4, 'Gern mal anders', 'Mehr Gewürze und neue Kombinationen'],
   [5, 'Ausgefallen', 'Ungewöhnliche Zutaten, viel zum Entdecken'],
 ]
@@ -29,6 +29,9 @@ export function ausgefallen(r, katalog) {
 }
 /** Baukasten: Jedes Grundrezept bringt seine Einschätzung mit (1 bis etwa 3,6), hier auf dieselbe Skala gestreckt */
 export const ausGrund = (l) => runde(l <= 2.8 ? 1 + (l - 1) / 0.6 : 4 + (l - 2.8) * 0.5)
+
+/** Eigene Kreationen, die niemand vom Namen her kennt, liegen immer in der oberen Hälfte */
+export const ausEigen = (x) => runde(3.6 + (x - 1) * 0.35)
 
 /** Salat oder Bowl als ganze Mahlzeit. Kommt nur in den Plan, wenn jemand das ausdrücklich mag. */
 export const istSalat = (r) => r.arten.includes('bowl') || /in Salatblättern|^\S*salat\b/i.test(r.titel)

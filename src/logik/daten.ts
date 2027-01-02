@@ -51,7 +51,7 @@ export const KUECHEN: { id: string; name: string; enthaelt: string[] }[] = [
 export const ARTEN: [string, string, string, string][] = [
   ['einfach', 'Einfach & simpel', 'sparkles', 'Höchstens 8 Zutaten, wenig Arbeit'],
   ['topf', 'Alles aus einem Topf', 'pan', 'Ein Topf, eine Pfanne oder ein Blech'],
-  ['hausmannskost', 'Hausmannskost', 'potato', 'Klassiker, leichter und mit mehr Gemüse'],
+  ['hausmannskost', 'Hausmannskost', 'potato', 'Was es bei Oma gab: Frikadellen, Gulasch, Aufläufe'],
   ['bowl', 'Bowls & Salate', 'salad', 'Plant Knolle nur ein, wenn du das hier auswählst'],
   ['vorkochen', 'Zum Vorkochen', 'calendar', 'Hält mindestens 3 Tage'],
 ]
@@ -66,7 +66,7 @@ export const ALLERGENE: [string, string, string][] = [
   ['soja', 'Soja', 'soja'],
   ['sesam', 'Sesam', 'bagel'],
   ['fisch', 'Fisch', 'fish'],
-  ['krebstiere', 'Krebstiere', 'shrimp'],
+  ['krebstiere', 'Krebstiere & Muscheln', 'shrimp'],
   ['sellerie', 'Sellerie', 'leafy'],
   ['senf', 'Senf', 'senf'],
 ]
@@ -97,6 +97,9 @@ export const ABNEIGUNGEN: [string, string, string][] = [
   ['kohl', 'Kohl', 'salad'],
   ['mais', 'Mais', 'corn'],
   ['knoblauch', 'Knoblauch', 'garlic'],
+  ['blauschimmel', 'Schimmelkäse', 'cheese'],
+  ['lamm', 'Lamm & Wild', 'meat'],
+  ['alkohol', 'Wein im Essen', 'balsamico'],
 ]
 
 export const DIAETEN: [Profil['diaet'], string, string][] = [
@@ -110,6 +113,7 @@ export const ZIELE: [Profil['ziele'][number], string, string][] = [
   ['kohlenhydratarm', 'Weniger Kohlenhydrate', 'avocado'],
   ['kalorienarm', 'Weniger Kalorien', 'salad'],
   ['ballaststoffe', 'Viele Ballaststoffe', 'beans'],
+  ['gemuese', 'Viel Gemüse', 'carrot'],
 ]
 export const GERAETE: [Profil['geraete'][number], string, string][] = [
   ['herd', 'Herd', 'herd'],

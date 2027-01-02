@@ -36,7 +36,7 @@ export function Einrichtung({ bauen }: { bauen: () => void }) {
         {auswahl < 12 && <p className="warnung" style={{ marginTop: 16, marginBottom: 0 }}><span>{auswahl ? `Mit deinen Angaben passen nur noch ${auswahl} Gerichte.` : 'Mit deinen Angaben passt kein Gericht mehr. Geh bitte einen Schritt zurück und lockere etwas.'}</span></p>}
         <div className="rumpf"><frage.Rumpf p={profil} setze={setzeProfil} /></div>
       </div>
-      <div className="fuss"><Taste aus={!gueltig || (letzte && !auswahl)} onClick={weiter}>{letzte ? (profil.zeitraum === 'monat' ? 'Meinen Monat planen' : 'Meine Woche planen') : leer ? 'Überspringen' : 'Weiter'}</Taste></div>
+      <div className="fuss"><Taste aus={!gueltig || (letzte && !auswahl)} onClick={weiter}>{letzte ? (profil.zeitraum === 'monat' ? 'Meinen Monat planen' : 'Meine Woche planen') : leer ? frage.ohne ?? 'Überspringen' : 'Weiter'}</Taste></div>
     </div>
   )
 }

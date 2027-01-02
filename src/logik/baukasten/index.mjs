@@ -3,7 +3,8 @@
 import { TEIL1 } from './gerichte.mjs'
 import { TEIL2 } from './gerichte2.mjs'
 import { B, G, streu } from './teile.mjs'
-import { ausGrund } from '../skala.mjs'
+import { BESONDERS, bekanntheit } from './typisch.mjs'
+import { ausEigen, ausGrund } from '../skala.mjs'
 import { HUELSEN, inBasis } from '../teller.mjs'
 import { jeSchritt, wuerze } from '../worte.mjs'
 
@@ -34,20 +35,31 @@ export function baue(id, katalog) {
     const b = katalog[z.id] && inBasis(katalog[z.id], z.menge, z.einheit)
     if (b != null) z.basis = Math.round(b * 1000) / 1000
   }
+  const bekannt = bekanntheit(vorlage, args), l = ausGrund(g.l + extra(vorlage, zutaten))
   const r = {
     id, titel: g.titel.replace(/ {2,}/g, ' '), info: g.info, zeit: g.zeit, aktiv: Math.min(g.aktiv, g.zeit), kueche: g.kueche, kinder: g.kinder, geraete: g.geraete,
     anrichten: g.anrichten, wissen: wahl(g.wissen, id, 'w'), tipp: wahl(g.tipp, id, 't'), reste: g.reste,
-    portionen: 4, zutaten, schritte, familie: familieVon(vorlage, args), grund: vorlage, ausgefallen: ausGrund(g.l + extra(vorlage, zutaten)), arten: g.arten,
+    portionen: 4, zutaten, schritte, familie: familieVon(vorlage, args), grund: vorlage, ausgefallen: bekannt ? l : ausEigen(l), bekannt, arten: g.arten,
   }
   return { ...r, je: jeSchritt(r, katalog) }
 }
 
-/** Reihenfolge, in der die Kombinationen eines Grundrezepts in die Sammlung kommen: reihum durch alle Familien, darin bunt gemischt */
-export function reihenfolge(vorlage) {
+/** Reihum durch alle Familien, darin bunt gemischt */
+function reihum(ids) {
   const faecher = new Map()
-  for (const args of VORLAGEN[vorlage].kombis()) { const f = familieVon(vorlage, args), id = idVon(vorlage, args); if (!faecher.has(f)) faecher.set(f, []); faecher.get(f).push(id) }
+  for (const [f, id] of ids) { if (!faecher.has(f)) faecher.set(f, []); faecher.get(f).push(id) }
   for (const f of faecher.values()) f.sort((a, b) => streu(a, 1000003) - streu(b, 1000003) || (a < b ? -1 : 1))
   const aus = [], listen = [...faecher.values()]
   for (let i = 0; listen.some((l) => i < l.length); i++) for (const l of listen) if (i < l.length) aus.push(l[i])
   return aus
+}
+/** Reihenfolge, in der die Kombinationen eines Grundrezepts in die Sammlung kommen: erst was jeder kennt, mit ein paar besonderen Zutaten dazwischen, dann der Rest */
+export function reihenfolge(vorlage) {
+  const bekannt = [], besonders = [], rest = []
+  for (const args of VORLAGEN[vorlage].kombis()) {
+    const fach = args.some((a) => a.split('+').some((x) => BESONDERS.includes(x))) ? besonders : bekanntheit(vorlage, args) ? bekannt : rest
+    fach.push([familieVon(vorlage, args), idVon(vorlage, args)])
+  }
+  const [a, b, c] = [bekannt, besonders, rest].map(reihum)
+  return [...a.slice(0, 60), ...b.slice(0, 50), ...a.slice(60), ...c, ...b.slice(50)]
 }

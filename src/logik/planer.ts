@@ -1,6 +1,7 @@
-import { ALLERGEN_NAME, ART_NAME, KATALOG, KUECHEN, REZEPT, REZEPTE } from './daten'
+import { ALLERGEN_NAME, KATALOG, KUECHEN, REZEPT, REZEPTE } from './daten'
 import { KETTE } from './ketten'
 import { istSalat } from './skala.mjs'
+import { artName, gehoertZu, istArt } from './sorten'
 import { portionen, summenRechner, warenkorb, type KorbOptionen } from './warenkorb'
 import { mahlVon, proWoche, tagVon } from './mahl'
 import type { Essen, Platz, Profil, Rezept, Ziel } from './typen'
@@ -29,11 +30,12 @@ export const ZIELWERTE: Record<Ziel, { stufen: number[]; erfuellt: (r: Rezept, g
   kohlenhydratarm: { stufen: [40, 48, 56], erfuellt: (r, x) => r.kohlenhydrate <= x, text: (x) => `höchstens ${x} g Kohlenhydrate` },
   kalorienarm: { stufen: [550, 600, 650], erfuellt: (r, x) => r.kcal <= x, text: (x) => `höchstens ${x} kcal` },
   ballaststoffe: { stufen: [15, 12, 10], erfuellt: (r, x) => r.ballaststoffe >= x, text: (x) => `mindestens ${x} g Ballaststoffe` },
+  gemuese: { stufen: [250, 200, 150], erfuellt: (r, x) => r.gemuese >= x, text: (x) => `mindestens ${x} g Gemüse` },
 }
 export const erfuelltZiele = (r: Rezept, p: Profil, stufe: number) => p.ziele.every((z) => ZIELWERTE[z].erfuellt(r, ZIELWERTE[z].stufen[stufe]))
 /** Welche Ziele verfehlt ein Gericht? Kurz genug für eine Listenzeile. */
 export const verfehlteZiele = (r: Rezept, p: Profil, stufe: number) => p.ziele.filter((z) => !ZIELWERTE[z].erfuellt(r, ZIELWERTE[z].stufen[stufe]))
-  .map((z) => ({ eiweiss: `Nur ${r.eiweiss} g Eiweiß`, kohlenhydratarm: `${r.kohlenhydrate} g Kohlenhydrate`, kalorienarm: `${r.kcal} kcal`, ballaststoffe: `Nur ${r.ballaststoffe} g Ballaststoffe` })[z])
+  .map((z) => ({ eiweiss: `Nur ${r.eiweiss} g Eiweiß`, kohlenhydratarm: `${r.kohlenhydrate} g Kohlenhydrate`, kalorienarm: `${r.kcal} kcal`, ballaststoffe: `Nur ${r.ballaststoffe} g Ballaststoffe`, gemuese: `Nur ${r.gemuese} g Gemüse` })[z])
 export const zielText = (p: Profil, stufe: number) => p.ziele.map((z) => ZIELWERTE[z].text(ZIELWERTE[z].stufen[stufe])).join(', ')
 
 const familien = (rs: Rezept[]) => new Set(rs.map((r) => r.familie)).size
@@ -51,8 +53,16 @@ export function auswahl(p: Profil, monat?: number, genug = Math.max(GENUG, proWo
   const alle = passende(p).filter((r) => !monat || !r.saison || r.saison.includes(monat)), warm = willSalat(p) ? alle : alle.filter((r) => !istSalat(r))
   const gut = familien(warm) >= 5 ? warm : alle, { arten } = vorlieben(p)
   // Auch von den Lieblingskategorien muss genug übrig bleiben, sonst nützt die Auswahl nichts
-  const reicht = (rs: Rezept[]) => familien(rs) >= genug && (!arten.length || familien(rs.filter((r) => r.arten.some((a) => arten.includes(a)))) >= genug)
-  const nah = (rs: Rezept[]) => { for (const w of WEITE) { const x = rs.filter((r) => Math.abs(r.ausgefallen - p.ausgefallen) <= w); if (reicht(x)) return x } return rs }
+  const reicht = (rs: Rezept[]) => familien(rs) >= genug && (!arten.length || familien(rs.filter((r) => arten.some((a) => gehoertZu(r, a)))) >= genug)
+  // Bis zur Mitte des Schiebereglers soll man jedes Gericht erkennen. Eigene Kombinationen kommen dort nur dazu, wenn es sonst nicht reicht.
+  const nah = (rs: Rezept[]) => {
+    for (const w of WEITE) for (const nurBekannte of p.ausgefallen <= 3 ? [true, false] : [false]) {
+      const x = rs.filter((r) => Math.abs(r.ausgefallen - p.ausgefallen) <= w && (!nurBekannte || r.bekannt || r.erfunden))
+      // Nur bekannte Gerichte: davon muss es so viele geben, dass auch nach Monaten nicht immer dasselbe kommt
+      if (reicht(x) && (!nurBekannte || familien(x) >= 40)) return x
+    }
+    return rs
+  }
   if (!p.ziele.length) return { rezepte: nah(gut), stufe: 0, knapp: familien(gut) < 5 }
   let letzte: Rezept[] = []
   for (let stufe = 0; stufe < 3; stufe++) {
@@ -67,16 +77,17 @@ const kappe = (x: number, von: number, bis: number) => Math.min(bis, Math.max(vo
 const KUECHEN_VON = Object.fromEntries(KUECHEN.flatMap((k) => k.enthaelt.map((e) => [e, k.id])))
 export const kuecheVon = (r: Rezept) => KUECHEN_VON[r.kueche]
 
-/** Was jemand am liebsten mag, getrennt nach Kategorien (Einfach, Bowls …) und Küchen */
-export const vorlieben = (p: Profil) => ({ arten: p.kuechen.filter((k) => k in ART_NAME), laender: p.kuechen.filter((k) => !(k in ART_NAME)) })
+/** Was jemand am liebsten mag, getrennt nach Kategorien und Sorten (Einfach, Nudelgerichte …) und Länderküchen */
+export const vorlieben = (p: Profil) => ({ arten: p.kuechen.filter(istArt), laender: p.kuechen.filter((k) => !istArt(k)) })
 
 /** Passen trotz Auswahl viele Gerichte nicht zur gewählten Kategorie, liegt es an Budget oder Angaben. Das sagen wir dann auch. */
 export function artHinweis(p: Profil, rs: Rezept[]): string | null {
-  const { arten } = vorlieben(p), n = rs.filter((r) => r.arten.some((a) => arten.includes(a))).length
+  const { arten } = vorlieben(p), n = rs.filter((r) => arten.some((a) => gehoertZu(r, a))).length
   if (!arten.length || !rs.length || n >= rs.length * 0.7) return null
-  return `Mit deinem Budget und deinen Angaben passen gerade nur ${n} von ${rs.length} Gerichten zu ${arten.map((a) => `„${ART_NAME[a]}“`).join(' oder ')}.`
+  return `Mit deinem Budget und deinen Angaben passen gerade nur ${n} von ${rs.length} Gerichten zu ${arten.map((a) => `„${artName(a)}“`).join(' oder ')}.`
 }
 
+const EIGENWILLIG = ['lamm', 'blauschimmel', 'muscheln']
 const DISCOUNTER = ['lidl', 'aldi-sued', 'aldi-nord', 'penny', 'netto', 'norma']
 /** Zutaten, die es in den gewählten Märkten vermutlich nicht gibt */
 export const schwerZuFinden = (r: Rezept, p: Profil) =>
@@ -88,19 +99,27 @@ export const schwerZuFinden = (r: Rezept, p: Profil) =>
 /** Wie gut trifft ein Rezept den Geschmack? */
 export function geschmack(r: Rezept, p: Profil, favoriten: ReadonlySet<string>): number {
   let s = 0
+  // Ein Gericht mit Namen schlägt eine Zusammenstellung, solange niemand ausdrücklich Neues will. Einzeln geschriebene Klassiker sind in der Minderheit und bekommen deshalb einen Vorsprung.
+  if (!r.erfunden) s += p.ausgefallen <= 3 ? [-2, 0.3, 0.9][r.bekannt] + (r.bekannt && !r.grund ? 1.5 : 0) : p.ausgefallen <= 4 ? [-0.4, 0, 0.5][r.bekannt] + (r.grund ? 0 : 1.2) : r.grund ? 0 : 1.2
+  // Muscheln, Wild und Schimmelkäse mag nicht jeder. Sie kommen vor, aber nicht ständig.
+  if (p.ausgefallen <= 3 && r.abneigungen.some((a) => EIGENWILLIG.includes(a))) s -= 1.6
+  // Gemüse gehört dazu, aber ein Berg davon nur auf Wunsch
+  if (!p.ziele.includes('gemuese') && p.ausgefallen <= 3) s -= 0.6 * kappe((r.gemuese - 260) / 100, 0, 2)
   const { arten, laender } = vorlieben(p)
   if (laender.length) s += laender.includes(kuecheVon(r)) ? 2.4 : -0.8
   // Wer „Einfach & simpel“ ankreuzt, will das nicht nur ab und zu. Deshalb wiegen Kategorien schwerer als Küchen.
-  if (arten.length) s += r.arten.some((a) => arten.includes(a)) ? 3 : -3
+  if (arten.length) s += arten.some((a) => gehoertZu(r, a)) ? 3.5 : -4
   if (p.kinder > 0 && p.kindgerecht) s += r.kinder ? 1.8 : -3
   // innerhalb der erlaubten Gerichte noch etwas mehr vom Gewünschten
   if (p.ziele.includes('eiweiss')) s += kappe((r.eiweiss - 42) / 8, -1.5, 1.5)
   if (p.ziele.includes('kohlenhydratarm')) s += kappe((40 - r.kohlenhydrate) / 12, -1.5, 1.5)
   if (p.ziele.includes('kalorienarm')) s += kappe((540 - r.kcal) / 80, -1.5, 1.5)
   if (p.ziele.includes('ballaststoffe')) s += kappe((r.ballaststoffe - 16) / 4, -1.5, 1.5)
+  if (p.ziele.includes('gemuese')) s += kappe((r.gemuese - 260) / 80, -1.5, 1.5)
   // Der Schieberegler: eine halbe Stufe daneben ist egal, jede weitere kostet
   s -= 2.4 * Math.max(0, Math.abs(r.ausgefallen - p.ausgefallen) - 0.5)
-  s -= Math.min(2, schwerZuFinden(r, p)) * 1.1
+  // Mit wenig Geld stört eine Zutat, für die man suchen muss. Mit viel Geld macht sie ein Gericht besonders.
+  s -= Math.min(2, schwerZuFinden(r, p)) * (p.guenstig ? 1.1 : kappe(2.7 - 0.28 * jePortion(p), -0.3, 1.1))
   if (favoriten.has(r.id)) s += 1.5
   return s
 }
@@ -124,7 +143,7 @@ export const istRot = (r: Rezept) => r.eiweissart === 'rind' || r.eiweissart ===
 export const istFisch = (r: Rezept) => r.eiweissart === 'fisch'
 export const mitHuelsen = (r: Rezept) => r.huelsen
 
-/** Was ernährt gut und wird nicht langweilig? Fisch ein- bis zweimal, rotes Fleisch selten, Gemüse, Beilage und Küche wechseln. */
+/** Was wird nicht langweilig? Fleisch, Fisch, Gemüse, Beilage und Küche wechseln. */
 export function abwechslung(rs: Rezept[], p: Profil): number {
   let s = 0
   const { arten, laender } = vorlieben(p)
@@ -141,13 +160,14 @@ export function abwechslung(rs: Rezept[], p: Profil): number {
   }
   const beilagen = new Map<string, number>()
   for (const r of rs) beilagen.set(r.saettigung, (beilagen.get(r.saettigung) ?? 0) + 1)
-  for (const [art, n] of beilagen) s -= (art === 'huelsen' ? 0.45 : 1.1) * (n - 1) ** 1.8
+  // Wer „Kartoffelgerichte“ oder „Hausmannskost“ will, den stören viele Kartoffeln nicht
+  for (const [art, n] of beilagen) s -= (art === 'huelsen' ? 0.45 : arten.length ? 0.4 : 1.1) * (n - 1) ** 1.8
   const n = rs.length, rot = rs.filter(istRot).length, fisch = rs.filter(istFisch).length
-  if (p.diaet === 'alles') s -= 1.6 * Math.max(0, rot - (n >= 10 ? 3 : n >= 6 ? 2 : 1)) ** 1.5
-  if (p.diaet === 'alles' || p.diaet === 'pescetarisch') s -= 1.5 * Math.max(0, fisch - (n >= 10 ? 3 : 2)) + (n >= 4 && !fisch ? 1.5 : 0)
-  // Hülsenfrüchte einmal die Woche, aber nicht jeden zweiten Tag. Ohne Fleisch und Fisch dürfen es mehr sein.
+  if (p.diaet === 'alles') s -= 1.4 * Math.max(0, rot - (n >= 10 ? 5 : n >= 6 ? 3 : 2)) ** 1.5
+  if (p.diaet === 'alles' || p.diaet === 'pescetarisch') s -= 1.5 * Math.max(0, fisch - (n >= 10 ? 3 : 2)) + (n >= 4 && !fisch ? 0.8 : 0)
+  // Hülsenfrüchte gern ab und zu, aber nicht jeden zweiten Tag. Ohne Fleisch und Fisch dürfen es mehr sein.
   const huelsen = rs.filter(mitHuelsen).length, genug = Math.ceil(n * { alles: 0.2, pescetarisch: 0.25, vegetarisch: 0.35, vegan: 0.6 }[p.diaet])
-  s -= n >= 4 && !huelsen ? 1 : 1.6 * Math.max(0, huelsen - genug) ** 1.3
+  s -= 1.6 * Math.max(0, huelsen - genug) ** 1.3
   return s
 }
 
@@ -173,6 +193,14 @@ export interface WochenAuftrag {
 }
 export interface WochenErgebnis { essen: Essen[]; summe: number; reste: Record<string, number> }
 
+// ---------------------------------------------------------------- Budget
+/** Mehr als das kostet auch ein richtig gutes Essen zu Hause selten (Einkauf je Portion, ganze Packungen). Liegt das Budget darüber, muss es nicht ausgegeben werden. */
+export const HOECHST_JE_PORTION = { alles: 7.5, pescetarisch: 7.5, vegetarisch: 5.2, vegan: 4.6 }
+/** Budget für eine Portion */
+export const jePortion = (p: Profil) => p.budget / (p.zeitraum === 'monat' ? 4 : 1) / Math.max(1, proWoche(p) * portionen(p))
+/** So viel soll der Einkauf etwa kosten: das Budget fast ganz, außer es ist sehr hoch oder jemand möchte möglichst wenig ausgeben. */
+export const zielSumme = (p: Profil, budget: number, mahlzeiten: number) => (p.guenstig ? 0 : Math.min(budget * 0.93, HOECHST_JE_PORTION[p.diaet] * mahlzeiten * portionen(p)))
+
 const monatVon = (tag?: string) => (tag ? Number(tag.slice(5, 7)) : undefined)
 
 /** Sucht die Gerichte einer Woche: erst Ziele, dann Geschmack und Ausgewogenheit, immer mit Blick auf den echten Packungspreis. */
@@ -185,23 +213,28 @@ export function planeWoche(a: WochenAuftrag): WochenErgebnis | null {
   const moeglich = auswahl(profil, monatVon(plaetze[0])).rezepte
   if (!moeglich.length) return null
 
-  const wuerfel = zufall(a.saat)
+  const wuerfel = zufall(a.saat), mahlzeiten = fest.length + plaetze.length, ziel = zielSumme(profil, budget, mahlzeiten)
+  // Was eine Portion kosten darf. Der grobe Warenwert liegt unter dem Kassenzettel, weil Packungen nicht aufgehen.
+  const wunsch = (ziel / mahlzeiten / korb.portionen) * 0.7
   const favoriten = a.favoriten ?? new Set<string>()
   const gemieden = new Set([...(a.meiden ?? [])].map((id) => REZEPT[id]?.familie))
-  const wert = new Map(moeglich.map((r) => [r.id, geschmack(r, profil, favoriten) + wuerfel() * 2.6 - (gemieden.has(r.familie) ? 3.5 : 0)]))
+  // Mit mehr Budget soll jedes Gericht etwas hergeben, nicht ein teures neben vier billigen stehen
+  const wert = new Map(moeglich.map((r) => [r.id, geschmack(r, profil, favoriten) + wuerfel() * 3 - (gemieden.has(r.familie) ? 3.5 : 0) - Math.min(2.5, Math.max(0, wunsch - r.preis) * 0.8)]))
   // je Gericht tritt nur eine Version an, diesmal die mit dem besseren Los
   const jeFamilie = new Map<string, Rezept>()
   for (const r of moeglich) { const b = jeFamilie.get(r.familie); if (!b || wert.get(r.id)! > wert.get(b.id)!) jeFamilie.set(r.familie, r) }
   // Was weit hinten liegt, kommt ohnehin nicht dran. Die besten paar Hundert reichen und halten die Suche schnell.
   const rechne = summenRechner(korb)
   const beste = (rs: Rezept[], note: (r: Rezept) => number, n: number) => rs.map((r) => ({ r, n: note(r) })).sort((x, y) => y.n - x.n).slice(0, n).map((x) => x.r)
-  const alle = beste([...jeFamilie.values()], (r) => wert.get(r.id)!, 260)
+  const alle = beste([...jeFamilie.values()], (r) => wert.get(r.id)!, 300)
   const suche = (proEuro: number, runden: number, schritte: number, gruendlich = false) => {
     // Wenn es vor allem ums Geld geht, treten alle Versionen an, aber nur von den günstigsten Gerichten: erst grob nach Warenwert, dann mit echten Packungen
     const kandidaten = gruendlich ? beste(beste(moeglich, (r) => wert.get(r.id)! - r.preis * korb.portionen * proEuro * 0.5, 400), (r) => wert.get(r.id)! - rechne([r]) * proEuro * 0.5, 120) : alle
     const note = (rs: Rezept[]) => {
       const summe = rechne([...fest, ...rs])
       return rs.reduce((s, r) => s + wert.get(r.id)!, 0) + abwechslung([...fest, ...rs], profil) - (summe > budget ? 8 + (summe - budget) * 6 : 0) - summe * proEuro
+        // Budget liegen lassen heißt auf bessere Zutaten verzichten: je Mahlzeit und gespartem Euro pro Portion gibt es Abzug
+        - (proEuro < 1 ? (Math.max(0, ziel - summe) / korb.portionen) * 1.7 : 0)
     }
     let sieger: Rezept[] = [], besteNote = -Infinity
     // Feinschliff: jeden Abend gegen alle Gerichte prüfen, bis kein einzelner Tausch mehr hilft
@@ -233,7 +266,7 @@ export function planeWoche(a: WochenAuftrag): WochenErgebnis | null {
     }
     return gruendlich ? sieger : feinschliff(sieger, besteNote)[0]
   }
-  let wahl = suche(profil.guenstig ? 0.9 : 0.05, 4, 450)
+  let wahl = suche(profil.guenstig ? 0.9 : 0, 4, 450)
   let ergebnis = fertig(wahl.map((r) => r.id))
   // Budget zu knapp? Erst günstige Gerichte suchen, die noch zum Geschmack passen, und nur notfalls so günstig wie möglich.
   for (const proEuro of budget ? [1.2, 12] : [12]) {
@@ -269,9 +302,10 @@ function reihenfolge(rs: Rezept[], tage: string[]): Rezept[] {
 }
 
 /** Alternativen für eine Mahlzeit, mit Preisunterschied für die ganze Woche. Je Gericht nur die passendste Version. */
-export function alternativen(o: { profil: Profil; kette: string; andere: string[]; bisher?: string; favoriten: ReadonlySet<string>; meiden: ReadonlySet<string>; reste?: Record<string, number>; monat?: number }) {
+export function alternativen(o: { profil: Profil; kette: string; andere: string[]; bisher?: string; favoriten: ReadonlySet<string>; meiden: ReadonlySet<string>; reste?: Record<string, number>; monat?: number; budget?: number }) {
   const korb: KorbOptionen = { portionen: portionen(o.profil), kette: o.kette, vorrat: new Set(o.profil.vorrat), reste: o.reste }
   const jetzt = warenkorb(o.bisher ? [...o.andere, o.bisher] : o.andere, korb).summe
+  const frei = Math.max(0, zielSumme(o.profil, o.budget ?? 0, o.andere.length + 1) - jetzt)
   const rs = o.andere.map((id) => REZEPT[id]).filter(Boolean), vergeben = new Set(rs.map((r) => r.familie))
   const { stufe } = auswahl(o.profil, o.monat), gemieden = new Set([...o.meiden].map((id) => REZEPT[id]?.familie))
   const basis = abwechslung(rs, o.profil), salat = willSalat(o.profil), beste = new Map<string, { rezept: Rezept; wert: number }>()
@@ -287,7 +321,8 @@ export function alternativen(o: { profil: Profil; kette: string; andere: string[
     .sort((a, b) => b.note - a.note).slice(0, 180)
     .map(({ rezept, note }) => {
       const mehr = Math.round((warenkorb([...o.andere, rezept.id], korb).summe - jetzt) * 100) / 100
-      return { rezept, mehr, note: note - mehr * (o.profil.guenstig ? 0.6 : 0.15) }
+      // Solange noch Budget da ist, darf es ruhig etwas mehr kosten
+      return { rezept, mehr, note: note - (o.profil.guenstig ? mehr * 0.6 : Math.max(0, mehr - frei) * 0.4 - Math.min(mehr, frei) * 0.05) }
     })
     .sort((a, b) => b.note - a.note)
   return gemischt(liste, (x) => x.note, (x) => x.rezept)

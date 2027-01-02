@@ -31,7 +31,7 @@ const nudeltomate = {
   baue(p, gg) {
     const gs = gemuese(gg), e = ew(p), n = nudelZu[p], pf = pfanne(gs, e.fett), oben = OBENAUF.includes(p), zeit = auf5(18 + e.min + pf.min)
     return {
-      titel: `${NUDEL[n]} mit Tomatensauce, ${und([...gd(gs), pd(p)])}`, info: `Tomatensauce, wie sie sein soll: kräftig eingekocht, mit viel ${gs[0].d}.`, kueche: 'italienisch', l: 1 + (gs.length > 1 ? 0.5 : 0) + lg(gs, P[p].l), zeit, aktiv: zeit - 5,
+      titel: `${NUDEL[n]} mit Tomatensauce, ${und([...gd(gs), pd(p)])}`, info: `Tomatensauce, wie sie sein soll: kräftig eingekocht, mit ${und(gd(gs))}.`, kueche: 'italienisch', l: 1 + (gs.length > 1 ? 0.5 : 0) + lg(gs, P[p].l), zeit, aktiv: zeit - 5,
       z: [['Nudeln', P[p].art === 'v' ? 400 : 360, 'g', n], ...gz(gs, 'Sauce'), zwiebel('Sauce'), knobi('Sauce'), oel('Sauce', 3, 'olivenoel'), ['Sauce', 1, 'el', 'tomatenmark'], ['Sauce', 500, 'g', 'passata'], ['Sauce', 2, 'tl', 'oregano'], ...pz(p, oben ? 'Obenauf' : 'Sauce')],
       schritte: [...e.vor, pf.text, 'Knoblauch und Tomatenmark 1 Minute mitrösten. Passierte Tomaten und Oregano zugeben, salzen und 8 Minuten offen köcheln.', dabei(`${NUDEL[n]} ${KOCHWASSER}`),
         oben ? `${NUDEL[n]} und einen Schuss Kochwasser unter die Sauce heben, mit Salz und Pfeffer abschmecken. ${e.nach}` : `${e.nach} ${NUDEL[n]} und einen Schuss Kochwasser unterheben. ${ABSCHMECKEN}`],
@@ -48,14 +48,14 @@ const NSAUCE = {
   kaese: { n: 'Käsesauce', z: [[300, 'ml', 'milch'], [1.5, 'el', 'staerke'], [150, 'g', 'reibekaese']], s: 'Stärke mit der kalten Milch glatt rühren, zugeben und aufkochen, bis die Sauce bindet. Vom Herd nehmen und den Käse darin schmelzen.', p: ['ohne', 'haehnchen', 'schinken', 'speck'] },
   zitrone: { n: 'Zitronensauce', z: [[150, 'g', 'frischkaese'], [1, 'stk', 'zitrone']], s: 'Frischkäse mit 200 ml heißem Kochwasser, etwas Zitronenabrieb und Zitronensaft glatt rühren, zugeben und 2 Minuten erhitzen.', p: ['haehnchen', 'lachs', 'garnele', 'thunfisch', 'parmesan', 'kichererbse'], l: 0.4 },
 }
-const NGEM = ['brokkoli', 'champignon', 'spinat', 'erbsen', 'zucchini', 'lauch', 'kirschtomate', 'bohnen', 'blumenkohl', 'kuerbis', ...'brokkoli+moehre brokkoli+champignon brokkoli+kirschtomate champignon+spinat champignon+lauch champignon+erbsen spinat+kirschtomate lauch+spinat erbsen+spinat zucchini+erbsen moehre+erbsen lauch+erbsen champignon+zucchini zucchini+kirschtomate zucchini+paprika moehre+zucchini champignon+paprika paprika+erbsen brokkoli+paprika moehre+lauch kuerbis+spinat kohlrabi+moehre kohlrabi+erbsen bohnen+kirschtomate champignon+bohnen blumenkohl+erbsen spitzkohl+moehre spitzkohl+champignon wirsing+champignon rosenkohl+champignon'.split(' ')]
+const NGEM = ['brokkoli', 'champignon', 'spinat', 'erbsen', 'zucchini', 'lauch', 'kirschtomate', 'bohnen', 'blumenkohl', 'kuerbis', ...'brokkoli+moehre brokkoli+champignon brokkoli+kirschtomate champignon+spinat champignon+lauch champignon+erbsen spinat+kirschtomate lauch+spinat erbsen+spinat zucchini+erbsen moehre+erbsen lauch+erbsen champignon+zucchini zucchini+kirschtomate zucchini+paprika moehre+zucchini champignon+paprika paprika+erbsen brokkoli+paprika moehre+lauch kuerbis+spinat kohlrabi+moehre kohlrabi+erbsen bohnen+kirschtomate champignon+bohnen blumenkohl+erbsen spitzkohl+moehre spitzkohl+champignon wirsing+champignon rosenkohl+champignon mangold mangold+champignon mangold+kirschtomate pastinake'.split(' ')]
 const nudelrahm = {
-  name: 'Nudeln in cremiger Sauce', max: 430,
+  name: 'Nudeln in cremiger Sauce', max: 560,
   kombis: () => Object.entries(NSAUCE).flatMap(([s, x]) => kreuz(x.p, NGEM, [s])),
   baue(p, gg, s) {
     const gs = gemuese(gg), S = NSAUCE[s], n = nudelZu[p], leer = p === 'ohne', e = leer ? { vor: [], fett: 'im Öl', min: 0 } : ew(p), pf = pfanne(gs, e.fett), zeit = auf5(15 + e.min + pf.min), oben = OBENAUF.includes(p)
     return {
-      titel: `${NUDEL[n]} mit ${und([...(leer || oben ? [] : [pd(p)]), ...gd(gs), ...(oben ? [pd(p)] : [])])} in ${S.n}`, info: s === 'kaese' ? 'Cremig wie Käsenudeln sein sollen, mit Milch statt Sahne und viel Gemüse.' : `Cremig, aber nicht schwer: Die ${S.n} wird mit Nudelwasser gestreckt statt mit noch mehr Sahne.`, kueche: 'italienisch', l: 1.5 + (gs.length > 1 ? 0.5 : 0) + lg(gs, leer ? 0 : P[p].l, S.l), zeit, aktiv: zeit,
+      titel: `${NUDEL[n]} mit ${und([...(leer || oben ? [] : [pd(p)]), ...gd(gs), ...(oben ? [pd(p)] : [])])} in ${S.n}`, info: s === 'kaese' ? 'Cremig wie Käsenudeln sein sollen.' : `Cremige ${S.n}, die dank Nudelwasser richtig an den Nudeln haftet.`, kueche: 'italienisch', l: 1.5 + (gs.length > 1 ? 0.5 : 0) + lg(gs, leer ? 0 : P[p].l, S.l), zeit, aktiv: zeit,
       z: [['Nudeln', leer || P[p].art === 'v' ? 400 : 340, 'g', n], ...(leer ? [] : pz(p, oben ? 'Obenauf' : 'Sauce')), ...gz(gs, 'Sauce'), zwiebel('Sauce'), oel('Sauce', 2, 'olivenoel'), ...S.z.map((x) => ['Sauce', ...x])],
       schritte: [...e.vor, `${NUDEL[n]} ${KOCHWASSER}`, dabei(pf.text), S.s, leer ? `${NUDEL[n]} unterheben. ${ABSCHMECKEN}` : oben ? `${NUDEL[n]} unterheben, mit Salz und Pfeffer abschmecken. ${e.nach}` : `${e.nach} ${NUDEL[n]} unterheben und mit Salz und Pfeffer abschmecken.`],
       anrichten: 'Sofort in tiefe Teller geben. Cremige Nudeln warten nicht gern.', wissen: [s === 'kaese' ? 'Der Käse schmilzt am besten neben dem Herd. Kocht die Sauce weiter, wird er grießig.' : 'Nudelwasser bindet die Sauce. So reicht ein kleiner Becher für vier Personen.', 'Die Sauce darf in der Pfanne etwas zu flüssig aussehen. Die Nudeln saugen sie in einer Minute auf.'],
@@ -70,7 +70,7 @@ const nudeltopf = {
   baue(p, gg, s) {
     const gs = gemuese(gg), e = ew(p), k = koecheln(gs), fest = [...k.hart, ...k.mittel], oben = OBENAUF.includes(p), tom = s === 'tomate', zeit = auf5(18 + e.min + (fest.length ? 4 : 2) + k.zart.length * 3)
     return {
-      titel: `${tom ? 'Tomaten-Nudeltopf' : 'Cremiger Nudeltopf'} mit ${und([...(oben ? [] : [pd(p)]), ...gd(gs), ...(oben ? [pd(p)] : [])])}`, info: 'Alles gart zusammen in einem Topf. Kein Abgießen, kaum Abwasch.', kueche: 'italienisch', l: 1.6 + (gs.length > 1 ? 0.3 : 0) + lg(gs, P[p].l), zeit, aktiv: 15,
+      titel: `${tom ? 'One-Pot-Pasta' : 'Cremige One-Pot-Pasta'} mit ${und([...(oben ? [] : [pd(p)]), ...gd(gs), ...(oben ? [pd(p)] : [])])}`, info: `Nudeln und ${tom ? 'Tomatensauce' : 'Sauce'} garen zusammen in einem Topf. Kein Abgießen, kaum Abwasch.`, kueche: 'italienisch', l: 1.6 + (gs.length > 1 ? 0.3 : 0) + lg(gs, P[p].l), zeit, aktiv: 15,
       z: [['Topf', 320, 'g', 'penne'], ...(oben ? [] : pz(p, 'Topf')), ...gz(gs, 'Topf'), zwiebel('Topf'), knobi('Topf'), oel('Topf', 2, 'olivenoel'), ['Topf', 3, 'tl', 'bruehe'], ...(tom ? [['Topf', 400, 'g', 'tomaten-dose'], ['Topf', 1, 'tl', 'oregano']] : [['Topf', 150, 'g', 'frischkaese']]), ...(oben ? pz(p, 'Obenauf') : [])],
       schritte: [...e.vor, `${gross(und(['Zwiebel', ...gn(fest)]))} ${e.fett} 4 Minuten anbraten. Knoblauch kurz mitbraten.`, `Nudeln, Brühe, ${tom ? 'Tomaten, Oregano und 700' : 'und 1000'} ml Wasser zugeben, aufkochen und 11 Minuten offen kochen, dabei oft umrühren.`.replace(', und', ' und'),
         ...(k.zart.length ? [k.zartText] : []), `${tom ? '' : 'Frischkäse einrühren. '}${oben ? `${ABSCHMECKEN} ${e.nach}` : `${e.nach} ${ABSCHMECKEN}`}`],
@@ -81,7 +81,7 @@ const nudeltopf = {
 }
 
 const nudelauflauf = {
-  name: 'Nudelauflauf', max: 290,
+  name: 'Nudelauflauf', max: 420,
   kombis: () => kreuz(['haehnchen', 'pute', 'hack', 'putenhack', 'schinken', 'thunfisch', 'lachs', 'feta', 'mozzarella', 'linsen', 'weisse', 'ohne'], ohne(gk('mediterran', 'deutsch'), 'fenchel', 'rosenkohl', 'wirsing', 'kohlrabi', 'kirschtomate', 'mais'), ['tomate', 'rahm']).filter(([p, gg, s]) => !(s === 'rahm' && ['linsen', 'feta', 'hack', 'mozzarella'].includes(p)) && !(s === 'tomate' && ['lachs', 'schinken'].includes(p)) && !(s === 'rahm' && hat(gg, 'aubergine'))),
   baue(p, gg, s) {
     const gs = gemuese(gg), leer = p === 'ohne', e = leer ? { vor: [], fett: 'im Öl', min: 0 } : ew(p), pf = pfanne(gs, e.fett), tom = s === 'tomate', oben = ['feta', 'mozzarella'].includes(p)
@@ -98,12 +98,12 @@ const nudelauflauf = {
 }
 
 const nudelpesto = {
-  name: 'Nudeln mit Pesto', max: 160,
+  name: 'Nudeln mit Pesto', max: 200,
   kombis: () => kreuz(['haehnchen', 'pute', 'garnele', 'lachs', 'thunfisch', 'mozzarella', 'feta', 'ricotta', 'weisse', 'kichererbse', 'halloumi'], ohne(gk('mediterran'), 'moehre')),
   baue(p, gg) {
     const gs = gemuese(gg), e = ew(p), pf = pfanne(gs, e.fett, []), zeit = auf5(12 + e.min + pf.min), oben = OBENAUF.includes(p)
     return {
-      titel: `Nudeln mit Pesto, ${und([...gd(gs), pd(p)])}`, info: 'Grünes Pesto aus dem Glas, frisches Gemüse aus der Pfanne. Schneller geht gutes Essen kaum.', kueche: 'italienisch', l: 2 + lg(gs, P[p].l), zeit, aktiv: zeit - 5,
+      titel: `Nudeln mit Pesto, ${und([...gd(gs), pd(p)])}`, info: 'Grünes Pesto aus dem Glas, der Rest aus der Pfanne. Schneller geht gutes Essen kaum.', kueche: 'italienisch', l: 2 + lg(gs, P[p].l), zeit, aktiv: zeit - 5,
       z: [['Nudeln', P[p].art === 'v' ? 380 : 340, 'g', 'fusilli'], ...(oben ? [] : pz(p, 'Pfanne')), ...gz(gs, 'Pfanne'), oel('Pfanne', 2, 'olivenoel'), ['Pesto', 120, 'g', 'pesto'], ['Pesto', 1, 'stk', 'zitrone'], ...(oben ? pz(p, 'Obenauf') : [])],
       schritte: [...e.vor, `Nudeln ${KOCHWASSER}`, dabei(pf.text), 'Pesto mit 100 ml Kochwasser und etwas Zitronensaft verrühren.', `${oben ? '' : `${e.nach} `}Nudeln und Pesto unterheben, mit Salz und Pfeffer abschmecken.${oben ? ` ${e.nach}` : ''}`].filter(Boolean),
       anrichten: 'In tiefe Teller geben und etwas Zitronenabrieb darüberreiben.', wissen: ['Pesto nie mitkochen. Mit heißem Nudelwasser verrührt bleibt es grün und wird von selbst cremig.'], tipp: ['Ein Spritzer Zitrone macht gekauftes Pesto deutlich frischer.'], reste: rest(p), arten: [], geraete: ['herd'], kinder: true,
@@ -117,7 +117,7 @@ const nudelknoblauch = {
   baue(p, gg) {
     const gs = gemuese(gg), e = ew(p), pf = pfanne(gs, e.fett, []), zeit = auf5(14 + e.min + pf.min), oben = OBENAUF.includes(p)
     return {
-      titel: `Spaghetti mit Knoblauch, ${und([...gd(gs), pd(p)])}`, info: 'Wenige gute Zutaten: Knoblauch, Olivenöl, Zitrone und viel Gemüse.', kueche: 'italienisch', l: 1.8 + lg(gs, P[p].l), zeit, aktiv: zeit - 5,
+      titel: `Knoblauch-Spaghetti mit ${und([pd(p), ...gd(gs)])}`, info: 'Wenige gute Zutaten: Knoblauch, Olivenöl und etwas Zitrone.', kueche: 'italienisch', l: 1.8 + lg(gs, P[p].l), zeit, aktiv: zeit - 5,
       z: [['Nudeln', P[p].art === 'v' ? 400 : 360, 'g', 'spaghetti'], ...(oben ? [] : pz(p, 'Pfanne')), ...gz(gs, 'Pfanne'), oel('Pfanne', 4, 'olivenoel'), knobi('Pfanne', 4), ['Pfanne', 1, 'stk', 'zitrone'], ['Pfanne', 1, 'bund', 'petersilie', 'gehackt'], ...(oben ? pz(p, 'Obenauf') : [])],
       schritte: [...e.vor, `Spaghetti ${KOCHWASSER}`, dabei(pf.text), 'Knoblauch bei kleiner Hitze 1 Minute mitbraten, bis er duftet. 150 ml Kochwasser angießen und 2 Minuten einkochen.', `${oben ? '' : `${e.nach} `}Spaghetti, Petersilie und Zitronensaft unterheben, mit Salz und Pfeffer abschmecken.${oben ? ` ${e.nach}` : ''}`],
       anrichten: 'Auf vorgewärmte Teller geben und etwas Zitronenabrieb darüberreiben.', wissen: ['Öl und Nudelwasser verbinden sich beim Schwenken zu einer leichten Sauce. Das braucht Bewegung, keine Sahne.'], tipp: ['Knoblauch nur goldgelb werden lassen. Braun schmeckt er bitter.'], reste: rest(p), arten: [], geraete: ['herd'], kinder: true,
@@ -132,7 +132,7 @@ const bolognese = {
   baue(p, gg) {
     const gs = gemuese(gg), e = ew(p), pf = pfanne(gs, e.fett)
     return {
-      titel: `${BOLO[p]}, dazu ${und(gn(gs))}`.replace(', dazu', ' mit').replace(/mit (.*) mit /, 'mit $1 und '), info: 'Der Klassiker, dunkel angebraten und lange genug geschmort, mit einer Extraportion Gemüse.', kueche: 'italienisch', l: 1 + lg(gs, P[p].l), zeit: 45, aktiv: 25,
+      titel: `${BOLO[p]}, dazu ${und(gn(gs))}`.replace(', dazu', ' mit').replace(/mit (.*) mit /, 'mit $1 und '), info: 'Der Klassiker, dunkel angebraten und lange genug geschmort.', kueche: 'italienisch', l: 1 + lg(gs, P[p].l), zeit: 45, aktiv: 25,
       z: [['Nudeln', 360, 'g', 'spaghetti'], ...pz(p, 'Sauce', p === 'rtofu' ? 'zerbröselt' : undefined), ...gz(gs, 'Sauce', { moehre: 'fein gewürfelt', zucchini: 'klein gewürfelt', paprika: 'klein gewürfelt' }), zwiebel('Sauce', 2), knobi('Sauce'), oel('Sauce', 3, 'olivenoel'), ['Sauce', 2, 'el', 'tomatenmark'], ['Sauce', 800, 'g', 'tomaten-dose'], ['Sauce', 2, 'tl', 'oregano'], ['Obenauf', 40, 'g', 'hartkaese']],
       schritte: [...e.vor, pf.text, `Knoblauch und Tomatenmark 1 Minute mitrösten. Tomaten und Oregano zugeben, salzen und 20 Minuten offen köcheln. ${e.nach}`, dabei(`Spaghetti ${KOCHWASSER}`), 'Sauce mit einem Schuss Kochwasser lockern, mit Salz und Pfeffer abschmecken und mit den Spaghetti mischen.'],
       anrichten: 'In tiefe Teller geben und den Hartkäse darüberstreuen.', wissen: ['Eine gute Bolognese lebt von Röststoffen. Erst wenn es am Topfboden dunkel wird, kommen die Tomaten dazu.'], tipp: ['Gleich die doppelte Menge Sauce kochen und die Hälfte einfrieren.'], reste: 'Die Sauce hält 4 Tage und lässt sich einfrieren.', arten: ['hausmannskost', 'vorkochen'], geraete: ['herd'], kinder: true,
@@ -146,7 +146,7 @@ const lasagne = {
   baue(p, gg) {
     const gs = gemuese(gg), e = ew(p), pf = pfanne(gs, e.fett)
     return {
-      titel: `Lasagne mit ${und([pd(p), ...gd(gs)])}`, info: 'Lasagne zum Sattessen: viel Füllung, wenig Nudelplatten und eine leichte weiße Sauce.', kueche: 'italienisch', l: 1.6 + (p === 'hack' ? -0.3 : 0.4) + lg(gs, P[p].l), zeit: 75, aktiv: 35,
+      titel: `Lasagne mit ${und([pd(p), ...gd(gs)])}`, info: 'Lasagne zum Sattessen, mit viel Füllung und weißer Sauce.', kueche: 'italienisch', l: 1.6 + (p === 'hack' ? -0.3 : 0.4) + lg(gs, P[p].l), zeit: 75, aktiv: 35,
       z: [...pz(p, 'Füllung'), ...gz(gs, 'Füllung'), zwiebel('Füllung'), oel('Füllung', 2, 'olivenoel'), ['Füllung', 700, 'g', 'passata'], ['Füllung', 2, 'tl', 'oregano'], ['Weiße Sauce', 400, 'ml', 'milch'], ['Weiße Sauce', 3, 'el', 'mehl'], ['Weiße Sauce', 2, 'el', 'butter'], ['Schichten', 220, 'g', 'lasagneplatte'], ['Schichten', 100, 'g', 'reibekaese']],
       schritte: [...e.vor, `${pf.text} Passierte Tomaten und Oregano zugeben, salzen und 10 Minuten köcheln.${['hack', 'putenhack', 'linsen'].includes(p) ? ` ${e.nach}` : ''}`, 'Ofen auf 190 °C Ober-/Unterhitze vorheizen. Butter schmelzen, Mehl 1 Minute darin anschwitzen, Milch nach und nach einrühren und 3 Minuten köcheln, bis die Sauce dick wird. Salzen.',
         `Füllung, Lasagneplatten${p === 'ricotta' ? ', Ricotta' : p === 'lachs' ? ', Lachs' : ''} und weiße Sauce in eine Form schichten, mit Sauce und Käse abschließen.`, '35 Minuten backen, bis die Oberfläche goldbraun ist. 10 Minuten ruhen lassen.'],
@@ -176,7 +176,7 @@ const gnocchi = {
 
 const gnocchiauflauf = {
   name: 'Gnocchi-Auflauf', max: 110,
-  kombis: () => kreuz(['mozzarella', 'feta', 'hack', 'putenhack', 'haehnchen', 'schinken', 'thunfisch', 'weisse'], ohne(gk('mediterran'), 'fenchel', 'moehre', 'kirschtomate')),
+  kombis: () => kreuz(['mozzarella', 'feta', 'hack', 'putenhack', 'haehnchen', 'schinken', 'thunfisch', 'weisse', 'raclette'], ohne(gk('mediterran'), 'fenchel', 'moehre', 'kirschtomate')),
   baue(p, gg) {
     const gs = gemuese(gg), e = ew(p), pf = pfanne(gs, e.fett), oben = OBENAUF.includes(p)
     return {
@@ -195,7 +195,7 @@ const tortellini = {
   baue(gg, s) {
     const gs = gemuese(gg), [n, z, t] = TSAUCE[s], pf = pfanne(gs, 'im Öl'), zeit = auf5(10 + pf.min)
     return {
-      titel: `Tortellini mit ${und(gd(gs))} in ${n}`, info: 'Gefüllte Nudeln aus dem Kühlregal, dazu frisches Gemüse. Fertig, bevor jemand Hunger hat.', kueche: 'italienisch', l: 1.2 + (gs.length > 1 ? 0.4 : 0) + lg(gs), zeit, aktiv: zeit - 5,
+      titel: `Tortellini mit ${und(gd(gs))} in ${n}`, info: 'Gefüllte Nudeln aus dem Kühlregal, in zwanzig Minuten auf dem Tisch.', kueche: 'italienisch', l: 1.2 + (gs.length > 1 ? 0.4 : 0) + lg(gs), zeit, aktiv: zeit - 5,
       z: [['Nudeln', 750, 'g', 'tortellini'], ...gz(gs, 'Sauce'), zwiebel('Sauce'), oel('Sauce', 2, 'olivenoel'), ...z.map((x) => ['Sauce', ...x]), ['Obenauf', 40, 'g', 'hartkaese']],
       schritte: ['Tortellini in siedendem Salzwasser nach Packung garen, etwas Kochwasser aufheben und abgießen.', dabei(pf.text), t, `Tortellini unterheben. ${ABSCHMECKEN}`], anrichten: 'In tiefe Teller geben und den Hartkäse darüberstreuen.',
       wissen: ['Gefüllte Nudeln sollen nur sieden. Sprudelndes Wasser reißt sie auf, und die Füllung schwimmt davon.'], tipp: ['Tortellini schmecken am nächsten Tag in der Pfanne gebraten fast noch besser.'], reste: 'Hält 2 Tage. In der Pfanne wieder erhitzen.', arten: [], geraete: ['herd'], kinder: true,
@@ -215,7 +215,7 @@ const SAUCE = {
     p: ['haehnchen', 'pute', 'filet', 'ei', 'lachs', 'seelachs', 'weisse', 'thunfisch'], w: 'Kräuter erst am Ende zugeben. Mitgekocht verlieren sie Farbe und Duft.', k: 'deutsch' },
   curry: { n: 'milder Currysauce', z: [[150, 'ml', 'sahne'], [1, 'el', 'curry'], [2, 'tl', 'bruehe'], [1, 'el', 'staerke']], s: 'Currypulver 30 Sekunden mitrösten. Brühe, Sahne und 250 ml Wasser zugeben und aufkochen. Stärke mit etwas kaltem Wasser glatt rühren, einrühren und 2 Minuten köcheln.', min: 5, l: 0.4, i: 'Currysauce, wie man sie aus der Kantine kennt, nur richtig gut.',
     p: ['haehnchen', 'pute', 'ei', 'seelachs', 'garnele', 'kichererbse', 'linsen'], w: 'Currypulver kurz im Fett rösten. Erst dann entfaltet es sein Aroma.', k: 'deutsch' },
-  zwiebel: { n: 'Zwiebelsauce', z: [[2, 'stk', 'zwiebel', 'in Ringen'], [3, 'tl', 'bruehe'], [1, 'el', 'senf'], [1, 'el', 'staerke']], s: 'Zwiebelringe 4 Minuten mitbraten. Brühe, Senf und 350 ml Wasser zugeben und aufkochen. Stärke mit etwas kaltem Wasser glatt rühren, einrühren und 3 Minuten köcheln.', min: 7, l: 0, i: 'Dunkle Zwiebelsauce ohne Tütenpulver, dazu viel Gemüse.',
+  zwiebel: { n: 'Zwiebelsauce', z: [[2, 'stk', 'zwiebel', 'in Ringen'], [3, 'tl', 'bruehe'], [1, 'el', 'senf'], [1, 'el', 'staerke']], s: 'Zwiebelringe 4 Minuten mitbraten. Brühe, Senf und 350 ml Wasser zugeben und aufkochen. Stärke mit etwas kaltem Wasser glatt rühren, einrühren und 3 Minuten köcheln.', min: 7, l: 0, i: 'Dunkle Zwiebelsauce ohne Tütenpulver, wie vom Sonntagsbraten.',
     p: ['filet', 'schwein', 'rind', 'hack', 'pute', 'rtofu'], w: 'Braune Zwiebeln geben der Sauce Farbe, Süße und Bindung. Das ersetzt jede Tüte.', k: 'deutsch' },
   hafer: { n: 'cremiger Hafersauce', z: [[200, 'ml', 'hafersahne'], [2, 'tl', 'bruehe'], [1, 'el', 'senf']], s: 'Hafercreme, Brühe, Senf und 150 ml Wasser zugeben und 3 Minuten köcheln.', min: 3, l: 0.7, i: 'Rein pflanzlich und trotzdem cremig.', p: ['rtofu', 'kichererbse', 'weisse', 'tofu', 'linsen'], w: 'Hafercreme gerinnt nicht und darf ruhig kurz kochen.', k: 'deutsch' },
 }
@@ -231,11 +231,11 @@ function mitSauce(p, gg, S, b, { id, kueche, l, oelId = 'rapsoel', arten, schlus
 }
 const rahmpfanne = {
   name: 'Pfannengericht mit Sauce', max: 640,
-  kombis: () => Object.entries(SAUCE).flatMap(([s, S]) => kreuz(S.p, ohne(gk('deutsch'), 'kirschtomate', ...(s === 'rahm' || s === 'kraeuter' || s === 'hafer' ? ['mais'] : ['mais', 'wirsing', 'rosenkohl'])), [s], ['reis', 'kartoffeln', 'pueree', 'nudeln', 'spaetzle', 'knoedel'])).filter(([p, , s, b]) => !(b === 'knoedel' && !['schwein', 'filet', 'rind', 'rtofu'].includes(p)) && !(b === 'spaetzle' && (FISCH(p) || ['kichererbse', 'hack'].includes(p) || s === 'curry')) && !(s === 'curry' && ['pueree', 'knoedel'].includes(b)) && !(p === 'linsen' && ['reis', 'pueree'].includes(b) === false && s !== 'senf') && !(p === 'ei' && ['nudeln', 'spaetzle'].includes(b))),
+  kombis: () => Object.entries(SAUCE).flatMap(([s, S]) => kreuz(S.p, ohne(gk('deutsch', 'besonders'), 'kirschtomate', 'steckruebe', ...(s === 'rahm' || s === 'kraeuter' || s === 'hafer' ? ['mais'] : ['mais', 'wirsing', 'rosenkohl'])), [s], ['reis', 'kartoffeln', 'pueree', 'nudeln', 'spaetzle', 'knoedel'])).filter(([p, , s, b]) => !(b === 'knoedel' && !['schwein', 'filet', 'rind', 'rtofu'].includes(p)) && !(b === 'spaetzle' && (FISCH(p) || ['kichererbse', 'hack'].includes(p) || s === 'curry')) && !(s === 'curry' && ['pueree', 'knoedel'].includes(b)) && !(p === 'linsen' && ['reis', 'pueree'].includes(b) === false && s !== 'senf') && !(p === 'ei' && ['nudeln', 'spaetzle'].includes(b))),
   baue: (p, gg, s, b) => mitSauce(p, gg, SAUCE[s], b, { id: s, kueche: 'deutsch', l: 1.6 + (gg.includes('+') ? 0.3 : 0) + lg(gemuese(gg), SAUCE[s].l, P[p].l), arten: s === 'curry' || FISCH(p) ? (s === 'curry' ? [] : ['hausmannskost']) : ['hausmannskost', 'vorkochen'] }),
 }
 const MSAUCE = {
-  tomate: { n: 'Tomatensauce', z: [[500, 'g', 'passata'], [2, 'tl', 'oregano'], [2, 'zehe', 'knoblauch', 'gehackt']], s: 'Knoblauch kurz mitbraten. Passierte Tomaten und Oregano zugeben, salzen und 6 Minuten köcheln.', min: 7, l: 0, i: 'Viel Gemüse in einer schnellen Tomatensauce mit Knoblauch und Oregano.', k: 'italienisch',
+  tomate: { n: 'Tomatensauce', z: [[500, 'g', 'passata'], [2, 'tl', 'oregano'], [2, 'zehe', 'knoblauch', 'gehackt']], s: 'Knoblauch kurz mitbraten. Passierte Tomaten und Oregano zugeben, salzen und 6 Minuten köcheln.', min: 7, l: 0, i: 'Schnelle Tomatensauce mit Knoblauch und Oregano.', k: 'italienisch',
     p: ['haehnchen', 'pute', 'hack', 'putenhack', 'garnele', 'seelachs', 'kabeljau', 'thunfisch', 'feta', 'halloumi', 'mozzarella', 'kichererbse', 'weisse', 'linsen'], w: 'Die Tomaten offen köcheln lassen. Erst wenn Wasser verdampft, schmecken sie kräftig.' },
   zitrone: { n: 'Zitronensauce', z: [[1, 'stk', 'zitrone'], [2, 'tl', 'bruehe'], [2, 'tl', 'staerke'], [1, 'bund', 'petersilie', 'gehackt']], s: 'Brühe und 250 ml Wasser zugeben und aufkochen. Stärke mit dem Zitronensaft glatt rühren, einrühren und 1 Minute köcheln. Petersilie unterrühren.', min: 3, l: 0.5, i: 'Leicht, frisch und in einer Pfanne gemacht.', k: 'griechisch',
     p: ['haehnchen', 'pute', 'lachs', 'kabeljau', 'garnele', 'feta', 'kichererbse'], w: 'Zitrone erst am Ende zugeben. Lange gekocht wird sie bitter.' },
@@ -247,7 +247,7 @@ const MSAUCE = {
     p: ['haehnchen', 'pute', 'hack', 'putenhack', 'kichererbse'], w: 'Joghurt gerinnt beim Kochen. Stärke schützt ihn, und mehr als warm soll er nicht werden.' },
 }
 const mittelmeer = {
-  name: 'Mittelmeer-Pfanne mit Sauce', max: 420,
+  name: 'Mittelmeer-Pfanne mit Sauce', max: 260,
   kombis: () => Object.entries(MSAUCE).flatMap(([s, S]) => kreuz(S.p, ohne(gk('mediterran'), ...(['tomate', 'oliven'].includes(s) ? ['kirschtomate'] : [])), [s], ['reis', 'kartoffeln', 'couscous', 'bulgur', 'nudeln', 'brot'])).filter(([p, , s, b]) => !(b === 'brot' && !['feta', 'halloumi', 'mozzarella', 'weisse', 'garnele', 'linsen'].includes(p)) && !(b === 'nudeln' && ['tomate', 'joghurt', 'balsamico'].includes(s))),
   baue: (p, gg, s, b) => mitSauce(p, gg, MSAUCE[s], b, { id: s, kueche: MSAUCE[s].k, l: 1.9 + (gg.includes('+') ? 0.2 : 0) + lg(gemuese(gg), MSAUCE[s].l, P[p].l, B[b].l), oelId: 'olivenoel', arten: FISCH(p) || s === 'joghurt' ? [] : ['vorkochen'] }),
 }
@@ -260,7 +260,7 @@ const CSAUCE = {
   erdnuss: { n: 'Erdnuss-Curry', z: [[80, 'g', 'erdnussmus'], [200, 'ml', 'kokosmilch'], [1, 'el', 'curry'], [1, 'stk', 'limette'], [2, 'tl', 'bruehe']], s: 'Currypulver 30 Sekunden mitrösten. Kokosmilch, Brühe, Erdnussmus und 250 ml Wasser einrühren und 5 Minuten köcheln. Mit Limettensaft abschmecken.', l: 0.9, kueche: 'asiatisch', p: ['haehnchen', 'pute', 'garnele', 'tofu', 'kichererbse'], i: 'Sämig, nussig und mit Limette abgeschmeckt.' },
 }
 const curry = {
-  name: 'Curry', max: 430,
+  name: 'Curry', max: 480,
   kombis: () => Object.entries(CSAUCE).flatMap(([s, S]) => kreuz([s], S.p, ohne(gk('curry'), ...(s === 'tomate' ? ['kirschtomate'] : [])), ['basmati', 'naan', 'kartoffeln'])).filter(([s, p, , b]) => !(b === 'naan' && !['kichererbse', 'linsen', 'hack', 'putenhack', 'haehnchen'].includes(p)) && !(b === 'kartoffeln' && !['ei', 'seelachs', 'haehnchen'].includes(p)) && !(b === 'kartoffeln' && s === 'erdnuss')),
   baue(s, p, gg, b) {
     const S = CSAUCE[s], gs = gemuese(gg), e = ew(p), pf = pfanne(gs, e.fett), kochen = 7 + e.min + pf.min + 8 + 3, zeit = auf5(Math.max(kochen, B[b].zeit + 3))
@@ -275,7 +275,7 @@ const curry = {
 const ASAUCE = {
   ingwer: { t: (p) => `${P[p].n} in Ingwer-Soja-Sauce`, z: [[5, 'el', 'sojasauce'], [20, 'g', 'ingwer', 'fein gerieben'], [1, 'el', 'honig'], [2, 'tl', 'staerke']], s: 'Ingwer 30 Sekunden mitbraten. Sojasauce, Honig, Stärke und 150 ml kaltes Wasser verrühren, zugeben und 1 Minute aufkochen, bis die Sauce glänzt.', l: 0, i: 'Frisch vom Ingwer, würzig von der Sojasauce.' },
   honig: { t: (p) => `${P[p].n} in Honig-Soja-Sauce`, z: [[5, 'el', 'sojasauce'], [2, 'el', 'honig'], [2, 'zehe', 'knoblauch', 'gehackt'], [2, 'tl', 'staerke']], s: 'Knoblauch 30 Sekunden mitbraten. Sojasauce, Honig, Stärke und 150 ml kaltes Wasser verrühren, zugeben und 1 Minute aufkochen, bis die Sauce glänzt.', l: -0.3, i: 'Süß, salzig, glänzend. Die Sauce gelingt in einer Minute.' },
-  suess: { t: (p) => `${P[p].n} süß-sauer`, z: [[4, 'el', 'ketchup'], [3, 'el', 'essig'], [2, 'el', 'sojasauce'], [1, 'el', 'honig'], [1, 'el', 'staerke']], s: 'Ketchup, Essig, Sojasauce, Honig, Stärke und 200 ml kaltes Wasser verrühren, zugeben und 2 Minuten aufkochen, bis die Sauce bindet.', l: -0.3, i: 'Süß-sauer wie beim Lieferdienst, nur mit mehr Gemüse und ohne Frittierfett.' },
+  suess: { t: (p) => `${P[p].n} süß-sauer`, z: [[4, 'el', 'ketchup'], [3, 'el', 'essig'], [2, 'el', 'sojasauce'], [1, 'el', 'honig'], [1, 'el', 'staerke']], s: 'Ketchup, Essig, Sojasauce, Honig, Stärke und 200 ml kaltes Wasser verrühren, zugeben und 2 Minuten aufkochen, bis die Sauce bindet.', l: -0.3, i: 'Süß-sauer wie beim Lieferdienst, in einer halben Stunde selbst gemacht.' },
   erdnuss: { t: (p) => `${P[p].n} in Erdnusssauce`, z: [[80, 'g', 'erdnussmus'], [3, 'el', 'sojasauce'], [1, 'stk', 'limette'], [1, 'el', 'honig']], s: 'Erdnussmus, Sojasauce, Honig, Limettensaft und 250 ml heißes Wasser glatt rühren, zugeben und 2 Minuten erhitzen.', l: 0.8, i: 'Cremige Erdnusssauce, die einfach zusammengerührt wird.' },
 }
 const asia = {
@@ -297,7 +297,7 @@ const asianudeln = {
   baue(s, p, gg) {
     const gs = gemuese(gg), e = ew(p), ruehr = p === 'ei', pf = pfanne(gs, 'im restlichen Öl', []), erd = s === 'erdnuss', zeit = auf5(12 + (ruehr ? 3 : e.min) + pf.min + 2)
     return {
-      titel: `${erd ? 'Erdnuss-Nudeln' : 'Gebratene Nudeln'} mit ${und([pd(p), ...gd(gs)])}`, info: erd ? 'Nudeln in cremiger Erdnusssauce, mit viel Gemüse.' : 'Besser als vom Lieferdienst: viel Gemüse, wenig Öl, in einer Pfanne.', kueche: 'asiatisch', l: 2.1 + (erd ? 1 : 0) + lg(gs, P[p].l ? P[p].l / 2 : 0), zeit, aktiv: zeit - 5,
+      titel: `${erd ? 'Erdnuss-Nudeln' : 'Gebratene Nudeln'} mit ${und([pd(p), ...gd(gs)])}`, info: erd ? 'Nudeln in cremiger Erdnusssauce.' : 'Wie vom Asia-Imbiss, nur frischer und in einer Pfanne gemacht.', kueche: 'asiatisch', l: 2.1 + (erd ? 1 : 0) + lg(gs, P[p].l ? P[p].l / 2 : 0), zeit, aktiv: zeit - 5,
       z: [['Nudeln', 280, 'g', 'mienudel'], ...pz(p, 'Pfanne'), ...gz(gs, 'Pfanne'), oel('Pfanne', 3), ...(erd ? [['Sauce', 80, 'g', 'erdnussmus'], ['Sauce', 3, 'el', 'sojasauce'], ['Sauce', 1, 'stk', 'limette']] : [['Sauce', 5, 'el', 'sojasauce'], ['Sauce', 1, 'el', 'honig'], ['Sauce', 2, 'zehe', 'knoblauch', 'gehackt']])],
       schritte: ['Mie-Nudeln nach Packung garen, abgießen und kalt abspülen.', ...(ruehr ? ['Eier verquirlen, in der Hälfte vom Öl 2 Minuten stocken lassen, grob zerteilen und herausnehmen.'] : e.vor), pf.text,
         erd ? 'Erdnussmus, Sojasauce, Limettensaft und 200 ml heißes Wasser glatt rühren.' : 'Knoblauch 30 Sekunden mitbraten. Sojasauce und Honig verrühren.', `${ruehr ? 'Ei zugeben.' : e.nach} Nudeln und Sauce unterheben und 2 Minuten bei großer Hitze braten.`],
@@ -311,7 +311,7 @@ const bratreis = {
   baue(p, gg) {
     const gs = gemuese(gg), leer = p === 'ohne', e = leer ? { vor: [], min: 0 } : ew(p), pf = pfanne(gs, 'im restlichen Öl'), zeit = auf5(Math.max(28, 14 + e.min + pf.min + 6))
     return {
-      titel: `Gebratener Reis mit ${und([...(leer ? [] : [pd(p)]), ...gd(gs), 'Ei'])}`, info: 'Reste-Klassiker: Reis, Ei und Gemüse, heiß und schnell gebraten.', kueche: 'asiatisch', l: 1.8 + lg(gs, leer ? 0 : P[p].l ? P[p].l / 2 : 0), zeit, aktiv: zeit - 8,
+      titel: `Gebratener Reis mit ${und([...(leer ? [] : [pd(p)]), ...gd(gs), 'Ei'])}`, info: 'Der Klassiker vom Asia-Imbiss: Reis und Ei, heiß und schnell gebraten.', kueche: 'asiatisch', l: 1.8 + lg(gs, leer ? 0 : P[p].l ? P[p].l / 2 : 0), zeit, aktiv: zeit - 8,
       z: [['Reis', 260, 'g', 'reis'], ...(leer ? [] : pz(p, 'Pfanne')), ...gz(gs, 'Pfanne'), zwiebel('Pfanne'), ['Pfanne', leer ? 8 : 4, 'stk', 'ei'], oel('Pfanne', 3), ['Pfanne', 4, 'el', 'sojasauce']],
       schritte: ['Reis mit 520 ml Wasser aufkochen, zugedeckt bei kleiner Hitze 15 Minuten garen und offen ausdampfen lassen.', ...(e.vor ?? []), 'Eier verquirlen, in etwas Öl 2 Minuten stocken lassen, grob zerteilen und herausnehmen.', pf.text, `Reis zugeben und 4 Minuten kräftig braten. ${leer ? '' : `${e.nach} `}Ei und Sojasauce unterheben.`],
       anrichten: 'In Schalen drücken und auf die Teller stürzen oder einfach aus der Pfanne essen.', wissen: ['Der Reis muss trocken sein, bevor er in die Pfanne kommt. Nasser Reis klebt und wird Brei.'], tipp: ['Mit Reis vom Vortag wird es am besten und geht doppelt so schnell.'], reste: !leer && FISCH(p) ? REST.f : 'Hält 2 Tage. In der Pfanne erhitzen, bis alles dampft.', arten: [], geraete: ['herd'], kinder: true,

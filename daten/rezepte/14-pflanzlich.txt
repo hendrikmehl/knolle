@@ -1,0 +1,352 @@
+Bekannte Gerichte ohne tierische Zutaten: normales Essen, nichts Exotisches.
+
+# Spaghetti mit Linsen-Bolognese
+id: spaghetti-linsen-bolognese
+info: Schmeckt wie die Sauce von zu Hause, nur mit roten Linsen statt Hackfleisch.
+zeit: 40
+aktiv: 20
+stufe: 2.4
+kueche: italienisch
+art: vorkochen
+kinder: ja
+geraete: herd
+= Sauce
+- 200 g rote-linsen
+- 1 stk zwiebel | fein gewürfelt
+- 2 stk moehre | fein gewürfelt
+- 2 zehe knoblauch | fein gehackt
+- 3 el olivenoel
+- 2 el tomatenmark
+- 500 g passata
+- 2 tl bruehe
+- 1 tl oregano
+= Nudeln
+- 400 g spaghetti
+1. Zwiebel und Möhren in einem Topf im Öl 8 Minuten anbraten, bis sie leicht gebräunt sind. Knoblauch und Tomatenmark 1 Minute mitrösten.
+2. Linsen, Passata, Brühe, Oregano und 500 ml Wasser zugeben. 20 Minuten leise köcheln, bis die Linsen zerfallen. Mit Salz und Pfeffer abschmecken.
+3. Spaghetti in Salzwasser bissfest kochen, eine Tasse Kochwasser aufheben und abgießen.
+4. Nudeln mit der Sauce mischen und mit etwas Kochwasser geschmeidig rühren.
+anrichten: In tiefen Tellern mit etwas Olivenöl servieren.
+wissen: Rote Linsen zerfallen beim Kochen und machen die Sauce von allein sämig.
+tipp: Wer keine rein pflanzliche Küche braucht, reibt Parmesan darüber.
+reste: Die Sauce hält 4 Tage und lässt sich einfrieren.
+
+# Gebratener Reis mit Tofu und Erbsen
+id: bratreis-tofu-erbsen
+info: Der Klassiker vom Asia-Imbiss, am besten mit Reis vom Vortag.
+zeit: 30
+aktiv: 25
+stufe: 2.5
+kueche: asiatisch
+art: topf
+kinder: ja
+geraete: herd
+= Reis
+- 300 g reis
+- 400 g tofu | trocken getupft, in kleinen Würfeln
+- 250 g erbsen-tk
+- 2 stk moehre | fein gewürfelt
+- 3 stk fruehlingszwiebel | in Ringen
+- 2 zehe knoblauch | fein gehackt
+- 4 el rapsoel
+- 5 el sojasauce
+1. Reis nach Packung garen, auf einem Teller ausbreiten und abdampfen lassen.
+2. Tofu in einer großen Pfanne in der Hälfte des Öls 8 Minuten rundum braun braten. 2 EL Sojasauce darüber, kurz durchschwenken und herausnehmen.
+3. Möhren im restlichen Öl 4 Minuten braten. Knoblauch und Erbsen 2 Minuten mitbraten.
+4. Reis zugeben und bei großer Hitze 4 Minuten braten, bis er stellenweise knusprig wird. Tofu, restliche Sojasauce und Frühlingszwiebeln untermischen.
+anrichten: Heiß aus der Pfanne auf die Teller geben.
+wissen: Abgekühlter Reis bleibt beim Braten körnig. Frisch gekochter wird sonst matschig.
+tipp: Mit etwas Chilisauce wird es würziger.
+reste: Hält 1 Tag im Kühlschrank. Reis schnell abkühlen und beim Aufwärmen ganz heiß werden lassen.
+
+# Tofu süßsauer mit Ananas und Reis
+id: tofu-suess-sauer-ananas
+info: Fruchtige Sauce, knackige Paprika und knusprig gebratener Tofu.
+zeit: 35
+aktiv: 30
+stufe: 2.8
+kueche: asiatisch
+kinder: ja
+geraete: herd
+= Tofu
+- 400 g tofu | trocken getupft, in Würfeln
+- 3 el staerke
+- 4 el rapsoel
+= Süßsaure Sauce
+- 2 stk paprika | in Stücken
+- 1 stk zwiebel | in Spalten
+- 340 g ananas
+- 4 el ketchup
+- 3 el essig
+- 3 el sojasauce
+- 2 el zucker
+= Dazu
+- 300 g reis
+1. Reis nach Packung garen.
+2. Ketchup, Essig, Sojasauce, Zucker und 150 ml Wasser verrühren.
+3. Tofu mit 2 EL Stärke und etwas Salz mischen und im Öl 8 Minuten rundum knusprig braten. Herausnehmen.
+4. Paprika und Zwiebel in derselben Pfanne 4 Minuten braten. Ananas und Sauce zugeben und 3 Minuten köcheln.
+5. Restliche Stärke mit 2 EL Wasser glatt rühren, einrühren und 1 Minute kochen, bis die Sauce glänzt. Tofu untermischen.
+anrichten: Reis in Schalen geben, Tofu und Sauce darüber.
+wissen: Die Stärke macht den Tofu knusprig, und die Sauce bleibt an der Kruste haften.
+tipp: Tofu vorher 10 Minuten unter einem schweren Brett pressen, dann bräunt er schneller.
+reste: Hält 2 Tage. Der Tofu wird dabei weicher.
+
+# Bohnen-Burger mit Pommes
+id: bohnen-burger-pommes
+info: Saftige Bratlinge aus Kidneybohnen im Brötchen, dazu Pommes aus dem Ofen.
+zeit: 40
+aktiv: 30
+stufe: 2.4
+kueche: amerikanisch
+kinder: ja
+geraete: herd, ofen
+= Bratlinge
+- 480 g kidneybohne | abgespült
+- 1 stk zwiebel | fein gewürfelt
+- 5 el haferflocken
+- 4 el paniermehl
+- 2 el tomatenmark
+- 2 tl raeucherpaprika
+- 5 el rapsoel
+= Burger
+- 4 stk burgerbroetchen
+- 200 g tomate | in Scheiben
+- 0.5 stk eisbergsalat | in Blättern
+- 4 stk gewuerzgurke | in Scheiben
+- 5 el ketchup
+- 2 el senf
+= Dazu
+- 700 g ofenpommes
+1. Ofen nach Packung der Pommes vorheizen und die Pommes darin goldbraun backen.
+2. Bohnen gut trocken tupfen und mit einer Gabel grob zerdrücken. Mit Zwiebel, Haferflocken, Paniermehl, Tomatenmark, Räucherpaprika, Salz und Pfeffer verkneten. 10 Minuten stehen lassen.
+3. Aus der Masse 4 flache Bratlinge formen und im Öl je Seite 5 Minuten braun braten.
+4. Brötchen aufschneiden und 3 Minuten im Ofen rösten. Mit Ketchup, Senf, Salat, Bratling, Tomaten und Gurke belegen.
+anrichten: Burger halbieren, Pommes daneben.
+wissen: In der Ruhezeit saugen die Haferflocken Feuchtigkeit auf. So halten die Bratlinge zusammen.
+tipp: Nicht zu früh wenden. Erst wenn eine Kruste da ist, löst sich der Bratling von selbst.
+reste: Gebratene Bratlinge halten 2 Tage und schmecken auch kalt im Brot.
+
+# Falafel im Fladenbrot mit Sesamsauce
+id: falafel-sesamsauce
+info: Knusprige Kichererbsenbällchen mit Gurke, Tomate und cremiger Sauce aus Sesammus.
+zeit: 40
+aktiv: 35
+stufe: 2.5
+kueche: orientalisch
+kinder: ja
+geraete: herd, mixer
+= Falafel
+- 530 g kichererbse | abgespült
+- 1 stk zwiebel
+- 2 zehe knoblauch
+- 1 bund petersilie
+- 2 tl kreuzkuemmel
+- 5 el mehl
+- 100 ml rapsoel
+= Im Brot
+- 4 stk pita
+- 1 stk gurke | in Scheiben
+- 300 g tomate | in Scheiben
+- 4 el tahini
+- 1 stk zitrone
+1. Kichererbsen sehr gut trocken tupfen. Mit Zwiebel, Knoblauch, Petersilie, Kreuzkümmel und Salz grob pürieren. Mehl unterkneten und 10 Minuten kühl stellen.
+2. Tahini, Zitronensaft, Salz und 6 EL Wasser glatt rühren.
+3. Aus der Masse 16 kleine Bällchen formen, flach drücken und im heißen Öl je Seite 3 Minuten dunkelgoldbraun braten.
+4. Fladenbrot erwärmen, aufschneiden und mit Gurke, Tomaten, Falafel und Sauce füllen.
+anrichten: Die Sauce zuletzt darübergeben, damit sie alles verbindet.
+wissen: Tahini wird mit Wasser erst fest und dann cremig. Einfach weiterrühren.
+tipp: Zerfallen die Bällchen, hilft ein weiterer Löffel Mehl.
+reste: Die Masse hält 2 Tage im Kühlschrank.
+
+# Kartoffelgulasch mit Kidneybohnen
+id: kartoffelgulasch-bohnen
+info: Ein Topf, viel Paprika und Kartoffeln, die die Sauce sämig machen.
+zeit: 45
+aktiv: 20
+stufe: 1.9
+kueche: balkan
+art: hausmannskost, topf, vorkochen
+kinder: ja
+geraete: herd
+= Gulasch
+- 1000 g kartoffel | geschält, in Würfeln
+- 480 g kidneybohne | abgespült
+- 3 stk zwiebel | in Streifen
+- 2 stk paprika | in Stücken
+- 3 el rapsoel
+- 3 el tomatenmark
+- 2 el paprikapulver
+- 1 tl majoran
+- 3 tl bruehe
+- 2 el essig
+= Dazu
+- 8 scheibe mischbrot
+1. Zwiebeln im Öl bei mittlerer Hitze 10 Minuten goldbraun braten. Tomatenmark 1 Minute mitrösten, Paprikapulver kurz unterrühren.
+2. Sofort mit 900 ml Wasser ablöschen. Brühe, Majoran, Kartoffeln und Paprika zugeben und 20 Minuten zugedeckt köcheln.
+3. Bohnen zugeben und 5 Minuten offen köcheln. Ein paar Kartoffeln am Topfrand zerdrücken, das bindet die Sauce.
+4. Mit Essig, Salz und Pfeffer abschmecken.
+anrichten: In tiefen Tellern mit Brot servieren.
+wissen: Paprikapulver verbrennt schnell und wird bitter. Deshalb sofort Wasser dazu.
+tipp: Am nächsten Tag schmeckt es noch besser.
+reste: Hält 3 Tage im Kühlschrank.
+
+# Kürbis-Kokos-Suppe mit Röstbrot
+id: kuerbissuppe-kokos
+info: Cremige Kürbissuppe, mild und leicht süß, mit knusprigem Brot.
+zeit: 40
+aktiv: 15
+stufe: 2
+kueche: deutsch
+art: vorkochen
+kinder: ja
+geraete: herd, mixer
+= Suppe
+- 1000 g kuerbis | in Stücken
+- 300 g kartoffel | geschält, in Würfeln
+- 1 stk zwiebel | grob gewürfelt
+- 20 g ingwer | in Scheiben
+- 2 el rapsoel
+- 400 ml kokosmilch
+- 3 tl bruehe
+- 1 stk limette
+= Dazu
+- 250 g baguette | in Scheiben
+- 2 el olivenoel
+- 4 el kuerbiskern
+1. Zwiebel, Ingwer und Kürbis im Öl 6 Minuten anbraten, bis der Kürbis etwas Farbe hat.
+2. Kartoffeln, Brühe und 800 ml Wasser zugeben und 20 Minuten köcheln, bis alles weich ist.
+3. Kokosmilch zugeben, fein pürieren und mit Limettensaft, Salz und Pfeffer abschmecken.
+4. Baguette in einer Pfanne im Olivenöl von beiden Seiten goldbraun rösten, Kürbiskerne kurz mitrösten.
+anrichten: Suppe mit Kürbiskernen bestreuen, Röstbrot dazu.
+wissen: Hokkaido muss nicht geschält werden, die Schale wird beim Kochen weich.
+tipp: Ein Löffel Currypulver passt gut dazu.
+reste: Hält 3 Tage und lässt sich einfrieren.
+
+# Wraps mit Bohnen, Mais und Avocado
+id: wraps-bohnen-avocado
+info: Warme Bohnenfüllung, cremige Avocado und knackiger Salat, zusammengerollt.
+zeit: 25
+aktiv: 25
+stufe: 2.4
+kueche: mexikanisch
+kinder: ja
+geraete: herd
+= Füllung
+- 480 g kidneybohne | abgespült
+- 285 g mais | abgetropft
+- 1 stk zwiebel | gewürfelt
+- 1 stk paprika | gewürfelt
+- 2 el rapsoel
+- 2 tl kreuzkuemmel
+- 2 tl paprikapulver
+- 200 g passata
+= Im Wrap
+- 8 stk wrap
+- 2 stk avocado
+- 1 stk limette
+- 0.5 stk eisbergsalat | in Streifen
+1. Zwiebel und Paprika im Öl 5 Minuten braten. Kreuzkümmel und Paprikapulver 30 Sekunden mitrösten.
+2. Bohnen, Mais und Passata zugeben und 6 Minuten köcheln, bis die Füllung dick ist. Salzen und pfeffern.
+3. Avocados mit Limettensaft und Salz zerdrücken.
+4. Wraps in einer trockenen Pfanne kurz erwärmen. Mit Avocado bestreichen, mit Salat und Füllung belegen und fest aufrollen.
+anrichten: Schräg halbieren und sofort essen.
+wissen: Warme Wraps reißen beim Rollen nicht.
+tipp: Chilisauce auf den Tisch stellen, dann würzt jeder selbst.
+reste: Die Füllung hält 3 Tage und schmeckt auch zu Reis.
+
+# Spaghetti mit Tomatenpesto
+id: spaghetti-tomatenpesto
+info: Würziges rotes Pesto aus getrockneten Tomaten und Walnüssen, in zehn Minuten gerührt.
+zeit: 20
+aktiv: 15
+stufe: 2.2
+kueche: italienisch
+kinder: ja
+geraete: herd, mixer
+= Pesto
+- 150 g getr-tomaten | abgetropft
+- 80 g walnuss
+- 1 zehe knoblauch
+- 2 el tomatenmark
+- 5 el olivenoel
+- 1 el balsamico
+= Nudeln
+- 400 g spaghetti
+- 250 g kirschtomate | halbiert
+- 80 g rucola
+1. Spaghetti in Salzwasser bissfest kochen. Vor dem Abgießen eine Tasse Kochwasser aufheben.
+2. Getrocknete Tomaten, Walnüsse, Knoblauch, Tomatenmark, Öl und Balsamico grob pürieren.
+3. Pesto mit 150 ml Kochwasser cremig rühren. Nudeln und Kirschtomaten 1 Minute darin schwenken, mit Salz und Pfeffer abschmecken.
+4. Rucola unterheben.
+anrichten: Sofort servieren, solange das Pesto glänzt.
+wissen: Die Stärke im Kochwasser verbindet Öl und Tomaten zu einer Sauce.
+tipp: Doppelte Menge machen: Das Pesto passt auch aufs Brot.
+reste: Pesto hält mit Öl bedeckt 5 Tage im Kühlschrank.
+
+# Couscous mit Ofengemüse und Kichererbsen
+id: couscous-ofengemuese-kichererbsen
+info: Gemüse und Kichererbsen rösten im Ofen, der Couscous quillt nebenbei.
+zeit: 40
+aktiv: 15
+stufe: 2.9
+kueche: orientalisch
+art: vorkochen
+kinder: ja
+geraete: ofen
+= Ofengemüse
+- 2 stk paprika | in Stücken
+- 1 stk zucchini | in Scheiben
+- 1 stk zwiebel-rot | in Spalten
+- 265 g kichererbse | abgespült, trocken getupft
+- 4 el olivenoel
+- 2 tl kreuzkuemmel
+- 1 tl paprikapulver
+= Couscous
+- 300 g couscous
+- 2 tl bruehe
+- 1 stk zitrone
+- 1 bund petersilie | gehackt
+1. Ofen auf 220 °C Ober-/Unterhitze vorheizen. Paprika, Zucchini, Zwiebel und Kichererbsen mit 3 EL Öl, Kreuzkümmel, Paprikapulver, Salz und Pfeffer auf einem Blech mischen.
+2. 25 Minuten rösten, bis das Gemüse braune Ränder hat. Nach der Hälfte wenden.
+3. Couscous mit Brühe und 350 ml kochendem Wasser übergießen und zugedeckt 8 Minuten quellen lassen.
+4. Couscous mit dem restlichen Öl, Zitronensaft und Petersilie auflockern.
+anrichten: Couscous auf die Teller geben, Ofengemüse darüber.
+wissen: Trocken getupfte Kichererbsen werden im Ofen knusprig. Nasse bleiben weich.
+tipp: Wer mag, gibt Joghurt oder Feta dazu.
+reste: Hält 3 Tage und schmeckt auch kalt.
+
+# Knuspriger Tofu mit Kartoffelpüree und Rahmspinat
+id: knuspertofu-pueree-spinat
+info: Wie ein Teller aus der Kindheit, nur mit Tofu in knuspriger Panade.
+zeit: 40
+aktiv: 35
+stufe: 2.3
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd
+= Tofu
+- 400 g tofu | in 8 Scheiben
+- 3 el mehl
+- 8 el paniermehl
+- 2 el senf
+- 5 el rapsoel
+= Püree
+- 1000 g kartoffel-mehlig | geschält, in Stücken
+- 200 ml hafersahne
+- 2 el olivenoel
+= Spinat
+- 600 g spinat-tk
+- 1 stk zwiebel | fein gewürfelt
+- 200 ml hafersahne
+- 1 prise muskat
+1. Kartoffeln in Salzwasser 20 Minuten weich kochen.
+2. Mehl mit 6 EL Wasser, Senf und Salz glatt rühren. Tofu trocken tupfen, erst hineintauchen, dann im Paniermehl wenden.
+3. Tofu im heißen Rapsöl je Seite 4 Minuten goldbraun braten.
+4. Zwiebel in etwas Öl 3 Minuten anbraten. Spinat mit Hafersahne zugeben, 8 Minuten köcheln und mit Muskat, Salz und Pfeffer würzen.
+5. Kartoffeln abgießen, zerstampfen und mit warmer Hafersahne und Olivenöl verrühren.
+anrichten: Püree und Spinat nebeneinander, Tofu obenauf, damit er knusprig bleibt.
+wissen: Senf in der Mehlmischung gibt Würze und hält die Panade fest.
+tipp: Räuchertofu schmeckt noch kräftiger.
+reste: Püree und Spinat halten 2 Tage. Den Tofu frisch braten.

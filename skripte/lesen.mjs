@@ -3,7 +3,7 @@ import { readFileSync, readdirSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { AIRFRYER, berechne, inBasis, istEinfach, pruefeArten, pruefeTeller } from '../src/logik/teller.mjs'
-import { ausgefallen } from '../src/logik/skala.mjs'
+import { ausEigen, ausgefallen } from '../src/logik/skala.mjs'
 import { jeSchritt, worte, wuerze } from '../src/logik/worte.mjs'
 
 export const WURZEL = join(dirname(fileURLToPath(import.meta.url)), '..')
@@ -82,9 +82,13 @@ export function leseZusatz(katalog, ersatz = readFileSync(join(WURZEL, 'daten/er
   return katalog
 }
 
-const KOPF = ['id', 'info', 'zeit', 'aktiv', 'kueche', 'art', 'kinder', 'scharf', 'geraete', 'airfryer', 'anrichten', 'wissen', 'tipp', 'reste']
-// Titel sollen alle verstehen, auch ohne Küchenwissen. Diese Wörter gehören in die Beschreibung.
-const FACHWORT = /belugalinse|rouille|kachumber|saganaki|puttanesca|livornese|romesco|edamame|shawarma|tikka|larb|piccata|jerk|pho\b|ramen|saltimbocca|köfte|kofta|stir-fry|caprese|chimichurri|bulgogi|stroganoff|tabouleh|tahini|tagliata|milanese|souvlaki|moussaka|çılbır|nocken|harissa|ribollita|okonomiyaki|bibimbap|radicchio|huevos|raita|\bdal\b|frittata|caponata|ratatouille|mujaddara|gado|soba|quesadilla|graup|mapo|satay|cassoulet|kung pao|miso|patties|katsu|masala|harira|fajita|enchilada|albóndigas|carne asada|keema|saag|sambar|cobb|cajun|coleslaw|jambalaya|chowder|niçoise|basquais|pistou|soufflé|bourguignon|shakshuka|involtini|scramble|arrabbiata|norma|ceci|fagioli|ajvar|đuveč|ajillo|tonnato|sud\b|pochiert|slaw|skyr|halloumi|pak choi|seitling|topping|crunch/i
+/** Von Hand eingeschätzte ältere Gerichte: id -> [bekannt, Stufe] */
+const leseBekannt = () => Object.fromEntries(readFileSync(join(WURZEL, 'daten/bekannt.txt'), 'utf8').split('\n').filter((z) => z.trim() && !z.startsWith('#')).map((z) => { const [id, b, s] = z.trim().split(/\s+/); return [id, [Number(b), Number(s)]] }))
+
+const KOPF = ['id', 'stufe', 'bekannt', 'info', 'zeit', 'aktiv', 'kueche', 'art', 'kinder', 'scharf', 'geraete', 'airfryer', 'anrichten', 'wissen', 'tipp', 'reste']
+// Titel sollen alle verstehen, auch ohne Küchenwissen. Namen, die jeder von der Speisekarte kennt (Carbonara, Shakshuka, Tikka Masala), dürfen hinein.
+// Diese Wörter gehören in die Beschreibung, es sei denn, der Titel erklärt sie nach einem Doppelpunkt selbst.
+const FACHWORT = /belugalinse|rouille|kachumber|saganaki|livornese|romesco|edamame|shawarma|larb|piccata|jerk|pho\b|ramen|kofta|stir-fry|caprese|chimichurri|bulgogi|stroganoff|tabouleh|tahini|tagliata|milanese|souvlaki|çılbır|nocken|harissa|ribollita|okonomiyaki|bibimbap|radicchio|huevos|raita|frittata|caponata|mujaddara|gado|soba|graup|mapo|satay|cassoulet|kung pao|miso|patties|katsu|harira|albóndigas|carne asada|keema|saag|sambar|cobb|cajun|coleslaw|jambalaya|chowder|niçoise|basquais|pistou|soufflé|involtini|scramble|ceci|fagioli|ajvar|đuveč|ajillo|tonnato|sud\b|pochiert|slaw|skyr|pak choi|seitling|topping|crunch/i
 // Komponenten mit fremdem Namen bekommen eine Übersetzung dazu, weil die Schritte den Namen weiter benutzen.
 const KLARTEXT = {
   Rouille: 'Paprika-Dip (Rouille)', Kachumber: 'Gurken-Tomaten-Salat (Kachumber)', Raita: 'Gurken-Dip (Raita)', 'Reis und Raita': 'Reis und Gurken-Dip (Raita)', Romesco: 'Paprika-Mandel-Sauce (Romesco)',
@@ -143,7 +147,7 @@ function bildeVariante(g, v, katalog, fehler) {
 export function leseRezepte(katalog, dateien) {
   const ordner = join(WURZEL, 'daten/rezepte')
   const texte = dateien ?? readdirSync(ordner).filter((d) => d.endsWith('.txt')).sort().map((d) => readFileSync(join(ordner, d), 'utf8'))
-  const rezepte = [], fehler = [], hinweise = [], roh = []
+  const rezepte = [], fehler = [], hinweise = [], roh = [], bekannt = leseBekannt()
   for (const text of texte) for (const block of text.split(/^# /m).slice(1)) {
     const [grund, ...varianten] = block.split(/^~ /m).map((b) => leseBlock(b, fehler))
     roh.push(grund, ...varianten.map((v) => bildeVariante(grund, v, katalog, fehler)))
@@ -157,10 +161,16 @@ export function leseRezepte(katalog, dateien) {
       ...(kopf.scharf === 'ja' && { scharf: true }), kinder: kopf.kinder === 'ja', geraete: (kopf.geraete ?? '').split(',').map((s) => s.trim()).filter((s) => s && s !== 'keine'),
       anrichten: kopf.anrichten, wissen: kopf.wissen, tipp: kopf.tipp, reste: kopf.reste, ...(kopf.airfryer && { airfryer: kopf.airfryer }),
       portionen: 4, zutaten, schritte, familie: grund ?? kopf.id,
+      bekannt: kopf.bekannt ? Number(kopf.bekannt) : bekannt[kopf.id]?.[0] ?? (kopf.stufe ? 2 : 0),
     }
+    const stufe = Number(kopf.stufe ?? bekannt[kopf.id]?.[1])
+    if (stufe) r.ausgefallen = stufe
+    if (stufe && !(stufe >= 1 && stufe <= 5)) melde(`Stufe ${stufe} gibt es nicht`)
+    if (kopf.stufe && bekannt[kopf.id]) melde('steht in bekannt.txt und hat trotzdem eine eigene Stufe')
     if (pruefeRezept(r, (kopf.art ?? '').split(',').map((s) => s.trim()).filter((s) => s && s !== 'keine'), katalog, melde, hinweise)) rezepte.push(r)
   }
   const ids = rezepte.map((r) => r.id)
+  if (!dateien) for (const id in bekannt) if (!ids.includes(id)) fehler.push(`bekannt.txt: ${id} gibt es nicht`)
   ids.forEach((id, i) => ids.indexOf(id) !== i && fehler.push(`${id}: id doppelt`))
   const titel = rezepte.map((r) => r.titel)
   titel.forEach((t, i) => titel.indexOf(t) !== i && fehler.push(`${rezepte[i].id}: Titel doppelt: ${t}`))
@@ -174,9 +184,10 @@ export function pruefeRezept(r, arten, katalog, melde, hinweise) {
   for (const g of r.geraete) if (!GERAETE.includes(g)) melde(`unbekanntes Gerät ${g}`)
   if (r.schritte.length < 3) melde('weniger als 3 Schritte')
   if (r.titel.length > 60) melde(`Titel zu lang (${r.titel.length})`)
-  const fremd = r.titel.match(FACHWORT)
+  const fremd = !r.titel.includes(': ') && r.titel.match(FACHWORT)
   if (fremd) melde(`Titel enthält „${fremd[0]}“. Im Titel stehen Alltagswörter, der Originalname kommt in die info.`)
   if (r.scharf && !/scharf/i.test(`${r.titel} ${r.info}`)) melde('ist scharf, sagt es aber weder im Titel noch in der info')
+  if (r.kinder && r.zutaten.some((z) => katalog[z.id]?.abneigungen.includes('alkohol'))) melde('enthält Alkohol und ist deshalb nichts für Kinder')
   if (r.scharf && r.kinder) melde('scharf und kindgerecht passt nicht zusammen')
   for (const z of r.zutaten) if (KLARTEXT[z.teil]) z.teil = KLARTEXT[z.teil]
   let gut = true
@@ -190,7 +201,7 @@ export function pruefeRezept(r, arten, katalog, melde, hinweise) {
   Object.assign(r, berechne(r, katalog))
   for (const a of arten) if (!ARTEN.includes(a)) melde(`unbekannte Art ${a}`)
   r.arten = [...(istEinfach(r, katalog) ? ['einfach'] : []), ...arten]
-  r.ausgefallen ??= ausgefallen(r, katalog)
+  r.ausgefallen ??= r.bekannt ? ausgefallen(r, katalog) : ausEigen(ausgefallen(r, katalog))
   for (const v of pruefeArten(r)) melde(v)
   const monate = r.zutaten.map((z) => katalog[z.id].saison).filter(Boolean)
   if (monate.length) r.saison = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].filter((m) => monate.every((x) => x.includes(m)))

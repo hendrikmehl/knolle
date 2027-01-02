@@ -29,6 +29,10 @@ export const G = {
   kuerbis: g('kuerbis', 'Kürbis', 'Kürbis', 'A', 500, 900, 'g', 'in kleinen Würfeln', 30, 'Hokkaido wird beim Garen sämig und bindet die Sauce ganz nebenbei.', 'Hokkaido muss nicht geschält werden. Die Schale wird beim Garen weich.'),
   fenchel: g('fenchel', 'Fenchel', 'Fenchel', 'A', 400, 700, 'g', 'in dünnen Spalten', 30, 'Gebratener Fenchel verliert das Strenge und wird mild und süß.', 'Das Fenchelgrün hacken und zum Schluss darüberstreuen.', 0.5),
   mais: g('mais', 'Mais', 'Mais', 'C', 285, 450, 'g', 'abgetropft', 0, 'Mais bringt Süße und Biss. Beides braucht ein Gegengewicht, deshalb kommt am Ende etwas Säure dazu.', 'Mais gut abtropfen lassen, sonst spritzt er in der Pfanne.'),
+  pastinake: g('pastinake', 'Pastinaken', 'Pastinaken', 'A', 400, 700, 'g', 'in dünnen Scheiben', 35, 'Pastinaken sind süßer als Möhren und bräunen schneller. Mittlere Hitze reicht.', 'Bei dicken Pastinaken den holzigen Kern herausschneiden.', 0.7),
+  topinambur: g('topinambur', 'Topinambur', 'Topinambur', 'A', 400, 750, 'g', 'gebürstet, in dünnen Scheiben', 35, 'Topinambur wird gebraten außen knusprig und innen cremig. Er schmeckt nussig, fast wie Artischocke.', 'Topinambur muss nicht geschält werden. Gründlich bürsten reicht.', 1),
+  mangold: g('mangold', 'Mangold', 'Mangold', 'B', 450, 750, 'g', 'in feinen Streifen', 20, 'Mangold schmeckt wie kräftiger Spinat, hat aber knackige Stiele.', 'Die Stiele zwei Minuten vor den Blättern in die Pfanne geben.', 0.7),
+  steckruebe: g('steckruebe', 'Steckrüben', 'Steckrüben', 'A', 500, 900, 'g', 'geschält, in kleinen Würfeln', 35, 'Steckrüben schmecken roh scharf und werden beim Kochen mild und süß.', 'Die Schale dick abschneiden, darunter sitzt eine holzige Schicht.', 0.6),
   zuckerschoten: g('zuckerschoten', 'Zuckerschoten', 'Zuckerschoten', 'C', 250, 500, 'g', undefined, 0, 'Zuckerschoten sollen knacken. Sie kommen deshalb ganz zum Schluss in die Pfanne.', 'Den Faden an der Seite abziehen, dann kaut nichts.', 0.3),
 }
 // Saison in der Sammlung kommt aus dem Katalog (Kürbis, Spargel, Rosenkohl …)
@@ -45,6 +49,7 @@ export const PAARE = {
     champignon+spitzkohl champignon+zuckerschoten bohnen+moehre spitzkohl+erbsen moehre+zucchini paprika+zucchini moehre+lauch paprika+lauch`),
   curry: P2(`blumenkohl+erbsen blumenkohl+spinat blumenkohl+moehre blumenkohl+paprika brokkoli+paprika brokkoli+moehre brokkoli+erbsen moehre+spinat kuerbis+spinat kuerbis+erbsen kuerbis+paprika moehre+erbsen paprika+zucchini paprika+erbsen paprika+spinat bohnen+paprika
     zucchini+spinat aubergine+zucchini aubergine+spinat aubergine+paprika moehre+lauch bohnen+moehre moehre+zucchini spinat+kirschtomate`),
+  besonders: P2('pastinake+moehre topinambur+champignon topinambur+lauch topinambur+spinat mangold+champignon mangold+kirschtomate steckruebe+moehre pastinake+champignon'),
   mexikanisch: P2('paprika+mais paprika+zucchini zucchini+mais paprika+kirschtomate mais+kirschtomate paprika+spinat mais+spinat champignon+paprika champignon+mais moehre+mais'),
 }
 const EINS = (s) => s.split(' ').map((x) => [x])
@@ -52,12 +57,15 @@ export const EINZELN = {
   deutsch: EINS('brokkoli moehre champignon bohnen blumenkohl kohlrabi spitzkohl wirsing rosenkohl paprika lauch spinat erbsen zucchini'),
   mediterran: EINS('zucchini paprika champignon spinat aubergine brokkoli fenchel bohnen kirschtomate erbsen moehre lauch'),
   asiatisch: EINS('brokkoli paprika bohnen zuckerschoten spitzkohl moehre champignon'),
+  besonders: EINS('pastinake topinambur mangold steckruebe'),
   curry: EINS('blumenkohl spinat kuerbis brokkoli paprika moehre aubergine bohnen zucchini'),
 }
 export const schluessel = (gs) => gs.join('+')
 export const gemuese = (gg) => gg.split('+').map((x) => ({ id: x, ...G[x] }))
-/** Zutatenzeilen: ein Gemüse in voller, zwei in halber Menge */
-export const gz = (gs, teil, schnitt = {}, faktor = 1) => gs.map((x) => { const m = (gs.length > 1 ? x.h : x.v) * faktor; return [teil, x.e === 'stk' ? Math.max(0.5, Math.round(m * 2) / 2) : Math.round(m / 50) * 50 || m, x.e, x.k, schnitt[x.id] ?? x.s] })
+/** So viel Gemüse, wie normal dazugehört: etwa 120 g je Portion. Wer mehr will, wählt das Ziel „Viel Gemüse“. */
+const NORMAL = 0.65
+/** Zutatenzeilen: ein Gemüse in voller, zwei in halber Menge. Mais gibt es nur dosenweise. */
+export const gz = (gs, teil, schnitt = {}, faktor = 1) => gs.map((x) => { const m = x.id === 'mais' ? x.h : (gs.length > 1 ? x.h : x.v) * faktor * NORMAL; return [teil, x.e === 'stk' ? Math.max(0.5, Math.round(m * 2) / 2) : Math.round(m / 50) * 50 || m, x.e, x.k, schnitt[x.id] ?? x.s] })
 
 /** Gemüse in der Pfanne garen, das Harte zuerst. mit = was gleich am Anfang dabei ist, z. B. Zwiebel */
 export function pfanne(gs, fett = 'im restlichen Öl', mit = ['Zwiebel']) {
@@ -123,6 +131,8 @@ export const P = {
     w: 'Grillkäse behält beim Braten seine Form und bekommt eine Kruste. Er schmeckt heiß am besten.', t: 'Den Käse erst kurz vor dem Essen braten, kalt wird er fest.' },
   mozzarella: { n: 'Mozzarella', z: [[250, 'g', 'mozzarella', 'zerzupft']], nach: 'Mozzarella darauf verteilen und zugedeckt 2 Minuten schmelzen lassen.', min: 2, art: 'v',
     w: 'Mozzarella vorher abtropfen lassen. Die Lake würde die Sauce verwässern.', t: 'Zupfen statt schneiden: An den rauen Kanten hält die Sauce besser.' },
+  raclette: { n: 'Raclette-Käse', z: [[200, 'g', 'raclette']], nach: 'Raclette-Käse darauflegen und zugedeckt 2 Minuten schmelzen lassen.', min: 2, art: 'v', l: 0.6,
+    w: 'Raclette-Käse schmilzt besonders glatt und wird oben goldbraun. Zu lange gebacken trennt sich das Fett.', t: 'Ein guter Platz für alles, was vom Raclette-Abend übrig ist.' },
   parmesan: { n: 'Parmesan', z: [[80, 'g', 'hartkaese']], nach: 'Hartkäse darüberstreuen.', min: 0, art: 'v',
     w: 'Reifer Hartkäse würzt stärker als Salz. Deshalb erst am Schluss abschmecken.', t: 'Italienischer Hartkäse vom Discounter schmeckt fast wie Parmesan und kostet die Hälfte.' },
   ricotta: { n: 'Ricotta', z: [[400, 'g', 'ricotta']], nach: 'Ricotta in Klecksen daraufsetzen.', min: 0, art: 'v',
@@ -146,7 +156,7 @@ export const pn = (p) => P[p].s ?? P[p].n
 /** Name nach „mit“ */
 export const pd = (p) => P[p].d ?? P[p].n
 /** Käse und Knuspriges kommen erst ganz zum Schluss obenauf */
-export const OBENAUF = ['feta', 'parmesan', 'ricotta', 'mozzarella', 'halloumi', 'speck']
+export const OBENAUF = ['feta', 'parmesan', 'ricotta', 'mozzarella', 'halloumi', 'speck', 'raclette']
 export const ERWAERMEN = 'Hält 3 Tage im Kühlschrank. In der Pfanne oder im Ofen erwärmen.'
 export const REST = {
   f: 'Am besten frisch essen. Reste halten gekühlt 1 Tag.', m: 'Hält 3 Tage im Kühlschrank. Mit einem Schuss Wasser erwärmen.', v: 'Hält 3 Tage im Kühlschrank. Mit einem Schuss Wasser erwärmen.',

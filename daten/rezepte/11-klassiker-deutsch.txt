@@ -1,0 +1,1256 @@
+Klassiker: deutsche Küche und was bei uns auf den Tisch kommt.
+
+# Schnitzel mit Kartoffelsalat
+id: schnitzel-kartoffelsalat
+info: Dünn geklopft und in viel Fett gebraten, dazu lauwarmer Kartoffelsalat mit Brühe.
+zeit: 60
+aktiv: 45
+stufe: 1
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd
+= Kartoffelsalat
+- 1000 g kartoffel
+- 1 stk zwiebel | fein gewürfelt
+- 2 tl bruehe
+- 4 el essig
+- 2 tl senf
+- 4 el rapsoel
+- 1 bund schnittlauch | in Röllchen
+= Schnitzel
+- 500 g schnitzel | dünn geklopft
+- 2 stk ei
+- 6 el mehl
+- 100 g paniermehl
+- 100 ml rapsoel
+- 1 stk zitrone | in Spalten
+1. Kartoffeln mit Schale in Salzwasser 25 Minuten gar kochen, pellen und noch warm in Scheiben schneiden.
+2. Zwiebel mit Brühe, Essig, Senf und 200 ml Wasser aufkochen und über die warmen Kartoffeln gießen. Öl und Schnittlauch unterheben, mit Salz und Pfeffer abschmecken und ziehen lassen.
+3. Schnitzel salzen, erst in Mehl, dann in verquirltem Ei, dann in Paniermehl wenden. Das Paniermehl nicht andrücken.
+4. Schnitzel im heißen Öl bei mittlerer bis starker Hitze je Seite 3 Minuten goldbraun braten, dabei die Pfanne schwenken. Auf Küchenpapier abtropfen lassen.
+anrichten: Schnitzel neben den Salat legen, nicht darauf, sonst weicht die Panade. Zitronenspalten dazu.
+wissen: Locker panieren und die Pfanne schwenken: Dann wirft die Panade Wellen und löst sich knusprig vom Fleisch.
+tipp: Die warmen Kartoffeln saugen die Brühe auf. Kalte Kartoffeln schaffen das nicht.
+reste: Der Salat hält 2 Tage. Das Schnitzel schmeckt kalt auf Brot.
+
+# Jägerschnitzel mit Pommes
+id: jaegerschnitzel
+info: Schnitzel in dunkler Pilzrahmsauce, dazu Pommes aus dem Ofen.
+zeit: 40
+aktiv: 30
+stufe: 1
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd, ofen
+= Pommes
+- 800 g ofenpommes
+= Schnitzel
+- 500 g schnitzel
+- 3 el mehl
+- 3 el rapsoel
+= Jägersauce
+- 400 g champignon | in Scheiben
+- 1 stk zwiebel | fein gewürfelt
+- 1 el tomatenmark
+- 2 tl bruehe
+- 150 ml sahne
+- 0.5 bund petersilie | gehackt
+1. Ofen auf 220 °C Ober-/Unterhitze vorheizen. Pommes auf einem Blech verteilen und 22 Minuten knusprig backen, dabei einmal wenden.
+2. Schnitzel salzen, in Mehl wenden und im Öl bei starker Hitze je Seite 3 Minuten braun braten. Herausnehmen.
+3. Champignons in derselben Pfanne 7 Minuten kräftig braten. Zwiebel und Tomatenmark 3 Minuten mitbraten.
+4. Brühe, Sahne und 200 ml Wasser zugeben, den Bratsatz lösen und 5 Minuten einkochen. Mit Salz und Pfeffer abschmecken und die Schnitzel darin erwärmen.
+anrichten: Sauce über die Schnitzel geben, Petersilie darüber, Pommes daneben.
+wissen: Das Tomatenmark macht die Sauce dunkel und kräftig, ganz ohne Saucenpulver.
+tipp: Die Pommes nicht übereinander legen, sonst dämpfen sie, statt knusprig zu werden.
+reste: Die Sauce hält 2 Tage. Pommes frisch machen.
+
+# Rindergulasch mit Knödeln
+id: rindergulasch-klassisch
+info: So viele Zwiebeln wie Fleisch, das ist das ganze Geheimnis. Den Rest macht die Zeit.
+zeit: 150
+aktiv: 30
+stufe: 1.2
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd
+= Gulasch
+- 800 g gulasch
+- 6 stk zwiebel | in Scheiben
+- 3 el rapsoel
+- 3 el tomatenmark
+- 2 el paprikapulver
+- 1 tl majoran
+- 3 tl bruehe
+- 2 stk lorbeer
+- 1 el essig
+= Beilage
+- 800 g knoedel
+1. Fleisch trocken tupfen und im Öl in einem schweren Topf in zwei Runden je 5 Minuten dunkelbraun anbraten. Herausnehmen.
+2. Zwiebeln im Bratfett 12 Minuten goldbraun braten. Tomatenmark 2 Minuten mitrösten, Paprikapulver und Majoran kurz unterrühren und sofort mit Essig und 700 ml Wasser ablöschen.
+3. Fleisch, Brühe und Lorbeer zugeben und zugedeckt bei kleiner Hitze 110 Minuten schmoren, bis das Fleisch zart ist. Mit Salz und Pfeffer abschmecken.
+4. Knödel nach Packung in siedendem Salzwasser garen.
+anrichten: Zwei Knödel je Teller, Gulasch mit viel Sauce darüber.
+wissen: Die Zwiebeln zerkochen und binden die Sauce. Mehl oder Stärke braucht es nicht.
+tipp: Paprikapulver verbrennt schnell und wird bitter. Deshalb gleich ablöschen.
+reste: Hält 3 Tage, wird jeden Tag besser und lässt sich einfrieren.
+
+# Rinderrouladen mit Rotkohl und Kartoffelpüree
+id: rinderrouladen
+info: Gefüllt mit Senf, Speck und Gurke, in dunkler Sauce geschmort. Ein Sonntagsessen.
+zeit: 130
+aktiv: 50
+stufe: 1.5
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd
+= Rouladen
+- 600 g rouladen
+- 4 tl senf
+- 100 g speck
+- 4 stk gewuerzgurke | in Streifen
+- 3 stk zwiebel | in Streifen
+- 3 el rapsoel
+- 2 el tomatenmark
+- 200 g moehre | grob gewürfelt
+- 3 tl bruehe
+- 1 el staerke
+= Beilagen
+- 900 g kartoffel-mehlig | geschält, in Stücken
+- 150 ml milch
+- 30 g butter
+- 680 g rotkohl-glas
+1. Rouladen flach auslegen, salzen, pfeffern und mit Senf bestreichen. Speck, Gurken und ein Drittel der Zwiebeln darauf verteilen, aufrollen und mit Zahnstochern feststecken.
+2. Rouladen im Öl in einem schweren Topf rundum 8 Minuten dunkel anbraten und herausnehmen. Übrige Zwiebeln und Möhren 6 Minuten braten, Tomatenmark 2 Minuten mitrösten.
+3. Brühe und 700 ml Wasser angießen, Rouladen hineinlegen und zugedeckt bei kleiner Hitze 90 Minuten schmoren.
+4. Nach einer Stunde Kartoffeln in Salzwasser 20 Minuten garen, abgießen und mit heißer Milch und Butter stampfen. Rotkohl erhitzen.
+5. Rouladen herausheben. Stärke mit etwas kaltem Wasser glatt rühren, in die kochende Sauce geben und 2 Minuten köcheln. Mit Salz und Pfeffer abschmecken.
+anrichten: Roulade schräg halbieren, damit man die Füllung sieht, auf Püree setzen und Sauce darübergeben.
+wissen: Gutes Schmorfleisch braucht dunkle Röststoffe. Lass dir beim Anbraten Zeit.
+tipp: Schmeckt am nächsten Tag noch besser. Ideal, wenn Besuch kommt.
+reste: Hält 3 Tage und lässt sich samt Sauce einfrieren.
+
+# Schweinebraten mit Knödeln und Rotkohl
+id: schweinebraten-knoedel
+info: Langsam im Ofen gegart, mit dunkler Sauce aus dem Bräter.
+zeit: 180
+aktiv: 35
+stufe: 1.2
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd, ofen
+= Braten
+- 1000 g schweinebraten
+- 3 stk zwiebel | in Spalten
+- 200 g moehre | in Stücken
+- 2 zehe knoblauch
+- 2 el rapsoel
+- 2 tl majoran
+- 2 tl senf
+- 3 tl bruehe
+- 1 el staerke
+= Beilagen
+- 800 g knoedel
+- 680 g rotkohl-glas
+1. Ofen auf 170 °C Ober-/Unterhitze vorheizen. Fleisch mit Senf, Majoran, Salz und Pfeffer einreiben und im Öl in einem Bräter rundum 8 Minuten kräftig anbraten.
+2. Zwiebeln, Möhren und Knoblauch zugeben, 5 Minuten mitbraten. Brühe und 600 ml Wasser angießen.
+3. Im Ofen offen 140 Minuten garen, alle halbe Stunde mit Sauce begießen.
+4. Knödel nach Packung garen und Rotkohl erhitzen. Braten herausnehmen und 10 Minuten ruhen lassen.
+5. Sauce durch ein Sieb in einen Topf gießen, aufkochen und mit in Wasser glatt gerührter Stärke binden. Mit Salz abschmecken.
+anrichten: Braten in Scheiben schneiden, mit Sauce, Knödeln und Rotkohl servieren.
+wissen: Nacken hat feine Fettadern. Sie schmelzen beim langsamen Garen und halten das Fleisch saftig.
+tipp: Aus den Resten werden am nächsten Tag gebratene Knödelscheiben mit Bratenstreifen.
+reste: Hält 3 Tage. Dünn aufgeschnitten schmeckt er kalt auf Brot.
+
+# Hackbraten mit Kartoffelpüree
+id: hackbraten-pueree
+info: Saftiger Braten aus Hackfleisch, mit Zwiebelsauce und cremigem Püree.
+zeit: 80
+aktiv: 30
+stufe: 1
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd, ofen
+= Hackbraten
+- 700 g hack-gemischt
+- 80 g paniermehl
+- 120 ml milch
+- 2 stk ei
+- 1 stk zwiebel | fein gewürfelt
+- 1 el senf
+- 1 tl majoran
+= Sauce
+- 2 stk zwiebel | in Streifen
+- 2 tl bruehe
+- 1 el tomatenmark
+- 100 ml sahne
+= Püree
+- 1000 g kartoffel-mehlig | geschält, in Stücken
+- 200 ml milch
+- 40 g butter
+- 1 prise muskat
+1. Ofen auf 180 °C Ober-/Unterhitze vorheizen. Paniermehl in der Milch 5 Minuten quellen lassen. Mit Hack, Eiern, Zwiebelwürfeln, Senf, Majoran, Salz und Pfeffer verkneten und in einer großen Form zu einem Laib formen.
+2. Zwiebelstreifen um den Braten legen. Brühe und Tomatenmark in 400 ml Wasser verrühren, angießen und alles 55 Minuten backen.
+3. Nach einer halben Stunde Kartoffeln in Salzwasser 20 Minuten garen, abgießen und mit heißer Milch, Butter und Muskat stampfen.
+4. Braten herausheben. Den Sud mit der Sahne in einem Topf 5 Minuten einkochen und mit Salz und Pfeffer abschmecken.
+anrichten: Braten in dicke Scheiben schneiden, mit Püree und Zwiebelsauce servieren.
+wissen: Das gequollene Paniermehl bindet den Fleischsaft. So bleibt der Braten beim Schneiden saftig.
+tipp: Hart gekochte Eier in der Mitte machen daraus einen falschen Hasen.
+reste: Hält 3 Tage. Kalt auf Brot fast noch besser.
+
+# Kohlrouladen mit Kartoffeln
+id: kohlrouladen-klassisch
+info: Mit Hack gefüllte Kohlblätter, geschmort in dunkler Sauce.
+zeit: 100
+aktiv: 45
+stufe: 1.5
+kueche: deutsch
+art: hausmannskost, vorkochen
+kinder: ja
+geraete: herd
+= Kohlrouladen
+- 900 g weisskohl
+- 500 g hack-gemischt
+- 1 stk ei
+- 5 el paniermehl
+- 1 stk zwiebel | fein gewürfelt
+- 1 tl majoran
+- 1 tl senf
+= Sauce
+- 3 el rapsoel
+- 1 stk zwiebel-rot | in Streifen
+- 2 el tomatenmark
+- 3 tl bruehe
+- 100 ml sahne
+= Beilage
+- 800 g kartoffel
+1. Vom Kohl 8 große Blätter ablösen und in kochendem Salzwasser 5 Minuten garen, bis sie biegsam sind. Die dicken Rippen flach schneiden.
+2. Hack mit Ei, Paniermehl, Zwiebelwürfeln, Majoran, Senf, Salz und Pfeffer verkneten. Auf die Blätter verteilen, die Seiten einschlagen und fest aufrollen.
+3. Rouladen im Öl in einem weiten Topf rundum 8 Minuten dunkel anbraten. Zwiebelstreifen und Tomatenmark 2 Minuten mitrösten, Brühe und 500 ml Wasser zugeben und zugedeckt 50 Minuten schmoren.
+4. Kartoffeln in Salzwasser 25 Minuten garen und pellen. Sahne in die Sauce rühren, 5 Minuten einkochen und mit Salz und Pfeffer abschmecken.
+anrichten: Je zwei Rouladen mit viel Sauce und Kartoffeln servieren.
+wissen: Die Kohlblätter dürfen beim Anbraten richtig braun werden. Daher kommt die Farbe und der Geschmack der Sauce.
+tipp: Den übrigen Kohl fein schneiden und für eine Pfanne oder Suppe aufheben.
+reste: Hält 3 Tage und lässt sich einfrieren.
+
+# Königsberger Klopse mit Kapernsauce und Kartoffeln
+id: koenigsberger-klopse
+info: Zarte Fleischklöße in heller Sauce mit Kapern und Zitrone.
+zeit: 50
+aktiv: 35
+stufe: 1.5
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd
+= Klopse
+- 600 g hack-gemischt
+- 1 stk ei
+- 5 el paniermehl
+- 1 stk zwiebel | fein gewürfelt
+- 1 el senf
+- 4 tl bruehe
+- 2 stk lorbeer
+= Kapernsauce
+- 40 g butter
+- 4 el mehl
+- 150 ml sahne
+- 4 el kaper
+- 1 stk zitrone
+= Beilage
+- 900 g kartoffel | geschält
+1. Kartoffeln in Salzwasser 22 Minuten garen.
+2. Hack mit Ei, Paniermehl, Zwiebel, Senf, Salz und Pfeffer verkneten und zu 12 Klopsen formen. Brühe und Lorbeer in 1 Liter Wasser aufkochen, Klopse hineingeben und 14 Minuten bei kleiner Hitze gar ziehen lassen. Herausheben, den Sud aufheben.
+3. Butter in einem zweiten Topf schmelzen, Mehl 1 Minute darin anschwitzen. 500 ml vom Sud nach und nach einrühren und 5 Minuten köcheln.
+4. Sahne, Kapern und etwas Zitronensaft zugeben, mit Salz und Pfeffer abschmecken und die Klopse darin erwärmen.
+anrichten: Drei Klopse je Teller, viel Sauce darüber und Kartoffeln daneben.
+wissen: Der Sud soll nur zittern. Kochen die Klopse sprudelnd, werden sie fest und zerfallen.
+tipp: Ein Löffel Kapernwasser in der Sauce ersetzt einen Teil vom Salz.
+reste: Hält 2 Tage. Sanft erwärmen.
+
+# Bratwurst mit Sauerkraut und Kartoffelpüree
+id: bratwurst-sauerkraut
+info: Knusprige Bratwurst, mildes Sauerkraut mit Apfel und cremiges Püree.
+zeit: 40
+aktiv: 30
+stufe: 1
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd
+= Sauerkraut
+- 500 g sauerkraut
+- 170 g apfel | grob geraspelt
+- 1 stk zwiebel | in Streifen
+- 1 el rapsoel
+- 1 tl bruehe
+- 1 tl zucker
+= Püree
+- 900 g kartoffel-mehlig | geschält, in Stücken
+- 180 ml milch
+- 40 g butter
+- 1 prise muskat
+= Bratwurst
+- 400 g bratwurst
+- 1 el rapsoel
+- 3 el senf
+1. Zwiebel im Öl 4 Minuten glasig braten. Sauerkraut, Apfel, Brühe, Zucker und 150 ml Wasser zugeben und zugedeckt 20 Minuten schmoren.
+2. Währenddessen Kartoffeln in Salzwasser 20 Minuten garen, abgießen und mit heißer Milch, Butter und Muskat stampfen. Mit Salz abschmecken.
+3. Bratwürste im Öl bei mittlerer Hitze 12 Minuten rundum goldbraun braten.
+anrichten: Püree und Sauerkraut nebeneinander, Bratwurst darüber, Senf dazu.
+wissen: Bratwurst bei mittlerer Hitze braten. Zu heiß platzt sie, und der Saft landet in der Pfanne.
+tipp: Der Apfel nimmt dem Sauerkraut die Schärfe. So essen es auch Kinder.
+reste: Sauerkraut und Püree halten 2 Tage. Zusammen gebraten schmecken sie am nächsten Tag.
+
+# Currywurst mit Pommes
+id: currywurst-pommes
+info: Wie an der Bude, nur mit selbst gerührter Sauce aus Tomaten und Curry.
+zeit: 30
+aktiv: 20
+stufe: 1
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd, ofen
+= Pommes
+- 900 g ofenpommes
+= Currywurst
+- 500 g bratwurst
+- 1 el rapsoel
+= Currysauce
+- 1 stk zwiebel | fein gewürfelt
+- 1 el rapsoel
+- 1.5 el curry
+- 2 el tomatenmark
+- 250 g passata
+- 5 el ketchup
+- 1 el essig
+- 1 el zucker
+1. Ofen auf 220 °C Ober-/Unterhitze vorheizen. Pommes auf einem Blech verteilen und 22 Minuten knusprig backen, dabei einmal wenden.
+2. Zwiebel im Öl 5 Minuten goldgelb braten. Curry und Tomatenmark 1 Minute mitrösten. Passierte Tomaten, Ketchup, Essig und Zucker zugeben, salzen und 10 Minuten köcheln.
+3. Bratwürste im Öl in einer Pfanne bei mittlerer Hitze 12 Minuten braten und in Scheiben schneiden.
+anrichten: Wurst mit reichlich Sauce übergießen, Curry darüberstäuben und Pommes dazu.
+wissen: Currypulver entfaltet sich erst in heißem Fett. Nur eingerührt schmeckt es staubig.
+tipp: Die Sauce hält im Glas eine Woche im Kühlschrank.
+reste: Die Sauce hält 4 Tage. Wurst und Pommes frisch machen.
+
+# Kartoffelsuppe mit Würstchen
+id: kartoffelsuppe-wuerstchen
+info: Sämige Kartoffelsuppe mit Möhren und Lauch, dazu Wiener Würstchen.
+zeit: 40
+aktiv: 20
+stufe: 1
+kueche: deutsch
+art: hausmannskost, topf, vorkochen
+kinder: ja
+geraete: herd
+= Topf
+- 1000 g kartoffel-mehlig | gewürfelt
+- 250 g moehre | in Scheiben
+- 1 stk lauch | in Ringen
+- 1 stk zwiebel | gewürfelt
+- 30 g butter
+- 4 tl bruehe
+- 1 tl majoran
+- 150 ml sahne
+- 1 prise muskat
+- 400 g wiener | in Scheiben
+- 1 bund schnittlauch | in Röllchen
+1. Zwiebel, Lauch und Möhren in der Butter 5 Minuten anschwitzen. Kartoffeln, Brühe, Majoran und 1100 ml Wasser zugeben und 20 Minuten köcheln.
+2. Einen Teil der Kartoffeln im Topf zerstampfen, bis die Suppe sämig ist. Sahne und Muskat einrühren und mit Salz und Pfeffer abschmecken.
+3. Würstchen hineingeben und 5 Minuten bei kleiner Hitze heiß werden lassen.
+anrichten: In tiefe Teller schöpfen und mit Schnittlauch bestreuen. Brot passt dazu.
+wissen: Nur ein Teil wird zerstampft. So ist die Suppe cremig und hat trotzdem etwas zum Beißen.
+tipp: Würstchen nie kochen, sonst platzen sie.
+reste: Hält 3 Tage im Kühlschrank.
+~ Kartoffelsuppe mit Croûtons
+id: kartoffelsuppe-croutons
+info: Sämige Kartoffelsuppe mit Möhren und Lauch, obendrauf knusprige Brotwürfel.
+art: hausmannskost, vorkochen
+zeit: 45
+tausch: wiener > 4 scheibe mischbrot | in Würfeln
+dazu: Topf > 2 el rapsoel
+schritt 3: Brotwürfel im Öl in einer Pfanne 5 Minuten knusprig braten und leicht salzen.
+anrichten: In tiefe Teller schöpfen, mit Brotwürfeln und Schnittlauch bestreuen.
+tipp: Altes Brot wird am knusprigsten.
+
+# Linseneintopf mit Würstchen
+id: linseneintopf-wuerstchen
+info: Wie bei Oma, mit einem Schuss Essig zum Schluss.
+zeit: 55
+aktiv: 20
+stufe: 1
+kueche: deutsch
+art: hausmannskost, topf, vorkochen
+kinder: ja
+geraete: herd
+= Topf
+- 300 g tellerlinsen
+- 500 g kartoffel | gewürfelt
+- 250 g moehre | gewürfelt
+- 150 g knollensellerie | gewürfelt
+- 1 stk zwiebel | gewürfelt
+- 2 el rapsoel
+- 2 el tomatenmark
+- 4 tl bruehe
+- 2 stk lorbeer
+- 2 el essig
+- 400 g wiener
+1. Zwiebel, Möhren und Sellerie im Öl 6 Minuten anbraten. Tomatenmark 1 Minute mitrösten.
+2. Linsen, Brühe, Lorbeer und 1500 ml Wasser zugeben und 20 Minuten köcheln. Kartoffeln zugeben und 20 Minuten weiterköcheln, bis alles weich ist.
+3. Essig einrühren und mit Salz und Pfeffer abschmecken. Würstchen hineinlegen und 5 Minuten heiß werden lassen.
+anrichten: In tiefe Teller geben, ein Würstchen darauf, Senf und Essig auf den Tisch stellen.
+wissen: Essig kommt erst zum Schluss dazu. Säure hält die Schalen der Linsen hart.
+tipp: Tellerlinsen müssen nicht einweichen.
+reste: Hält 4 Tage und schmeckt aufgewärmt am besten.
+
+# Kartoffelpuffer mit Apfelmus
+id: kartoffelpuffer-apfelmus
+info: Frisch gerieben und kross gebraten. Mehr Kindheit geht nicht.
+zeit: 40
+aktiv: 40
+stufe: 1
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd
+= Puffer
+- 1200 g kartoffel
+- 1 stk zwiebel
+- 2 stk ei
+- 4 el mehl
+- 100 ml rapsoel
+= Dazu
+- 720 g apfelmus
+1. Kartoffeln schälen und mit der Zwiebel grob reiben. In einem Tuch kräftig ausdrücken, das Wasser auffangen und die abgesetzte Stärke zurück zu den Kartoffeln geben.
+2. Eier, Mehl, Salz und Pfeffer unterrühren.
+3. Öl in einer großen Pfanne erhitzen. Die Masse in kleinen Portionen flach hineindrücken und je Seite 4 Minuten goldbraun braten, bis alles verbraucht ist.
+4. Puffer auf Küchenpapier abtropfen lassen und leicht salzen.
+anrichten: Heiß aus der Pfanne auf den Tisch, Apfelmus daneben.
+wissen: Trockene Kartoffeln werden knusprig, nasse werden matschig. Das Ausdrücken ist der wichtigste Schritt.
+tipp: Im Ofen bei 100 °C bleiben fertige Puffer warm, bis alle gebraten sind.
+reste: Hält 1 Tag. In der Pfanne wieder kross braten.
+geraete: herd
+
+# Pellkartoffeln mit Kräuterquark und Leinöl
+id: pellkartoffeln-quark
+info: Ganz einfach und ganz gut: heiße Kartoffeln, kühler Quark, viele Kräuter.
+zeit: 35
+aktiv: 15
+stufe: 1
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd
+= Kartoffeln
+- 1400 g kartoffel
+- 50 g butter
+= Kräuterquark
+- 750 g quark
+- 100 ml milch
+- 1 bund schnittlauch | in Röllchen
+- 1 bund petersilie | fein gehackt
+- 1 stk zwiebel | fein gewürfelt
+- 2 el rapsoel
+1. Kartoffeln mit Schale in Salzwasser je nach Größe 25 Minuten garen, abgießen und kurz ausdampfen lassen.
+2. Quark mit Milch und Öl glatt rühren. Zwiebel, Schnittlauch und Petersilie unterheben und mit Salz und Pfeffer kräftig würzen.
+3. Kartoffeln pellen oder mit Schale aufbrechen und mit etwas Butter und Salz servieren.
+anrichten: Kartoffeln aufbrechen, Butter hinein und einen großen Klecks Quark daneben.
+wissen: Quark braucht mehr Salz, als man denkt. Erst nach fünf Minuten noch einmal abschmecken.
+tipp: Wer hat, nimmt Leinöl statt Rapsöl. Dann ist es das Original aus der Lausitz.
+reste: Der Quark hält 2 Tage. Kartoffeln am nächsten Tag braten.
+
+# Rahmspinat mit Spiegelei und Kartoffeln
+id: rahmspinat-spiegelei
+info: Der Klassiker für unter der Woche: cremiger Spinat, Salzkartoffeln, Spiegelei.
+zeit: 30
+aktiv: 20
+stufe: 1
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd
+= Kartoffeln
+- 1000 g kartoffel | geschält, halbiert
+= Rahmspinat
+- 800 g spinat-tk
+- 1 stk zwiebel | fein gewürfelt
+- 30 g butter
+- 2 el mehl
+- 150 ml milch
+- 100 ml sahne
+- 1 prise muskat
+= Spiegeleier
+- 8 stk ei
+- 2 el rapsoel
+1. Kartoffeln in Salzwasser 20 Minuten garen.
+2. Zwiebel in der Butter 4 Minuten glasig braten. Mehl 1 Minute mitrösten, Milch und Sahne einrühren. Spinat zugeben und zugedeckt 12 Minuten bei kleiner Hitze auftauen und köcheln lassen. Mit Salz, Pfeffer und Muskat würzen.
+3. Eier im Öl bei mittlerer Hitze 4 Minuten braten, bis das Eiweiß fest und das Eigelb noch weich ist. Salzen.
+anrichten: Spinat auf den Teller, Kartoffeln daneben, zwei Eier obenauf.
+wissen: Muskat gehört in jeden Rahmspinat. Eine Prise reicht, mehr schmeckt seifig.
+tipp: Das flüssige Eigelb ist die Sauce für die Kartoffeln.
+reste: Der Spinat hält 2 Tage.
+
+# Senfeier mit Kartoffeln
+id: senfeier-kartoffeln
+info: Weich gekochte Eier in cremiger Senfsauce. Günstig, schnell und immer gut.
+zeit: 30
+aktiv: 20
+stufe: 1
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd
+= Kartoffeln und Eier
+- 1000 g kartoffel | geschält, halbiert
+- 8 stk ei
+= Senfsauce
+- 50 g butter
+- 4 el mehl
+- 400 ml milch
+- 2 tl bruehe
+- 3 el senf
+- 1 tl zucker
+- 1 stk zitrone
+- 0.5 bund petersilie | gehackt
+1. Kartoffeln in Salzwasser 20 Minuten garen. Eier 7 Minuten kochen, kalt abschrecken und pellen.
+2. Butter in einem Topf schmelzen und das Mehl 1 Minute darin anschwitzen. Milch, Brühe und 250 ml Wasser nach und nach einrühren und 5 Minuten köcheln.
+3. Vom Herd nehmen, Senf, Zucker und einen Spritzer Zitronensaft einrühren und mit Salz und Pfeffer abschmecken. Eier halbieren und in die Sauce legen.
+anrichten: Kartoffeln in tiefe Teller, Eier darauf, viel Sauce und Petersilie darüber.
+wissen: Senf nie mitkochen. Hitze nimmt ihm die Schärfe und lässt ihn bitter werden.
+tipp: Halb mittelscharfer, halb süßer Senf macht die Sauce runder.
+reste: Am nächsten Tag aufessen.
+
+# Semmelknödel mit Pilzrahmsauce
+id: semmelknoedel-pilzrahm
+info: Selbst gemachte Semmelknödel in einer Sauce voller gebratener Pilze.
+zeit: 60
+aktiv: 40
+stufe: 1.8
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd
+= Knödel
+- 250 g knoedelbrot
+- 300 ml milch
+- 3 stk ei
+- 1 stk zwiebel | fein gewürfelt
+- 20 g butter
+- 1 bund petersilie | gehackt
+- 1 prise muskat
+= Pilzrahm
+- 700 g champignon | in Scheiben
+- 1 stk zwiebel-rot | fein gewürfelt
+- 3 el rapsoel
+- 1 tl thymian
+- 2 tl bruehe
+- 200 ml sahne
+1. Zwiebel in der Butter 4 Minuten glasig braten. Milch erwärmen und mit Zwiebel, Salz und Muskat über das Knödelbrot gießen. 15 Minuten ziehen lassen.
+2. Eier und die Hälfte der Petersilie unterkneten und mit nassen Händen 8 Knödel formen. In siedendem Salzwasser 18 Minuten gar ziehen lassen.
+3. Währenddessen Champignons im Öl bei starker Hitze 9 Minuten braun braten. Rote Zwiebel und Thymian 3 Minuten mitbraten.
+4. Brühe, Sahne und 200 ml Wasser zugeben, 5 Minuten einkochen und mit Salz und Pfeffer abschmecken.
+anrichten: Zwei Knödel in tiefe Teller setzen, Pilzrahm darüber und mit Petersilie bestreuen.
+wissen: Erst ein Probeknödel: Zerfällt er, fehlt noch ein Löffel Paniermehl.
+tipp: Übrige Knödel am nächsten Tag in Scheiben braten.
+reste: Hält 2 Tage.
+
+# Kartoffelgratin mit grünem Salat
+id: kartoffelgratin
+info: Dünne Kartoffelscheiben in Sahne gebacken, oben eine Kruste aus Käse.
+zeit: 75
+aktiv: 25
+stufe: 1.5
+kueche: franzoesisch
+art: hausmannskost
+kinder: ja
+geraete: ofen
+= Gratin
+- 1200 g kartoffel | geschält, in 3 mm dünnen Scheiben
+- 300 ml sahne
+- 250 ml milch
+- 1 zehe knoblauch | fein gerieben
+- 1 prise muskat
+- 120 g bergkaese | gerieben
+= Salat
+- 200 g salatmix
+- 1 stk gurke | in Scheiben
+- 3 el olivenoel
+- 1.5 el essig
+- 1 tl senf
+1. Ofen auf 180 °C Ober-/Unterhitze vorheizen. Sahne, Milch, Knoblauch, Muskat, Salz und Pfeffer verrühren.
+2. Kartoffeln dachziegelartig in eine flache Form schichten und mit der Sahnemischung übergießen. Bergkäse darüberstreuen.
+3. 55 Minuten backen, bis die Kartoffeln weich sind und die Oberfläche goldbraun ist. 5 Minuten ruhen lassen.
+4. Öl, Essig, Senf und etwas Salz verrühren und mit Salat und Gurke mischen.
+anrichten: Gratin in Stücken auf den Teller heben, Salat daneben.
+wissen: Kartoffeln nicht waschen, wenn sie geschnitten sind. Ihre Stärke bindet die Sahne.
+tipp: Festkochende Kartoffeln behalten ihre Form, mehlige machen das Gratin cremiger.
+reste: Hält 2 Tage und lässt sich im Ofen aufwärmen.
+
+# Bratkartoffeln mit Spiegelei und Gewürzgurke
+id: bratkartoffeln-spiegelei
+info: Richtig krosse Bratkartoffeln, Spiegelei und eine saure Gurke.
+zeit: 45
+aktiv: 30
+stufe: 1
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd
+= Pfanne
+- 1200 g kartoffel
+- 2 stk zwiebel | in Streifen
+- 5 el rapsoel
+- 30 g butter
+- 1 tl majoran
+= Dazu
+- 8 stk ei
+- 8 stk gewuerzgurke
+- 1 bund schnittlauch | in Röllchen
+1. Kartoffeln mit Schale in Salzwasser 18 Minuten kochen, kalt abspülen, pellen und in Scheiben schneiden.
+2. Kartoffeln in zwei Dritteln vom Öl in einer großen Pfanne 12 Minuten braten und nur zwei- bis dreimal wenden. Zwiebeln, Butter und Majoran zugeben und 6 Minuten weiterbraten. Mit Salz und Pfeffer würzen.
+3. Eier im übrigen Öl in einer zweiten Pfanne 4 Minuten braten und salzen.
+anrichten: Bratkartoffeln auf den Teller, zwei Eier darauf, Schnittlauch und Gewürzgurken dazu.
+wissen: Zwiebeln kommen erst dazu, wenn die Kartoffeln braun sind. Sonst verbrennen sie.
+tipp: Kartoffeln vom Vortag werden noch krosser.
+reste: Hält 1 Tag.
+~ Bauernfrühstück mit Speck und Ei
+id: bauernfruehstueck-speck
+info: Bratkartoffeln, Speck und Ei zusammen in einer Pfanne.
+stufe: 1
+dazu: Pfanne > 150 g speck
+tausch: ei > 6 stk ei
+schritt 2: Kartoffeln im Öl in einer großen Pfanne 12 Minuten braten und nur zwei- bis dreimal wenden. Zwiebeln, Speck, Butter und Majoran zugeben und 6 Minuten weiterbraten.
+schritt 3: Eier mit Salz und Pfeffer verquirlen, über die Kartoffeln gießen und 4 Minuten bei kleiner Hitze stocken lassen.
+anrichten: Aus der Pfanne auf die Teller verteilen, Schnittlauch darüber und Gewürzgurken dazu.
+
+# Maultaschen mit Röstzwiebeln und Kartoffelsalat
+id: maultaschen-kartoffelsalat
+info: Gebratene Gemüsemaultaschen mit Zwiebelschmelze und lauwarmem Kartoffelsalat.
+zeit: 50
+aktiv: 35
+stufe: 1.3
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd
+= Kartoffelsalat
+- 800 g kartoffel
+- 2 tl bruehe
+- 3 el essig
+- 2 tl senf
+- 3 el rapsoel
+- 1 bund schnittlauch | in Röllchen
+= Maultaschen
+- 720 g maultasche
+- 3 stk zwiebel | in feinen Ringen
+- 50 g butter
+1. Kartoffeln mit Schale in Salzwasser 25 Minuten garen, pellen und warm in Scheiben schneiden.
+2. Brühe, Essig, Senf und 150 ml Wasser erhitzen und über die Kartoffeln gießen. Öl und Schnittlauch unterheben und mit Salz und Pfeffer abschmecken.
+3. Zwiebeln in der Butter bei mittlerer Hitze 12 Minuten goldbraun braten und herausnehmen. Maultaschen in derselben Pfanne je Seite 3 Minuten braten.
+anrichten: Maultaschen auf den Salat setzen und die Zwiebeln darüber verteilen.
+wissen: Schmälzen heißt: mit gebräunten Zwiebeln und Butter übergießen. Genau das macht den Geschmack.
+tipp: Wer es flüssig mag, gibt Maultaschen in heiße Brühe statt in die Pfanne.
+reste: Der Salat hält 2 Tage.
+
+# Schupfnudeln mit Sauerkraut und Speck
+id: schupfnudeln-sauerkraut
+info: Kross gebratene Schupfnudeln aus der Pfanne, wie auf dem Weihnachtsmarkt.
+zeit: 25
+aktiv: 20
+stufe: 1.2
+kueche: deutsch
+art: hausmannskost, topf
+kinder: ja
+geraete: herd
+= Pfanne
+- 1000 g schupfnudel
+- 500 g sauerkraut | ausgedrückt
+- 200 g speck
+- 2 stk zwiebel | in Streifen
+- 3 el rapsoel
+- 1 tl zucker
+- 0.5 bund petersilie | gehackt
+1. Schupfnudeln im Öl in einer großen Pfanne 8 Minuten rundum goldbraun braten und herausnehmen.
+2. Speck und Zwiebeln in derselben Pfanne 5 Minuten braten. Sauerkraut und Zucker zugeben und 6 Minuten mitbraten, bis es Farbe nimmt.
+3. Schupfnudeln unterheben und mit Salz und Pfeffer abschmecken.
+anrichten: In der Pfanne auf den Tisch stellen und Petersilie darüberstreuen.
+wissen: Sauerkraut gut ausdrücken. Dann brät es und wird mild und leicht süß.
+tipp: Ein Klecks saure Sahne passt gut dazu.
+reste: Hält 2 Tage. In der Pfanne aufwärmen.
+~ Schupfnudeln mit Sauerkraut und Apfel
+id: schupfnudeln-sauerkraut-apfel
+info: Kross gebratene Schupfnudeln mit Sauerkraut, Apfel und einem Klecks saurer Sahne.
+stufe: 1.5
+tausch: speck > 200 g apfel | in Spalten
+dazu: Pfanne > 200 g saure-sahne
+schritt 2: Zwiebeln in derselben Pfanne 5 Minuten braten. Sauerkraut, Apfel und Zucker zugeben und 6 Minuten mitbraten, bis alles Farbe nimmt.
+anrichten: In der Pfanne auf den Tisch stellen, Petersilie darüberstreuen und saure Sahne dazu reichen.
+tipp: Säuerliche Äpfel wie Boskop behalten ihre Form am besten.
+
+# Flammkuchen mit Speck und Zwiebeln
+id: flammkuchen-elsaesser
+info: Dünner, knuspriger Boden mit Crème fraîche, Speck und Zwiebeln. Das Original aus dem Elsass.
+zeit: 40
+aktiv: 25
+stufe: 1.2
+kueche: franzoesisch
+art: hausmannskost
+kinder: ja
+geraete: ofen
+= Teig
+- 400 g mehl
+- 4 el rapsoel
+= Belag
+- 400 g creme-fraiche
+- 200 g speck
+- 3 stk zwiebel | in hauchdünnen Ringen
+- 1 prise muskat
+1. Mehl, 220 ml lauwarmes Wasser, Öl und 1 TL Salz 5 Minuten zu einem glatten Teig kneten. Zugedeckt 15 Minuten ruhen lassen.
+2. Ofen mit einem Blech auf 250 °C Ober-/Unterhitze vorheizen. Crème fraîche mit Muskat, Salz und Pfeffer verrühren.
+3. Teig vierteln, auf Backpapier so dünn wie möglich ausrollen, mit Crème fraîche bestreichen und mit Speck und Zwiebeln belegen.
+4. Nacheinander je 2 Stück auf dem heißen Blech 9 Minuten backen, bis der Rand dunkle Blasen hat.
+anrichten: Sofort in Stücke schneiden und aus der Hand essen.
+wissen: Je heißer der Ofen und das Blech, desto knuspriger der Boden. Vorheizen ist hier Pflicht.
+tipp: Mit fertigem Flammkuchenteig aus dem Kühlregal ist es in 20 Minuten fertig.
+reste: Frisch am besten. Kalt als Snack.
+~ Flammkuchen mit Ziegenkäse, Honig und Walnüssen
+id: flammkuchen-ziegenkaese-honig
+info: Knuspriger Boden mit Ziegenkäse, Zwiebeln und etwas Honig.
+stufe: 2.8
+tausch: speck > 200 g ziegenkaese | in Scheiben
+dazu: Belag > 2 el honig
+dazu: Belag > 50 g walnuss | grob gehackt
+schritt 3: Teig vierteln, auf Backpapier so dünn wie möglich ausrollen, mit Crème fraîche bestreichen und mit Ziegenkäse, Zwiebeln und Walnüssen belegen.
+anrichten: Honig darüberträufeln, sofort in Stücke schneiden und aus der Hand essen.
+
+# Zwiebelkuchen mit Speck
+id: zwiebelkuchen
+info: Saftiger Kuchen mit viel Zwiebeln, Ei und saurer Sahne. Passt in den Herbst und zu Gästen.
+zeit: 75
+aktiv: 30
+stufe: 1.5
+kueche: deutsch
+art: hausmannskost, vorkochen
+kinder: ja
+geraete: herd, ofen
+= Boden
+- 300 g quicheteig
+= Füllung
+- 900 g zwiebel | in feinen Scheiben
+- 150 g speck
+- 30 g butter
+- 1 tl kreuzkuemmel
+- 3 stk ei
+- 300 g saure-sahne
+- 2 el mehl
+1. Speck in der Butter 3 Minuten auslassen. Zwiebeln und Kreuzkümmel zugeben und bei mittlerer Hitze 20 Minuten weich und goldgelb braten. Etwas abkühlen lassen.
+2. Ofen auf 190 °C Ober-/Unterhitze vorheizen. Eine Form mit dem Teig auslegen und den Boden mehrmals einstechen.
+3. Eier, saure Sahne und Mehl verrühren, mit Salz und Pfeffer würzen und die Zwiebeln untermischen. Auf dem Teig verteilen.
+4. 40 Minuten backen, bis die Füllung fest und goldbraun ist. 10 Minuten ruhen lassen.
+anrichten: Lauwarm in Stücke schneiden. Ein Blattsalat passt dazu.
+wissen: Zwanzig Minuten für die Zwiebeln sind nicht zu viel. Sie verlieren die Schärfe und werden süß.
+tipp: Traditionell kommt Kümmel hinein. Kreuzkümmel ist milder und bekömmlich.
+reste: Hält 3 Tage und schmeckt auch kalt.
+
+# Quiche Lorraine mit Speck und Käse
+id: quiche-lorraine
+info: Die klassische Quiche aus Lothringen: Speck, Ei, Sahne und Käse.
+zeit: 60
+aktiv: 20
+stufe: 1.5
+kueche: franzoesisch
+art: hausmannskost, vorkochen
+kinder: ja
+geraete: herd, ofen
+= Boden
+- 300 g quicheteig
+= Füllung
+- 250 g speck
+- 1 stk lauch | in feinen Ringen
+- 4 stk ei
+- 200 ml sahne
+- 150 ml milch
+- 120 g bergkaese | gerieben
+- 1 prise muskat
+1. Ofen auf 190 °C Ober-/Unterhitze vorheizen. Eine Form mit dem Teig auslegen, den Boden einstechen und 10 Minuten vorbacken.
+2. Speck in einer Pfanne 4 Minuten auslassen, Lauch zugeben und 5 Minuten mitbraten.
+3. Eier, Sahne, Milch und Bergkäse verrühren und mit Pfeffer und Muskat würzen. Speck und Lauch auf dem Boden verteilen und den Guss darübergießen.
+4. 35 Minuten backen, bis die Mitte gerade fest ist. 10 Minuten ruhen lassen.
+anrichten: Lauwarm in Stücke schneiden, dazu Blattsalat.
+wissen: Die Quiche ist fertig, wenn die Mitte beim Rütteln noch leicht wackelt. Sie zieht beim Ruhen nach.
+tipp: Vorbacken hält den Boden knusprig.
+reste: Hält 3 Tage und schmeckt auch kalt.
+
+# Spinat-Feta-Quiche
+id: quiche-spinat-feta
+info: Knuspriger Boden, cremiger Spinat und würziger Feta.
+zeit: 60
+aktiv: 20
+stufe: 2
+kueche: franzoesisch
+art: hausmannskost, vorkochen
+kinder: ja
+geraete: herd, ofen
+= Boden
+- 300 g quicheteig
+= Füllung
+- 450 g spinat-tk | aufgetaut
+- 1 stk zwiebel | fein gewürfelt
+- 1 zehe knoblauch | gehackt
+- 2 el olivenoel
+- 200 g feta
+- 4 stk ei
+- 200 ml sahne
+- 1 prise muskat
+1. Ofen auf 190 °C Ober-/Unterhitze vorheizen. Eine Form mit dem Teig auslegen, den Boden einstechen und 10 Minuten vorbacken.
+2. Zwiebel und Knoblauch im Öl 4 Minuten glasig braten. Spinat gut ausdrücken, zugeben und 3 Minuten mitbraten.
+3. Eier und Sahne verrühren und mit Salz, Pfeffer und Muskat würzen. Spinat und zerbröselten Feta auf dem Boden verteilen und den Guss darübergießen.
+4. 35 Minuten backen, bis die Mitte gerade fest ist. 10 Minuten ruhen lassen.
+anrichten: Lauwarm in Stücke schneiden, dazu Tomatensalat oder Blattsalat.
+wissen: Nur gut ausgedrückter Spinat hält die Quiche schnittfest.
+tipp: Statt Spinat passen auch gebratener Lauch oder Zucchini.
+reste: Hält 3 Tage und schmeckt auch kalt.
+
+# Kaiserschmarrn mit Apfelmus
+id: kaiserschmarrn
+info: Luftig, in Butter gebräunt und mit Puderzucker-Kruste. Als süßes Hauptgericht.
+zeit: 30
+aktiv: 30
+stufe: 1.5
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd
+= Schmarrn
+- 6 stk ei
+- 400 ml milch
+- 250 g mehl
+- 4 el zucker
+- 60 g butter
+= Dazu
+- 720 g apfelmus
+- 1 tl zimt
+1. Eier trennen. Eigelbe mit Milch, Mehl und einer Prise Salz glatt rühren. Eiweiße steif schlagen und dabei die Hälfte vom Zucker einrieseln lassen. Eischnee unterheben.
+2. Ein Drittel der Butter in einer großen Pfanne schmelzen, den halben Teig hineingeben und zugedeckt bei mittlerer Hitze 5 Minuten stocken lassen. Vierteln, wenden und 3 Minuten weiterbacken.
+3. Mit Gabeln in Stücke reißen, etwas Butter und Zucker zugeben und 2 Minuten karamellisieren. Mit dem übrigen Teig wiederholen.
+4. Apfelmus mit Zimt verrühren.
+anrichten: Auf Teller häufen, Apfelmus dazu und wer mag Puderzucker darüber.
+wissen: Der Eischnee macht den Schmarrn luftig. Vorsichtig unterheben, nicht rühren.
+tipp: Mit einer Handvoll Rosinen im Teig ist es das Wiener Original.
+reste: Am besten sofort essen.
+
+# Pfannkuchen mit Apfelmus, Zucker und Zimt
+id: pfannkuchen-apfelmus
+info: Dünn, goldgelb und in der Mitte noch weich. Ein Abendessen, über das sich alle freuen.
+zeit: 35
+aktiv: 30
+stufe: 1
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd
+= Teig
+- 350 g mehl
+- 700 ml milch
+- 5 stk ei
+- 40 g butter
+- 3 el rapsoel
+= Dazu
+- 720 g apfelmus
+- 3 el zucker
+- 1 tl zimt
+1. Mehl, Milch, Eier und eine Prise Salz glatt rühren. Butter schmelzen, unterrühren und den Teig 10 Minuten ruhen lassen.
+2. Etwas Öl in einer Pfanne erhitzen, eine Kelle Teig hineingeben und durch Schwenken dünn verteilen. 2 Minuten backen, wenden und 1 Minute weiterbacken.
+3. So den ganzen Teig verbrauchen. Fertige Pfannkuchen unter einem Teller warm halten.
+4. Zucker und Zimt mischen.
+anrichten: Mit Apfelmus bestreichen oder mit Zimtzucker bestreuen und aufrollen.
+wissen: In der Ruhezeit quillt das Mehl. Der Teig reißt dann nicht und wird zarter.
+tipp: Der erste Pfannkuchen misslingt fast immer. Danach stimmt die Hitze.
+reste: Hält 2 Tage. In Streifen geschnitten sind sie eine Suppeneinlage.
+
+# Milchreis mit Apfelmus, Zucker und Zimt
+id: milchreis-apfelmus
+info: Langsam gerührt und richtig cremig, mit Zimt und Zucker. Als süßes Hauptgericht.
+zeit: 45
+aktiv: 15
+stufe: 1
+kueche: deutsch
+art: hausmannskost, topf, vorkochen
+kinder: ja
+geraete: herd
+= Topf
+- 300 g risottoreis
+- 1400 ml milch
+- 4 el zucker
+- 30 g butter
+= Dazu
+- 720 g apfelmus
+- 1 tl zimt
+- 2 el zucker
+1. Butter in einem Topf schmelzen und den Reis 1 Minute darin anschwitzen. Milch, Zucker und eine Prise Salz zugeben und unter Rühren aufkochen.
+2. Bei kleinster Hitze zugedeckt 35 Minuten quellen lassen und dabei alle paar Minuten umrühren.
+3. Vom Herd nehmen und 5 Minuten ruhen lassen. Zucker und Zimt mischen.
+anrichten: In tiefe Teller geben, Apfelmus darauf und Zimtzucker darüber.
+wissen: Kleine Hitze und oft rühren: Milch brennt schneller an als jede andere Flüssigkeit.
+tipp: Warme Kirschen aus dem Glas sind eine gute Abwechslung zum Apfelmus.
+reste: Hält 3 Tage und schmeckt auch kalt.
+
+# Kartoffelauflauf mit Hack und Lauch
+id: kartoffelauflauf-hack-klassisch
+info: Schichten aus Kartoffeln, Hack und Lauch in heller Sauce, mit Käse überbacken.
+zeit: 70
+aktiv: 30
+stufe: 1
+kueche: deutsch
+art: hausmannskost, vorkochen
+kinder: ja
+geraete: herd, ofen
+= Auflauf
+- 1000 g kartoffel | geschält, in dünnen Scheiben
+- 500 g hack-gemischt
+- 2 stk lauch | in Ringen
+- 1 stk zwiebel | gewürfelt
+- 2 el rapsoel
+= Sauce
+- 250 ml milch
+- 200 ml sahne
+- 2 tl bruehe
+- 1 prise muskat
+- 150 g reibekaese
+1. Ofen auf 190 °C Ober-/Unterhitze vorheizen. Kartoffelscheiben in Salzwasser 5 Minuten vorkochen und abgießen.
+2. Hack im Öl bei starker Hitze 7 Minuten dunkel braten. Zwiebel und Lauch 5 Minuten mitbraten und mit Salz und Pfeffer würzen.
+3. Milch, Sahne, Brühe und Muskat verrühren. Kartoffeln und Hack abwechselnd in eine Auflaufform schichten, die Sauce darübergießen und Käse daraufstreuen.
+4. 40 Minuten backen, bis die Kartoffeln weich sind und der Käse goldbraun ist. 5 Minuten ruhen lassen.
+anrichten: Mit einem großen Löffel portionieren.
+wissen: Vorgekochte Kartoffeln garen gleichmäßig und geben ihre Stärke an die Sauce ab.
+tipp: Morgens schichten, abends backen. Dann 10 Minuten länger.
+reste: Hält 3 Tage und lässt sich einfrieren.
+
+# Erbsensuppe mit Würstchen
+id: erbsensuppe-wuerstchen
+info: Dicke Suppe aus Tiefkühlerbsen und Kartoffeln, fertig in einer halben Stunde.
+zeit: 35
+aktiv: 15
+stufe: 1
+kueche: deutsch
+art: hausmannskost, topf, vorkochen
+kinder: ja
+geraete: herd, mixer
+= Topf
+- 750 g erbsen-tk
+- 500 g kartoffel-mehlig | gewürfelt
+- 1 stk zwiebel | gewürfelt
+- 200 g moehre | gewürfelt
+- 2 el rapsoel
+- 4 tl bruehe
+- 1 tl majoran
+- 400 g wiener | in Scheiben
+1. Zwiebel und Möhren im Öl 5 Minuten anbraten. Kartoffeln, Brühe, Majoran und 1000 ml Wasser zugeben und 15 Minuten köcheln.
+2. Erbsen zugeben und 5 Minuten mitgaren. Die Hälfte der Suppe im Topf grob pürieren.
+3. Würstchen hineingeben, 5 Minuten heiß werden lassen und mit Salz und Pfeffer abschmecken.
+anrichten: In tiefe Teller schöpfen, dazu Brot.
+wissen: Tiefkühlerbsen bleiben grün und süß, wenn sie nur kurz mitgaren.
+tipp: Ein Spritzer Essig am Tisch macht die Suppe frischer.
+reste: Hält 3 Tage im Kühlschrank.
+
+# Zürcher Geschnetzeltes mit Rösti
+id: zuercher-geschnetzeltes
+info: Zarte Fleischstreifen in Pilzrahm mit Weißwein, dazu knusprige Kartoffelrösti.
+zeit: 50
+aktiv: 45
+stufe: 2
+kueche: deutsch
+art: hausmannskost
+kinder: nein
+geraete: herd
+= Rösti
+- 1000 g kartoffel
+- 50 g butter
+- 2 el rapsoel
+= Geschnetzeltes
+- 600 g schweinefilet | in feinen Streifen
+- 300 g champignon | in Scheiben
+- 2 stk schalotte | fein gewürfelt
+- 2 el rapsoel
+- 1 el mehl
+- 120 ml weisswein
+- 200 ml sahne
+- 1 tl bruehe
+- 0.5 bund petersilie | gehackt
+1. Kartoffeln mit Schale in Salzwasser 15 Minuten vorkochen, kalt abspülen, pellen und grob raspeln. Salzen.
+2. Die Hälfte der Butter mit dem Öl in einer Pfanne erhitzen, Kartoffeln flach hineindrücken und bei mittlerer Hitze 10 Minuten braten. Mit einem Teller wenden, übrige Butter zugeben und 8 Minuten weiterbraten.
+3. Fleisch im Öl in einer zweiten Pfanne in zwei Runden bei größter Hitze je 2 Minuten braten und herausnehmen. Champignons und Schalotten 6 Minuten braten, mit Mehl bestäuben.
+4. Mit Weißwein ablöschen und fast einkochen. Sahne, Brühe und 100 ml Wasser zugeben und 4 Minuten köcheln. Fleisch darin erwärmen, nicht mehr kochen, und mit Salz und Pfeffer abschmecken.
+anrichten: Rösti in Stücke schneiden, Geschnetzeltes daneben, Petersilie darüber.
+wissen: Das Fleisch brät kurz und heiß und wartet draußen. In der Sauce wird es nur noch warm und bleibt zart.
+tipp: Ohne Wein: gleiche Menge Wasser und ein Spritzer Zitronensaft.
+reste: Hält 2 Tage. Sanft erwärmen.
+
+# Zwiebelrostbraten mit Spätzle
+id: zwiebelrostbraten
+info: Kurz gebratenes Rindfleisch mit dunkler Sauce und Röstzwiebeln.
+zeit: 45
+aktiv: 40
+stufe: 2
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd
+= Röstzwiebeln
+- 4 stk zwiebel | in feinen Ringen
+- 2 el mehl
+- 5 el rapsoel
+= Rostbraten
+- 700 g rinderhueft | in 4 Scheiben
+- 2 el tomatenmark
+- 2 tl bruehe
+- 1 tl senf
+- 30 g butter | kalt
+= Beilage
+- 600 g spaetzle
+- 20 g butter
+1. Zwiebelringe in Mehl wenden und im Öl bei mittlerer Hitze 12 Minuten goldbraun braten. Auf Küchenpapier abtropfen lassen und salzen.
+2. Fleisch trocken tupfen und in derselben Pfanne bei größter Hitze je Seite 2 Minuten braten. Salzen, pfeffern und 5 Minuten in Folie ruhen lassen.
+3. Tomatenmark im Bratsatz 1 Minute rösten. Brühe, Senf und 350 ml Wasser zugeben und auf die Hälfte einkochen. Vom Herd nehmen und die kalte Butter einrühren.
+4. Spätzle in der Butter 4 Minuten schwenken. Fleischsaft aus der Folie in die Sauce geben.
+anrichten: Fleisch auf die Spätzle legen, Sauce darum, Röstzwiebeln obenauf.
+wissen: Kalte Butter bindet die Sauce und gibt Glanz. Danach darf sie nicht mehr kochen.
+tipp: Fleisch eine halbe Stunde vorher aus dem Kühlschrank nehmen.
+reste: Am nächsten Tag aufessen.
+
+# Fischstäbchen mit Kartoffelpüree und Spinat
+id: fischstaebchen-pueree-spinat
+info: Das Lieblingsessen von früher, mit selbst gestampftem Püree.
+zeit: 35
+aktiv: 25
+stufe: 1
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd
+= Püree
+- 1000 g kartoffel-mehlig | geschält, in Stücken
+- 200 ml milch
+- 40 g butter
+- 1 prise muskat
+= Rahmspinat
+- 450 g spinat-tk
+- 100 ml sahne
+= Fisch
+- 20 stk fischstaebchen
+- 3 el rapsoel
+- 1 stk zitrone | in Spalten
+1. Kartoffeln in Salzwasser 20 Minuten garen, abgießen und mit heißer Milch, Butter und Muskat stampfen.
+2. Währenddessen Spinat mit der Sahne zugedeckt 12 Minuten bei kleiner Hitze auftauen und köcheln lassen. Mit Salz und Pfeffer würzen.
+3. Fischstäbchen im Öl bei mittlerer Hitze 8 Minuten rundum goldbraun braten.
+anrichten: Püree mit einer Mulde, Spinat hinein, Fischstäbchen und Zitrone dazu.
+wissen: Heiße Milch ins Püree, keine kalte. Dann bleibt es locker und wird nicht klebrig.
+tipp: Nie mit dem Pürierstab: Das Püree wird sonst zäh wie Kleister.
+reste: Püree und Spinat halten 2 Tage.
+
+# Fischfilet Müllerin mit Petersilienkartoffeln
+id: fisch-muellerin
+info: In Mehl gewendet, in Butter gebraten, mit Zitrone. Einfacher lässt sich Fisch nicht gut machen.
+zeit: 35
+aktiv: 25
+stufe: 1.2
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd
+= Kartoffeln
+- 1000 g kartoffel | geschält, halbiert
+- 1 bund petersilie | gehackt
+- 20 g butter
+= Fisch
+- 700 g seelachs | aufgetaut
+- 5 el mehl
+- 3 el rapsoel
+- 60 g butter
+- 1 stk zitrone
+1. Kartoffeln in Salzwasser 20 Minuten garen, abgießen und mit Butter und der Hälfte der Petersilie schwenken.
+2. Fisch trocken tupfen, salzen und in Mehl wenden. Im Öl bei mittlerer Hitze 4 Minuten braten, vorsichtig wenden und 2 Minuten weiterbraten.
+3. Die übrige Butter zugeben und aufschäumen lassen, bis sie nussig riecht. Zitronensaft und übrige Petersilie hineingeben und den Fisch damit begießen.
+anrichten: Fisch neben die Kartoffeln legen, Zitronenbutter aus der Pfanne darüber.
+wissen: Die Mehlschicht schützt den zarten Fisch und wird in der Butter knusprig.
+tipp: Erst wenden, wenn sich der Fisch von selbst löst.
+reste: Am nächsten Tag aufessen.
+
+# Lachs mit Rahmspinat und Kartoffeln
+id: lachs-rahmspinat
+info: Gebratener Lachs mit knuspriger Kruste auf cremigem Spinat.
+zeit: 35
+aktiv: 25
+stufe: 1.5
+kueche: deutsch
+kinder: ja
+geraete: herd
+= Kartoffeln
+- 900 g kartoffel | geschält, halbiert
+= Rahmspinat
+- 600 g spinat-tk
+- 1 stk zwiebel | fein gewürfelt
+- 20 g butter
+- 150 ml sahne
+- 1 prise muskat
+= Lachs
+- 500 g lachs | aufgetaut
+- 2 el rapsoel
+- 1 stk zitrone
+1. Kartoffeln in Salzwasser 20 Minuten garen.
+2. Zwiebel in der Butter 4 Minuten glasig braten. Spinat und Sahne zugeben, zugedeckt 12 Minuten bei kleiner Hitze köcheln und mit Salz, Pfeffer und Muskat würzen.
+3. Lachs trocken tupfen, salzen und im Öl bei mittlerer Hitze 5 Minuten auf einer Seite braten. Wenden und 2 Minuten fertig garen.
+anrichten: Spinat auf den Teller, Lachs darauf, Kartoffeln und Zitronenspalten dazu.
+wissen: Lachs gart fast ganz auf einer Seite. So wird die Kruste kross und die Mitte bleibt saftig.
+tipp: Der Lachs ist fertig, wenn er sich mit der Gabel in Blätter teilen lässt.
+reste: Am nächsten Tag aufessen.
+
+# Spargel mit Sauce hollandaise, Kartoffeln und Schinken
+id: spargel-hollandaise
+info: Weißer Spargel mit selbst gerührter Sauce. Das Festessen im Mai.
+zeit: 50
+aktiv: 40
+stufe: 1.5
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd
+= Spargel und Kartoffeln
+- 1500 g spargel-weiss | geschält
+- 800 g kartoffel
+- 1 tl zucker
+- 200 g kochschinken
+= Hollandaise
+- 180 g butter
+- 3 stk ei
+- 1 stk zitrone
+1. Kartoffeln mit Schale in Salzwasser 25 Minuten garen und pellen.
+2. Spargel in Salzwasser mit dem Zucker 14 Minuten sanft garen, bis er sich leicht einstechen lässt.
+3. Butter schmelzen und etwas abkühlen lassen. Eigelbe mit 3 EL Spargelwasser in einer Schüssel über heißem Wasserdampf 4 Minuten schaumig schlagen. Die Butter tropfenweise, dann im dünnen Strahl unterschlagen.
+4. Mit Zitronensaft und Salz abschmecken und sofort servieren.
+anrichten: Spargel und Kartoffeln auf den Teller, Schinken dazu und die Sauce darüber.
+wissen: Das Eigelb darf nicht heißer als 65 °C werden. Wird die Schüssel zu heiß, kurz vom Dampf nehmen.
+tipp: Gerinnt die Sauce, hilft ein Löffel kaltes Wasser und kräftiges Schlagen.
+reste: Spargel hält 1 Tag. Die Hollandaise frisch aufessen.
+
+# Grünkohl mit Kartoffeln und Bratwurst
+id: gruenkohl-wurst
+info: Norddeutscher Wintereintopf, deftig und mit viel Geduld geschmort.
+zeit: 75
+aktiv: 20
+stufe: 1.5
+kueche: deutsch
+art: hausmannskost, topf, vorkochen
+kinder: ja
+geraete: herd
+= Topf
+- 900 g gruenkohl
+- 800 g kartoffel | geschält, halbiert
+- 400 g bratwurst
+- 150 g speck
+- 2 stk zwiebel | gewürfelt
+- 3 tl bruehe
+- 2 el senf
+- 1 tl zucker
+1. Speck in einem großen Topf 4 Minuten auslassen. Zwiebeln zugeben und 4 Minuten mitbraten.
+2. Grünkohl, Brühe, Zucker und 600 ml Wasser zugeben und zugedeckt 35 Minuten schmoren. Kartoffeln und Würste darauflegen und 25 Minuten weitergaren.
+3. Senf einrühren und mit Salz und Pfeffer kräftig abschmecken.
+anrichten: Grünkohl und Kartoffeln auf den Teller, Wurst darauf, Senf dazu.
+wissen: Senf gibt dem Kohl die Schärfe, die ihm fehlt. Er kommt erst am Ende dazu.
+tipp: Mit Pinkel oder Mettenden vom Metzger wird es original norddeutsch.
+reste: Hält 4 Tage und wird aufgewärmt besser.
+
+# Hähnchenschenkel mit Pommes und Gurkensalat
+id: haehnchenschenkel-pommes
+info: Knusprige Schenkel mit Paprikahaut, dazu Ofenpommes und cremiger Gurkensalat.
+zeit: 55
+aktiv: 20
+stufe: 1
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: ofen
+= Hähnchen
+- 1000 g haehnchenschenkel
+- 2 el rapsoel
+- 1 el paprikapulver
+- 1 tl thymian
+= Beilage
+- 800 g ofenpommes
+= Gurkensalat
+- 2 stk gurke | in dünnen Scheiben
+- 200 g saure-sahne
+- 1 el essig
+- 0.5 bund dill | gehackt
+1. Ofen auf 200 °C Ober-/Unterhitze vorheizen. Öl, Paprikapulver, Thymian, Salz und Pfeffer verrühren und die Hähnchenschenkel damit einreiben.
+2. Schenkel mit der Haut nach oben auf ein Blech legen und 25 Minuten backen. Pommes auf einem zweiten Blech dazuschieben und beides 22 Minuten weiterbacken.
+3. Gurken salzen, 10 Minuten ziehen lassen und ausdrücken. Saure Sahne, Essig und Dill unterrühren und mit Pfeffer abschmecken.
+anrichten: Schenkel und Pommes auf den Teller, Gurkensalat in einer kleinen Schale.
+wissen: Trockene Haut wird knusprig. Die Schenkel vorher gründlich abtupfen.
+tipp: Fertig ist das Hähnchen, wenn beim Einstechen klarer Saft austritt.
+reste: Das Fleisch hält 2 Tage und passt kalt in einen Salat.
+
+# Käse-Lauch-Suppe mit Hackfleisch
+id: kaese-lauch-suppe-klassisch
+info: Der Partyklassiker: cremig, würzig und in einer halben Stunde fertig.
+zeit: 30
+aktiv: 20
+stufe: 1
+kueche: deutsch
+art: hausmannskost, topf, vorkochen
+kinder: ja
+geraete: herd
+= Topf
+- 500 g hack-gemischt
+- 4 stk lauch | in Ringen
+- 1 stk zwiebel | gewürfelt
+- 2 el rapsoel
+- 4 tl bruehe
+- 400 g frischkaese
+- 100 g reibekaese
+- 1 prise muskat
+= Dazu
+- 250 g baguette
+1. Hack im Öl in einem großen Topf 7 Minuten braun braten. Zwiebel und Lauch 5 Minuten mitbraten.
+2. Brühe und 1000 ml Wasser zugeben und 10 Minuten köcheln.
+3. Frischkäse und Reibekäse einrühren, bis alles geschmolzen ist. Nicht mehr kochen lassen und mit Muskat, Salz und Pfeffer abschmecken.
+anrichten: In Schalen schöpfen, dazu Baguette.
+wissen: Frischkäse macht die Suppe cremig und gerinnt nicht, solange sie danach nicht mehr kocht.
+tipp: Für Gäste lässt sie sich gut verdoppeln.
+reste: Hält 3 Tage. Langsam erwärmen.
+
+# Strammer Max mit Gurkensalat
+id: strammer-max
+info: Geröstetes Brot, Schinken und Spiegelei. In zehn Minuten eine richtige Mahlzeit.
+zeit: 15
+aktiv: 15
+stufe: 1
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd
+= Brote
+- 8 scheibe mischbrot
+- 40 g butter
+- 300 g kochschinken
+- 100 g bergkaese | in Scheiben
+- 8 stk ei
+- 2 el rapsoel
+- 0.5 bund schnittlauch | in Röllchen
+= Salat
+- 1 stk gurke | in Scheiben
+- 1 el essig
+- 2 el rapsoel
+1. Gurke mit Essig, Öl, Salz und Pfeffer mischen.
+2. Brot in der Butter in einer Pfanne je Seite 2 Minuten rösten.
+3. Eier im Öl 4 Minuten braten und salzen. Schinken und Käse auf das warme Brot legen, Eier daraufsetzen.
+anrichten: Zwei Brote je Teller, Schnittlauch darüber, Gurkensalat daneben.
+wissen: Brot in Butter zu rösten statt im Toaster macht den halben Geschmack aus.
+tipp: Mit Roastbeef statt Schinken wird ein stolzer Heinrich daraus.
+reste: Frisch essen.

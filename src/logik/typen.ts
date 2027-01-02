@@ -1,6 +1,6 @@
 export type Diaet = 'alles' | 'pescetarisch' | 'vegetarisch' | 'vegan'
 export type Abteilung = 'obst' | 'brot' | 'fleisch' | 'fisch' | 'kuehl' | 'trocken' | 'konserven' | 'tk' | 'backen' | 'gewuerze'
-export type Ziel = 'eiweiss' | 'kohlenhydratarm' | 'kalorienarm' | 'ballaststoffe'
+export type Ziel = 'eiweiss' | 'kohlenhydratarm' | 'kalorienarm' | 'ballaststoffe' | 'gemuese'
 export type Geraet = 'herd' | 'ofen' | 'airfryer' | 'mixer'
 
 export interface Packung { menge: number; preis: number; text: string }
@@ -73,6 +73,8 @@ export interface Rezept {
   familie: string
   /** wie ausgefallen, 1 (Nudeln mit Tomatensauce) bis 5, siehe skala.mjs */
   ausgefallen: number
+  /** 2 = Gericht mit Namen, das jeder kennt, 1 = normale Alltagsküche, 0 = eigene Kombination */
+  bekannt: 0 | 1 | 2
   /** grober Warenwert je Portion, nur zum Vorsortieren */
   preis: number
   /** Bohnen, Linsen oder Kichererbsen sind dabei */

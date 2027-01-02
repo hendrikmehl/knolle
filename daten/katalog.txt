@@ -235,3 +235,53 @@ fischstaebchen|Fischstäbchen|tk|fish|stk|60|15:2.49:15 Stück, 450 g||a=fisch,g
 knoedel|Kartoffelklöße, halb und halb|kuehl|dumpling|g|115|500:1.29:500-g-Packung|||
 burgerbroetchen|Burgerbrötchen|brot|burgerbun|stk|135|6:0.99:6 Stück, 300 g||a=gluten,sesam|
 quicheteig|Quiche- und Tarteteig|kuehl|pie|g|420|300:1.29:300-g-Packung||a=gluten|
+# für Klassiker (Preise: Open Prices, Kassenbons 2024 bis 2026; Pommes, Baguette, Salbei, Ananas, Spargel, ganzes Hähnchen, Schweinenacken und Rouladen geschätzt). Wein: Kalorien nach dem Einkochen
+apfelmus|Apfelmus|konserven|apple|g|70|360:0.89:Glas, 360 g;720:0.99:Glas, 720 g|||
+ananas|Ananas in Stücken|konserven|mango|g|60|340:1.19:Dose, 340 g Abtropfgewicht|||
+rotwein|Rotwein, trocken|konserven|balsamico|ml|25|250:1.09:kleine Flasche, 250 ml;750:2.49:Flasche, 750 ml|el=15|d=alkohol|
+weisswein|Weißwein, trocken|konserven|essig|ml|25|250:1.09:kleine Flasche, 250 ml;1000:1.99:Flasche, 1 Liter|el=15|d=alkohol|
+rotkohl-glas|Apfelrotkohl|konserven|rotkohl|g|65|400:0.79:Packung, 400 g;680:1.19:Glas, 680 g||d=kohl|
+sardellen|Sardellenfilets in Öl|konserven|dose_fisch|g|200|90:1.99:Glas, 90 g||a=fisch;d=fisch;fisch|
+blauschimmel|Gorgonzola, mild|kuehl|cheese|g|355|200:2.09:200-g-Stück||a=milch;d=blauschimmel;tier|
+bergkaese|Bergkäse|kuehl|cheese|g|400|150:1.97:150-g-Packung||a=milch;tier|
+blaetterteig|Blätterteig|kuehl|pie|g|385|275:0.99:Rolle, 275 g||a=gluten|
+cannelloni|Cannelloni|trocken|pasta|g|355|250:1.69:250-g-Packung||a=gluten|
+knoedelbrot|Knödelbrot|brot|bread|g|275|250:1.29:250-g-Beutel||a=gluten|
+baguette|Baguette|brot|baguette|g|265|250:0.89:1 Baguette, 250 g||a=gluten|
+bratwurst|Grobe Bratwurst|fleisch|sausage|g|290|400:2.89:400-g-Packung||a=senf,sellerie;d=schwein;fleisch|
+wiener|Wiener Würstchen|fleisch|sausage|g|270|400:2.49:400-g-Packung||a=senf,sellerie;d=schwein;fleisch|
+haehnchen-ganz|Hähnchen, ganz|fleisch|poultry|g|125|1200:5.49:1 Hähnchen, ca. 1,2 kg||d=gefluegel;fleisch|
+schweinebraten|Schweinenacken ohne Knochen|fleisch|meat|g|190|1000:7.49:1-kg-Stück||d=schwein;fleisch|
+rouladen|Rinderrouladen|fleisch|meat|g|125|600:8.99:4 Stück, 600 g||d=rind;fleisch|
+ofenpommes|Pommes frites, tiefgekühlt|tk|fries|g|145|1000:1.99:1-kg-Beutel|||
+salbei|Salbei|obst|herb|bund|5|1:0.99:1 Topf oder Bund|el=0.15||
+spargel-weiss|Weißer Spargel|obst|spargel|g|18|500:3.99:500-g-Bund|||
+# besondere Zutaten (Preise: Open Prices, wo vorhanden; Raclette, Topinambur, Steckrübe, Chorizo, Lamm, Muscheln, Steinpilze, Bärlauch, Rhabarber, Hirsch und Schwarzwurzeln geschätzt)
+raclette|Raclette-Käse|kuehl|cheese|g|345|200:2.49:200-g-Packung, Scheiben;400:3.99:400-g-Packung, Scheiben|scheibe=25|a=milch;tier|
+camembert|Camembert|kuehl|cheese|g|290|200:1.99:200-g-Packung|stk=200|a=milch;tier|
+burrata|Burrata|kuehl|cheese|g|240|125:1.69:1 Burrata, 125 g|stk=125|a=milch;tier;voll|
+mascarpone|Mascarpone|kuehl|milk|g|400|250:1.79:250-g-Becher|el=20|a=milch;tier|
+topinambur|Topinambur|obst|ginger|g|50|500:2.99:500-g-Beutel||voll|
+pastinake|Pastinaken|obst|carrot|g|65|500:1.49:500-g-Beutel|stk=120||
+steckruebe|Steckrübe|obst|kohlrabi|g|30|1000:1.99:1 Steckrübe, ca. 1 kg|stk=1000||
+mangold|Mangold|obst|spinat|g|20|500:1.99:500-g-Bund||voll|
+gruenkohl|Grünkohl, tiefgekühlt|tk|spinat|g|35|450:0.99:450-g-Beutel||d=kohl|
+schwarzwurzel|Schwarzwurzeln|konserven|carrot|g|30|330:2.29:Glas, 330 g Abtropfgewicht|||
+maronen|Maronen, gegart|obst|nut|g|190|200:2.49:200-g-Beutel|||
+pfifferling|Pfifferlinge|obst|mushroom|g|20|200:3.69:200-g-Schale||d=pilze;voll|
+steinpilz|Steinpilze, getrocknet|konserven|mushroom|g|290|20:2.49:20-g-Beutel||d=pilze|
+baerlauch|Bärlauch|obst|herb|bund|5|1:1.49:1 Bund, 50 g||voll|
+rhabarber|Rhabarber|obst|leafy|g|15|500:1.79:500 g|||
+pflaume|Zwetschgen|obst|trauben|g|48|500:1.69:500-g-Schale|||
+preiselbeere|Wildpreiselbeeren|konserven|blueberry|g|180|200:1.49:Glas, 200 g|el=20||
+chorizo|Chorizo|fleisch|sausage|g|420|200:2.49:200-g-Ring||d=schwein;fleisch|
+salami|Salami in Scheiben|fleisch|sausage|g|380|150:1.29:150-g-Packung||d=schwein;fleisch|
+leberkaese|Leberkäse|fleisch|meat|g|280|500:3.99:4 Scheiben, 500 g||a=senf,sellerie;d=schwein,rind;fleisch|
+lammhack|Lammhack|fleisch|meat|g|230|400:6.49:400-g-Packung||d=lamm;fleisch;voll|
+lammlachs|Lammlachs|fleisch|meat|g|125|400:11.99:400-g-Packung||d=lamm;fleisch;voll|
+entenbrust|Entenbrust|fleisch|poultry|g|200|350:6.49:1 Entenbrust, 350 g|stk=350|d=gefluegel;fleisch|
+hirsch|Hirschgulasch, tiefgekühlt|fleisch|meat|g|115|600:9.99:600-g-Packung||d=lamm;fleisch;voll|
+forelle|Forelle, küchenfertig|fisch|fish|stk|230|1:3.49:1 Forelle, ca. 300 g||a=fisch;d=fisch;fisch|
+matjes|Matjesfilets|fisch|fish|g|260|240:2.29:240-g-Packung||a=fisch;d=fisch;fisch|
+miesmuschel|Miesmuscheln|fisch|fish|g|28|1000:5.99:1-kg-Netz||a=krebstiere;d=fisch,muscheln;fisch;voll|
+safran|Safranfäden|gewuerze|kurkuma|g|310|0.1:2.49:Döschen, 0,1 g|prise=0.05||

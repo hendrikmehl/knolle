@@ -7,12 +7,16 @@ import { KETTEN, preisIn } from './ketten'
 import { auftrag, pruefeErfundenes } from './erfinden'
 import { KETTE, OHNE_MARKT, markeIn } from './ketten'
 import { kochplaetze, mahlText, mahlVon, nochOffen, platz, platzVon } from './mahl'
-import { alternativen, artHinweis, auswahl, erfuelltZiele, hindernisse, istRot, kuecheVon, mitHuelsen, passende, planeWoche } from './planer'
+import { alternativen, artHinweis, auswahl, erfuelltZiele, hindernisse, istRot, kuecheVon, passende, planeWoche } from './planer'
 import { ausId } from './sammlung'
 import { istSalat } from './skala.mjs'
 import { berechne, EINFACH, istEinfach, pruefeArten, pruefeTeller, REGELN } from './teller.mjs'
+import { SORTEN, gehoertZu, sortenFuer } from './sorten'
+import { useSpeicher } from './speicher'
+import { alsBegriff, begriffeAus, begriffName, ladeZutaten, sucher, vorschlaege } from './suche'
 import type { Profil } from './typen'
 import { besterKauf, portionen, rezeptPreis, summenRechner, warenkorb } from './warenkorb'
+import { lege, wuerfle, zurueckAuf } from './wuerfeln'
 
 const BASIS = Object.values(KATALOG).filter((p) => p.vorrat === 'basis').map((p) => p.id)
 const profil = (x: Partial<Profil> = {}): Profil => ({
@@ -68,11 +72,11 @@ describe('Einkauf', () => {
     expect(portionen({ erwachsene: 2, kinder: 4 })).toBe(5)
     expect(portionen({ erwachsene: 1, kinder: 0 })).toBe(1)
   })
-  it('jedes Rezept kostet beim Discounter zwischen 70 Cent und 6 € pro Portion', () => {
+  it('jedes Rezept kostet beim Discounter zwischen 50 Cent und 7 € pro Portion', () => {
     for (const r of REZEPTE) {
       const p = rezeptPreis(r, 'lidl', new Set(BASIS))
-      expect(p, r.id).toBeGreaterThan(0.7)
-      expect(p, r.id).toBeLessThan(6)
+      expect(p, r.id).toBeGreaterThan(0.5)
+      expect(p, r.id).toBeLessThan(7)
     }
   })
   it('Preise je Kette sind positiv und Bio teurer als Discounter', () => {
@@ -158,15 +162,12 @@ describe('Planer', () => {
     expect(eng.stufe).toBeGreaterThan(0)
     expect(eng.rezepte.length).toBeGreaterThan(0)
   })
-  it('plant ausgewogen: kein Gericht doppelt, rotes Fleisch selten, Hülsenfrüchte dabei', () => {
-    let huelsen = 0
+  it('plant abwechslungsreich: kein Gericht doppelt, höchstens dreimal rotes Fleisch', () => {
     for (let saat = 1; saat <= 10; saat++) {
       const rs = planeWoche({ profil: profil({ budget: 100 }), kette: 'rewe', plaetze: abends(0, 1, 2, 3, 4, 5, 6), budget: 100, saat })!.essen.map((e) => REZEPT[e.rezept])
       expect(new Set(rs.map((r) => r.familie)).size).toBe(7)
-      expect(rs.filter(istRot).length).toBeLessThanOrEqual(2)
-      if (rs.some(mitHuelsen)) huelsen++
+      expect(rs.filter(istRot).length).toBeLessThanOrEqual(3)
     }
-    expect(huelsen).toBeGreaterThanOrEqual(9)
   })
   it('plant nur, was gerade Saison hat', () => {
     const nichtJetzt = REZEPTE.filter((r) => r.saison && !r.saison.includes(1))
@@ -221,12 +222,12 @@ describe('Anzeige', () => {
 })
 
 describe('Rezepte', () => {
-  it('jedes Gericht ist ein ausgewogener Teller', () => {
+  it('jedes Gericht ist eine richtige Mahlzeit', () => {
     expect(REZEPTE.length).toBeGreaterThanOrEqual(300)
     for (const r of REZEPTE) expect(pruefeTeller(r, REGELN), r.id).toEqual([])
   })
   it('für jede Ernährungsform gibt es genug Auswahl, auch mit viel Eiweiß', () => {
-    for (const [x, n] of [[{}, 150], [{ zeit: 30 }, 50], [{ ziele: ['eiweiss'] }, 100], [{ diaet: 'vegetarisch' }, 100], [{ diaet: 'vegetarisch', ziele: ['eiweiss'] }, 30], [{ diaet: 'vegan' }, 50], [{ allergene: ['gluten'] }, 80], [{ allergene: ['milch'] }, 70]] as [Partial<Profil>, number][])
+    for (const [x, n] of [[{}, 150], [{ zeit: 30 }, 50], [{ ziele: ['eiweiss'] }, 100], [{ diaet: 'vegetarisch' }, 100], [{ diaet: 'vegetarisch', ziele: ['eiweiss'] }, 25], [{ diaet: 'vegan' }, 40], [{ allergene: ['gluten'] }, 80], [{ allergene: ['milch'] }, 70]] as [Partial<Profil>, number][])
       expect(new Set(auswahl(profil(x)).rezepte.map((r) => r.familie)).size, JSON.stringify(x)).toBeGreaterThanOrEqual(n)
   })
 })
@@ -256,11 +257,13 @@ describe('Zehntausend Gerichte', () => {
   })
   it('verteilen sich um die Mitte', () => {
     const je = [1, 2, 3, 4, 5].map((s) => REZEPTE.filter((r) => Math.round(r.ausgefallen) === s).length)
-    expect(je[2]).toBe(Math.max(...je))
+    // die meisten Gerichte liegen zwischen „bekannt“ und „gern mal anders“, die Ränder sind dünner
+    expect(je[1] + je[2] + je[3]).toBeGreaterThan(8000)
+    for (const n of je) expect(n).toBeGreaterThan(250)
     expect(je.reduce((s, n) => s + n, 0)).toBe(10000)
     for (const r of REZEPTE) { expect(r.ausgefallen, r.id).toBeGreaterThanOrEqual(1); expect(r.ausgefallen, r.id).toBeLessThanOrEqual(5) }
-    const stufe = (t: RegExp) => { const x = REZEPTE.filter((r) => t.test(r.titel)); return x.reduce((s, r) => s + r.ausgefallen, 0) / x.length }
-    expect(stufe(/^(Nudeln|Spaghetti|Penne) mit Tomatensauce/)).toBeLessThan(2.2)
+    const stufe = (t: RegExp, bekannt = 0) => { const x = REZEPTE.filter((r) => t.test(r.titel) && r.bekannt >= bekannt); return x.reduce((s, r) => s + r.ausgefallen, 0) / x.length }
+    expect(stufe(/^(Nudeln|Spaghetti|Penne) mit Tomatensauce/, 2)).toBeLessThan(1.5)
     expect(stufe(/Linsennudel/)).toBeGreaterThan(4)
     expect(stufe(/Hüttenkäse/)).toBeGreaterThan(3.8)
   })
@@ -312,7 +315,8 @@ describe('Gericht erfinden', () => {
     expect(faellt({ ...gut(), zutaten: [...gut().zutaten, { id: '__proto__', menge: 1, einheit: 'g' }] })).toContain('__proto__')
     expect(faellt({ ...gut(), zutaten: [...gut().zutaten, { id: 'ei', menge: 2, einheit: 'liter' }] })).toContain('Einheit')
     expect(faellt(gut(), profil({ allergene: ['soja'] }))).toContain('passt nicht')
-    expect(faellt({ ...gut(), zutaten: gut().zutaten.filter((z) => (z as { id: string }).id !== 'tofu') })).toContain('Eiweiß')
+    expect(faellt({ ...gut(), zutaten: gut().zutaten.filter((z) => (z as { id: string }).id !== 'tofu') })).toContain('Tofu')
+    expect(faellt(antwort('aglio-e-olio'), profil({ ziele: ['eiweiss'] }))).toContain('Eiweiß')
     // nur im Text erwähnt, aber für Allergiker wichtig
     expect(faellt({ ...gut(), tipp: 'Dazu passt Halloumi.' }, profil({ allergene: ['milch'] }))).toContain('Halloumi')
   })
@@ -357,7 +361,7 @@ describe('Mittag- und Abendessen', () => {
       expect(rs).toHaveLength(14)
       expect(new Set(rs.map((r) => r.familie)).size).toBe(14)
       expect(Math.max(...zeit('mittag'))).toBeLessThanOrEqual(Math.min(...zeit('abend'))) // mittags geht es schneller
-      expect(rs.filter(istRot).length).toBeLessThanOrEqual(4)
+      expect(rs.filter(istRot).length).toBeLessThanOrEqual(5)
       expect(performance.now() - von).toBeLessThan(4000)
     }
   })
@@ -425,5 +429,120 @@ describe('Kategorien', () => {
     expect(artHinweis(profil({ kuechen: ['bowl'] }), [...ohne, mit[0]])).toContain('nur 1 von 5')
     expect(artHinweis(profil({ kuechen: ['bowl'] }), mit)).toBeNull()
     expect(artHinweis(profil({ kuechen: ['italienisch'] }), ohne)).toBeNull()
+  })
+})
+
+describe('Normaler Alltag', () => {
+  const wochen = (p: Profil, n = 8) => Array.from({ length: n }, (_, i) => planeWoche({ profil: p, kette: 'rewe', plaetze: kochplaetze('2027-01-04', p), budget: p.budget, saat: i + 1 })!)
+  const gerichte = (p: Profil, n = 8) => wochen(p, n).flatMap((w) => w.essen.map((e) => REZEPT[e.rezept]))
+  const mittel = (x: number[]) => x.reduce((a, b) => a + b, 0) / x.length
+  it('in der Mitte kommen nur erkennbare Gerichte, in jeder Ernährungsform', () => {
+    for (const diaet of ['alles', 'pescetarisch', 'vegetarisch', 'vegan'] as const) {
+      const rs = gerichte(profil({ diaet, zeit: 45, budget: 60 }))
+      expect(rs.filter((r) => !r.bekannt).map((r) => r.titel), diaet).toEqual([])
+      // ein Gericht mit Namen, nicht nur Gemüse mit etwas dazu
+      expect(rs.filter((r) => r.bekannt === 2).length / rs.length, diaet).toBeGreaterThan(0.6)
+    }
+  })
+  it('viel Gemüse gibt es nur auf Wunsch, dann aber wirklich', () => {
+    const normal = mittel(gerichte(profil({ diaet: 'vegetarisch' })).map((r) => r.gemuese)), viel = gerichte(profil({ diaet: 'vegetarisch', ziele: ['gemuese'] }))
+    expect(normal).toBeLessThan(230)
+    expect(Math.min(...viel.map((r) => r.gemuese))).toBeGreaterThanOrEqual(250)
+  })
+  it('nutzt das Budget aus und plant mit mehr Geld anders', () => {
+    for (const [diaet, budgets] of [['alles', [30, 45, 60]], ['vegetarisch', [30, 45]]] as const) for (const budget of budgets) {
+      const s = wochen(profil({ diaet, budget })).map((w) => w.summe)
+      expect(Math.max(...s), `${diaet} ${budget}`).toBeLessThanOrEqual(budget)
+      expect(mittel(s), `${diaet} ${budget}`).toBeGreaterThan(budget * 0.85)
+    }
+    const arm = new Set(gerichte(profil({ budget: 30 })).map((r) => r.familie)), reich = gerichte(profil({ budget: 90 }))
+    expect(reich.filter((r) => arm.has(r.familie)).length / reich.length).toBeLessThan(0.3)
+    expect(mittel(reich.map((r) => r.preis))).toBeGreaterThan(mittel(gerichte(profil({ budget: 30 })).map((r) => r.preis)) * 1.5)
+  })
+  it('gibt nicht alles aus, wenn das Budget viel zu hoch ist', () => {
+    expect(Math.max(...wochen(profil({ budget: 300 })).map((w) => w.summe))).toBeLessThan(120)
+  })
+  it('Sorten wie „Nudelgerichte“ enthalten, was draufsteht, und prägen den Plan', () => {
+    for (const diaet of ['alles', 'vegetarisch', 'vegan'] as const) for (const [id] of sortenFuer(diaet)) expect(new Set(passende(profil({ diaet })).filter((r) => gehoertZu(r, id)).map((r) => r.familie)).size, `${id} ${diaet}`).toBeGreaterThanOrEqual(7)
+    expect(sortenFuer('vegetarisch').map((x) => x[0])).not.toContain('s-fleisch')
+    expect(SORTEN.map((x) => x[0])).toContain('s-nudeln')
+    for (const diaet of ['alles', 'vegetarisch'] as const) for (const [id] of sortenFuer(diaet)) {
+      const rs = gerichte(profil({ kuechen: [id], diaet, budget: 60 }), 2)
+      expect(rs.filter((r) => gehoertZu(r, id)).length / rs.length, `${id} ${diaet}`).toBeGreaterThanOrEqual(0.8)
+    }
+  })
+})
+
+describe('Suche nach Zutaten', () => {
+  const finde = (...texte: string[]) => { const b = texte.map((t) => alsBegriff(t)!), f = sucher(b); return REZEPTE.filter((r) => f(r).da === b.length) }
+  const hat = (r: (typeof REZEPTE)[number], ...ids: string[]) => ids.every((id) => r.zutaten.some((z) => z.id === id))
+  it('findet genau die Gerichte, die alle Zutaten haben', async () => {
+    await ladeZutaten()
+    for (const [texte, ids] of [[['Raclette-Käse'], ['raclette']], [['Topinambur'], ['topinambur']], [['Raclette-Käse', 'Topinambur'], ['raclette', 'topinambur']], [['Brokkoli', 'Feta', 'Spaghetti'], ['brokkoli', 'feta', 'spaghetti']]] as [string[], string[]][]) {
+      const t = finde(...texte)
+      expect(t.length, texte.join()).toBeGreaterThan(0)
+      expect(t.map((r) => r.id).sort(), texte.join()).toEqual(REZEPTE.filter((r) => hat(r, ...ids)).map((r) => r.id).sort())
+    }
+    // mit der üblichen Kochzeit und vegetarisch muss für Raclette und Topinambur etwas dabei sein
+    expect(finde('Raclette-Käse', 'Topinambur').filter((r) => !hindernisse(r, profil({ diaet: 'vegetarisch', zeit: 45 })).length).length).toBeGreaterThan(0)
+  })
+  it('kennt jede Zutat, die in mindestens einem Gericht steckt', async () => {
+    await ladeZutaten()
+    const benutzt = new Set(REZEPTE.flatMap((r) => r.zutaten.map((z) => z.id)))
+    for (const id of benutzt) { const f = sucher([{ id }]); expect(REZEPTE.some((r) => f(r).da), id).toBe(true) }
+  })
+  it('versteht, wie Leute schreiben', async () => {
+    await ladeZutaten()
+    expect(begriffeAus('Raclette-Käse')).toEqual([{ id: 'raclette' }])
+    expect(begriffeAus('nudeln mit Käse').map(begriffName)).toEqual(['Nudeln', 'Käse'])
+    expect(vorschlaege('topi', [])[0].id).toBe('topinambur')
+    expect(vorschlaege('raclette-käse', []).map((k) => k.id)).toEqual(['raclette'])
+    expect(vorschlaege('käse', []).map((k) => k.id)).not.toContain('leberkaese')
+    expect(vorschlaege('Topinambur', [{ id: 'topinambur' }])).toEqual([])
+    const ids = (t: string) => { const f = sucher([alsBegriff(t)!]); return Object.keys(KATALOG).filter((id) => f({ id: `test-${t}-${id}`, titel: '', info: '', kueche: '', zutaten: [{ id }] } as never).da) }
+    for (const [t, ja, nein] of [['Porree', 'lauch', 'knoblauch'], ['Kartoffeln', 'kartoffel', 'suesskartoffel'], ['Hähnchen', 'haehnchenbrust', 'pute'], ['Erbsen', 'erbsen-tk', 'kichererbse'], ['Kaese', 'gouda', 'leberkaese'], ['Parmesan', 'hartkaese', 'feta'], ['Lachs', 'lachs', 'seelachs'], ['Linsen', 'rote-linsen', 'linsennudel'], ['Reis', 'basmati', 'reisessig']]) {
+      if (KATALOG[ja]) expect(ids(t), t).toContain(ja)
+      expect(ids(t), t).not.toContain(nein)
+    }
+    for (const w of ['Nudeln', 'Huhn', 'Karotten', 'Hackfleisch', 'Pilze', 'Lachs', 'Eier', 'Käse', 'Auflauf']) expect(finde(w).length, w).toBeGreaterThan(30)
+    expect(finde('Einhornfleisch')).toEqual([])
+    expect(alsBegriff('  ')).toBeNull()
+  })
+})
+
+describe('Wochenseite', () => {
+  const beginne = (p = profil({ diaet: 'vegetarisch' })) => {
+    const essen = planeWoche({ profil: p, kette: 'lidl', plaetze: kochplaetze(heute(), { ...p, tage: [0, 1, 2, 3, 4, 5, 6] }), budget: p.budget, saat: 3 })!.essen
+    useSpeicher.setState({ profil: p, plan: { start: heute(), wochen: 1, essen } as never, habIch: {}, favoriten: [] })
+    return essen
+  }
+  const plan = () => useSpeicher.getState().plan!.essen
+  it('würfelt immer wieder neue, passende Gerichte und lässt den Rest stehen', () => {
+    const essen = beginne(), p = platzVon(essen[2]), gesehen = new Set([REZEPT[essen[2].rezept].familie])
+    for (let i = 1; i <= 15; i++) {
+      const e = wuerfle(p)!
+      expect(hindernisse(e.neu, useSpeicher.getState().profil)).toEqual([])
+      expect(istSalat(e.neu)).toBe(false)
+      gesehen.add(e.neu.familie)
+      expect(gesehen.size).toBe(i + 1)
+      expect(plan().find((x) => platzVon(x) === p)!.rezept).toBe(e.neu.id)
+    }
+    expect(plan().filter((x) => platzVon(x) !== p)).toEqual(essen.filter((x) => platzVon(x) !== p))
+  })
+  it('bringt das alte Gericht zurück und füllt leere Plätze', () => {
+    const essen = beginne(), p = platzVon(essen[0]), { vorher } = wuerfle(p)!
+    expect(vorher).toBe(essen[0].rezept)
+    zurueckAuf(p, vorher)()
+    expect(plan().find((x) => platzVon(x) === p)!.rezept).toBe(vorher)
+    zurueckAuf(p)()
+    expect(plan().length).toBe(essen.length - 1)
+    lege(p, 'aglio-e-olio')
+    expect(plan().length).toBe(essen.length)
+  })
+  it('wer schon einen Plan hat, behält ihn beim Update und bekommt einen Hinweis', () => {
+    const { migrate } = useSpeicher.persist.getOptions(), alt = { plan: { essen: [1] }, favoriten: ['aglio-e-olio'], profil: {} }
+    expect(migrate!(alt, 2)).toMatchObject({ plan: { essen: [1] }, favoriten: ['aglio-e-olio'], altePlanung: true })
+    expect(migrate!({ ...alt, plan: null }, 2)).toMatchObject({ altePlanung: false })
+    expect(migrate!(alt, 1)).toMatchObject({ plan: null, favoriten: [] })
   })
 })

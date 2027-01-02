@@ -4,3 +4,12 @@ spargel-gruen 3-6
 kuerbis 8-2
 rosenkohl 9-3
 granatapfel 9-3
+spargel-weiss 4-6
+topinambur 10-3
+pastinake 9-3
+steckruebe 9-3
+mangold 5-10
+pfifferling 6-10
+baerlauch 3-5
+rhabarber 4-6
+pflaume 7-10

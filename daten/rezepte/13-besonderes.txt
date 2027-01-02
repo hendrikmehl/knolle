@@ -1,0 +1,1016 @@
+Gerichte mit besonderen Zutaten: für Kühlschrankreste, Wochenmarkt und alle, die gern kochen.
+
+# Raclette vom Blech mit Kartoffeln und Speck
+id: raclette-blech
+info: Raclette-Abend ohne Gerät: alles auf ein Blech, Käse darüber und ab in den Ofen.
+zeit: 55
+aktiv: 20
+stufe: 1.7
+kueche: franzoesisch
+art: hausmannskost, topf
+kinder: ja
+geraete: ofen
+= Blech
+- 1200 g kartoffel | in dicken Scheiben
+- 3 el olivenoel
+- 150 g speck
+- 250 g champignon | in Scheiben
+- 1 stk zwiebel-rot | in Spalten
+- 400 g raclette
+= Dazu
+- 8 stk gewuerzgurke
+- 150 g salatmix
+1. Ofen auf 210 °C Ober-/Unterhitze vorheizen. Kartoffeln mit Öl, Salz und Pfeffer auf einem Blech mischen und 25 Minuten backen.
+2. Speck, Champignons und Zwiebel darauf verteilen und 12 Minuten weiterbacken.
+3. Raclette-Käse darüberlegen und 6 Minuten überbacken, bis er Blasen wirft und braune Stellen hat.
+anrichten: Vom Blech auf die Teller heben, Gewürzgurken und Salat dazu.
+wissen: Raclette-Käse schmilzt besonders glatt. Zu lange gebacken trennt sich das Fett, sechs Minuten reichen.
+tipp: Alles, was vom Raclette-Abend übrig ist, darf mit aufs Blech.
+reste: Hält 2 Tage. Im Ofen aufwärmen.
+~ Raclette vom Blech mit Kartoffeln und Pilzen
+id: raclette-blech-pilze
+info: Raclette-Abend ohne Gerät und ohne Fleisch, mit vielen Champignons und Paprika.
+tausch: speck > 2 stk paprika | in Streifen
+wort: Speck > Paprika
+
+# Kartoffel-Topinambur-Gratin mit Raclette-Käse
+id: gratin-topinambur-raclette
+info: Topinambur schmeckt nussig und leicht süß. Unter geschmolzenem Raclette-Käse wird daraus ein Festessen.
+zeit: 75
+aktiv: 25
+stufe: 3
+kueche: franzoesisch
+art: hausmannskost
+kinder: ja
+geraete: ofen
+= Gratin
+- 700 g kartoffel | geschält, in dünnen Scheiben
+- 500 g topinambur | gebürstet, in dünnen Scheiben
+- 300 ml sahne
+- 200 ml milch
+- 1 zehe knoblauch | fein gerieben
+- 1 tl thymian
+- 1 prise muskat
+- 200 g raclette
+= Salat
+- 150 g feldsalat
+- 2 el olivenoel
+- 1 el balsamico
+1. Ofen auf 180 °C Ober-/Unterhitze vorheizen. Sahne, Milch, Knoblauch, Thymian, Muskat, Salz und Pfeffer verrühren.
+2. Kartoffeln und Topinambur abwechselnd in eine flache Form schichten, mit der Sahnemischung übergießen und 45 Minuten backen.
+3. Raclette-Käse darüberlegen und 10 Minuten weiterbacken, bis er goldbraun ist. 5 Minuten ruhen lassen.
+4. Öl, Balsamico und Salz verrühren und mit dem Feldsalat mischen.
+anrichten: Gratin in Stücken auf den Teller heben, Feldsalat daneben.
+wissen: Topinambur muss nicht geschält werden. Gründlich bürsten reicht, die Schale schmeckt nussig.
+tipp: Topinambur enthält viel Inulin. Wer ihn nicht kennt, fängt lieber mit einer kleinen Portion an.
+reste: Hält 2 Tage.
+
+# Topinambursuppe mit knusprigem Speck
+id: topinambursuppe
+info: Samtige Suppe mit nussigem Geschmack, wie im Restaurant als Vorspeise, hier zum Sattessen.
+zeit: 40
+aktiv: 20
+stufe: 3
+kueche: deutsch
+art: vorkochen
+kinder: ja
+geraete: herd, mixer
+= Suppe
+- 800 g topinambur | geschält, in Stücken
+- 300 g kartoffel-mehlig | in Stücken
+- 1 stk zwiebel | gewürfelt
+- 40 g butter
+- 4 tl bruehe
+- 200 ml sahne
+- 1 stk zitrone
+- 1 prise muskat
+= Dazu
+- 120 g speck
+- 250 g baguette
+1. Speck in einer Pfanne 5 Minuten knusprig braten und auf Küchenpapier abtropfen lassen.
+2. Zwiebel in der Butter 4 Minuten glasig braten. Topinambur, Kartoffeln, Brühe und 1000 ml Wasser zugeben und 20 Minuten weich köcheln.
+3. Sehr fein pürieren, Sahne und Muskat einrühren und mit Zitronensaft, Salz und Pfeffer abschmecken.
+anrichten: In tiefe Teller geben, Speck darüber, Baguette dazu.
+wissen: Geschälter Topinambur wird an der Luft grau. In Wasser mit etwas Zitronensaft bleibt er hell.
+tipp: Ein paar hauchdünne Scheiben in Öl frittiert sind die schönste Deko.
+reste: Hält 3 Tage und lässt sich einfrieren.
+~ Topinambursuppe mit gerösteten Haselnüssen
+id: topinambursuppe-haselnuss
+info: Samtige Suppe aus Topinambur und Kartoffeln, mit gerösteten Nüssen. Ohne Fleisch.
+tausch: speck > 50 g haselnuss | grob gehackt
+schritt 1: Haselnüsse in einer Pfanne ohne Fett 4 Minuten rösten.
+anrichten: In tiefe Teller geben, Haselnüsse darüber, Baguette dazu.
+
+# Gebratener Topinambur mit Pilzen und Spiegelei
+id: topinambur-pfanne
+info: Wie Bratkartoffeln, nur nussiger. Mit Champignons und Spiegelei.
+zeit: 35
+aktiv: 30
+stufe: 3
+kueche: deutsch
+kinder: ja
+geraete: herd
+= Pfanne
+- 800 g topinambur | gebürstet, in Scheiben
+- 400 g champignon | in Scheiben
+- 1 stk zwiebel | in Streifen
+- 4 el rapsoel
+- 30 g butter
+- 1 tl thymian
+- 8 stk ei
+- 0.5 bund petersilie | gehackt
+= Dazu
+- 8 scheibe mischbrot
+1. Topinambur in der Hälfte vom Öl in einer großen Pfanne bei mittlerer Hitze 14 Minuten goldbraun braten und herausnehmen.
+2. Champignons im übrigen Öl bei starker Hitze 6 Minuten braten. Zwiebel, Butter und Thymian 4 Minuten mitbraten. Topinambur unterheben und mit Salz und Pfeffer würzen.
+3. Eier in einer zweiten Pfanne 4 Minuten braten und salzen.
+anrichten: Pfanne auf die Teller verteilen, Eier darauf, Petersilie darüber und Brot dazu.
+wissen: Topinambur gart schneller als Kartoffeln und wird innen cremig. Nicht vorkochen.
+tipp: Statt Brot passen auch Kartoffeln halb und halb mit in die Pfanne.
+reste: Hält 1 Tag.
+
+# Ofengemüse mit Pastinaken, Möhren und Feta
+id: pastinaken-ofengemuese-feta
+info: Süße Pastinaken und Möhren aus dem Ofen, mit warmem Feta und Honig.
+zeit: 50
+aktiv: 15
+stufe: 2.7
+kueche: mediterran
+art: topf
+kinder: ja
+geraete: ofen
+= Blech
+- 500 g pastinake | in Stiften
+- 400 g moehre | in Stiften
+- 500 g kartoffel | in Spalten
+- 4 el olivenoel
+- 1 tl thymian
+- 300 g feta
+- 2 el honig
+= Dip
+- 300 g joghurt
+- 1 stk zitrone
+1. Ofen auf 210 °C Ober-/Unterhitze vorheizen. Pastinaken, Möhren und Kartoffeln mit Öl, Thymian, Salz und Pfeffer auf einem Blech mischen und 30 Minuten backen.
+2. Feta in groben Stücken darauf verteilen, Honig darüberträufeln und 8 Minuten weiterbacken.
+3. Joghurt mit Zitronensaft und Salz verrühren.
+anrichten: Vom Blech auf die Teller verteilen, Joghurt dazu.
+wissen: Pastinaken haben viel Zucker und bräunen schnell. Gleich große Stifte garen gleichmäßig.
+tipp: Große Pastinaken haben einen holzigen Kern. Einfach herausschneiden.
+reste: Hält 2 Tage und schmeckt kalt als Salat.
+
+# Cremige Pastinakensuppe mit Apfel
+id: pastinakensuppe-apfel
+info: Milde, leicht süße Wintersuppe mit gebratenen Apfelstücken.
+zeit: 40
+aktiv: 20
+stufe: 2.5
+kueche: deutsch
+art: vorkochen
+kinder: ja
+geraete: herd, mixer
+= Suppe
+- 800 g pastinake | in Stücken
+- 300 g kartoffel-mehlig | in Stücken
+- 1 stk zwiebel | gewürfelt
+- 50 g butter
+- 4 tl bruehe
+- 200 ml sahne
+- 1 prise muskat
+= Dazu
+- 340 g apfel | gewürfelt
+- 8 scheibe mischbrot
+1. Zwiebel in der Hälfte der Butter 4 Minuten glasig braten. Pastinaken, Kartoffeln, Brühe und 1100 ml Wasser zugeben und 20 Minuten köcheln.
+2. Fein pürieren, Sahne und Muskat einrühren und mit Salz und Pfeffer abschmecken.
+3. Apfel in der übrigen Butter in einer Pfanne 4 Minuten goldbraun braten.
+anrichten: In tiefe Teller geben, Äpfel darauf, Brot dazu.
+wissen: Pastinaken schmecken süßer, wenn sie Frost abbekommen haben. Hochsaison ist Dezember bis Februar.
+tipp: Etwas Zitronensaft verhindert, dass die Suppe zu süß wirkt.
+reste: Hält 3 Tage und lässt sich einfrieren.
+
+# Steckrübeneintopf mit Kartoffeln und Würstchen
+id: steckruebeneintopf
+info: Norddeutscher Winterklassiker mit Speck und Würstchen, süßlich und herzhaft zugleich.
+zeit: 55
+aktiv: 20
+stufe: 2
+kueche: deutsch
+art: hausmannskost, topf, vorkochen
+kinder: ja
+geraete: herd
+= Topf
+- 900 g steckruebe | gewürfelt
+- 600 g kartoffel | gewürfelt
+- 250 g moehre | in Scheiben
+- 1 stk zwiebel | gewürfelt
+- 150 g speck
+- 4 tl bruehe
+- 1 tl majoran
+- 400 g wiener | in Scheiben
+- 1 bund petersilie | gehackt
+1. Speck in einem großen Topf 4 Minuten auslassen. Zwiebel zugeben und 3 Minuten mitbraten.
+2. Steckrübe, Möhren, Kartoffeln, Brühe, Majoran und 1000 ml Wasser zugeben und zugedeckt 30 Minuten köcheln.
+3. Ein Viertel vom Gemüse zerstampfen, damit der Eintopf sämig wird. Würstchen 5 Minuten darin erwärmen, Petersilie unterheben und mit Salz und Pfeffer abschmecken.
+anrichten: In tiefe Teller schöpfen, Senf dazu.
+wissen: Steckrüben schmecken roh scharf und werden beim Kochen mild und süß.
+tipp: Die Schale dick abschneiden, darunter sitzt eine holzige Schicht.
+reste: Hält 4 Tage und wird jeden Tag besser.
+
+# Mangold-Quiche mit Ziegenkäse
+id: mangold-quiche
+info: Knuspriger Boden, würziger Mangold und cremiger Ziegenkäse.
+zeit: 65
+aktiv: 25
+stufe: 3
+kueche: franzoesisch
+art: vorkochen
+kinder: ja
+geraete: herd, ofen
+= Boden
+- 300 g quicheteig
+= Füllung
+- 500 g mangold | Stiele und Blätter getrennt, in Streifen
+- 1 stk zwiebel | gewürfelt
+- 1 zehe knoblauch | gehackt
+- 2 el olivenoel
+- 4 stk ei
+- 200 ml sahne
+- 150 g ziegenkaese
+- 1 prise muskat
+1. Ofen auf 190 °C Ober-/Unterhitze vorheizen. Eine Form mit dem Teig auslegen, den Boden einstechen und 10 Minuten vorbacken.
+2. Zwiebel, Knoblauch und Mangoldstiele im Öl 5 Minuten braten. Mangoldblätter zugeben und 3 Minuten zusammenfallen lassen, bis die Flüssigkeit verdampft ist.
+3. Eier, Sahne, Muskat, Salz und Pfeffer verrühren. Mangold und Ziegenkäse auf dem Boden verteilen und den Guss darübergießen.
+4. 35 Minuten backen und 10 Minuten ruhen lassen.
+anrichten: Lauwarm in Stücke schneiden, dazu Blattsalat.
+wissen: Die Stiele brauchen länger als die Blätter. Deshalb kommen sie zuerst in die Pfanne.
+tipp: Ohne Mangold geht Blattspinat genauso.
+reste: Hält 3 Tage und schmeckt auch kalt.
+
+# Nudeln mit Mangold, Knoblauch und Parmesan
+id: nudeln-mangold
+info: Schnelle Pasta mit mildem Mangold, Knoblauch und viel Käse.
+zeit: 25
+aktiv: 20
+stufe: 2.5
+kueche: italienisch
+kinder: ja
+geraete: herd
+= Nudeln
+- 450 g penne
+= Pfanne
+- 500 g mangold | Stiele und Blätter getrennt, in Streifen
+- 4 zehe knoblauch | in Scheiben
+- 5 el olivenoel
+- 0.5 tl chiliflocken
+- 1 stk zitrone
+- 100 g hartkaese
+1. Penne in Salzwasser bissfest kochen und 250 ml Kochwasser aufheben.
+2. Währenddessen Mangoldstiele im Öl 4 Minuten braten. Knoblauch und Chiliflocken 1 Minute mitbraten, Blätter zugeben und 2 Minuten zusammenfallen lassen.
+3. Penne, 150 ml Kochwasser und Hartkäse unterheben und schwenken, bis alles glänzt. Mit Zitronensaft, Salz und Pfeffer abschmecken.
+anrichten: In tiefe Teller geben und noch etwas Käse darüberstreuen.
+wissen: Nudelwasser, Öl und Käse verbinden sich zu einer Sauce. Dafür kräftig schwenken.
+tipp: Geröstete Pinien- oder Sonnenblumenkerne passen gut dazu.
+reste: Hält 2 Tage im Kühlschrank.
+
+# Schwarzwurzeln in Rahm mit Kartoffeln und Schinken
+id: schwarzwurzeln-rahm
+info: Der „Spargel des Winters“ in heller Sauce, fertig aus dem Glas.
+zeit: 30
+aktiv: 20
+stufe: 2.3
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd
+= Kartoffeln
+- 900 g kartoffel | geschält, halbiert
+= Schwarzwurzeln
+- 660 g schwarzwurzel | abgetropft
+- 40 g butter
+- 3 el mehl
+- 250 ml milch
+- 150 ml sahne
+- 2 tl bruehe
+- 200 g kochschinken | in Streifen
+- 1 stk zitrone
+- 1 prise muskat
+- 0.5 bund petersilie | gehackt
+1. Kartoffeln in Salzwasser 20 Minuten garen.
+2. Butter in einem Topf schmelzen und das Mehl 1 Minute darin anschwitzen. Milch, Sahne und Brühe einrühren und 5 Minuten köcheln.
+3. Schwarzwurzeln und Schinken in die Sauce geben und 4 Minuten erwärmen. Mit Zitronensaft, Muskat, Salz und Pfeffer abschmecken.
+anrichten: Mit Kartoffeln auf die Teller geben und Petersilie darüberstreuen.
+wissen: Frische Schwarzwurzeln kleben und färben. Aus dem Glas sind sie in Minuten fertig.
+tipp: Wer frische nimmt, schält sie mit Handschuhen unter Wasser.
+reste: Hält 2 Tage.
+
+# Hähnchen mit Maronen, Rosenkohl und Speck
+id: haehnchen-maronen-rosenkohl
+info: Herbst aus einer Pfanne: süße Maronen, nussiger Rosenkohl und saftiges Hähnchen.
+zeit: 40
+aktiv: 30
+stufe: 2.8
+kueche: franzoesisch
+art: topf
+kinder: ja
+geraete: herd
+= Pfanne
+- 600 g haehnchenbrust | in Stücken
+- 500 g rosenkohl | halbiert
+- 200 g maronen
+- 120 g speck
+- 2 stk schalotte | in Spalten
+- 3 el rapsoel
+- 2 tl bruehe
+- 150 ml sahne
+- 1 tl thymian
+= Dazu
+- 250 g baguette
+1. Hähnchen salzen und in der Hälfte vom Öl in einer großen Pfanne 5 Minuten goldbraun braten. Herausnehmen.
+2. Speck, Schalotten und Rosenkohl im übrigen Öl 8 Minuten braten, bis der Rosenkohl dunkle Stellen hat.
+3. Brühe, Thymian, Sahne und 200 ml Wasser zugeben und zugedeckt 6 Minuten garen. Hähnchen und Maronen zugeben, 5 Minuten offen ziehen lassen und mit Salz und Pfeffer abschmecken.
+anrichten: In tiefe Teller geben, Baguette für die Sauce dazu.
+wissen: Maronen sind stärkereich und binden die Sauce ganz leicht.
+tipp: Gegarte Maronen gibt es ab Oktober im Vakuumbeutel bei Obst und Gemüse.
+reste: Hält 2 Tage.
+
+# Pfifferlinge in Rahm mit Semmelknödeln
+id: pfifferlinge-rahm-knoedel
+info: Nur im Sommer und Herbst: frische Pfifferlinge, kurz und heiß gebraten.
+zeit: 60
+aktiv: 40
+stufe: 2.3
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd
+= Knödel
+- 250 g knoedelbrot
+- 300 ml milch
+- 3 stk ei
+- 1 bund petersilie | gehackt
+- 1 prise muskat
+= Pfifferlinge
+- 600 g pfifferling | geputzt
+- 2 stk schalotte | fein gewürfelt
+- 2 el rapsoel
+- 40 g butter
+- 200 ml sahne
+- 1 tl bruehe
+1. Milch erwärmen und mit Salz und Muskat über das Knödelbrot gießen. 15 Minuten ziehen lassen. Eier und die Hälfte der Petersilie unterkneten, 8 Knödel formen und in siedendem Salzwasser 18 Minuten gar ziehen lassen.
+2. Pfifferlinge im Öl bei größter Hitze 5 Minuten braten, bis die Flüssigkeit verdampft ist. Butter und Schalotten zugeben und 3 Minuten weiterbraten.
+3. Sahne, Brühe und 100 ml Wasser zugeben, 3 Minuten einkochen und mit Salz und Pfeffer abschmecken.
+anrichten: Zwei Knödel je Teller, Pfifferlinge darüber und mit Petersilie bestreuen.
+wissen: Pfifferlinge mit Mehl bestäuben und kurz abbrausen: Das Mehl nimmt den Sand mit.
+tipp: Außerhalb der Saison schmecken braune Champignons fast so gut.
+reste: Hält 1 Tag.
+
+# Bandnudeln mit Steinpilzen in Butter-Parmesan-Sauce
+id: bandnudeln-steinpilze
+info: Getrocknete Steinpilze geben mehr Aroma als frische. Eine Sauce wie im Restaurant.
+zeit: 35
+aktiv: 25
+stufe: 2.8
+kueche: italienisch
+kinder: ja
+geraete: herd
+= Nudeln
+- 450 g bandnudel
+= Steinpilzsauce
+- 40 g steinpilz
+- 300 g champignon | in Scheiben
+- 2 stk schalotte | fein gewürfelt
+- 1 zehe knoblauch | gehackt
+- 2 el olivenoel
+- 60 g butter
+- 1 tl thymian
+- 80 g hartkaese
+1. Steinpilze mit 350 ml heißem Wasser übergießen, 15 Minuten ziehen lassen, ausdrücken und hacken. Das Wasser durch ein feines Sieb gießen und aufheben.
+2. Champignons im Öl bei starker Hitze 7 Minuten braun braten. Schalotten, Knoblauch, Thymian und Steinpilze 3 Minuten mitbraten, Pilzwasser angießen und auf die Hälfte einkochen.
+3. Währenddessen Bandnudeln in Salzwasser bissfest kochen. Tropfnass in die Pfanne geben, Butter und Hartkäse unterschwenken und mit Salz und Pfeffer abschmecken.
+anrichten: In tiefe Teller drehen und Hartkäse darüberhobeln.
+wissen: Im Einweichwasser steckt der halbe Geschmack. Nie weggießen.
+tipp: Der letzte Schluck vom Pilzwasser bleibt in der Schüssel, darin sitzt der Sand.
+reste: Am besten sofort essen.
+
+# Gebackener Camembert mit Preiselbeeren und Bratkartoffeln
+id: gebackener-camembert
+info: Knusprige Kruste, flüssiger Kern und süß-säuerliche Preiselbeeren.
+zeit: 45
+aktiv: 35
+stufe: 1.8
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd
+= Bratkartoffeln
+- 900 g kartoffel
+- 3 el rapsoel
+= Camembert
+- 400 g camembert | in Vierteln
+- 4 el mehl
+- 2 stk ei
+- 100 g paniermehl
+- 80 ml rapsoel
+= Dazu
+- 200 g preiselbeere
+- 125 g feldsalat
+1. Kartoffeln mit Schale in Salzwasser 18 Minuten kochen, pellen und in Scheiben schneiden. Im Öl in einer großen Pfanne 14 Minuten kross braten und salzen.
+2. Camembertstücke in Mehl, verquirltem Ei und Paniermehl wenden, dann noch einmal in Ei und Paniermehl. 10 Minuten kühl stellen.
+3. Im heißen Öl bei mittlerer Hitze rundum 4 Minuten goldbraun backen.
+anrichten: Camembert auf Feldsalat setzen, Preiselbeeren und Bratkartoffeln dazu.
+wissen: Doppelt paniert hält die Kruste dicht. Sonst läuft der Käse in die Pfanne.
+tipp: Der Käse muss gut gekühlt sein, bevor er in die Pfanne kommt.
+reste: Frisch essen.
+
+# Nudeln mit Burrata und geschmolzenen Tomaten
+id: nudeln-burrata
+info: Süße Ofentomaten, heiße Nudeln und eine ganze Burrata, die darüber zerläuft.
+zeit: 40
+aktiv: 15
+stufe: 2.5
+kueche: italienisch
+kinder: ja
+geraete: herd, ofen
+= Tomaten
+- 900 g kirschtomate
+- 4 zehe knoblauch
+- 5 el olivenoel
+- 1 tl oregano
+- 1 el balsamico
+= Nudeln
+- 450 g spaghetti
+- 1 bund basilikum
+- 375 g burrata
+1. Ofen auf 200 °C Ober-/Unterhitze vorheizen. Kirschtomaten und Knoblauch mit Öl, Oregano, Balsamico und Salz in einer Auflaufform mischen und 30 Minuten backen.
+2. Spaghetti in Salzwasser bissfest kochen und etwas Kochwasser aufheben.
+3. Tomaten und Knoblauch leicht zerdrücken, Spaghetti und einen Schuss Kochwasser unterheben und mit Salz und Pfeffer abschmecken.
+anrichten: In tiefe Teller drehen, Burrata in Stücken daraufsetzen und Basilikum darüberzupfen.
+wissen: Burrata eine halbe Stunde vorher aus dem Kühlschrank nehmen. Kalt schmeckt sie nach wenig.
+tipp: Mozzarella mit einem Löffel Sahne ist ein guter Ersatz.
+reste: Die Tomaten halten 3 Tage, Burrata frisch dazugeben.
+
+# Bärlauch-Pesto mit Spaghetti
+id: spaghetti-baerlauch
+info: Im Frühling zwei Monate lang das beste Pesto der Welt.
+zeit: 20
+aktiv: 15
+stufe: 2.5
+kueche: italienisch
+kinder: ja
+geraete: herd, mixer
+= Nudeln
+- 500 g spaghetti
+= Pesto
+- 2 bund baerlauch
+- 60 g sonnenblumenkern
+- 80 g hartkaese
+- 100 ml olivenoel
+- 1 stk zitrone
+1. Sonnenblumenkerne in einer Pfanne ohne Fett 3 Minuten rösten.
+2. Spaghetti in Salzwasser bissfest kochen und 200 ml Kochwasser aufheben.
+3. Bärlauch, Kerne, Hartkäse, Öl, etwas Zitronensaft und Salz grob pürieren. Mit 100 ml Kochwasser verrühren und mit den Spaghetti mischen.
+anrichten: In tiefe Teller drehen und Hartkäse darüberstreuen.
+wissen: Bärlauch nicht kochen, sonst ist der Geschmack weg. Die heißen Nudeln reichen.
+tipp: Beim Sammeln aufpassen: Maiglöckchen sehen ähnlich aus, riechen aber nicht nach Knoblauch.
+reste: Das Pesto hält mit Öl bedeckt eine Woche.
+
+# Ofenpfannkuchen mit Rhabarber und Vanillequark
+id: ofenpfannkuchen-rhabarber
+info: Ein großer Pfannkuchen aus dem Ofen, der am Rand hochsteigt. Als süßes Hauptgericht.
+zeit: 40
+aktiv: 15
+stufe: 2.3
+kueche: deutsch
+kinder: ja
+geraete: ofen
+= Pfannkuchen
+- 6 stk ei
+- 300 g mehl
+- 500 ml milch
+- 60 g butter
+- 500 g rhabarber | in Stücken
+- 5 el zucker
+= Quark
+- 500 g quark
+- 100 ml milch
+- 2 el honig
+1. Ofen mit einem tiefen Blech auf 220 °C Ober-/Unterhitze vorheizen. Rhabarber mit 3 EL Zucker mischen. Eier, Mehl, Milch und eine Prise Salz glatt rühren.
+2. Butter auf dem heißen Blech schmelzen, Teig hineingießen, Rhabarber darauf verteilen und 22 Minuten backen, bis der Rand hoch und goldbraun ist.
+3. Quark mit Milch, Honig und dem übrigen Zucker glatt rühren.
+anrichten: In Stücke schneiden und den Quark dazu reichen.
+wissen: Heißes Blech, kalter Teig: Der Dampf lässt den Pfannkuchen aufgehen. Die Ofentür bleibt zu.
+tipp: Im Herbst passen Äpfel oder Zwetschgen genauso.
+reste: Hält 1 Tag und schmeckt kalt.
+
+# Zwetschgenknödel mit Butterbröseln
+id: zwetschgenknoedel
+info: Kartoffelteig mit einer ganzen Zwetschge darin, in Zimtbröseln gewälzt. Süßes Hauptgericht.
+zeit: 70
+aktiv: 50
+stufe: 2.3
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd
+= Knödel
+- 800 g kartoffel-mehlig
+- 250 g mehl
+- 2 stk ei
+- 40 g butter | weich
+- 500 g pflaume
+= Brösel
+- 100 g butter
+- 120 g paniermehl
+- 4 el zucker
+- 2 tl zimt
+1. Kartoffeln mit Schale in Salzwasser 25 Minuten garen, pellen und heiß durchpressen. Kurz ausdampfen lassen.
+2. Mit Mehl, Eiern, Butter und einer Prise Salz rasch zu einem Teig verkneten. In 16 Stücke teilen, je eine Zwetschge darin einschlagen und zu Knödeln rollen.
+3. In siedendem Salzwasser 12 Minuten gar ziehen lassen, bis sie oben schwimmen.
+4. Butter in einer Pfanne schmelzen, Paniermehl darin 5 Minuten goldbraun rösten, Zucker und Zimt unterrühren. Knödel darin wälzen.
+anrichten: Vier Knödel je Teller, übrige Brösel darüber.
+wissen: Je kürzer der Teig geknetet wird, desto lockerer bleibt er. Langes Kneten macht ihn klebrig.
+tipp: Statt des Kerns ein Stück Würfelzucker in die Zwetschge stecken.
+reste: Hält 2 Tage. In Butter anbraten.
+
+# Kichererbsenpfanne mit Chorizo und Spinat
+id: chorizo-kichererbsen
+info: Spanische Bar-Küche: Das rote Fett der Chorizo würzt die ganze Pfanne.
+zeit: 25
+aktiv: 20
+stufe: 2.7
+kueche: spanisch
+art: topf
+kinder: ja
+geraete: herd
+= Pfanne
+- 250 g chorizo | in Scheiben
+- 530 g kichererbse | abgespült
+- 250 g babyspinat
+- 1 stk zwiebel | gewürfelt
+- 2 zehe knoblauch | gehackt
+- 1 el olivenoel
+- 400 g tomaten-dose
+= Dazu
+- 250 g baguette
+1. Chorizo im Öl in einer großen Pfanne 5 Minuten knusprig braten. Zwiebel und Knoblauch 4 Minuten mitbraten.
+2. Kichererbsen zugeben und 3 Minuten braten. Tomaten angießen, salzen und 8 Minuten einkochen.
+3. Spinat unterheben, bis er zusammenfällt, und mit Salz und Pfeffer abschmecken.
+anrichten: In tiefe Teller geben, Brot dazu.
+wissen: Chorizo ohne Fett oder mit wenig Öl langsam auslassen. Ihr Paprikafett ist das beste Gewürz im Topf.
+tipp: Ein Spiegelei darauf macht es noch besser.
+reste: Hält 2 Tage.
+
+# Kartoffelpfanne mit Chorizo, Paprika und Ei
+id: chorizo-kartoffelpfanne
+info: Knusprige Kartoffeln im würzigen Chorizofett, mit Ei aus der Pfanne.
+zeit: 40
+aktiv: 30
+stufe: 2.3
+kueche: spanisch
+art: topf
+kinder: ja
+geraete: herd
+= Pfanne
+- 1000 g kartoffel | in kleinen Würfeln
+- 200 g chorizo | in Scheiben
+- 2 stk paprika | in Streifen
+- 1 stk zwiebel | in Streifen
+- 4 el olivenoel
+- 1 tl paprikapulver
+- 6 stk ei
+1. Kartoffeln im Öl in einer großen Pfanne zugedeckt 10 Minuten, dann offen 8 Minuten goldbraun braten.
+2. Chorizo, Paprika und Zwiebel zugeben und 7 Minuten mitbraten. Mit Paprikapulver, Salz und Pfeffer würzen.
+3. Mulden formen, Eier hineinschlagen und zugedeckt 5 Minuten stocken lassen.
+anrichten: In der Pfanne auf den Tisch stellen.
+wissen: Erst zugedeckt garen, dann offen bräunen. So sind kleine Kartoffelwürfel ohne Vorkochen fertig.
+tipp: Chorizo ist salzig. Erst zum Schluss nachsalzen.
+reste: Hält 1 Tag.
+
+# Nudelauflauf mit Salami und Paprika
+id: nudelauflauf-salami
+info: Schmeckt wie Salamipizza, nur als Auflauf.
+zeit: 50
+aktiv: 20
+stufe: 1.2
+kueche: italienisch
+art: hausmannskost, vorkochen
+kinder: ja
+geraete: herd, ofen
+= Auflauf
+- 400 g penne
+- 150 g salami | in Streifen
+- 2 stk paprika | gewürfelt
+- 1 stk zwiebel | gewürfelt
+- 2 el olivenoel
+- 700 g passata
+- 2 tl oregano
+- 250 g mozzarella | gewürfelt
+- 80 g reibekaese
+1. Ofen auf 200 °C Ober-/Unterhitze vorheizen. Nudeln in Salzwasser 2 Minuten kürzer kochen, als auf der Packung steht.
+2. Zwiebel und Paprika im Öl 6 Minuten braten. Salami 2 Minuten mitbraten. Passierte Tomaten, Oregano und 100 ml Wasser zugeben, salzen und 5 Minuten köcheln.
+3. Nudeln, Sauce und die Hälfte vom Mozzarella in einer Auflaufform mischen. Übrigen Mozzarella und Reibekäse darauf verteilen und 20 Minuten goldbraun backen.
+anrichten: Mit einem großen Löffel portionieren.
+wissen: Die Nudeln dürfen noch fest sein. Sie garen im Ofen weiter und saugen Sauce auf.
+tipp: Oliven oder Mais passen gut dazu.
+reste: Hält 3 Tage im Kühlschrank.
+
+# Leberkäse mit Spiegelei und Kartoffelsalat
+id: leberkaese-spiegelei
+info: Bayerische Brotzeit als warmes Essen.
+zeit: 45
+aktiv: 30
+stufe: 1
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd
+= Kartoffelsalat
+- 1000 g kartoffel
+- 1 stk zwiebel | fein gewürfelt
+- 2 tl bruehe
+- 4 el essig
+- 2 tl senf
+- 4 el rapsoel
+- 1 bund schnittlauch | in Röllchen
+= Leberkäse
+- 500 g leberkaese
+- 4 stk ei
+- 2 el rapsoel
+1. Kartoffeln mit Schale in Salzwasser 25 Minuten garen, pellen und warm in Scheiben schneiden.
+2. Zwiebel mit Brühe, Essig, Senf und 200 ml Wasser aufkochen und über die Kartoffeln gießen. Öl und Schnittlauch unterheben und mit Salz und Pfeffer abschmecken.
+3. Leberkäse im Öl je Seite 3 Minuten braten und herausnehmen. Eier in derselben Pfanne 4 Minuten braten.
+anrichten: Leberkäse mit Spiegelei auf den Teller, Kartoffelsalat daneben, süßer Senf dazu.
+wissen: Leberkäse hat genug eigenes Fett. Mittlere Hitze reicht für eine braune Kruste.
+tipp: Der Salat schmeckt nach einer halben Stunde am besten.
+reste: Der Salat hält 2 Tage.
+
+# Lammlachs mit grünen Bohnen und Rosmarinkartoffeln
+id: lammlachs-bohnen
+info: Zartes Lammfilet, rosa gebraten, mit Speckbohnen. Für besondere Abende.
+zeit: 50
+aktiv: 35
+stufe: 2.7
+kueche: franzoesisch
+kinder: ja
+geraete: herd, ofen
+= Kartoffeln
+- 900 g kartoffel | in Spalten
+- 3 el olivenoel
+- 2 tl rosmarin
+= Lamm
+- 600 g lammlachs
+- 2 el rapsoel
+- 30 g butter
+- 2 zehe knoblauch | angedrückt
+= Bohnen
+- 500 g bohnen-tk
+- 100 g speck
+1. Ofen auf 210 °C Ober-/Unterhitze vorheizen. Kartoffeln mit Olivenöl, Rosmarin und Salz auf einem Blech mischen und 35 Minuten backen.
+2. Bohnen in Salzwasser 8 Minuten garen und abgießen. Speck 4 Minuten auslassen und die Bohnen darin schwenken.
+3. Lamm trocken tupfen, salzen und im Rapsöl bei starker Hitze rundum 5 Minuten braten. Butter und Knoblauch zugeben und 1 Minute damit begießen. 6 Minuten ruhen lassen.
+anrichten: Lamm in Scheiben schneiden und auf die Bohnen legen, Kartoffeln daneben.
+wissen: Lammlachs ist das magerste Stück vom Lamm. Bei 56 °C im Kern ist er rosa und saftig.
+tipp: Den Bratensaft vom Schneidebrett über das Fleisch geben.
+reste: Kalt in dünnen Scheiben auf Salat.
+
+# Lammhack-Auflauf mit Kartoffeln und Feta
+id: lammhack-auflauf
+info: Griechisch gewürzt, mit Tomaten, Kartoffeln und Feta aus dem Ofen.
+zeit: 75
+aktiv: 30
+stufe: 2.7
+kueche: griechisch
+art: vorkochen
+kinder: ja
+geraete: herd, ofen
+= Auflauf
+- 500 g lammhack
+- 900 g kartoffel | geschält, in dünnen Scheiben
+- 1 stk zwiebel | gewürfelt
+- 3 zehe knoblauch | gehackt
+- 3 el olivenoel
+- 2 el tomatenmark
+- 800 g tomaten-dose
+- 2 tl oregano
+- 1 prise zimt
+- 200 g feta
+1. Ofen auf 190 °C Ober-/Unterhitze vorheizen. Lammhack im Öl bei starker Hitze 7 Minuten dunkel braten. Zwiebel und Knoblauch 3 Minuten mitbraten.
+2. Tomatenmark, Oregano und Zimt 1 Minute mitrösten. Tomaten und 100 ml Wasser zugeben, salzen und 8 Minuten köcheln.
+3. Kartoffelscheiben und Hacksauce in eine Auflaufform schichten. 40 Minuten zugedeckt backen, Feta darüberbröseln und 12 Minuten offen weiterbacken.
+anrichten: Aus der Form löffeln, dazu Gurkensalat oder Joghurt.
+wissen: Zimt und Lamm sind in Griechenland ein festes Paar. Man schmeckt ihn kaum heraus.
+tipp: Rinderhack funktioniert genauso.
+reste: Hält 3 Tage im Kühlschrank.
+
+# Entenbrust mit Rotkohl und Knödeln
+id: entenbrust-rotkohl
+info: Knusprige Haut, rosa Fleisch und eine schnelle Orangensauce.
+zeit: 50
+aktiv: 30
+stufe: 2.2
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd, ofen
+= Ente
+- 700 g entenbrust
+- 2 stk orange
+- 2 tl bruehe
+- 1 el honig
+- 1 tl staerke
+= Beilagen
+- 680 g rotkohl-glas
+- 800 g knoedel
+1. Ofen auf 150 °C Ober-/Unterhitze vorheizen. Haut der Entenbrüste rautenförmig einschneiden und salzen. Mit der Haut nach unten in eine kalte Pfanne legen und bei mittlerer Hitze 10 Minuten braten, bis die Haut knusprig ist.
+2. Wenden, 1 Minute braten und mit der Haut nach oben auf einem Blech 12 Minuten im Ofen garen. 5 Minuten ruhen lassen.
+3. Knödel nach Packung garen und Rotkohl erhitzen.
+4. Fett bis auf einen Löffel abgießen. Saft der Orangen, Brühe, Honig und 150 ml Wasser in die Pfanne geben und 5 Minuten einkochen. Mit in Wasser glatt gerührter Stärke binden und mit Salz und Pfeffer abschmecken.
+anrichten: Ente in Scheiben schneiden, auf Rotkohl legen, Knödel und Sauce dazu.
+wissen: Kalt angesetzt schmilzt das Fett langsam aus der Haut. Nur so wird sie knusprig.
+tipp: Das abgegossene Entenfett aufheben. Bratkartoffeln darin sind unschlagbar.
+reste: Hält 2 Tage.
+
+# Hirschgulasch mit Preiselbeeren und Spätzle
+id: hirschgulasch
+info: Zartes Wildgulasch in Rotweinsauce, mit Pilzen und Preiselbeeren.
+zeit: 140
+aktiv: 35
+stufe: 2.5
+kueche: deutsch
+art: hausmannskost, vorkochen
+kinder: nein
+geraete: herd
+= Gulasch
+- 800 g hirsch | aufgetaut
+- 3 stk zwiebel | gewürfelt
+- 200 g knollensellerie | fein gewürfelt
+- 3 el rapsoel
+- 2 el tomatenmark
+- 300 ml rotwein
+- 3 tl bruehe
+- 2 stk lorbeer
+- 250 g champignon | halbiert
+- 100 g preiselbeere
+= Beilage
+- 600 g spaetzle
+- 20 g butter
+1. Fleisch trocken tupfen und im Öl in einem schweren Topf in zwei Runden je 5 Minuten dunkelbraun anbraten. Herausnehmen.
+2. Zwiebeln und Sellerie 8 Minuten braten, Tomatenmark 2 Minuten mitrösten. Mit Rotwein ablöschen und auf die Hälfte einkochen. Brühe, Lorbeer, Fleisch und 500 ml Wasser zugeben und zugedeckt 90 Minuten schmoren.
+3. Champignons zugeben und 15 Minuten offen weiterschmoren. Die Hälfte der Preiselbeeren einrühren und mit Salz und Pfeffer abschmecken.
+4. Spätzle in der Butter 4 Minuten schwenken.
+anrichten: Spätzle auf den Teller, Gulasch darüber, einen Löffel Preiselbeeren daneben.
+wissen: Wild ist sehr mager. Langes, sanftes Schmoren bei kleiner Hitze hält es saftig.
+tipp: Ein Stück dunkle Schokolade macht die Sauce rund.
+reste: Hält 3 Tage und lässt sich einfrieren.
+
+# Forelle aus dem Ofen mit Kräutern und Kartoffeln
+id: forelle-ofen
+info: Ganze Forelle mit Zitrone und Petersilie. Einfacher, als man denkt.
+zeit: 45
+aktiv: 20
+stufe: 2
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: ofen
+= Blech
+- 1000 g kartoffel | in dünnen Spalten
+- 4 el olivenoel
+- 4 stk forelle
+- 1 stk zitrone | in Scheiben
+- 1 bund petersilie
+- 60 g butter
+- 2 zehe knoblauch | in Scheiben
+1. Ofen auf 200 °C Ober-/Unterhitze vorheizen. Kartoffeln mit Öl und Salz auf einem Blech mischen und 20 Minuten backen.
+2. Forellen innen und außen salzen und mit Zitrone, Petersilie und Knoblauch füllen. Auf die Kartoffeln legen und Butter in Flöckchen daraufsetzen.
+3. 18 Minuten weiterbacken, bis sich die Rückenflosse leicht herausziehen lässt.
+anrichten: Forellen im Ganzen auf den Teller legen, Kartoffeln und Zitrone dazu.
+wissen: Löst sich die Rückenflosse ohne Widerstand, ist der Fisch gar.
+tipp: Erst das obere Filet abheben, dann lässt sich die Gräte am Stück herausnehmen.
+reste: Am nächsten Tag kalt auf Brot.
+
+# Matjes Hausfrauenart mit Pellkartoffeln
+id: matjes-hausfrauenart
+info: Matjes in Sahnesauce mit Apfel, Zwiebel und Gurke. Norddeutscher geht es nicht.
+zeit: 35
+aktiv: 20
+stufe: 1.8
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd
+= Kartoffeln
+- 1000 g kartoffel
+= Matjes
+- 480 g matjes
+- 300 g saure-sahne
+- 150 g joghurt
+- 200 g apfel | fein gewürfelt
+- 1 stk zwiebel | in feinen Ringen
+- 4 stk gewuerzgurke | gewürfelt
+- 0.5 bund dill | gehackt
+- 1 tl zucker
+1. Kartoffeln mit Schale in Salzwasser 25 Minuten garen.
+2. Saure Sahne, Joghurt, Zucker und Pfeffer verrühren. Apfel, Zwiebel, Gurken und Dill unterheben. Mit wenig Salz abschmecken.
+3. Matjes in Stücke schneiden, unter die Sauce heben und 10 Minuten ziehen lassen.
+anrichten: Matjes mit viel Sauce auf den Teller, heiße Kartoffeln dazu.
+wissen: Sind die Matjes sehr salzig, helfen zehn Minuten in Milch.
+tipp: Ein Löffel Gurkenwasser macht die Sauce frischer.
+reste: Hält 1 Tag im Kühlschrank.
+
+# Miesmuscheln in Weißwein mit Baguette
+id: miesmuscheln-weisswein
+info: Ein großer Topf Muscheln, Knoblauch, Weißwein und viel Brot für den Sud.
+zeit: 35
+aktiv: 25
+stufe: 3
+kueche: franzoesisch
+art: topf
+kinder: nein
+geraete: herd
+= Topf
+- 3000 g miesmuschel
+- 250 g moehre | in feinen Streifen
+- 1 stk lauch | in feinen Ringen
+- 3 stk schalotte | gewürfelt
+- 4 zehe knoblauch | in Scheiben
+- 50 g butter
+- 300 ml weisswein
+- 150 ml sahne
+- 1 bund petersilie | gehackt
+= Dazu
+- 500 g baguette
+1. Muscheln kalt abspülen und Bärte abziehen. Offene Muscheln, die sich beim Antippen nicht schließen, wegwerfen.
+2. Möhren, Lauch, Schalotten und Knoblauch in der Butter in einem sehr großen Topf 6 Minuten andünsten. Weißwein zugeben und aufkochen.
+3. Muscheln hineingeben und zugedeckt bei größter Hitze 6 Minuten garen, den Topf dabei zweimal rütteln. Sahne und Petersilie unterrühren und mit Pfeffer abschmecken.
+anrichten: Mit viel Sud in tiefe Teller schöpfen, Baguette dazu. Geschlossene Muscheln nicht essen.
+wissen: Vor dem Kochen müssen Muscheln zu sein, danach offen. Alles andere kommt weg.
+tipp: Eine leere Muschelschale ist die beste Zange.
+reste: Frisch aufessen.
+
+# Safranrisotto nach Mailänder Art
+id: risotto-milanese
+info: Goldgelb, cremig und ganz schlicht. Das Risotto, an dem man Köche erkennt.
+zeit: 35
+aktiv: 35
+stufe: 2.7
+kueche: italienisch
+kinder: nein
+geraete: herd
+= Risotto
+- 400 g risottoreis
+- 2 stk schalotte | fein gewürfelt
+- 2 el olivenoel
+- 150 ml weisswein
+- 5 tl bruehe
+- 2 prise safran
+- 80 g butter | kalt
+- 120 g hartkaese
+1. Brühe in 1300 ml Wasser heiß halten. Safran in einer Tasse davon 5 Minuten ziehen lassen.
+2. Schalotten im Öl in einem Topf 3 Minuten glasig braten. Reis 2 Minuten mitrühren, bis er heiß ist. Mit Weißwein ablöschen und einkochen.
+3. Heiße Brühe kellenweise angießen und 16 Minuten rühren. Das Safranwasser nach der Hälfte der Zeit zugeben.
+4. Vom Herd nehmen, 1 Minute ruhen lassen und kalte Butter und Hartkäse kräftig unterschlagen. Mit Salz abschmecken.
+anrichten: In flache Teller geben und einmal auf den Tisch klopfen, damit es auseinanderläuft.
+wissen: Kalte Butter und kräftiges Schlagen am Ende: In Italien heißt das Mantecatura. Sie macht das Risotto cremig.
+tipp: Safran erst in Flüssigkeit ziehen lassen, sonst verteilt sich die Farbe nicht.
+reste: Am nächsten Tag zu Talern formen und braten.
+
+# Kabeljau in Safransauce mit Lauch und Kartoffeln
+id: kabeljau-safran
+info: Zarter Fisch in goldgelber Sahnesauce. Wirkt aufwendig, ist aber schnell gemacht.
+zeit: 40
+aktiv: 25
+stufe: 2.8
+kueche: franzoesisch
+kinder: ja
+geraete: herd
+= Kartoffeln
+- 800 g kartoffel | geschält, halbiert
+= Fisch
+- 700 g kabeljau | aufgetaut
+- 3 stk lauch | in feinen Ringen
+- 40 g butter
+- 200 ml sahne
+- 2 prise safran
+- 2 tl bruehe
+- 1 stk zitrone
+1. Kartoffeln in Salzwasser 20 Minuten garen.
+2. Lauch in der Butter bei kleiner Hitze 7 Minuten weich dünsten, ohne dass er braun wird. Sahne, Safran, Brühe und 100 ml Wasser zugeben und 4 Minuten köcheln.
+3. Kabeljau salzen, auf den Lauch legen und zugedeckt bei kleiner Hitze 7 Minuten gar ziehen lassen. Die Sauce mit Zitronensaft, Salz und Pfeffer abschmecken.
+anrichten: Lauch und Sauce in tiefe Teller, Fisch darauf, Kartoffeln daneben.
+wissen: Der Fisch gart im Dampf über dem Lauch. Er ist fertig, wenn er sich in Blätter teilt.
+tipp: Ein Löffel Crème fraîche statt Zitrone macht die Sauce milder.
+reste: Am nächsten Tag aufessen.
+
+# Steak mit Sauce béarnaise und Kartoffelgratin
+id: steak-bearnaise
+info: Rosa gebratenes Steak mit selbst geschlagener Sauce béarnaise, ein Klassiker der Profiküche.
+zeit: 75
+aktiv: 45
+stufe: 2.7
+kueche: franzoesisch
+kinder: nein
+geraete: herd, ofen
+= Gratin
+- 900 g kartoffel | geschält, in dünnen Scheiben
+- 300 ml sahne
+- 100 ml milch
+- 1 prise muskat
+= Steak
+- 800 g rinderhueft | in 4 dicken Scheiben
+- 2 el rapsoel
+= Béarnaise
+- 1 stk schalotte | fein gewürfelt
+- 50 ml weisswein
+- 1 el essig
+- 3 stk ei
+- 150 g butter
+- 1 bund petersilie | fein gehackt
+1. Ofen auf 180 °C Ober-/Unterhitze vorheizen. Kartoffeln in eine flache Form schichten, mit Sahne, Milch, Muskat und Salz übergießen und 55 Minuten backen.
+2. Schalotte mit Weißwein, Essig und 2 EL Wasser aufkochen, auf die Hälfte einkochen und durch ein Sieb gießen. Butter schmelzen und etwas abkühlen lassen.
+3. Steaks trocken tupfen, salzen und im Öl bei größter Hitze je Seite 3 Minuten braten. 6 Minuten ruhen lassen.
+4. Eigelbe mit dem Weinsud über heißem Wasserdampf 4 Minuten schaumig schlagen. Butter im dünnen Strahl unterschlagen, Petersilie zugeben und mit Salz und Pfeffer abschmecken.
+anrichten: Steak in Scheiben schneiden, Sauce daneben, Gratin dazu.
+wissen: Der Wein-Essig-Sud unterscheidet die Béarnaise von der Hollandaise. Seine Säure trägt das Fett.
+tipp: Im Original gehört Estragon hinein. Wer welchen bekommt, mischt ihn unter.
+reste: Das Gratin hält 2 Tage. Die Sauce frisch aufessen.
+
+# Tortellini mit Birne, Walnüssen und Ziegenkäse
+id: tortellini-birne-walnuss
+info: Gekaufte Tortellini, große Wirkung: gebratene Birne, Walnüsse und Ziegenkäse in Butter.
+zeit: 25
+aktiv: 20
+stufe: 3.5
+kueche: italienisch
+kinder: ja
+geraete: herd
+= Nudeln
+- 750 g tortellini
+= Pfanne
+- 340 g birne | in Spalten
+- 60 g walnuss | grob gehackt
+- 60 g butter
+- 1 el honig
+- 1 tl thymian
+- 125 g rucola
+- 150 g ziegenkaese
+1. Tortellini in siedendem Salzwasser nach Packung garen und etwas Kochwasser aufheben.
+2. Birnen in der Butter bei mittlerer Hitze 5 Minuten goldbraun braten. Walnüsse, Honig und Thymian 2 Minuten mitbraten.
+3. Tortellini und 80 ml Kochwasser zugeben, 1 Minute schwenken und mit Salz und Pfeffer abschmecken. Rucola unterheben.
+anrichten: In tiefe Teller geben und den Ziegenkäse darüberbröseln.
+wissen: Süße Birne und salziger Käse verstärken sich gegenseitig.
+tipp: Feste Birnen nehmen, weiche zerfallen in der Pfanne.
+reste: Frisch essen.
+
+# Mascarpone-Nudeln mit Lachs und Spinat
+id: mascarpone-lachs-nudeln
+info: Mascarpone macht in zwei Minuten eine seidige Sauce.
+zeit: 25
+aktiv: 20
+stufe: 2
+kueche: italienisch
+kinder: ja
+geraete: herd
+= Nudeln
+- 400 g bandnudel
+= Sauce
+- 400 g lachs | aufgetaut, in Würfeln
+- 250 g babyspinat
+- 1 stk zwiebel | fein gewürfelt
+- 2 el olivenoel
+- 200 g mascarpone
+- 1 stk zitrone
+1. Bandnudeln in Salzwasser bissfest kochen und 250 ml Kochwasser aufheben.
+2. Lachs salzen, im Öl bei mittlerer Hitze 3 Minuten braten und herausnehmen. Zwiebel im Bratfett 3 Minuten glasig braten.
+3. Mascarpone und 200 ml Kochwasser einrühren, aufkochen und den Spinat darin zusammenfallen lassen. Nudeln und Lachs unterheben und mit Zitronensaft, Salz und Pfeffer abschmecken.
+anrichten: In tiefe Teller geben und Pfeffer darübermahlen.
+wissen: Mascarpone gerinnt nicht, auch nicht mit Zitrone. Deshalb gelingt die Sauce immer.
+tipp: Der Rest Mascarpone mit Honig und Obst ist der Nachtisch.
+reste: Am nächsten Tag aufessen.
+
+# Topinambur-Kartoffel-Pfanne mit Raclette-Käse
+id: topinambur-kartoffel-pfanne-raclette
+info: Knusprige Bratkartoffeln mit Topinambur, darüber schmilzt Raclette-Käse. Dazu Gewürzgurken.
+zeit: 40
+aktiv: 25
+stufe: 3
+kueche: deutsch
+kinder: ja
+geraete: herd
+= Pfanne
+- 800 g kartoffel | geschält, in 3 mm dünnen Scheiben
+- 500 g topinambur | gebürstet, in 5 mm dicken Scheiben
+- 2 stk zwiebel | in Streifen
+- 4 el rapsoel
+- 20 g butter
+- 1 tl thymian
+- 250 g raclette | in Scheiben
+= Dazu
+- 8 stk gewuerzgurke
+- 0.5 bund schnittlauch | in Röllchen
+1. Kartoffelscheiben trocken tupfen. Öl in einer großen Pfanne erhitzen, Kartoffeln bei mittlerer Hitze mit Deckel 8 Minuten braten und dabei einmal wenden.
+2. Topinambur, Zwiebeln, Butter und Thymian zugeben und offen 14 Minuten goldbraun braten, alle paar Minuten wenden. Salzen und pfeffern.
+3. Raclette-Käse auf der Pfanne verteilen, Deckel auflegen und 2 Minuten schmelzen lassen.
+anrichten: Mit Schnittlauch bestreuen und mit den Gewürzgurken auf den Tisch stellen.
+wissen: Topinambur wird schneller weich als Kartoffeln. Deshalb kommt er später dazu und wird dicker geschnitten.
+tipp: Wer Fleisch isst, brät ein paar Schinkenwürfel mit den Zwiebeln.
+reste: Hält 2 Tage. In der Pfanne wieder knusprig braten.

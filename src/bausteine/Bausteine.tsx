@@ -29,6 +29,10 @@ const PFADE: Record<string, ReactNode> = {
   tausch: <path d="M4 11a8 8 0 0 1 13.9-4.9L20 8.5M20 4v4.5h-4.5M20 13a8 8 0 0 1-13.9 4.9L4 15.5M4 20v-4.5h4.5" />,
   teilen: <path d="M12 15V4M8 7.5L12 3.5l4 4M6 11.5H5v9h14v-9h-1" />,
   loeschen: <path d="M9 5h11v14H9l-6-7zM12 9.5l5 5M17 9.5l-5 5" />,
+  wuerfel: <><rect x="4" y="4" width="16" height="16" rx="4.5" />{[[8.6, 8.6], [15.4, 8.6], [12, 12], [8.6, 15.4], [15.4, 15.4]].map(([x, y]) => <circle key={`${x}${y}`} cx={x} cy={y} r="1.35" fill="currentColor" stroke="none" />)}</>,
+  liste: <path d="M9 6.500h11M9 12h11M9 17.500h11M4.500 6.500h.01M4.500 12h.01M4.500 17.500h.01" />,
+  kalender: <path d="M5 6h14v13.500H5zM5 10.500h14M8.500 3.500V7M15.500 3.500V7" />,
+  muell: <path d="M4.500 7h15M9.500 7V4.500h5V7M6.500 7l1 12.500h9l1-12.500M10.500 11v5M13.500 11v5" />,
   uhr: <><circle cx="12" cy="12" r="8.5" /><path d="M12 7.5V12l3 2" /></>,
   flamme: <path d="M12 3c1 4 5.5 5.5 5.5 11a5.5 5.5 0 0 1-11 0c0-2 1-3.5 2-4.5.3 1.6 1.2 2.5 2 2.5C12 9 11 6 12 3z" />,
 }
@@ -130,6 +134,47 @@ export function Segment<T extends string>({ wert, punkte, onChange }: { wert: T;
 }
 
 export const Kaestchen = ({ an, rund }: { an: boolean; rund?: boolean }) => <span className={`kaestchen ${an ? 'an' : ''} ${rund ? 'rund-form' : ''}`}>{an && <Zeichen name="haken" groesse={15} dicke={3.2} />}</span>
+
+export interface Wischaktion { text: string; icon: string; rot?: boolean; tu: () => void }
+/** Zeile, die sich nach links ziehen lässt und dahinter Tasten zeigt. Nach rechts ziehen löst `rechts` aus. Mit Tastatur oder Vorleser erreicht man die Tasten direkt. */
+export function Wischzeile({ aktionen, offen, onOffen, rechts, winken, className = '', children }: { aktionen: Wischaktion[]; offen: boolean; onOffen: (x: boolean) => void; rechts?: Wischaktion; winken?: boolean; className?: string; children: ReactNode }) {
+  const breite = aktionen.length * 82, zug = useRef<{ x: number; y: number; von: number; aktiv: boolean } | null>(null), gezogen = useRef(false)
+  const [d, setD] = useState<number | null>(null), x = d ?? (offen ? -breite : 0)
+  const ende = () => {
+    const z = zug.current
+    zug.current = null
+    if (z?.aktiv) { if (rechts && x > 72) rechts.tu(); onOffen(x < -breite * (z.von ? 0.7 : 0.3)) }
+    setD(null)
+  }
+  return (
+    <div className={`wisch ${className} ${winken ? 'winkt' : ''} ${x ? 'bewegt' : ''}`}>
+      {rechts && <span className={`wisch-rechts ${x > 72 ? 'bereit' : ''}`} style={{ opacity: x > 0 ? 1 : 0 }} aria-hidden="true"><Zeichen name={rechts.icon} groesse={24} dicke={2.6} />{rechts.text}</span>}
+      <div className="wisch-aktionen" style={{ width: breite, visibility: x < 0 || winken ? 'visible' : undefined }} onFocus={(e) => e.target.matches(':focus-visible') && onOffen(true)}>
+        {aktionen.map((a) => <button key={a.text} type="button" className={a.rot ? 'rot' : ''} onClick={(e) => { e.currentTarget.blur(); onOffen(false); a.tu() }}><Zeichen name={a.icon} groesse={22} />{a.text}</button>)}
+      </div>
+      <div className="wisch-vorn" style={{ transform: x ? `translateX(${x}px)` : undefined, transition: d === null ? undefined : 'none' }}
+        onPointerDown={(e) => { if (e.button) return; gezogen.current = false; zug.current = { x: e.clientX, y: e.clientY, von: offen ? -breite : 0, aktiv: false } }}
+        onPointerMove={(e) => {
+          const z = zug.current
+          if (!z) return
+          const dx = e.clientX - z.x, dy = e.clientY - z.y
+          if (!z.aktiv) {
+            if (Math.abs(dy) > 10 && Math.abs(dy) > Math.abs(dx)) { zug.current = null; return } // hier wird gescrollt
+            if (Math.abs(dx) < 9 || Math.abs(dx) < Math.abs(dy) * 1.2) return
+            z.aktiv = gezogen.current = true
+            e.currentTarget.setPointerCapture(e.pointerId)
+          }
+          const neu = z.von + dx
+          // über das Ende hinaus wird es zäh
+          setD(neu < -breite ? -breite + (neu + breite) * 0.25 : neu > 0 ? (rechts ? Math.min(neu, 110) : neu * 0.15) : neu)
+        }}
+        onPointerUp={ende} onPointerCancel={() => { zug.current = null; setD(null) }}
+        onClickCapture={(e) => { if (gezogen.current || offen) { e.preventDefault(); e.stopPropagation(); if (!gezogen.current) onOffen(false); gezogen.current = false } }}>
+        {children}
+      </div>
+    </div>
+  )
+}
 
 /** Karte, die von unten hereinfährt. Tippen daneben, Esc oder Herunterziehen schließt sie. */
 export function Blatt({ titel, children, hoch }: { titel: string; children: ReactNode; hoch?: boolean }) {

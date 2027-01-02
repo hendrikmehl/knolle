@@ -1,0 +1,931 @@
+Klassiker: Nudeln. Gerichte, die man beim Namen kennt. Mengen so, wie man sie wirklich isst.
+
+# Spaghetti Carbonara
+id: carbonara
+info: Wie in Rom: Ei, Käse, Pfeffer und knuspriger Speck. Ganz ohne Sahne.
+zeit: 20
+aktiv: 20
+stufe: 2
+kueche: italienisch
+kinder: ja
+geraete: herd
+= Nudeln
+- 450 g spaghetti
+= Sauce
+- 200 g speck
+- 5 stk ei
+- 100 g hartkaese
+- 1 tl pfeffer | frisch gemahlen
+1. Spaghetti in Salzwasser bissfest kochen. Dabei 200 ml Kochwasser aufheben.
+2. Währenddessen Speck in einer kalten Pfanne aufsetzen und bei mittlerer Hitze 8 Minuten knusprig auslassen. Vom Herd nehmen.
+3. 2 ganze Eier und 3 Eigelbe mit dem Hartkäse und viel Pfeffer zu einer dicken Creme verrühren.
+4. Tropfnasse Spaghetti in die Pfanne zum Speck geben und 1 Minute schwenken. Dann neben dem Herd die Eiercreme und einen kräftigen Schuss Kochwasser unterrühren, bis die Sauce glänzt.
+anrichten: Sofort in vorgewärmte Teller drehen, noch etwas Käse und Pfeffer darüber.
+wissen: Ei stockt ab etwa 70 °C. Neben dem Herd und mit Kochwasser wird daraus Sauce, auf dem Herd wird es Rührei.
+tipp: Das übrige Eiweiß hält im Kühlschrank 3 Tage und passt in Pfannkuchen oder Omelett.
+reste: Am besten sofort essen. Aufgewärmt gerinnt die Sauce.
+~ Spaghetti Carbonara mit Champignons
+id: carbonara-champignon
+info: Carbonara ohne Fleisch: Dunkel gebratene Champignons übernehmen die Rolle vom Speck.
+stufe: 2.2
+tausch: speck > 400 g champignon | in Scheiben
+dazu: Sauce > 2 el olivenoel
+schritt 2: Währenddessen Champignons im Olivenöl bei starker Hitze 8 Minuten braten, bis sie richtig braun sind. Salzen und vom Herd nehmen.
+schritt 4: Tropfnasse Spaghetti in die Pfanne zu den Pilzen geben und 1 Minute schwenken. Dann neben dem Herd die Eiercreme und einen kräftigen Schuss Kochwasser unterrühren, bis die Sauce glänzt.
+
+# Spaghetti Bolognese
+id: bolognese-klassisch
+info: Langsam geschmort, mit einem Schuss Milch. Der macht das Fleisch zart und die Sauce rund.
+zeit: 75
+aktiv: 25
+stufe: 1
+kueche: italienisch
+art: hausmannskost, vorkochen
+kinder: ja
+geraete: herd
+= Nudeln
+- 450 g spaghetti
+= Bolognese
+- 500 g hack-gemischt
+- 2 stk zwiebel | fein gewürfelt
+- 150 g moehre | fein gewürfelt
+- 2 zehe knoblauch | gehackt
+- 3 el olivenoel
+- 3 el tomatenmark
+- 150 ml milch
+- 800 g tomaten-dose
+- 2 tl oregano
+- 50 g hartkaese
+1. Zwiebeln und Möhren im Öl bei mittlerer Hitze 8 Minuten weich braten. Hack zugeben, auf starke Hitze stellen und 8 Minuten braten, bis es dunkelbraun ist.
+2. Knoblauch und Tomatenmark 2 Minuten mitrösten. Milch angießen und ganz einkochen lassen.
+3. Tomaten und Oregano zugeben, salzen und 45 Minuten bei kleiner Hitze offen köcheln.
+4. Spaghetti in Salzwasser bissfest kochen, tropfnass mit etwas Kochwasser in der Sauce schwenken. Mit Salz und Pfeffer abschmecken.
+anrichten: In tiefe Teller geben und den Hartkäse darüberstreuen.
+wissen: Hack erst bräunen, dann ablöschen. Liegt es grau in der Pfanne, kocht es, und die Sauce bleibt blass.
+tipp: Gleich die doppelte Menge kochen. Aus dem Rest wird Lasagne.
+reste: Die Sauce hält 4 Tage und lässt sich einfrieren.
+
+# Lasagne Bolognese
+id: lasagne-klassisch
+info: Mit richtiger Bolognese und weißer Sauce, oben goldbraun und innen saftig.
+zeit: 90
+aktiv: 40
+stufe: 1.3
+kueche: italienisch
+art: hausmannskost, vorkochen
+kinder: ja
+geraete: herd, ofen
+= Bolognese
+- 500 g hack-gemischt
+- 1 stk zwiebel | fein gewürfelt
+- 150 g moehre | fein gewürfelt
+- 2 zehe knoblauch | gehackt
+- 2 el olivenoel
+- 2 el tomatenmark
+- 700 g passata
+- 2 tl oregano
+= Weiße Sauce
+- 40 g butter
+- 4 el mehl
+- 600 ml milch
+- 1 prise muskat
+= Schichten
+- 250 g lasagneplatte
+- 150 g reibekaese
+1. Zwiebel und Möhren im Öl 5 Minuten anbraten. Hack zugeben und 8 Minuten dunkelbraun braten. Knoblauch und Tomatenmark 1 Minute mitrösten, passierte Tomaten und Oregano zugeben, salzen und 15 Minuten köcheln.
+2. Butter in einem Topf schmelzen, Mehl 1 Minute darin anschwitzen. Milch nach und nach einrühren und 5 Minuten köcheln. Mit Salz und Muskat würzen.
+3. Ofen auf 190 °C Ober-/Unterhitze vorheizen. Bolognese, Lasagneplatten und weiße Sauce abwechselnd in eine Auflaufform schichten. Mit weißer Sauce und Käse abschließen.
+4. 35 Minuten backen, bis die Oberfläche goldbraun ist. 10 Minuten ruhen lassen.
+anrichten: In Stücke schneiden und mit einem breiten Heber auf die Teller setzen.
+wissen: In den zehn Minuten Ruhe saugen die Platten die letzte Flüssigkeit auf. Erst dann lässt sich Lasagne sauber schneiden.
+tipp: Die Platten müssen überall mit Sauce bedeckt sein, sonst werden die Ecken hart.
+reste: Hält 3 Tage und lässt sich in Stücken einfrieren.
+
+# Spinat-Lasagne mit Ricotta
+id: lasagne-spinat-ricotta
+info: Cremiger Ricotta-Spinat zwischen Nudelplatten, oben geschmolzener Mozzarella.
+zeit: 70
+aktiv: 30
+stufe: 1.8
+kueche: italienisch
+art: hausmannskost, vorkochen
+kinder: ja
+geraete: herd, ofen
+= Füllung
+- 600 g spinat-tk | aufgetaut
+- 500 g ricotta
+- 1 stk zwiebel | fein gewürfelt
+- 2 zehe knoblauch | gehackt
+- 2 el olivenoel
+- 1 prise muskat
+= Weiße Sauce
+- 40 g butter
+- 4 el mehl
+- 600 ml milch
+- 60 g hartkaese
+= Schichten
+- 250 g lasagneplatte
+- 250 g mozzarella | in Scheiben
+1. Spinat gut ausdrücken. Zwiebel und Knoblauch im Öl 4 Minuten glasig braten, Spinat zugeben und 3 Minuten mitbraten. Vom Herd nehmen, Ricotta unterrühren und mit Salz, Pfeffer und Muskat kräftig würzen.
+2. Butter in einem Topf schmelzen, Mehl 1 Minute darin anschwitzen. Milch nach und nach einrühren, 5 Minuten köcheln und den Hartkäse darin schmelzen.
+3. Ofen auf 190 °C Ober-/Unterhitze vorheizen. Weiße Sauce, Lasagneplatten und Spinatfüllung in eine Auflaufform schichten. Mit Sauce abschließen und Mozzarella darauf verteilen.
+4. 35 Minuten backen, bis der Mozzarella braune Flecken hat. 10 Minuten ruhen lassen.
+anrichten: In Stücke schneiden und Pfeffer darübermahlen.
+wissen: Nasser Spinat macht die Lasagne wässrig. Gut ausgedrückt bleibt die Füllung cremig und die Schichten halten.
+tipp: Lässt sich am Vortag schichten. Kalt aus dem Kühlschrank braucht sie 10 Minuten länger.
+reste: Hält 3 Tage und lässt sich in Stücken einfrieren.
+
+# Cannelloni mit Spinat und Ricotta
+id: cannelloni-spinat-ricotta
+info: Gefüllte Nudelrollen in Tomatensauce, mit Mozzarella überbacken.
+zeit: 65
+aktiv: 30
+stufe: 2
+kueche: italienisch
+art: hausmannskost, vorkochen
+kinder: ja
+geraete: herd, ofen
+= Füllung
+- 450 g spinat-tk | aufgetaut
+- 500 g ricotta
+- 50 g hartkaese
+- 1 prise muskat
+= Tomatensauce
+- 2 zehe knoblauch | in Scheiben
+- 3 el olivenoel
+- 700 g passata
+- 1 tl oregano
+= Auflauf
+- 250 g cannelloni
+- 250 g mozzarella | gezupft
+1. Knoblauch im Öl 1 Minute anschwitzen. Passierte Tomaten, Oregano und 150 ml Wasser zugeben, salzen und 10 Minuten köcheln.
+2. Spinat sehr gut ausdrücken und hacken. Mit Ricotta, Hartkäse, Muskat, Salz und Pfeffer verrühren.
+3. Ofen auf 190 °C Ober-/Unterhitze vorheizen. Die Füllung mit einem Gefrierbeutel, dem eine Ecke fehlt, in die Cannelloni spritzen.
+4. Die Hälfte der Sauce in eine Auflaufform geben, Cannelloni hineinlegen, mit der übrigen Sauce bedecken und Mozzarella darauf verteilen. 35 Minuten backen.
+anrichten: Je Person 3 bis 4 Rollen mit viel Sauce auf die Teller heben.
+wissen: Cannelloni kommen ungekocht in die Form. Sie brauchen dafür eine dünne Sauce, die sie ganz bedeckt.
+tipp: Ein Spritzer Zitrone in der Ricottafüllung macht sie frischer.
+reste: Hält 3 Tage und lässt sich gut aufwärmen.
+
+# Käsenudeln aus dem Ofen (Mac and Cheese)
+id: mac-and-cheese
+info: Viel Käsesauce, oben eine knusprige Kruste. Das Lieblingsessen aus den USA.
+zeit: 40
+aktiv: 25
+stufe: 2
+kueche: amerikanisch
+art: hausmannskost, vorkochen
+kinder: ja
+geraete: herd, ofen
+= Nudeln
+- 400 g fusilli
+= Käsesauce
+- 40 g butter
+- 4 el mehl
+- 700 ml milch
+- 2 tl senf
+- 150 g cheddar
+- 100 g reibekaese
+= Kruste
+- 4 el paniermehl
+- 20 g butter | geschmolzen
+1. Ofen auf 200 °C Ober-/Unterhitze vorheizen. Nudeln in Salzwasser 2 Minuten kürzer kochen, als auf der Packung steht, und abgießen.
+2. Butter in einem Topf schmelzen, Mehl 1 Minute darin anschwitzen. Milch nach und nach einrühren und 5 Minuten köcheln.
+3. Vom Herd nehmen, Senf, Cheddar und Reibekäse einrühren, bis alles geschmolzen ist. Mit Salz und Pfeffer abschmecken und die Nudeln untermischen.
+4. In eine Auflaufform geben. Paniermehl mit der geschmolzenen Butter mischen, darüberstreuen und 15 Minuten backen, bis die Kruste goldbraun ist.
+anrichten: Direkt aus der Form löffeln, damit jeder Kruste abbekommt.
+wissen: Käse gehört neben dem Herd in die Sauce. Kocht er mit, trennt sich das Fett und die Sauce wird grießig.
+tipp: Der Senf fällt nicht auf, aber ohne ihn schmeckt der Käse flacher.
+reste: Hält 3 Tage. Mit einem Schuss Milch im Ofen aufwärmen.
+
+# Spaghetti Aglio e Olio
+id: aglio-e-olio
+info: Spaghetti mit Knoblauch, Olivenöl und etwas Chili. Vier Zutaten, zwanzig Minuten.
+zeit: 20
+aktiv: 15
+stufe: 2
+kueche: italienisch
+kinder: ja
+geraete: herd
+= Nudeln
+- 500 g spaghetti
+= Knoblauchöl
+- 8 zehe knoblauch | in feinen Scheiben
+- 100 ml olivenoel
+- 0.5 tl chiliflocken
+- 1 bund petersilie | gehackt
+1. Spaghetti in Salzwasser 2 Minuten kürzer kochen, als auf der Packung steht. Dabei 300 ml Kochwasser aufheben.
+2. Knoblauch im Olivenöl bei kleiner Hitze 5 Minuten ziehen lassen, bis er hellgold ist. Chiliflocken zugeben und mit 200 ml Kochwasser ablöschen.
+3. Spaghetti in der Pfanne 2 Minuten bei starker Hitze schwenken, bis sich Öl und Wasser zu einer Sauce verbinden. Petersilie unterheben und mit Salz abschmecken.
+anrichten: Sofort in tiefe Teller drehen und den Saft aus der Pfanne darübergießen.
+wissen: Die Stärke im Kochwasser verbindet Öl und Wasser. Kräftiges Schwenken macht daraus eine Sauce statt einer Pfütze.
+tipp: Kalt anfangen: Knoblauch und Öl zusammen erwärmen, dann verbrennt nichts.
+reste: Am besten sofort essen.
+~ Spaghetti Aglio e Olio mit Garnelen
+id: aglio-e-olio-garnelen
+info: Spaghetti mit Knoblauch, Olivenöl und kurz gebratenen Garnelen.
+stufe: 2.3
+zeit: 25
+tausch: spaghetti > 400 g spaghetti
+dazu: Knoblauchöl > 400 g garnele | aufgetaut, trocken getupft
+dazu: Knoblauchöl > 1 stk zitrone
+schritt 2: Garnelen in etwas Olivenöl bei starker Hitze je Seite 1 Minute braten und herausnehmen. Knoblauch im übrigen Öl bei kleiner Hitze 5 Minuten ziehen lassen, bis er hellgold ist. Chiliflocken zugeben und mit 200 ml Kochwasser ablöschen.
+schritt 3: Spaghetti in der Pfanne 2 Minuten bei starker Hitze schwenken, bis sich Öl und Wasser zu einer Sauce verbinden. Garnelen, Petersilie und etwas Zitronensaft unterheben und mit Salz abschmecken.
+
+# Spaghetti mit Käse und Pfeffer (Cacio e Pepe)
+id: cacio-e-pepe
+info: Römischer Klassiker aus drei Zutaten. Einfach, aber die Technik zählt.
+zeit: 20
+aktiv: 20
+stufe: 2.8
+kueche: italienisch
+kinder: nein
+geraete: herd
+= Nudeln
+- 500 g spaghetti
+= Sauce
+- 180 g hartkaese
+- 2 tl pfeffer | grob gemahlen
+- 20 g butter
+1. Spaghetti in wenig Wasser mit etwas Salz 2 Minuten kürzer kochen, als auf der Packung steht. Dabei 400 ml Kochwasser aufheben.
+2. Pfeffer in einer großen Pfanne ohne Fett 1 Minute rösten, bis er duftet. Butter und 200 ml Kochwasser zugeben und aufkochen.
+3. Hartkäse mit 150 ml lauwarmem Kochwasser in einer Schüssel zu einer glatten Paste rühren.
+4. Spaghetti in der Pfanne 2 Minuten fertig garen. Vom Herd nehmen, 1 Minute abkühlen lassen und die Käsepaste kräftig unterrühren, bis die Sauce cremig ist.
+anrichten: In tiefe Teller drehen und noch etwas Pfeffer darübermahlen.
+wissen: Käse klumpt, wenn er zu heiß wird. Als lauwarme Paste und neben dem Herd bindet er glatt.
+tipp: Wenig Kochwasser nehmen: Es enthält mehr Stärke, und die hält die Sauce zusammen.
+reste: Am besten sofort essen.
+
+# Penne Arrabbiata mit scharfer Tomatensauce
+id: penne-arrabbiata
+info: Scharfe Tomatensauce mit Knoblauch und Chili. Schnell, günstig und rein pflanzlich.
+zeit: 25
+aktiv: 15
+stufe: 1.8
+kueche: italienisch
+art: vorkochen
+kinder: nein
+scharf: ja
+geraete: herd
+= Nudeln
+- 500 g penne
+= Sauce
+- 4 zehe knoblauch | in Scheiben
+- 1 stk chili | fein gehackt
+- 5 el olivenoel
+- 800 g tomaten-dose
+- 1 prise zucker
+- 1 bund petersilie | gehackt
+1. Knoblauch und Chili im Öl bei mittlerer Hitze 2 Minuten braten, bis es duftet. Tomaten und Zucker zugeben, salzen und 15 Minuten offen kräftig einkochen.
+2. Währenddessen Penne in Salzwasser bissfest kochen, etwas Kochwasser aufheben und abgießen.
+3. Penne mit einem Schuss Kochwasser 1 Minute in der Sauce schwenken. Petersilie unterheben und mit Salz abschmecken.
+anrichten: In tiefe Teller geben und einen Faden Olivenöl darüberziehen.
+wissen: Hohe Hitze und offener Deckel: So wird die Sauce in einer Viertelstunde dick und schmeckt trotzdem frisch.
+tipp: Wer es milder mag, nimmt die Kerne aus der Chili.
+reste: Hält 3 Tage im Kühlschrank.
+
+# Spaghetti Puttanesca mit Oliven und Kapern
+id: puttanesca-klassisch
+info: Kräftige Tomatensauce mit Oliven, Kapern und Sardellen. Fast alles kommt aus dem Vorratsschrank.
+zeit: 25
+aktiv: 20
+stufe: 3
+kueche: italienisch
+kinder: nein
+geraete: herd
+= Nudeln
+- 450 g spaghetti
+= Sauce
+- 50 g sardellen
+- 3 zehe knoblauch | in Scheiben
+- 4 el olivenoel
+- 800 g tomaten-dose
+- 120 g olive
+- 3 el kaper
+- 0.5 tl chiliflocken
+- 1 bund petersilie | gehackt
+1. Sardellen, Knoblauch und Chiliflocken im Öl bei kleiner Hitze 3 Minuten braten, bis die Sardellen zerfallen.
+2. Tomaten, Oliven und Kapern zugeben und 12 Minuten offen einkochen.
+3. Währenddessen Spaghetti in Salzwasser bissfest kochen, tropfnass in die Sauce geben und 1 Minute schwenken. Petersilie unterheben, erst jetzt mit Salz und Pfeffer abschmecken.
+anrichten: In tiefe Teller drehen, ein paar Kapern obenauf.
+wissen: Sardellen lösen sich im Öl ganz auf. Übrig bleibt kein Fischgeschmack, sondern nur Würze.
+tipp: Oliven und Kapern sind salzig. Deshalb wird erst am Schluss gesalzen.
+reste: Hält 2 Tage im Kühlschrank.
+
+# Pasta alla Norma mit Aubergine und Ricotta
+id: pasta-alla-norma
+info: Sizilianische Nudeln mit gebratener Aubergine, Tomatensauce und Ricotta.
+zeit: 40
+aktiv: 30
+stufe: 2.8
+kueche: italienisch
+kinder: ja
+geraete: herd
+= Nudeln
+- 450 g penne
+= Sauce
+- 2 stk aubergine | in Würfeln
+- 7 el olivenoel
+- 3 zehe knoblauch | in Scheiben
+- 800 g tomaten-dose
+- 1 bund basilikum
+= Obenauf
+- 200 g ricotta
+- 40 g hartkaese
+1. Auberginen salzen, 10 Minuten ziehen lassen und trocken tupfen. Im Olivenöl bei starker Hitze 10 Minuten braten, bis sie außen dunkelbraun und innen weich sind. Herausnehmen.
+2. Knoblauch in derselben Pfanne 1 Minute braten. Tomaten zugeben, salzen und 12 Minuten einkochen.
+3. Währenddessen Penne in Salzwasser bissfest kochen und mit etwas Kochwasser in die Sauce geben. Auberginen und die Hälfte vom Basilikum unterheben, mit Salz und Pfeffer abschmecken.
+anrichten: In tiefe Teller geben, Ricotta in Klecksen darauf, dazu Hartkäse und Basilikum.
+wissen: Salz zieht Wasser aus der Aubergine. Danach bräunt sie, statt das Öl aufzusaugen.
+tipp: Ein Teil der Auberginen erst am Tisch darübergeben, dann bleibt er knusprig.
+reste: Hält 2 Tage. Den Ricotta erst beim Essen dazugeben.
+
+# Bandnudeln in Pilzrahmsauce
+id: bandnudeln-pilzrahm
+info: Viele gebratene Champignons, ein Schuss Sahne und Petersilie. Mehr braucht es nicht.
+zeit: 30
+aktiv: 25
+stufe: 1.7
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd
+= Nudeln
+- 400 g bandnudel
+= Pilzrahm
+- 600 g champignon | in Scheiben
+- 1 stk zwiebel | fein gewürfelt
+- 1 zehe knoblauch | gehackt
+- 2 el rapsoel
+- 20 g butter
+- 200 ml sahne
+- 2 tl bruehe
+- 1 bund petersilie | gehackt
+- 50 g hartkaese
+1. Champignons im Öl in einer großen Pfanne bei starker Hitze 8 Minuten braten, ohne viel zu rühren, bis das Wasser verdampft ist und sie braun werden.
+2. Butter, Zwiebel und Knoblauch zugeben und 3 Minuten mitbraten. Brühe, Sahne und 150 ml Wasser zugeben und 4 Minuten einkochen.
+3. Währenddessen Bandnudeln in Salzwasser bissfest kochen. Mit Petersilie und Hartkäse unter die Sauce heben, mit Salz und Pfeffer abschmecken.
+anrichten: In tiefe Teller geben und Pfeffer darübermahlen.
+wissen: Pilze erst salzen, wenn sie braun sind. Vorher zieht das Salz Wasser, und sie kochen.
+tipp: Ein Spritzer Zitronensaft am Ende hebt den Pilzgeschmack.
+reste: Hält 2 Tage. Mit einem Schuss Milch aufwärmen.
+
+# Bandnudeln mit Lachs in Sahnesauce
+id: bandnudeln-lachs-sahne
+info: Zarte Lachswürfel in Sahnesauce mit Zitrone und Dill.
+zeit: 25
+aktiv: 20
+stufe: 1.7
+kueche: italienisch
+kinder: ja
+geraete: herd
+= Nudeln
+- 400 g bandnudel
+= Lachssauce
+- 400 g lachs | aufgetaut, in Würfeln
+- 1 stk zwiebel | fein gewürfelt
+- 20 g butter
+- 250 ml sahne
+- 1 tl bruehe
+- 1 stk zitrone
+- 0.5 bund dill | gehackt
+1. Bandnudeln in Salzwasser bissfest kochen, etwas Kochwasser aufheben und abgießen.
+2. Währenddessen Zwiebel in der Butter 4 Minuten glasig braten. Sahne, Brühe und 100 ml Kochwasser zugeben und 4 Minuten einkochen.
+3. Lachs salzen, in die Sauce legen und bei kleiner Hitze 3 Minuten gar ziehen lassen.
+4. Nudeln, Dill und etwas Zitronensaft vorsichtig unterheben, mit Salz und Pfeffer abschmecken.
+anrichten: In tiefe Teller geben und etwas Zitronenabrieb darüberreiben.
+wissen: Lachs gart in der heißen Sauce in drei Minuten. Brät man ihn vorher, wird er hier trocken.
+tipp: Zitronensaft erst am Ende zugeben, sonst kann die Sahne ausflocken.
+reste: Am nächsten Tag aufessen, nur sanft erwärmen.
+
+# Ofenfeta-Pasta mit Kirschtomaten
+id: ofenfeta-pasta
+info: Feta und Tomaten schmelzen im Ofen zur Sauce. Nudeln unterrühren, fertig.
+zeit: 40
+aktiv: 10
+stufe: 2.3
+kueche: griechisch
+kinder: ja
+geraete: herd, ofen
+= Aus dem Ofen
+- 300 g feta | am Stück
+- 750 g kirschtomate
+- 4 zehe knoblauch
+- 5 el olivenoel
+- 1 tl oregano
+= Nudeln
+- 450 g penne
+- 1 bund basilikum
+1. Ofen auf 200 °C Ober-/Unterhitze vorheizen. Kirschtomaten und Knoblauch in eine Auflaufform geben, mit dem Olivenöl, Oregano und etwas Salz mischen. Feta in die Mitte setzen und 30 Minuten backen.
+2. Währenddessen Penne in Salzwasser bissfest kochen und etwas Kochwasser aufheben.
+3. Feta und Tomaten mit einer Gabel zu einer cremigen Sauce zerdrücken. Penne, Basilikum und einen Schuss Kochwasser unterheben, mit Pfeffer abschmecken.
+anrichten: Die Form auf den Tisch stellen und direkt daraus verteilen.
+wissen: Im Ofen platzen die Tomaten und kochen ein. Ihr Saft löst den Feta zu einer Sauce.
+tipp: Im Winter lohnen sich Kirschtomaten mehr als große, sie schmecken das ganze Jahr.
+reste: Hält 2 Tage im Kühlschrank.
+
+# Gnocchi mit Tomatensauce und Mozzarella überbacken
+id: gnocchi-sorrentina
+info: In Italien heißt das Gnocchi alla Sorrentina: blubbernde Tomatensauce, Basilikum und fädenziehender Käse.
+zeit: 40
+aktiv: 15
+stufe: 1.7
+kueche: italienisch
+art: hausmannskost
+kinder: ja
+geraete: herd, ofen
+= Auflauf
+- 1000 g gnocchi
+- 700 g passata
+- 3 zehe knoblauch | in Scheiben
+- 4 el olivenoel
+- 1 bund basilikum
+= Obenauf
+- 250 g mozzarella | gezupft
+- 50 g hartkaese
+1. Knoblauch im Öl 1 Minute anschwitzen. Passierte Tomaten zugeben, salzen und 15 Minuten köcheln. Basilikum hineinzupfen.
+2. Ofen auf 220 °C Ober-/Unterhitze vorheizen. Gnocchi in Salzwasser kochen, bis sie oben schwimmen, und abgießen.
+3. Gnocchi mit der Sauce in einer Auflaufform mischen, Mozzarella und Hartkäse darauf verteilen und 12 Minuten backen, bis der Käse Fäden zieht und bräunt.
+anrichten: Sehr heiß aus der Form servieren, mit frischem Basilikum.
+wissen: Kurz und heiß überbacken: So bleibt der Mozzarella saftig und die Gnocchi werden nicht matschig.
+tipp: Den Mozzarella vorher gut abtropfen lassen, sonst verwässert er die Sauce.
+reste: Hält 2 Tage und schmeckt auch aufgewärmt.
+
+# Gnocchi in Gorgonzolasauce mit Walnüssen
+id: gnocchi-gorgonzola
+info: Milder Blauschimmelkäse schmilzt zu einer cremigen Sauce. Walnüsse geben Biss.
+zeit: 20
+aktiv: 20
+stufe: 2.7
+kueche: italienisch
+kinder: nein
+geraete: herd
+= Gnocchi
+- 1000 g gnocchi
+= Sauce
+- 200 g blauschimmel | in Würfeln
+- 200 ml sahne
+- 50 ml milch
+= Obenauf
+- 50 g walnuss | grob gehackt
+- 125 g babyspinat
+1. Walnüsse in einer Pfanne ohne Fett 3 Minuten rösten und herausnehmen.
+2. Sahne und Milch in der Pfanne erhitzen und den Gorgonzola bei kleiner Hitze darin schmelzen. Nicht kochen lassen.
+3. Gnocchi in Salzwasser kochen, bis sie oben schwimmen, und tropfnass in die Sauce geben. Spinat unterheben, bis er zusammenfällt, und mit Pfeffer abschmecken.
+anrichten: In tiefe Teller geben und die Walnüsse darüberstreuen.
+wissen: Blauschimmelkäse bringt genug Salz mit. Erst probieren, dann salzen.
+tipp: Ein paar Birnenspalten in der Pfanne mitgebraten passen sehr gut dazu.
+reste: Am besten sofort essen.
+
+# Bandnudeln in Zitronen-Sahne-Sauce
+id: pasta-al-limone
+info: Pasta al Limone: cremig, frisch und in 20 Minuten fertig.
+zeit: 20
+aktiv: 15
+stufe: 2.5
+kueche: italienisch
+kinder: ja
+geraete: herd
+= Nudeln
+- 450 g bandnudel
+= Zitronensauce
+- 2 stk zitrone
+- 40 g butter
+- 200 ml sahne
+- 100 g hartkaese
+- 1 bund basilikum
+1. Bandnudeln in Salzwasser 1 Minute kürzer kochen, als auf der Packung steht. Dabei 300 ml Kochwasser aufheben.
+2. Währenddessen die Schale der Zitronen fein abreiben. Butter in einer großen Pfanne schmelzen, Zitronenabrieb 1 Minute darin ziehen lassen, Sahne und 150 ml Kochwasser zugeben und 2 Minuten köcheln.
+3. Nudeln in der Sauce 1 Minute schwenken. Vom Herd nehmen, Hartkäse und 3 EL Zitronensaft unterrühren, bis alles glänzt. Mit Salz und Pfeffer abschmecken.
+anrichten: In tiefe Teller drehen, Basilikum darüberzupfen.
+wissen: Der Duft sitzt in der Schale, die Säure im Saft. Die Schale zieht in der Butter, der Saft kommt erst am Ende dazu.
+tipp: Nur das Gelbe abreiben. Das Weiße darunter ist bitter.
+reste: Am besten sofort essen.
+
+# Nudeln mit selbst gemachtem Basilikumpesto
+id: pesto-genovese
+info: Frisches Pesto ist in fünf Minuten gemixt und schmeckt ganz anders als aus dem Glas.
+zeit: 20
+aktiv: 15
+stufe: 1.8
+kueche: italienisch
+kinder: ja
+geraete: herd, mixer
+= Nudeln
+- 450 g spaghetti
+= Pesto
+- 3 bund basilikum
+- 60 g mandel
+- 70 g hartkaese
+- 1 zehe knoblauch
+- 100 ml olivenoel
+- 250 g kirschtomate | halbiert
+1. Mandeln in einer Pfanne ohne Fett 3 Minuten rösten und abkühlen lassen.
+2. Spaghetti in Salzwasser bissfest kochen. Dabei 200 ml Kochwasser aufheben.
+3. Basilikum, Mandeln, Hartkäse, Knoblauch, Olivenöl und etwas Salz kurz und stoßweise pürieren, bis ein grobes Pesto entsteht.
+4. Pesto mit 100 ml Kochwasser verrühren und mit den Spaghetti und Kirschtomaten mischen.
+anrichten: In tiefe Teller drehen und noch etwas Käse darüberstreuen.
+wissen: Kurz pürieren reicht. Langes Mixen erwärmt das Basilikum, und es wird dunkel und bitter.
+tipp: Übriges Pesto in ein Glas füllen und mit Öl bedecken, dann hält es eine Woche.
+reste: Hält 2 Tage. Kalt schmeckt es wie Nudelsalat.
+
+# Penne in Tomaten-Sahne-Sauce
+id: penne-tomate-sahne
+info: Rosa Sauce aus Tomaten, Sahne und Parmesan. Das mag jeder.
+zeit: 25
+aktiv: 15
+stufe: 1.2
+kueche: italienisch
+art: vorkochen
+kinder: ja
+geraete: herd
+= Nudeln
+- 450 g penne
+= Sauce
+- 1 stk zwiebel | fein gewürfelt
+- 2 zehe knoblauch | gehackt
+- 3 el olivenoel
+- 2 el tomatenmark
+- 500 g passata
+- 150 ml sahne
+- 60 g hartkaese
+- 1 bund basilikum
+1. Zwiebel im Öl 4 Minuten glasig braten. Knoblauch und Tomatenmark 2 Minuten mitrösten, bis das Mark dunkler wird.
+2. Passierte Tomaten zugeben, salzen und 10 Minuten köcheln. Sahne einrühren und 2 Minuten weiterköcheln.
+3. Währenddessen Penne in Salzwasser bissfest kochen. Mit Hartkäse, Basilikum und einem Schuss Kochwasser unter die Sauce heben, mit Salz und Pfeffer abschmecken.
+anrichten: In tiefe Teller geben, Basilikum obenauf.
+wissen: Geröstetes Tomatenmark gibt der Sauce Tiefe. Es soll am Topfboden leicht ansetzen.
+tipp: Mit einer Prise Chiliflocken wird daraus fast die berühmte Penne alla Vodka.
+reste: Hält 3 Tage im Kühlschrank.
+
+# Schinkennudeln mit Ei
+id: schinkennudeln
+info: Gebratene Nudeln mit Schinken und Ei, am besten mit Nudeln vom Vortag.
+zeit: 25
+aktiv: 15
+stufe: 1
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd
+= Pfanne
+- 400 g fusilli
+- 200 g kochschinken | in Streifen
+- 1 stk zwiebel | fein gewürfelt
+- 40 g butter
+- 6 stk ei
+- 80 ml milch
+- 80 g reibekaese
+- 1 bund schnittlauch | in Röllchen
+1. Nudeln in Salzwasser bissfest kochen und gut abtropfen lassen.
+2. Zwiebel in der Butter 3 Minuten glasig braten. Schinken und Nudeln zugeben und 6 Minuten braten, bis die Nudeln knusprige Stellen haben.
+3. Eier mit Milch, Salz und Pfeffer verquirlen, darübergießen und bei mittlerer Hitze unter Wenden 2 Minuten stocken lassen. Käse unterheben.
+anrichten: Mit viel Schnittlauch bestreuen. Dazu passt Ketchup, ohne schlechtes Gewissen.
+wissen: Die Nudeln erst braten, dann die Eier dazu. Andersherum werden sie nie knusprig.
+tipp: Mit gekochten Nudeln vom Vortag ist das Essen in 10 Minuten fertig.
+reste: Hält 2 Tage. In der Pfanne wieder anbraten.
+
+# Käsespätzle mit Röstzwiebeln
+id: kaesespaetzle
+info: Kräftiger Bergkäse, weiche Spätzle und ein Berg selbst gemachter Röstzwiebeln.
+zeit: 35
+aktiv: 30
+stufe: 1.5
+kueche: deutsch
+art: hausmannskost
+kinder: ja
+geraete: herd
+= Röstzwiebeln
+- 4 stk zwiebel | in feinen Ringen
+- 2 el mehl
+- 4 el rapsoel
+= Spätzle
+- 800 g spaetzle
+- 200 g bergkaese | grob gerieben
+- 100 g reibekaese
+- 20 g butter
+- 1 bund schnittlauch | in Röllchen
+1. Zwiebelringe in Mehl wenden, überschüssiges Mehl abklopfen. Im Öl bei mittlerer Hitze 12 Minuten goldbraun braten, auf Küchenpapier abtropfen lassen und salzen.
+2. Butter in einer großen Pfanne schmelzen und die Spätzle 5 Minuten darin anbraten. 100 ml Wasser angießen.
+3. Bergkäse und Reibekäse nach und nach unterheben, bis er Fäden zieht. Mit Salz und Pfeffer abschmecken.
+anrichten: Direkt aus der Pfanne servieren, Röstzwiebeln und Schnittlauch darauf. Ein grüner Salat passt gut dazu.
+wissen: Die Zwiebeln brauchen Geduld und mittlere Hitze. Zu heiß gebraten werden sie außen schwarz und bleiben innen roh.
+tipp: Zwei Käse sind besser als einer: Bergkäse für den Geschmack, milder Käse für die Fäden.
+reste: Hält 2 Tage. In der Pfanne knusprig anbraten.
+
+# Spaghetti mit Hackbällchen in Tomatensauce
+id: spaghetti-hackbaellchen
+info: Saftige Hackbällchen, die in der Tomatensauce fertig garen.
+zeit: 45
+aktiv: 30
+stufe: 1.5
+kueche: amerikanisch
+art: hausmannskost, vorkochen
+kinder: ja
+geraete: herd
+= Hackbällchen
+- 500 g hack-gemischt
+- 1 stk ei
+- 5 el paniermehl
+- 4 el milch
+- 40 g hartkaese
+= Sauce
+- 1 stk zwiebel | fein gewürfelt
+- 2 zehe knoblauch | gehackt
+- 3 el olivenoel
+- 700 g passata
+- 1 tl oregano
+= Nudeln
+- 400 g spaghetti
+1. Paniermehl mit der Milch verrühren und 5 Minuten quellen lassen. Mit Hack, Ei, Hartkäse, Salz und Pfeffer verkneten und mit feuchten Händen zu walnussgroßen Bällchen rollen.
+2. Bällchen im Öl rundum 6 Minuten braun braten und herausnehmen. Zwiebel und Knoblauch in derselben Pfanne 3 Minuten braten. Passierte Tomaten, Oregano und 100 ml Wasser zugeben und salzen.
+3. Bällchen in die Sauce legen und zugedeckt 15 Minuten köcheln, bis sie durchgegart sind.
+4. Währenddessen Spaghetti in Salzwasser bissfest kochen und mit der Sauce mischen.
+anrichten: Spaghetti in tiefe Teller drehen, Hackbällchen und Sauce darauf.
+wissen: Gequollenes Paniermehl hält den Fleischsaft fest. Ohne werden Hackbällchen hart.
+tipp: Erst ein Probebällchen braten und abschmecken, dann den Rest formen.
+reste: Hält 3 Tage und lässt sich einfrieren.
+
+# Nudeln all'Amatriciana mit Speck und Tomaten
+id: amatriciana
+info: Tomatensauce mit ausgelassenem Speck und Hartkäse. Aus den Bergen bei Rom.
+zeit: 30
+aktiv: 20
+stufe: 2.3
+kueche: italienisch
+kinder: ja
+geraete: herd
+= Nudeln
+- 450 g penne
+= Sauce
+- 250 g speck
+- 1 stk zwiebel-rot | in feinen Streifen
+- 800 g tomaten-dose
+- 0.5 tl chiliflocken
+- 70 g hartkaese
+1. Speck in einer kalten Pfanne aufsetzen und bei mittlerer Hitze 8 Minuten knusprig auslassen. Herausnehmen, das Fett in der Pfanne lassen.
+2. Zwiebel und Chiliflocken im Speckfett 4 Minuten braten. Tomaten zugeben und 15 Minuten köcheln.
+3. Währenddessen Penne in Salzwasser bissfest kochen. Mit Speck, Hartkäse und etwas Kochwasser unter die Sauce heben und mit Salz abschmecken.
+anrichten: In tiefe Teller geben und noch etwas Hartkäse darüberstreuen.
+wissen: In der kalten Pfanne gibt Speck sein Fett langsam ab und wird gleichmäßig knusprig.
+tipp: Erst mit Käse mischen, dann salzen. Speck und Käse bringen schon viel Salz mit.
+reste: Hält 2 Tage im Kühlschrank.
+
+# Tortellini in Schinken-Sahne-Sauce
+id: tortellini-panna
+info: Tortellini alla Panna, wie beim Italiener um die Ecke.
+zeit: 20
+aktiv: 15
+stufe: 1.2
+kueche: italienisch
+kinder: ja
+geraete: herd
+= Nudeln
+- 750 g tortellini
+= Sauce
+- 200 g kochschinken | in Streifen
+- 200 g erbsen-tk
+- 20 g butter
+- 200 ml sahne
+- 50 g hartkaese
+- 1 prise muskat
+1. Tortellini in siedendem Salzwasser nach Packung garen und etwas Kochwasser aufheben.
+2. Währenddessen Schinken in der Butter 2 Minuten anbraten. Sahne, Erbsen und 100 ml Kochwasser zugeben und 4 Minuten einkochen.
+3. Hartkäse und Muskat einrühren, Tortellini unterheben und mit Salz und Pfeffer abschmecken.
+anrichten: In tiefe Teller geben und Pfeffer darübermahlen.
+wissen: Gefüllte Nudeln sollen nur sieden. Sprudelndes Wasser reißt sie auf.
+tipp: Statt Schinken passen auch gebratene Champignons.
+reste: Hält 2 Tage. Mit einem Schuss Milch aufwärmen.
+
+# Tortellini in Salbeibutter
+id: tortellini-salbeibutter
+info: Gebräunte Butter, knuspriger Salbei und Hartkäse. Klingt schlicht, schmeckt wie im Restaurant.
+zeit: 15
+aktiv: 15
+stufe: 2.8
+kueche: italienisch
+kinder: ja
+geraete: herd
+= Nudeln
+- 800 g tortellini
+= Salbeibutter
+- 100 g butter
+- 1 bund salbei
+- 1 stk zitrone
+- 60 g hartkaese
+1. Tortellini in siedendem Salzwasser nach Packung garen und etwas Kochwasser aufheben.
+2. Währenddessen Butter bei mittlerer Hitze 4 Minuten erhitzen, bis sie nussig duftet und haselnussbraun ist. Salbeiblätter hineingeben und 1 Minute knusprig braten.
+3. Mit etwas Zitronensaft und 80 ml Kochwasser ablöschen. Tortellini darin schwenken und mit Salz und Pfeffer abschmecken.
+anrichten: In tiefe Teller geben, Hartkäse und die Salbeiblätter darüber.
+wissen: Braune Butter ist gebräuntes Milcheiweiß. Sobald es nach Nüssen riecht, schnell ablöschen, sonst verbrennt sie.
+tipp: Eine helle Pfanne nehmen, dann sieht man die Farbe der Butter.
+reste: Am besten sofort essen.
+
+# Nudeln mit Bratwurst und Brokkoli
+id: pasta-salsiccia-brokkoli
+info: In Italien mit Salsiccia: herzhaftes Wurstbrät, knusprig gebraten, mit Brokkoli und Knoblauch.
+zeit: 30
+aktiv: 25
+stufe: 2.5
+kueche: italienisch
+kinder: ja
+geraete: herd
+= Nudeln
+- 400 g fusilli
+- 400 g brokkoli | in kleinen Röschen
+= Pfanne
+- 400 g bratwurst
+- 3 zehe knoblauch | in Scheiben
+- 2 el olivenoel
+- 0.5 tl chiliflocken
+- 50 g hartkaese
+1. Nudeln in Salzwasser bissfest kochen. In den letzten 4 Minuten den Brokkoli mitkochen. Etwas Kochwasser aufheben und abgießen.
+2. Währenddessen das Brät aus der Bratwurst drücken, zerzupfen und im Öl bei starker Hitze 8 Minuten dunkelbraun braten.
+3. Knoblauch und Chiliflocken 1 Minute mitbraten. 150 ml Kochwasser angießen und den Bratsatz lösen.
+4. Nudeln und Brokkoli unterheben, mit Hartkäse, Salz und Pfeffer abschmecken.
+anrichten: In tiefe Teller geben und Hartkäse darüberstreuen.
+wissen: Im Bratsatz steckt der meiste Geschmack. Ein Schuss Nudelwasser löst ihn und macht daraus die Sauce.
+tipp: Mit einer Prise Fenchelsamen aus dem Gewürzregal schmeckt das Brät wie echte Salsiccia.
+reste: Hält 2 Tage im Kühlschrank.
+
+# One-Pot-Pasta mit Tomaten und Basilikum
+id: one-pot-pasta
+info: Alles zusammen in einen Topf, zehn Minuten kochen, fertig. Die Sauce entsteht von selbst.
+zeit: 20
+aktiv: 10
+stufe: 1.8
+kueche: italienisch
+art: topf, vorkochen
+kinder: ja
+geraete: herd
+= Topf
+- 500 g spaghetti
+- 500 g kirschtomate | halbiert
+- 1 stk zwiebel | in feinen Streifen
+- 4 zehe knoblauch | in Scheiben
+- 4 el olivenoel
+- 2 el tomatenmark
+- 4 tl bruehe
+- 1 bund basilikum
+1. Spaghetti, Kirschtomaten, Zwiebel, Knoblauch, Olivenöl, Tomatenmark und Brühe in einen breiten Topf geben. 1200 ml kochendes Wasser dazugießen.
+2. Aufkochen und 10 Minuten offen kochen, dabei oft umrühren, bis die Nudeln bissfest sind und eine sämige Sauce entstanden ist.
+3. Basilikum unterheben und mit Salz und Pfeffer abschmecken.
+anrichten: Direkt aus dem Topf in tiefe Teller drehen.
+wissen: Die Nudelstärke bleibt im Topf und bindet die Sauce. Deshalb das Wasser genau abmessen.
+tipp: Oft rühren, vor allem am Anfang, sonst kleben die Spaghetti zusammen.
+reste: Hält 3 Tage im Kühlschrank.
+
+# Gebratene Nudeln mit Gemüse und Ei
+id: gebratene-nudeln-ei
+info: Wie vom Asia-Imbiss: heiß angebraten, mit Sojasauce und Ei.
+zeit: 25
+aktiv: 25
+stufe: 1.8
+kueche: asiatisch
+kinder: ja
+geraete: herd
+= Pfanne
+- 350 g mienudel
+- 4 stk ei
+- 300 g spitzkohl | in feinen Streifen
+- 200 g moehre | in feinen Streifen
+- 1 bund fruehlingszwiebel | in Ringen
+- 2 zehe knoblauch | gehackt
+- 4 el rapsoel
+= Sauce
+- 5 el sojasauce
+- 1 el honig
+- 1 el sesamoel
+1. Nudeln nach Packung garen, kalt abspülen und gut abtropfen lassen. Sojasauce, Honig und Sesamöl verrühren.
+2. Eier verquirlen, in etwas Öl 1 Minute zu Rührei braten und herausnehmen.
+3. Im übrigen Öl Möhren und Spitzkohl bei größter Hitze 4 Minuten braten. Knoblauch 30 Sekunden mitbraten.
+4. Nudeln zugeben und 3 Minuten braten, bis sie leicht bräunen. Sauce, Ei und Frühlingszwiebeln unterheben.
+anrichten: In Schalen geben, ein paar Frühlingszwiebeln obenauf.
+wissen: Die Nudeln müssen kalt und trocken in die Pfanne. Nur dann braten sie, statt zu kleben.
+tipp: In zwei Runden braten, wenn die Pfanne klein ist. Zu voll heißt: Es dampft.
+reste: Hält 2 Tage. In der Pfanne wieder heiß braten.
+~ Gebratene Nudeln mit Hähnchen
+id: gebratene-nudeln-haehnchen
+info: Der Klassiker vom Asia-Imbiss, mit saftigem Hähnchen und Gemüse.
+stufe: 1.6
+zeit: 30
+aktiv: 30
+tausch: ei > 400 g haehnchenbrust | in Streifen
+schritt 2: Hähnchen salzen, in etwas Öl bei starker Hitze 5 Minuten goldbraun und gar braten und herausnehmen.
+schritt 4: Nudeln zugeben und 3 Minuten braten, bis sie leicht bräunen. Sauce, Hähnchen und Frühlingszwiebeln unterheben.
+~ Gebratene Nudeln mit Gemüse und Tofu
+id: gebratene-nudeln-tofu
+info: Knusprig gebratener Tofu, viel Sojasauce und Gemüse. Rein pflanzlich.
+stufe: 2.5
+zeit: 30
+aktiv: 30
+tausch: ei > 400 g tofu | trocken getupft, in Würfeln
+tausch: honig > 1 el zucker
+wort: Honig > Zucker
+schritt 2: Tofu in etwas Öl 7 Minuten rundum knusprig braten, salzen und herausnehmen.
+schritt 4: Nudeln zugeben und 3 Minuten braten, bis sie leicht bräunen. Sauce, Tofu und Frühlingszwiebeln unterheben.
+
+# Pad Thai mit Garnelen und Erdnüssen
+id: pad-thai-garnelen
+info: Gebratene Reisnudeln aus Thailand: süß, sauer, salzig, mit Erdnüssen und Limette.
+zeit: 30
+aktiv: 25
+stufe: 3.3
+kueche: asiatisch
+kinder: ja
+geraete: herd
+= Nudeln
+- 300 g reisnudel
+= Pfanne
+- 350 g garnele | aufgetaut, trocken getupft
+- 3 stk ei
+- 200 g sprossen
+- 1 bund fruehlingszwiebel | in Stücken
+- 3 zehe knoblauch | gehackt
+- 4 el rapsoel
+= Sauce
+- 4 el fischsauce
+- 3 el zucker
+- 2 stk limette
+- 1 el tomatenmark
+= Obenauf
+- 60 g erdnuss | grob gehackt
+1. Reisnudeln 20 Minuten in warmem Wasser einweichen und abgießen. Fischsauce, Zucker, Saft von 1 Limette und Tomatenmark glatt rühren.
+2. Garnelen in etwas Öl bei starker Hitze je Seite 1 Minute braten und herausnehmen.
+3. Knoblauch im übrigen Öl 30 Sekunden braten. Nudeln, Sauce und 100 ml Wasser zugeben und 3 Minuten schwenken, bis die Nudeln weich sind.
+4. Nudeln zur Seite schieben, Eier in die Lücke geben, stocken lassen und unterrühren. Garnelen, Sprossen und Frühlingszwiebeln 1 Minute untermischen.
+anrichten: Erdnüsse darüberstreuen und Limettenspalten dazulegen.
+wissen: Die Nudeln weichen nur ein und garen erst in der Sauce. Vorgekocht zerfallen sie in der Pfanne.
+tipp: Höchstens zwei Portionen auf einmal braten, dann bleibt die Pfanne heiß genug.
+reste: Am nächsten Tag aufessen.
+~ Pad Thai mit Tofu und Ei
+id: pad-thai-tofu
+info: Gebratene Reisnudeln aus Thailand mit knusprigem Tofu, Erdnüssen und Limette.
+stufe: 3.5
+tausch: garnele > 400 g tofu | trocken getupft, in Würfeln
+tausch: fischsauce > 5 el sojasauce
+wort: Fischsauce > Sojasauce
+schritt 2: Tofu in etwas Öl 7 Minuten rundum knusprig braten, salzen und herausnehmen.
+schritt 4: Nudeln zur Seite schieben, Eier in die Lücke geben, stocken lassen und unterrühren. Tofu, Sprossen und Frühlingszwiebeln 1 Minute untermischen.
+reste: Hält 2 Tage im Kühlschrank.
+
+# Hühnersuppe mit Nudeln
+id: huehnersuppe-nudeln
+info: Klare Brühe, zartes Hähnchen und Nudeln. Hilft bei Erkältung und bei schlechtem Wetter.
+zeit: 60
+aktiv: 20
+stufe: 1.2
+kueche: deutsch
+art: hausmannskost, topf, vorkochen
+kinder: ja
+geraete: herd
+= Topf
+- 1000 g haehnchenschenkel
+- 400 g moehre | in Scheiben
+- 200 g staudensellerie | in Scheiben
+- 2 stk zwiebel | halbiert
+- 2 stk lorbeer
+- 2 tl bruehe
+- 250 g fusilli
+- 1 bund petersilie | gehackt
+1. Hähnchenschenkel mit Zwiebeln, Lorbeer, Brühe und 2 Litern kaltem Wasser in einen Topf geben, langsam aufkochen und 35 Minuten sanft köcheln. Den Schaum abschöpfen.
+2. Hähnchen, Zwiebeln und Lorbeer herausnehmen. Möhren und Sellerie in die Brühe geben und 5 Minuten köcheln.
+3. Nudeln zugeben und 9 Minuten mitkochen. Währenddessen das Fleisch von Haut und Knochen lösen und in Stücke zupfen.
+4. Fleisch in der Suppe erwärmen, Petersilie zugeben und mit Salz und Pfeffer kräftig abschmecken.
+anrichten: In tiefe Teller schöpfen und Petersilie darüberstreuen.
+wissen: Kalt aufgesetzt gibt das Fleisch seinen Geschmack an die Brühe ab. Sprudelt es, wird sie trüb.
+tipp: Für Vorrat die Nudeln extra kochen, sonst saugen sie über Nacht die Brühe auf.
+reste: Hält 3 Tage. Ohne Nudeln lässt sie sich einfrieren.
+
+# Minestrone mit Nudeln und Parmesan
+id: minestrone
+info: Italienische Gemüsesuppe mit Nudeln und Bohnen. Ein Topf, der mehrere Tage satt macht.
+zeit: 45
+aktiv: 20
+stufe: 2
+kueche: italienisch
+art: topf, vorkochen
+kinder: ja
+geraete: herd
+= Topf
+- 1 stk zwiebel | gewürfelt
+- 250 g moehre | gewürfelt
+- 150 g staudensellerie | in Scheiben
+- 250 g zucchini | gewürfelt
+- 3 zehe knoblauch | gehackt
+- 4 el olivenoel
+- 2 el tomatenmark
+- 400 g tomaten-dose
+- 4 tl bruehe
+- 250 g weisse-bohne | abgespült
+- 200 g fusilli
+= Obenauf
+- 80 g hartkaese
+- 1 bund basilikum
+1. Zwiebel, Möhren und Sellerie im Öl 8 Minuten braten, bis sie Farbe nehmen. Knoblauch und Tomatenmark 1 Minute mitrösten.
+2. Tomaten, Brühe und 1300 ml Wasser zugeben und 10 Minuten köcheln.
+3. Zucchini, Bohnen und Nudeln zugeben und 10 Minuten kochen, bis die Nudeln gar sind. Mit Salz und Pfeffer abschmecken.
+anrichten: In tiefe Teller schöpfen, Hartkäse und Basilikum darauf und einen Faden Olivenöl darüber.
+wissen: Das Gemüse erst braten, dann kochen. Die Röstaromen ersetzen die Fleischbrühe.
+tipp: Die Rinde vom Parmesan mitkochen und vor dem Essen herausnehmen. Sie macht die Suppe würziger.
+reste: Hält 4 Tage und wird jeden Tag besser.
