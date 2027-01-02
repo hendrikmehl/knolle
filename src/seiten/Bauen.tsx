@@ -45,7 +45,7 @@ export function Bauen({ fertig, budgetAendern, abbrechen }: { fertig: () => void
 
   const abbruch = plan === null
   if (abbruch) return (
-    <div className="bauen"><Marke /><div className="bauen-text"><h1>Kein Gericht passt zu allen Angaben</h1><p>Lockere zum Beispiel Kochzeit, Geräte oder was du nicht magst. An Allergien rütteln wir nicht.</p></div><div style={{ flex: 1 }} /><Taste onClick={abbrechen}>Angaben ändern</Taste></div>
+    <div className="bauen"><Marke /><div className="bauen-text"><h1>Kein Gericht passt zu allen Angaben</h1><p>Lockere zum Beispiel die Kochzeit oder was du nicht magst. An Allergien rütteln wir nicht.</p></div><div style={{ flex: 1 }} /><Taste onClick={abbrechen}>Angaben ändern</Taste></div>
   )
   const wochen = profil.zeitraum === 'monat' ? 4 : 1, mittags = plan ? plan.essen.filter((e) => e.mahl === 'mittag').length : profil.mittag.length * wochen
   const was = mahlText(mittags, plan ? plan.essen.length - mittags : profil.tage.length * wochen)

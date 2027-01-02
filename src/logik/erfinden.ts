@@ -39,8 +39,7 @@ const KUEHN = [
 
 export function auftrag(wunsch: string, p: Profil, monat: number, vorlage?: string, mahl: Mahl = 'abend'): string {
   const { arten } = vorlieben(p)
-  const hatOfen = p.geraete.includes('ofen'), muster = beispiel(p)
-  const geraete = [p.geraete.includes('herd') && 'herd', hatOfen && 'ofen', p.geraete.includes('mixer') && 'mixer'].filter(Boolean)
+  const muster = beispiel(p)
   return [
     'Du bist Küchenchef und schreibst für deine private Küche: Essen, auf das man sich nach der Arbeit freut. Jetzt schreibst du ein Rezept für Menschen, die in Deutschland zu Hause kochen.',
     vorlage && REZEPT[vorlage]
@@ -51,7 +50,7 @@ export function auftrag(wunsch: string, p: Profil, monat: number, vorlage?: stri
 - Gut gekocht: mit Röstaromen, etwas Säure und Kräutern, cremig neben knusprig. ${p.kuechen.includes('bowl') || wunsch ? '' : 'Ein warmes Gericht, kein Salat als Hauptsache. '}${wunsch ? '' : 'Keine Pizza und keine Snacks. '}
 - Eine richtige Mahlzeit, je Portion ${p.ziele.includes('kalorienarm') ? 400 : 500} bis ${p.ziele.includes('kalorienarm') ? 540 : 900} kcal und mindestens ${p.ziele.includes('eiweiss') ? 42 : 15} g Eiweiß.${p.ziele.length ? ` Außerdem: ${p.ziele.map((z) => ZIELWERTE[z].text(ZIELWERTE[z].stufen[0])).join(', ')}.` : ' Es muss nicht besonders gesund sein. Gemüse nur so viel, wie zum Gericht gehört.'} Rechne es mit den Angaben in der Zutatenliste nach.
 - Mengen für genau 4 Portionen.
-- Höchstens ${p.zeit || 75} Minuten insgesamt. Geräte: nur ${geraete.join(', ')}.${p.kinder && p.kindgerecht ? ' Kinder essen mit: mild würzen, „scharf“ ist false.' : ' „scharf“ ist true, wenn man die Schärfe deutlich merkt. Dann steht das auch in „info“.'} ${DIAETTEXT[p.diaet]}
+- Höchstens ${p.zeit || 75} Minuten insgesamt. Geräte: nur herd, ofen, mixer (ein Pürierstab).${p.kinder && p.kindgerecht ? ' Kinder essen mit: mild würzen, „scharf“ ist false.' : ' „scharf“ ist true, wenn man die Schärfe deutlich merkt. Dann steht das auch in „info“.'} ${DIAETTEXT[p.diaet]}
 ${arten.length && !wunsch ? `- Die Person mag besonders: ${arten.map((a) => `${artName(a)} (${[...ARTEN, ...SORTEN].find((x) => x[0] === a)![3]})`).join('; ')}. Erfülle mindestens eins davon.\n` : ''}- Es ist ${MONATE[monat - 1]}.
 - Nur Zutaten aus der Liste unten, mit genau diesen ids und Einheiten. Nenne in den Texten keine Zutat, die nicht in „zutaten“ steht. Wasser ist frei.
 - 4 bis 7 Schritte, per Du und im Imperativ, mit Hitze, Zeiten („8 Minuten“), Temperaturen in °C und woran man erkennt, dass etwas gar ist. Geflügel, Hackfleisch und Schwein ganz durchgaren.

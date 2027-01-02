@@ -1,7 +1,6 @@
 export type Diaet = 'alles' | 'pescetarisch' | 'vegetarisch' | 'vegan'
 export type Abteilung = 'obst' | 'brot' | 'fleisch' | 'fisch' | 'kuehl' | 'trocken' | 'konserven' | 'tk' | 'backen' | 'gewuerze'
 export type Ziel = 'eiweiss' | 'kohlenhydratarm' | 'kalorienarm' | 'ballaststoffe' | 'gemuese'
-export type Geraet = 'herd' | 'ofen' | 'airfryer' | 'mixer'
 
 export interface Packung { menge: number; preis: number; text: string }
 
@@ -50,7 +49,6 @@ export interface Rezept {
   wissen: string
   tipp: string
   reste: string
-  airfryer?: string
   portionen: number
   zutaten: RezeptZutat[]
   schritte: string[]
@@ -109,7 +107,6 @@ export interface Profil {
   abneigungen: string[]
   /** maximale Kochzeit in Minuten, 0 = egal */
   zeit: number
-  geraete: Geraet[]
   /** Vorlieben: Küchen und Kategorien (ids aus KUECHEN und ARTEN) */
   kuechen: string[]
   /** Schieberegler 1 (ganz klassisch) bis 5 (ausgefallen), Mitte = 3 */

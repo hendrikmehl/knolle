@@ -2,7 +2,7 @@
 import { readFileSync, readdirSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { AIRFRYER, berechne, inBasis, istEinfach, pruefeArten, pruefeTeller } from '../src/logik/teller.mjs'
+import { berechne, inBasis, istEinfach, pruefeArten, pruefeTeller } from '../src/logik/teller.mjs'
 import { ausEigen, ausgefallen } from '../src/logik/skala.mjs'
 import { jeSchritt, worte, wuerze } from '../src/logik/worte.mjs'
 
@@ -85,7 +85,7 @@ export function leseZusatz(katalog, ersatz = readFileSync(join(WURZEL, 'daten/er
 /** Von Hand eingeschätzte ältere Gerichte: id -> [bekannt, Stufe] */
 const leseBekannt = () => Object.fromEntries(readFileSync(join(WURZEL, 'daten/bekannt.txt'), 'utf8').split('\n').filter((z) => z.trim() && !z.startsWith('#')).map((z) => { const [id, b, s] = z.trim().split(/\s+/); return [id, [Number(b), Number(s)]] }))
 
-const KOPF = ['id', 'stufe', 'bekannt', 'info', 'zeit', 'aktiv', 'kueche', 'art', 'kinder', 'scharf', 'geraete', 'airfryer', 'anrichten', 'wissen', 'tipp', 'reste']
+const KOPF = ['id', 'stufe', 'bekannt', 'info', 'zeit', 'aktiv', 'kueche', 'art', 'kinder', 'scharf', 'geraete', 'anrichten', 'wissen', 'tipp', 'reste']
 // Titel sollen alle verstehen, auch ohne Küchenwissen. Namen, die jeder von der Speisekarte kennt (Carbonara, Shakshuka, Tikka Masala), dürfen hinein.
 // Diese Wörter gehören in die Beschreibung, es sei denn, der Titel erklärt sie nach einem Doppelpunkt selbst.
 const FACHWORT = /belugalinse|rouille|kachumber|saganaki|livornese|romesco|edamame|shawarma|larb|piccata|jerk|pho\b|ramen|kofta|stir-fry|caprese|chimichurri|bulgogi|stroganoff|tabouleh|tahini|tagliata|milanese|souvlaki|çılbır|nocken|harissa|ribollita|okonomiyaki|bibimbap|radicchio|huevos|raita|frittata|caponata|mujaddara|gado|soba|graup|mapo|satay|cassoulet|kung pao|miso|patties|katsu|harira|albóndigas|carne asada|keema|saag|sambar|cobb|cajun|coleslaw|jambalaya|chowder|niçoise|basquais|pistou|soufflé|involtini|scramble|ceci|fagioli|ajvar|đuveč|ajillo|tonnato|sud\b|pochiert|slaw|skyr|pak choi|seitling|topping|crunch/i
@@ -159,7 +159,7 @@ export function leseRezepte(katalog, dateien) {
     const r = {
       id: kopf.id, titel, info: kopf.info, zeit: Number(kopf.zeit), aktiv: Number(kopf.aktiv ?? kopf.zeit), kueche: kopf.kueche,
       ...(kopf.scharf === 'ja' && { scharf: true }), kinder: kopf.kinder === 'ja', geraete: (kopf.geraete ?? '').split(',').map((s) => s.trim()).filter((s) => s && s !== 'keine'),
-      anrichten: kopf.anrichten, wissen: kopf.wissen, tipp: kopf.tipp, reste: kopf.reste, ...(kopf.airfryer && { airfryer: kopf.airfryer }),
+      anrichten: kopf.anrichten, wissen: kopf.wissen, tipp: kopf.tipp, reste: kopf.reste,
       portionen: 4, zutaten, schritte, familie: grund ?? kopf.id,
       bekannt: kopf.bekannt ? Number(kopf.bekannt) : bekannt[kopf.id]?.[0] ?? (kopf.stufe ? 2 : 0),
     }
@@ -216,10 +216,6 @@ export function pruefeRezept(r, arten, katalog, melde, hinweise) {
   if (/pürier|mixen|mixer|pürierstab/.test(txt) !== r.geraete.includes('mixer')) melde('Mixer: Text und Geräte passen nicht zusammen')
   // Mengen in Worten lassen sich nicht auf andere Portionen umrechnen
   for (const s of r.schritte) { const m = s.match(/\b(zwei|drei|vier|sechs|acht|zehn|zwölf) (?!Hälften|Drittel|Minuten|Portionen|Runden|Seiten|Fingern|Pfannen|Gabeln|Stunden|Bleche|Schüsseln|Lagen|Scheiben)(flache |große |kleine |dünne )?[A-ZÄÖÜ]\w+/); if (m && !/pro Person|je /.test(s)) hinweise.push(`${r.id}: feste Anzahl „${m[0]}"`) }
-  // Was lose auf dem Blech gart, geht auch in der Heißluftfritteuse. Formen, Päckchen und Schmortöpfe nicht.
-  const garen = r.schritte.join(' ')
-  if (r.geraete.includes('ofen') && /blech/i.test(garen) && !/form|bräter|deckel|päckchen|folie|lasagne/i.test(garen))
-    r.airfryer = AIRFRYER
   // welche Zutaten braucht man in welchem Schritt? (für den Kochmodus; Salz und Pfeffer nicht)
   r.je = jeSchritt(r, katalog)
   const minuten = [...txt.matchAll(/(\d+) minuten/g)].map((m) => Number(m[1]))

@@ -42,11 +42,11 @@ if (fehler.length) { console.error(`\n${fehler.length} Fehler. Es wurde nichts g
 
 // Der Index: je Feld eine Spalte. Zahlen stehen direkt darin, alles andere als Nummer in einer Liste vorkommender Werte.
 const ZAHLEN = ['zeit', 'aktiv', 'kcal', 'eiweiss', 'kohlenhydrate', 'ballaststoffe', 'fett', 'gemuese', 'frische', 'ausgefallen', 'bekannt', 'preis']
-const WERTE = ['kueche', 'arten', 'geraete', 'saettigung', 'eiweissart', 'diaet', 'allergene', 'abneigungen', 'teller', 'saison', 'kinder', 'huelsen', 'airfryer']
+const WERTE = ['kueche', 'arten', 'geraete', 'saettigung', 'eiweissart', 'diaet', 'allergene', 'abneigungen', 'teller', 'saison', 'kinder', 'huelsen']
 const index = { id: gebaut.map((r) => r.id), titel: gebaut.map((r) => r.titel), zahlen: {}, werte: {} }
 for (const f of ZAHLEN) index.zahlen[f] = gebaut.map((r) => r[f])
 for (const f of WERTE) {
-  const liste = new Map(), spalte = gebaut.map((r) => { const s = JSON.stringify(f === 'airfryer' ? !!r[f] : r[f] ?? null); if (!liste.has(s)) liste.set(s, liste.size); return liste.get(s) })
+  const liste = new Map(), spalte = gebaut.map((r) => { const s = JSON.stringify(r[f] ?? null); if (!liste.has(s)) liste.set(s, liste.size); return liste.get(s) })
   index.werte[f] = { liste: [...liste.keys()].map((s) => JSON.parse(s)), spalte }
 }
 

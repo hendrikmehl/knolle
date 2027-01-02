@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
-import { ABNEIGUNGEN, ALLERGENE, ARTEN, DIAETEN, GERAETE, KATALOG, KUECHEN, ZEITEN, ZIELE } from '../../logik/daten'
+import { ABNEIGUNGEN, ALLERGENE, ARTEN, DIAETEN, KATALOG, KUECHEN, ZEITEN, ZIELE } from '../../logik/daten'
 import { TAGE, TAGE_KURZ, heute } from '../../logik/datum'
-import { euro, mehrzahl } from '../../logik/format'
+import { euro } from '../../logik/format'
 import { findePlz, laedenBei, vorladen, type Laden } from '../../logik/geo'
 import { KETTE, KETTEN, beiMarkt } from '../../logik/ketten'
 import { MAHLNAME, kochplaetze, mahlText, proWoche } from '../../logik/mahl'
@@ -11,13 +11,12 @@ import { artName, sortenFuer } from '../../logik/sorten'
 import { GRUNDVORRAT, hauptmarkt } from '../../logik/speicher'
 import type { Mahl, Profil } from '../../logik/typen'
 import { portionen } from '../../logik/warenkorb'
-import { Icon, Kaestchen, KettenKachel, RollZahl, Schalter, Schieber, Teller, Zeichen } from '../../bausteine/Bausteine'
+import { Icon, Kaestchen, KettenKachel, RollZahl, Schalter, Schieber, Zeichen } from '../../bausteine/Bausteine'
 
 type Setze = (x: Partial<Profil>) => void
 export interface Frage {
   id: string
   titel: (p: Profil) => string
-  unter?: (p: Profil) => string
   /** darf mit „Weiter" verlassen werden */
   gueltig?: (p: Profil) => boolean
   /** noch nichts gewählt: Taste heißt „Überspringen" */
@@ -144,7 +143,7 @@ function Mahlzeit({ mahl, icon, tage, onChange }: { mahl: Mahl; icon: string; ta
   const name = MAHLNAME[mahl]
   return (
     <section className={`kasten ${an ? 'an' : ''}`} aria-label={name}>
-      <div><Icon name={icon} groesse={36} /><span>{name}<small>{!an ? 'Nicht planen' : tage.length ? `An ${mehrzahl(tage.length, 'Tag', 'Tagen')}` : 'Wähl mindestens einen Tag'}</small></span>
+      <div><Icon name={icon} groesse={36} /><span>{name}{an && !tage.length && <small>Wähl mindestens einen Tag</small>}</span>
         <Schalter text={name} an={an} onChange={(x) => { setAn(x); onChange(x ? gemerkt.current : []) }} /></div>
       {an && <div className="tage">{TAGE_KURZ.map((t, i) => <button key={t} type="button" aria-label={`${name} am ${TAGE[i]}`} aria-pressed={tage.includes(i)} className={tage.includes(i) ? 'an' : ''} onClick={() => waehle(um(tage, i).sort())}>{t}<Kaestchen an={tage.includes(i)} /></button>)}</div>}
     </section>
@@ -160,19 +159,24 @@ const Abneigungen = ({ p, setze }: { p: Profil; setze: Setze }) => (
     })}
   </div>
 )
-/** Womit jemand öfter kochen will: erst was es gibt, dann wie gekocht wird. Länderküchen nur auf Nachfrage. */
+/** Womit jemand öfter kochen will: Küchen, Gerichte und Kochweise stehen gleichberechtigt untereinander. */
 function Gern({ p, setze }: { p: Profil; setze: Setze }) {
-  const [laender, setLaender] = useState(() => KUECHEN.some((k) => p.kuechen.includes(k.id)))
-  const waehle = (id: string) => setze({ kuechen: um(p.kuechen, id) })
-  return (
-    <>
-      <Liste mehrere punkte={[...sortenFuer(p.diaet), ...ARTEN].map(([id, name, icon, dazu]): [string, string, string, string] => [id, name, icon, dazu])} an={(x) => p.kuechen.includes(x)} onWahl={waehle} />
-      {laender ? (
-        <><h2 className="zwischen">Aus diesen Ländern</h2>
-          <div className="kacheln">{KUECHEN.map((k) => <button key={k.id} type="button" className={`kachel bild ${p.kuechen.includes(k.id) ? 'an' : ''}`} aria-pressed={p.kuechen.includes(k.id)} onClick={() => waehle(k.id)}>{p.kuechen.includes(k.id) && <Ecke />}<Teller icons={KUECHENTELLER[k.id][1]} ton={KUECHENTELLER[k.id][0]} /><b>{k.name}</b></button>)}</div></>
-      ) : <p className="mitte"><button type="button" className="textknopf" onClick={() => setLaender(true)}>Nach Ländern auswählen</button></p>}
-    </>
-  )
+  const gruppen: [string, [string, string, string][]][] = [
+    ['Küchen', KUECHEN.map((k) => [k.id, k.name, k.icon])],
+    ['Gerichte', sortenFuer(p.diaet).map(([id, name, icon]) => [id, name.replace('Kartoffelg', 'Kartoffel\u00adg'), icon])],
+    ['So gekocht', ARTEN.map(([id, name, icon]) => [id, name, icon])],
+  ]
+  return <>{gruppen.map(([titel, punkte]) => (
+    <section key={titel} className="gruppe" aria-label={titel}>
+      <h2>{titel}</h2>
+      <div className="kacheln eng">
+        {punkte.map(([id, name, icon]) => {
+          const an = p.kuechen.includes(id)
+          return <button key={id} type="button" className={`kachel ${an ? 'an' : ''}`} aria-pressed={an} onClick={() => setze({ kuechen: um(p.kuechen, id) })}>{an && <Ecke />}<Icon name={icon} groesse={36} /><b>{name}</b></button>
+        })}
+      </div>
+    </section>
+  ))}</>
 }
 export const gernNamen = (p: Profil) => p.kuechen.map((id) => artName(id) ?? KUECHEN.find((k) => k.id === id)?.name).filter(Boolean).join(', ')
 export const nichtNamen = (p: Profil) => ABNEIGUNGEN.filter(([id]) => p.abneigungen.includes(id)).map((x) => x[1]).join(', ')
@@ -188,7 +192,7 @@ function Vorlieben({ p, setze }: { p: Profil; setze: Setze }) {
   return (
     <div className="klappen">
       {teil('nicht', 'mushroom', 'Etwas mag ich gar nicht', nichtNamen(p), 'Zum Beispiel Pilze, Fisch oder Koriander', Abneigungen)}
-      {teil('gern', 'pasta', 'Etwas will ich besonders oft', gernNamen(p), 'Zum Beispiel Nudeln, Aufläufe oder Hausmannskost', Gern)}
+      {teil('gern', 'pasta', 'Etwas will ich besonders oft', gernNamen(p), 'Zum Beispiel italienisch, asiatisch, Nudeln oder Suppen', Gern)}
     </div>
   )
 }
@@ -275,8 +279,8 @@ function Budget({ p, setze }: { p: Profil; setze: Setze }) {
       </div>
       <Schieber text="Budget" ansage={`${p.budget} Euro`} min={min} max={max} wert={Math.min(max, Math.max(min, p.budget))} onChange={(budget) => { clearInterval(uhr.current); setWuerfelt(false); setze({ budget }) }} />
       <div className="enden"><span>{min} €</span><span>{max} €</span></div>
-      {ab != null && <p className="mitte klein leise" style={{ marginTop: 12, color: p.budget < ab ? 'var(--gelb)' : undefined }}>Mit deinen Angaben {beiMarkt(hauptmarkt(p))} ab etwa {ab} € machbar</p>}
-      {!p.guenstig && <p className="mitte klein leise" style={{ marginTop: 4, textWrap: 'balance' }}>{p.budget > hoechstens * 1.1 ? `Mehr als etwa ${hoechstens} € braucht es kaum, auch nicht mit Lachs und Steak.` : 'Knolle nutzt dein Budget aus: Mit mehr Geld gibt es bessere Zutaten.'}</p>}
+      {ab != null && p.budget < ab && <p className="mitte klein" style={{ marginTop: 12, color: 'var(--gelb)' }}>Mit deinen Angaben {beiMarkt(hauptmarkt(p))} erst ab etwa {ab} € machbar</p>}
+      {!p.guenstig && p.budget > hoechstens * 1.1 && <p className="mitte klein leise" style={{ marginTop: 4, textWrap: 'balance' }}>Mehr als etwa {hoechstens} € braucht es kaum, auch nicht mit Lachs und Steak.</p>}
       <div className="mitte" style={{ margin: '12px 0 20px' }}>
         <button type="button" className="taste leise schmal" style={{ display: 'inline-flex' }} disabled={wuerfelt} onClick={losen}><Icon name="die" groesse={26} />Budget auslosen</button>
       </div>
@@ -285,15 +289,9 @@ function Budget({ p, setze }: { p: Profil; setze: Setze }) {
   )
 }
 
-const KUECHENTELLER: Record<string, [string, string[]]> = {
-  deutsch: ['#e9d9b8', ['meat', 'potato', 'rotkohl']], italienisch: ['#f1d3c5', ['pasta', 'tomato', 'herb']], asiatisch: ['#d5e6d3', ['noodles', 'shrimp', 'pakchoi']],
-  mexikanisch: ['#f4dfa8', ['avocado', 'corn', 'chili']], mediterran: ['#cfe3ea', ['fish', 'lemon', 'olive']], indisch: ['#f6d9a6', ['rice', 'kurkuma', 'greenchili']],
-  orientalisch: ['#ecd0d4', ['granatapfel', 'flatbread', 'eggplant']], franzoesisch: ['#dfe3d0', ['egg', 'mushroom', 'bell']], amerikanisch: ['#efd2b4', ['poultry', 'suesskartoffel', 'salad']],
-}
-
 export const FRAGEN: Frage[] = [
   // Beides ist freiwillig. Nur eine volle, aber unbekannte Postleitzahl hält auf, damit ein Tippfehler auffällt.
-  { id: 'plz', titel: () => 'Wie lautet deine Postleitzahl?', unter: () => 'So finden wir Supermärkte in deiner Nähe.', gueltig: (p) => p.plz.length < 5 || !!p.ort, leer: (p) => !p.ort, Rumpf: Plz },
+  { id: 'plz', titel: () => 'Wie lautet deine Postleitzahl?', gueltig: (p) => p.plz.length < 5 || !!p.ort, leer: (p) => !p.ort, Rumpf: Plz },
   { id: 'maerkte', titel: () => 'Wo kaufst du ein?', leer: (p) => !p.ketten.length, Rumpf: Maerkte },
   {
     id: 'personen', titel: () => 'Für wie viele kochst du?', Rumpf: ({ p, setze }) => (
@@ -305,7 +303,7 @@ export const FRAGEN: Frage[] = [
     ),
   },
   {
-    id: 'tage', titel: () => 'Was sollen wir planen?', unter: () => 'Mittag- und Abendessen haben jeweils eigene Tage.', gueltig: (p) => proWoche(p) > 0, Rumpf: ({ p, setze }) => (
+    id: 'tage', titel: () => 'Was sollen wir planen?', gueltig: (p) => proWoche(p) > 0, Rumpf: ({ p, setze }) => (
       <div className="mahlzeiten">
         <Mahlzeit mahl="mittag" icon="salad" tage={p.mittag} onChange={(mittag) => setze({ mittag })} />
         <Mahlzeit mahl="abend" icon="topf" tage={p.tage} onChange={(tage) => setze({ tage })} />
@@ -313,32 +311,25 @@ export const FRAGEN: Frage[] = [
     ),
   },
   { id: 'diaet', titel: () => 'Wie isst du?', Rumpf: ({ p, setze }) => <Liste punkte={DIAETEN} an={(x) => p.diaet === x} onWahl={(diaet) => setze({ diaet })} /> },
-  { id: 'ziele', titel: () => 'Möchtest du auf etwas achten?', unter: () => 'Ohne Auswahl planen wir ganz normales Essen.', ohne: 'Nein, ganz normal', leer: (p) => !p.ziele.length, Rumpf: ({ p, setze }) => <Liste mehrere punkte={ZIELE.map(([id, name, icon]) => [id, name, icon, `${ZIELWERTE[id].text(ZIELWERTE[id].stufen[0])} pro Portion`])} an={(x) => p.ziele.includes(x)} onWahl={(x) => setze({ ziele: um(p.ziele, x) })} /> },
+  { id: 'ziele', titel: () => 'Möchtest du auf etwas achten?', ohne: 'Nein, ganz normal', leer: (p) => !p.ziele.length, Rumpf: ({ p, setze }) => <Liste mehrere punkte={ZIELE.map(([id, name, icon]) => [id, name, icon, `${ZIELWERTE[id].text(ZIELWERTE[id].stufen[0]).replace(/ (Eiweiß|Kohlenhydrate|Ballaststoffe|Gemüse)$/, '')} pro Portion`])} an={(x) => p.ziele.includes(x)} onWahl={(x) => setze({ ziele: um(p.ziele, x) })} /> },
   {
-    id: 'allergien', titel: () => 'Hast du Allergien?', unter: () => 'Gerichte mit diesen Zutaten schlagen wir nie vor.', ohne: 'Nein, keine', leer: (p) => !p.allergene.length, Rumpf: ({ p, setze }) => (
+    id: 'allergien', titel: () => 'Hast du Allergien?', ohne: 'Nein, keine', leer: (p) => !p.allergene.length, Rumpf: ({ p, setze }) => (
       <>
         <Liste mehrere punkte={ALLERGENE} an={(x) => p.allergene.includes(x)} onWahl={(x) => setze({ allergene: um(p.allergene, x) })} />
-        <p className="fussnote">Rezepturen und Spuren unterscheiden sich je nach Hersteller. Bitte prüf bei Allergien immer das Etikett.</p>
+        {p.allergene.length > 0 && <p className="fussnote">Rezepturen und Spuren unterscheiden sich je nach Hersteller. Bitte prüf bei Allergien immer das Etikett.</p>}
       </>
     ),
   },
-  { id: 'vorlieben', titel: () => 'Hast du besondere Vorlieben?', unter: () => 'Die meisten tippen hier auf „Nein“. Dann gibt es jede Woche eine bunte Mischung.', ohne: 'Nein, ich esse fast alles', leer: (p) => !p.abneigungen.length && !p.kuechen.length, Rumpf: Vorlieben },
+  { id: 'vorlieben', titel: () => 'Hast du besondere Vorlieben?', ohne: 'Nein, ich esse fast alles', leer: (p) => !p.abneigungen.length && !p.kuechen.length, Rumpf: Vorlieben },
   { id: 'zeit', titel: () => 'Wie lange darf das Kochen dauern?', Rumpf: ({ p, setze }) => <Liste punkte={ZEITEN} an={(x) => p.zeit === x} onWahl={(zeit) => setze({ zeit })} /> },
-  {
-    id: 'geraete', titel: () => 'Womit kochst du?', gueltig: (p) => p.geraete.includes('herd') || p.geraete.includes('ofen') || p.geraete.includes('airfryer'), Rumpf: ({ p, setze }) => (
-      <div className="kacheln zwei">
-        {GERAETE.map(([id, name, icon]) => <button key={id} type="button" className={`kachel ${p.geraete.includes(id) ? 'an' : ''}`} aria-pressed={p.geraete.includes(id)} onClick={() => setze({ geraete: um(p.geraete, id) })}>{p.geraete.includes(id) && <Ecke />}<Icon name={icon} groesse={66} /><span>{name}</span></button>)}
-      </div>
-    ),
-  },
   { id: 'ausgefallen', titel: () => 'Wie ausgefallen darf es sein?', Rumpf: Ausgefallen },
-  { id: 'vorrat', titel: () => 'Was hast du schon zu Hause?', unter: () => 'Das landet nicht auf der Einkaufsliste.', leer: (p) => !p.vorrat.length, Rumpf: Vorrat },
+  { id: 'vorrat', titel: () => 'Was hast du schon zu Hause?', leer: (p) => !p.vorrat.length, Rumpf: Vorrat },
   { id: 'budget', titel: (p) => { const w = p.zeitraum === 'monat' ? 4 : 1, n = proWoche(p) * w; return `Wie viel ${n === 1 ? 'darf' : 'dürfen'} ${mahlText(p.mittag.length * w, p.tage.length * w)} kosten?` }, gueltig: (p) => p.budget > 0, Rumpf: Budget },
 ]
 /** Im Profil stehen beide Teile der Vorlieben einzeln */
 const NUR_PROFIL: Frage[] = [
   { id: 'abneigungen', titel: () => 'Was magst du gar nicht?', Rumpf: Abneigungen },
-  { id: 'kuechen', titel: () => 'Was soll es besonders oft geben?', unter: () => 'Ohne Auswahl gibt es eine bunte Mischung.', Rumpf: Gern },
+  { id: 'kuechen', titel: () => 'Was soll es besonders oft geben?', Rumpf: Gern },
 ]
 export const FRAGE = Object.fromEntries([...FRAGEN, ...NUR_PROFIL].map((f) => [f.id, f]))
 

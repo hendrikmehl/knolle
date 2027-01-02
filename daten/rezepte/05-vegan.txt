@@ -660,7 +660,7 @@ geraete: herd, mixer
 5. Nudeln und Pesto unterheben und mit Kochwasser lockern.
 anrichten: In tiefen Tellern, ein paar ganze Kerne und Zitronenabrieb darüber.
 wissen: Kürbiskerne haben mit 30 Prozent mehr Eiweiß als die meisten Fleischsorten und schmecken geröstet wie Nussbutter.
-tipp: Kerne abkühlen lassen, bevor sie in den Mixer kommen. Warm machen sie das Pesto bitter.
+tipp: Kerne abkühlen lassen, bevor sie püriert werden. Warm machen sie das Pesto bitter.
 reste: Pesto hält 4 Tage. Nudeln am nächsten Tag kalt als Salat.
 
 # Marokkanische Linsensuppe mit Kichererbsen

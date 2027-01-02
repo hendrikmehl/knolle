@@ -1,7 +1,7 @@
 // Die Gerichte aus dem Baukasten. Im Index steht, was Suche und Planer brauchen; Zutaten und Schritte setzt baue() erst zusammen, wenn sie gebraucht werden.
 import indexJson from '../daten/baukasten.json'
 import { baue, familieVon, zerlege } from './baukasten/index.mjs'
-import { AIRFRYER, berechne, istEinfach } from './teller.mjs'
+import { berechne, istEinfach } from './teller.mjs'
 import type { Produkt, Rezept } from './typen'
 
 interface Index { id: string[]; titel: string[]; zahlen: Record<string, number[]>; werte: Record<string, { liste: unknown[]; spalte: number[] }> }
@@ -29,7 +29,6 @@ export function ladeBaukasten(katalog: Record<string, Produkt>): Rezept[] {
     const r: Record<string, unknown> = {}
     for (const [f, spalte] of zahlen) r[f] = spalte[i]
     for (const [f, { liste, spalte }] of werte) { const w = liste[spalte[i]]; if (w !== null) r[f] = w }
-    if (r.airfryer) r.airfryer = AIRFRYER; else delete r.airfryer
     const { vorlage, args } = zerlege(id)!, familie = familieVon(vorlage, args)
     if (!familien.has(familie)) familien.set(familie, familie)
     r.familie = familien.get(familie); r.grund = vorlage

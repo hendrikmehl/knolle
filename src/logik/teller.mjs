@@ -7,7 +7,6 @@ const DIAET = { fleisch: 0, fisch: 1, tier: 2, pflanze: 3 }
 /** Grenzen je Portion: Es muss eine richtige Mahlzeit sein, mehr nicht. Besonders gesund wird es nur, wenn jemand ein Ziel auswählt. */
 export const REGELN = { eiweiss: 10, gemuese: 0, ballaststoffe: 1, kcalVon: 350, kcalBis: 1050 }
 
-export const AIRFRYER = 'Was hier aufs Blech kommt, gelingt auch darin: 20 °C weniger einstellen, etwa ein Viertel kürzer garen und einmal schütteln. Lieber in zwei Runden als den Korb überfüllen.'
 
 // Wovon lebt das Gericht? Für Abwechslung in der Woche.
 const SAETTIGUNG = {

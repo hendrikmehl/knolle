@@ -32,7 +32,6 @@ export function Einrichtung({ bauen }: { bauen: () => void }) {
       </div>
       <div className="frage" key={frage.id} ref={rolle}>
         <h1>{frage.titel(profil)}</h1>
-        {frage.unter && <p className="unter">{frage.unter(profil)}</p>}
         {auswahl < 12 && <p className="warnung" style={{ marginTop: 16, marginBottom: 0 }}><span>{auswahl ? `Mit deinen Angaben passen nur noch ${auswahl} Gerichte.` : 'Mit deinen Angaben passt kein Gericht mehr. Geh bitte einen Schritt zurück und lockere etwas.'}</span></p>}
         <div className="rumpf"><frage.Rumpf p={profil} setze={setzeProfil} /></div>
       </div>

@@ -51,7 +51,7 @@ export function RezeptSeite({ id, platz }: { id: string; platz?: Platz }) {
           {probleme.length > 0 && <div className={`warnung ${ernst ? 'rot' : ''}`} style={{ margin: '14px 0 0' }}><span>{probleme.join(' · ')}</span></div>}
           <p className="eckdaten"><Zeichen name="uhr" groesse={17} /><span>{r.zeit} Min.{r.aktiv < r.zeit - 4 && <small> ({r.aktiv} aktiv)</small>}</span><span>{euro(proPortion)}<small> pro Portion</small></span></p>
           <div className="kasten werte vier"><div><b>{r.eiweiss} g</b><small>Eiweiß</small></div><div><b>{r.gemuese} g</b><small>Gemüse</small></div><div><b>{r.ballaststoffe} g</b><small>Ballaststoffe</small></div><div><b>{r.kcal}</b><small>kcal</small></div></div>
-          <div className="marken">{r.erfunden && <span><Icon name="sparkles" groesse={18} />Von Claude erfunden</span>}<span>{KUECHEN.find((k) => k.id === kuecheVon(r))?.name}</span>{r.arten.map((a) => <span key={a}>{ART_NAME[a]}</span>)}{['vegetarisch', 'vegan', 'pescetarisch'].includes(r.diaet) && <span>{r.diaet[0].toUpperCase() + r.diaet.slice(1)}</span>}{r.kinder && <span>Kinderfreundlich</span>}{r.geraete.filter((g) => g !== 'herd').map((g) => <span key={g}><Icon name={g} groesse={18} />{g === 'ofen' ? 'Backofen' : 'Mixer'}</span>)}</div>
+          <div className="marken">{r.erfunden && <span><Icon name="sparkles" groesse={18} />Von Claude erfunden</span>}<span>{KUECHEN.find((k) => k.id === kuecheVon(r))?.name}</span>{r.arten.map((a) => <span key={a}>{ART_NAME[a]}</span>)}{['vegetarisch', 'vegan', 'pescetarisch'].includes(r.diaet) && <span>{r.diaet[0].toUpperCase() + r.diaet.slice(1)}</span>}{r.kinder && <span>Kinderfreundlich</span>}{r.geraete.filter((g) => g !== 'herd').map((g) => <span key={g}><Icon name={g} groesse={18} />{g === 'ofen' ? 'Backofen' : 'Pürierstab'}</span>)}</div>
 
           <h2>Zutaten<span className="mini"><button type="button" aria-label="Weniger Portionen" disabled={n <= 1} onClick={() => setN(n - 1)}><Zeichen name="minus" groesse={18} /></button><span aria-live="polite">{mehrzahl(n, 'Portion', 'Portionen')}</span><button type="button" aria-label="Mehr Portionen" disabled={n >= 16} onClick={() => setN(n + 1)}><Zeichen name="plus" groesse={18} /></button></span></h2>
           {komponenten(r).map(([teil, zutaten]) => (
@@ -67,7 +67,6 @@ export function RezeptSeite({ id, platz }: { id: string; platz?: Platz }) {
           <h2>Zubereitung</h2>
           <ol className="schritte">{r.schritte.map((s, i) => <li key={i}><b>{i + 1}</b><span>{schrittText(s, f)}</span></li>)}</ol>
           {r.anrichten && <div className="merk anrichten"><Icon name="teller" groesse={32} /><span><b>Anrichten</b>{schrittText(r.anrichten, f)}</span></div>}
-          {r.airfryer && profil.geraete.includes('airfryer') && <div className="merk"><Icon name="airfryer" groesse={32} /><span><b>Heißluftfritteuse</b>{r.airfryer}</span></div>}
 
           {(r.wissen || r.tipp || r.reste) && <h2>Aus der Profiküche</h2>}
           {r.wissen && <div className="merk"><Icon name="sparkles" groesse={32} /><span><b>Warum das klappt</b>{r.wissen}</span></div>}

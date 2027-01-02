@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { ARTEN, KATALOG, REZEPT, REZEPTE } from './daten'
+import { ALLERGENE, ARTEN, KATALOG, REZEPT, REZEPTE } from './daten'
 import { heute, kochtage, plusTage, tageZwischen, wochentag } from './datum'
 import { menge, schrittText, zeitenIn } from './format'
 import { findePlz, laedenBei } from './geo'
@@ -21,7 +21,7 @@ import { lege, wuerfle, zurueckAuf } from './wuerfeln'
 const BASIS = Object.values(KATALOG).filter((p) => p.vorrat === 'basis').map((p) => p.id)
 const profil = (x: Partial<Profil> = {}): Profil => ({
   plz: '10115', ort: 'Berlin', lat: 52.53, lon: 13.38, ketten: ['lidl'], erwachsene: 2, kinder: 0, kindgerecht: false, tage: [0, 1, 2, 3, 4], mittag: [],
-  diaet: 'alles', ziele: [], allergene: [], abneigungen: [], zeit: 0, geraete: ['herd', 'ofen', 'mixer'], kuechen: [], ausgefallen: 3, vorrat: BASIS,
+  diaet: 'alles', ziele: [], allergene: [], abneigungen: [], zeit: 0, kuechen: [], ausgefallen: 3, vorrat: BASIS,
   budget: 60, zeitraum: 'woche', guenstig: false, ...x,
 })
 const tage = kochtage('2027-01-04', [0, 1, 2, 3, 4])
@@ -108,7 +108,7 @@ describe('Planer', () => {
     const faelle: Partial<Profil>[] = [
       { allergene: ['gluten'] }, { allergene: ['milch', 'ei'] }, { allergene: ['nuesse', 'erdnuss', 'sesam'] }, { allergene: ['sellerie', 'senf'] },
       { diaet: 'vegan' }, { diaet: 'vegetarisch', allergene: ['milch'] }, { diaet: 'pescetarisch', abneigungen: ['pilze', 'aubergine'] },
-      { abneigungen: ['schwein', 'koriander'], zeit: 30 }, { geraete: ['herd'] }, { kinder: 2, kindgerecht: true },
+      { abneigungen: ['schwein', 'koriander'], zeit: 30 }, { kinder: 2, kindgerecht: true },
     ]
     for (const f of faelle) for (const saat of [1, 2, 3]) {
       const p = profil(f), e = woche(p, { saat })
@@ -145,7 +145,7 @@ describe('Planer', () => {
     expect(mittel(true)).toBeLessThan(mittel(false) * 0.8)
   })
   it('gibt null zurück, wenn nichts passt', () => {
-    expect(woche(profil({ geraete: [], allergene: ['soja', 'milch'] }))).toBeNull()
+    expect(woche(profil({ diaet: 'vegan', zeit: 15, allergene: ALLERGENE.map((a) => a[0]) }))).toBeNull()
   })
   it('Ziele gelten für jedes Gericht im Plan, nicht nur ungefähr', () => {
     for (const ziele of [['eiweiss'], ['kohlenhydratarm'], ['kalorienarm'], ['ballaststoffe'], ['eiweiss', 'kohlenhydratarm']] as Profil['ziele'][]) for (const diaet of ['alles', 'vegetarisch'] as const) {
@@ -413,11 +413,6 @@ describe('Kategorien', () => {
       expect(treffer(profil({ kuechen: [a], budget: 90, diaet: 'vegan' }), (r) => r.arten.includes(a)), `${a} vegan`).toBeGreaterThanOrEqual(0.8)
       expect(treffer(profil({ kuechen: [a], budget: 60 }), (r) => r.arten.includes(a)), `${a} 60 €`).toBeGreaterThanOrEqual(0.75)
     }
-  })
-  it('bieten ohne Herd und Ofen nur Gerichte, die wirklich ohne auskommen', () => {
-    const kalt = passende(profil({ geraete: [] }))
-    expect(kalt.length).toBeGreaterThan(0)
-    for (const r of kalt) expect(r.schritte.join(' '), r.id).not.toMatch(/Pfanne|\bTopf|braten|köcheln|backen/i)
   })
   it('lassen sich mit Küchen mischen', () => {
     const p = profil({ kuechen: ['einfach', 'italienisch'], budget: 90 })

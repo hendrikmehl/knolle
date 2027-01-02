@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { Icon, RundTaste, Rollseite, Taste, Zeichen } from '../bausteine/Bausteine'
-import { ALLERGENE, DIAETEN, GERAETE, REZEPTE, ZIELE } from '../logik/daten'
+import { ALLERGENE, DIAETEN, REZEPTE, ZIELE } from '../logik/daten'
 import { TAGE_KURZ } from '../logik/datum'
 import { KETTE } from '../logik/ketten'
 import { mehrzahl } from '../logik/format'
@@ -34,7 +34,6 @@ export function ProfilSeite() {
       ['ausgefallen', 'sparkles', 'Wie ausgefallen', stufenName(p.ausgefallen)],
       ['ziele', 'salad', 'Darauf achten', namen(ZIELE, p.ziele) || 'Ganz normales Essen'],
       ['zeit', 'hourglass', 'Kochzeit', p.zeit ? `Bis ${p.zeit} Minuten` : 'Egal'],
-      ['geraete', 'pan', 'Geräte', namen(GERAETE, p.geraete)],
     ]],
   ]
   const loeschen = () => gehe({
@@ -69,7 +68,7 @@ export function FrageSeite({ id }: { id: string }) {
   const sichern = () => {
     const neu = { ...entwurf, ...(!entwurf.ort && OHNE_ORT) }
     if (id === 'plz' && neu.ort && neu.plz !== profil.plz) melde('Gespeichert. Schau, ob deine Märkte noch stimmen.')
-    else if (plan && ['ziele', 'diaet', 'zeit', 'kuechen', 'ausgefallen', 'geraete', 'tage', 'abneigungen', 'allergien', 'personen'].includes(id)) melde('Gespeichert', () => window.dispatchEvent(new Event('knolle-bauen')), 'Neu planen')
+    else if (plan && ['ziele', 'diaet', 'zeit', 'kuechen', 'ausgefallen', 'tage', 'abneigungen', 'allergien', 'personen'].includes(id)) melde('Gespeichert', () => window.dispatchEvent(new Event('knolle-bauen')), 'Neu planen')
     else melde('Gespeichert')
     setzeProfil(neu)
     if (id === 'budget' && plan) useSpeicher.setState({ plan: { ...plan, budgetProWoche: neu.zeitraum === 'monat' ? neu.budget / 4 : neu.budget } })
@@ -78,7 +77,7 @@ export function FrageSeite({ id }: { id: string }) {
   return (
     <div className="huelle darueber einrichten">
       <div className="einrichten-kopf" style={{ paddingTop: 0 }}><RundTaste name="zurueck" text="Zurück ohne Speichern" onClick={() => zurueck()} /></div>
-      <div className="frage"><h1>{frage.titel(entwurf)}</h1>{frage.unter && <p className="unter">{frage.unter(entwurf)}</p>}
+      <div className="frage"><h1>{frage.titel(entwurf)}</h1>
         {hinweis && auswahl > 0 && <p className="warnung" style={{ marginTop: 16, marginBottom: 0 }}><span>{hinweis}</span></p>}
         {auswahl < 12 && !hinweis && <p className="warnung" style={{ marginTop: 16, marginBottom: 0 }}><span>{auswahl ? `Damit passen nur noch ${auswahl} Gerichte.` : 'Damit passt kein Gericht mehr.'}</span></p>}
         <div className="rumpf"><frage.Rumpf p={entwurf} setze={(x) => setEntwurf((e) => ({ ...e, ...x }))} /></div></div>

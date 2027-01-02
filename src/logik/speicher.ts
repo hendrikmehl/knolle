@@ -23,7 +23,7 @@ export const GRUNDVORRAT = Object.values(KATALOG).filter((p) => p.vorrat === 'ba
 
 export const LEERES_PROFIL: Profil = {
   plz: '', ort: '', lat: 0, lon: 0, ketten: [], erwachsene: 2, kinder: 0, kindgerecht: true, tage: [0, 1, 2, 3, 4], mittag: [], diaet: 'alles', ziele: [], allergene: [],
-  abneigungen: [], zeit: 45, geraete: ['herd', 'ofen'], kuechen: [], ausgefallen: 3, vorrat: GRUNDVORRAT, budget: 0, zeitraum: 'woche', guenstig: false,
+  abneigungen: [], zeit: 45, kuechen: [], ausgefallen: 3, vorrat: GRUNDVORRAT, budget: 0, zeitraum: 'woche', guenstig: false,
 }
 
 /** Postleitzahl übersprungen oder nur halb getippt */
@@ -185,7 +185,7 @@ export function planeNeu(start: string, behalten: (e: Essen) => boolean = () => 
 
 /** Geplante Gerichte, die wegen geänderter Allergien, Ernährung oder Abneigungen nicht mehr passen */
 export const unpassend = (e: Essen, p: Profil) =>
-  e.datum >= heute() && !e.gekocht && hindernisse(REZEPT[e.rezept], { ...p, zeit: 0, geraete: ['herd', 'ofen', 'mixer'] }).length > 0
+  e.datum >= heute() && !e.gekocht && hindernisse(REZEPT[e.rezept], { ...p, zeit: 0 }).length > 0
 
 export const schalteFavorit = (id: string) => {
   const { favoriten, setze } = hole()

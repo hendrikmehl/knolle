@@ -84,14 +84,13 @@ async function einrichten(x, { plz = '10115', kinder = 0, maerkte = ['Lidl', 'RE
   if (nicht.length) { await s.getByRole('button', { name: /mag ich gar nicht/ }).click(); for (const a of nicht) await s.getByRole('button', { name: a, exact: true }).click(); await s.waitForTimeout(250); if (bilder) await bild('abneigungen'); await breit(x) }
   if (arten.length || kuechen.length) {
     await s.getByRole('button', { name: /besonders oft/ }).click()
-    for (const a of arten) await s.getByRole('checkbox', { name: new RegExp(a) }).click()
-    if (kuechen.length) { await s.getByRole('button', { name: 'Nach Ländern auswählen' }).click(); for (const k of kuechen) await s.getByRole('button', { name: k, exact: true }).click() }
+    // Küchen, Gerichte und Kochweise stehen alle auf einer Ebene
+    for (const a of [...arten, ...kuechen]) await s.locator('.klappe-inhalt').getByRole('button', { name: new RegExp(a) }).click()
     await bild('gern'); await breit(x)
   }
   await weiter(x, nicht.length || arten.length || kuechen.length ? 'Weiter' : 'Nein, ich esse fast alles')
   if (zeit) await s.getByRole('button', { name: new RegExp(`${zeit} Min`) }).or(s.getByRole('radio', { name: new RegExp(`${zeit} Min`) })).first().click()
   if (bilder) await bild('zeit'); await weiter(x)
-  await s.getByRole('button', { name: /Pürierstab/ }).click(); await s.waitForTimeout(250); if (bilder) await bild('geraete'); await weiter(x)
   const regler = s.getByLabel('Wie ausgefallen', { exact: true })
   pruefe(await regler.inputValue() === '3', `${x.name}: Schieberegler steht anfangs in der Mitte`)
   if (bilder || stufe) await bild('ausgefallen')

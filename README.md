@@ -133,7 +133,7 @@ Preise sind **Schätzungen** auf Eigenmarken-Niveau, keine Live-Preise. Basis is
 | `src/seiten/` | Einrichtung, Plan, Einkauf, Rezepte, Kochen, Profil |
 | `src/daten/` | erzeugte Daten, Märkte, Postleitzahlen |
 
-Der Planer filtert erst hart (Allergene, Ernährung, Abneigungen, Geräte, Zeit, Ziele, Saison). Dann sucht er die Woche mit dem besten Mix aus Geschmack, Abwechslung und echtem Packungspreis: Fisch ein- bis zweimal, rotes Fleisch nicht ständig, Beilagen und Küchen im Wechsel. Reste haltbarer Packungen zählen in die nächste Woche.
+Der Planer filtert erst hart (Allergene, Ernährung, Abneigungen, Zeit, Ziele, Saison). Dann sucht er die Woche mit dem besten Mix aus Geschmack, Abwechslung und echtem Packungspreis: Fisch ein- bis zweimal, rotes Fleisch nicht ständig, Beilagen und Küchen im Wechsel. Reste haltbarer Packungen zählen in die nächste Woche.
 
 ## In den App Store
 

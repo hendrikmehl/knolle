@@ -35,16 +35,16 @@ export const ABTEILUNGEN: [Abteilung, string][] = [
   ['gewuerze', 'Öl, Saucen & Gewürze'],
 ]
 
-export const KUECHEN: { id: string; name: string; enthaelt: string[] }[] = [
-  { id: 'deutsch', name: 'Deutsch', enthaelt: ['deutsch'] },
-  { id: 'italienisch', name: 'Italienisch', enthaelt: ['italienisch'] },
-  { id: 'asiatisch', name: 'Asiatisch', enthaelt: ['asiatisch'] },
-  { id: 'mexikanisch', name: 'Mexikanisch', enthaelt: ['mexikanisch'] },
-  { id: 'mediterran', name: 'Mediterran', enthaelt: ['mediterran', 'griechisch', 'spanisch', 'balkan'] },
-  { id: 'indisch', name: 'Indisch', enthaelt: ['indisch'] },
-  { id: 'orientalisch', name: 'Orientalisch', enthaelt: ['orientalisch'] },
-  { id: 'franzoesisch', name: 'Französisch', enthaelt: ['franzoesisch'] },
-  { id: 'amerikanisch', name: 'Amerikanisch', enthaelt: ['amerikanisch', 'britisch'] },
+export const KUECHEN: { id: string; name: string; icon: string; enthaelt: string[] }[] = [
+  { id: 'deutsch', name: 'Deutsch', icon: 'rotkohl', enthaelt: ['deutsch'] },
+  { id: 'italienisch', name: 'Italienisch', icon: 'tomato', enthaelt: ['italienisch'] },
+  { id: 'asiatisch', name: 'Asiatisch', icon: 'noodles', enthaelt: ['asiatisch'] },
+  { id: 'mexikanisch', name: 'Mexikanisch', icon: 'avocado', enthaelt: ['mexikanisch'] },
+  { id: 'mediterran', name: 'Mediterran', icon: 'lemon', enthaelt: ['mediterran', 'griechisch', 'spanisch', 'balkan'] },
+  { id: 'indisch', name: 'Indisch', icon: 'chili', enthaelt: ['indisch'] },
+  { id: 'orientalisch', name: 'Orientalisch', icon: 'granatapfel', enthaelt: ['orientalisch'] },
+  { id: 'franzoesisch', name: 'Französisch', icon: 'baguette', enthaelt: ['franzoesisch'] },
+  { id: 'amerikanisch', name: 'Amerikanisch', icon: 'sausage', enthaelt: ['amerikanisch', 'britisch'] },
 ]
 
 /** Kategorien quer zu den Küchen: id, Name, Icon, was sie verspricht. Der Build prüft das (pruefeArten, istEinfach). */
@@ -114,12 +114,6 @@ export const ZIELE: [Profil['ziele'][number], string, string][] = [
   ['kalorienarm', 'Weniger Kalorien', 'salad'],
   ['ballaststoffe', 'Viele Ballaststoffe', 'beans'],
   ['gemuese', 'Viel Gemüse', 'carrot'],
-]
-export const GERAETE: [Profil['geraete'][number], string, string][] = [
-  ['herd', 'Herd', 'herd'],
-  ['ofen', 'Backofen', 'ofen'],
-  ['airfryer', 'Heißluftfritteuse', 'airfryer'],
-  ['mixer', 'Pürierstab / Mixer', 'mixer'],
 ]
 export const ZEITEN: [number, string, string][] = [
   [30, '30 Minuten oder weniger', 'uhr30'],

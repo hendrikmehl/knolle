@@ -15,8 +15,6 @@ export function hindernisse(r: Rezept, p: Profil): string[] {
   if (allergene.length) g.push(`Enthält ${allergene.map((a) => ALLERGEN_NAME[a]).join(', ')}`)
   if (RANG[r.diaet] < RANG[p.diaet]) g.push(`Nicht ${p.diaet}`)
   if (r.abneigungen.some((a) => p.abneigungen.includes(a))) g.push('Mit einer Zutat, die du nicht magst')
-  const fehlt = r.geraete.filter((x) => !p.geraete.includes(x as never) && !(x === 'ofen' && r.airfryer && p.geraete.includes('airfryer')))
-  if (fehlt.length) g.push(`Braucht ${fehlt.map((x) => ({ herd: 'einen Herd', ofen: 'einen Backofen', mixer: 'einen Mixer' })[x]).join(' und ')}`)
   if (p.zeit && r.zeit > p.zeit) g.push(`Dauert ${r.zeit} Minuten`)
   if (r.scharf && p.kinder > 0 && p.kindgerecht) g.push('Zu scharf für Kinder')
   return g
