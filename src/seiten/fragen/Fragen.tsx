@@ -159,12 +159,12 @@ const Abneigungen = ({ p, setze }: { p: Profil; setze: Setze }) => (
     })}
   </div>
 )
-/** Womit jemand öfter kochen will: Küchen, Gerichte und Kochweise stehen gleichberechtigt untereinander. */
+/** Womit jemand öfter kochen will: Kochweise, Gerichte und Küchen stehen gleichberechtigt untereinander. */
 function Gern({ p, setze }: { p: Profil; setze: Setze }) {
   const gruppen: [string, [string, string, string][]][] = [
-    ['Küchen', KUECHEN.map((k) => [k.id, k.name, k.icon])],
-    ['Gerichte', sortenFuer(p.diaet).map(([id, name, icon]) => [id, name.replace('Kartoffelg', 'Kartoffel\u00adg'), icon])],
     ['So gekocht', ARTEN.map(([id, name, icon]) => [id, name, icon])],
+    ['Gerichte', sortenFuer(p.diaet).map(([id, name, icon]) => [id, name.replace('Kartoffelg', 'Kartoffel\u00adg'), icon])],
+    ['Küchen', KUECHEN.map((k) => [k.id, k.name, k.icon])],
   ]
   return <>{gruppen.map(([titel, punkte]) => (
     <section key={titel} className="gruppe" aria-label={titel}>
